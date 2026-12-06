@@ -1,5 +1,9 @@
 # Changelog
 
+## v13.0.14 (2026-12-06)
+
+- Data update (WoW Timeline and Viserio) - 2026-12-06 19:28 UTC
+
 ## v13.0.13 (2026-11-26)
 
 - Data update (WoW Timeline and Viserio) - 2026-11-26 12:32 UTC
