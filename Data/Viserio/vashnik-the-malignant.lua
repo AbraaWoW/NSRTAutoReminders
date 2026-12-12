@@ -425,106 +425,6 @@ EP.ViserioFullNotes[3455] = {
     },
     {
         name = "Vashnik the Malignant cooldowns",
-        author = "Stero",
-        difficulty = "Mythic",
-        duration = 476,
-        composition = { 62, 65, 71, 71, 73, 250, 252, 257, 264, 270, 577, 1480 },
-        specs = {
-            [62] = {
-                {
-                    { time = 1, ph = 1, spellid = 80353 },
-                },
-            },
-            [65] = {
-                {
-                    { time = 1, ph = 1, spellid = 31884 },
-                    { time = 111, ph = 1, spellid = 31821 },
-                    { time = 121, ph = 1, spellid = 31884 },
-                    { time = 242, ph = 1, spellid = 31884 },
-                    { time = 360, ph = 1, spellid = 31821 },
-                    { time = 371, ph = 1, spellid = 31884 },
-                },
-            },
-            [71] = {
-                {
-                    { time = 111, ph = 1, spellid = 97462 },
-                    { time = 292, ph = 1, spellid = 97462 },
-                },
-                {
-                    { time = 195, ph = 1, spellid = 97462 },
-                    { time = 375, ph = 1, spellid = 97462 },
-                },
-            },
-            [73] = {
-                {
-                    { time = 21, ph = 1, spellid = 97462 },
-                    { time = 207, ph = 1, spellid = 97462 },
-                    { time = 437, ph = 1, spellid = 97462 },
-                },
-            },
-            [250] = {
-                {
-                    { time = 192, ph = 1, spellid = 51052 },
-                },
-            },
-            [252] = {
-                {
-                    { time = 24, ph = 1, spellid = 51052 },
-                    { time = 276, ph = 1, spellid = 51052 },
-                },
-            },
-            [257] = {
-                {
-                    { time = 24, ph = 1, spellid = 64843 },
-                    { time = 38, ph = 1, spellid = 200183 },
-                    { time = 162, ph = 1, spellid = 200183 },
-                    { time = 204, ph = 1, spellid = 64843 },
-                    { time = 289, ph = 1, spellid = 200183 },
-                    { time = 363, ph = 1, spellid = 64843 },
-                    { time = 414, ph = 1, spellid = 200183 },
-                },
-            },
-            [264] = {
-                {
-                    { time = 9, ph = 1, spellid = 98008 },
-                    { time = 111, ph = 1, spellid = 114052 },
-                    { time = 192, ph = 1, spellid = 98008 },
-                    { time = 358, ph = 1, spellid = 114052 },
-                    { time = 375, ph = 1, spellid = 98008 },
-                },
-            },
-            [270] = {
-                {
-                    { time = 10, ph = 1, spellid = 443028 },
-                    { time = 24, ph = 1, spellid = 322118 },
-                    { time = 74, ph = 1, spellid = 115310 },
-                    { time = 101, ph = 1, spellid = 443028 },
-                    { time = 155, ph = 1, spellid = 322118 },
-                    { time = 192, ph = 1, spellid = 443028 },
-                    { time = 280, ph = 1, spellid = 322118 },
-                    { time = 287, ph = 1, spellid = 115310 },
-                    { time = 294, ph = 1, spellid = 443028 },
-                    { time = 384, ph = 1, spellid = 443028 },
-                    { time = 405, ph = 1, spellid = 322118 },
-                    { time = 476, ph = 1, spellid = 443028 },
-                },
-            },
-            [577] = {
-                {
-                    { time = 98, ph = 1, spellid = 196718 },
-                    { time = 282, ph = 1, spellid = 196718 },
-                },
-            },
-            [1480] = {
-                {
-                    { time = 182, ph = 1, spellid = 196718 },
-                    { time = 364, ph = 1, spellid = 196718 },
-                },
-            },
-        },
-    },
-    {
-        name = "Vashnik the Malignant cooldowns",
         author = "Tzunami",
         difficulty = "Mythic",
         duration = 437,
@@ -705,6 +605,106 @@ EP.ViserioFullNotes[3455] = {
                 {
                     { time = 276, ph = 1, spellid = 196555 },
                     { time = 360, ph = 1, spellid = 196555 },
+                },
+            },
+        },
+    },
+    {
+        name = "Vashnik the Malignant cooldowns",
+        author = "Stero",
+        difficulty = "Mythic",
+        duration = 476,
+        composition = { 62, 65, 71, 71, 73, 250, 252, 257, 264, 270, 577, 1480 },
+        specs = {
+            [62] = {
+                {
+                    { time = 1, ph = 1, spellid = 80353 },
+                },
+            },
+            [65] = {
+                {
+                    { time = 1, ph = 1, spellid = 31884 },
+                    { time = 111, ph = 1, spellid = 31821 },
+                    { time = 121, ph = 1, spellid = 31884 },
+                    { time = 242, ph = 1, spellid = 31884 },
+                    { time = 360, ph = 1, spellid = 31821 },
+                    { time = 371, ph = 1, spellid = 31884 },
+                },
+            },
+            [71] = {
+                {
+                    { time = 111, ph = 1, spellid = 97462 },
+                    { time = 292, ph = 1, spellid = 97462 },
+                },
+                {
+                    { time = 195, ph = 1, spellid = 97462 },
+                    { time = 375, ph = 1, spellid = 97462 },
+                },
+            },
+            [73] = {
+                {
+                    { time = 21, ph = 1, spellid = 97462 },
+                    { time = 207, ph = 1, spellid = 97462 },
+                    { time = 437, ph = 1, spellid = 97462 },
+                },
+            },
+            [250] = {
+                {
+                    { time = 192, ph = 1, spellid = 51052 },
+                },
+            },
+            [252] = {
+                {
+                    { time = 24, ph = 1, spellid = 51052 },
+                    { time = 276, ph = 1, spellid = 51052 },
+                },
+            },
+            [257] = {
+                {
+                    { time = 24, ph = 1, spellid = 64843 },
+                    { time = 38, ph = 1, spellid = 200183 },
+                    { time = 162, ph = 1, spellid = 200183 },
+                    { time = 204, ph = 1, spellid = 64843 },
+                    { time = 289, ph = 1, spellid = 200183 },
+                    { time = 363, ph = 1, spellid = 64843 },
+                    { time = 414, ph = 1, spellid = 200183 },
+                },
+            },
+            [264] = {
+                {
+                    { time = 9, ph = 1, spellid = 98008 },
+                    { time = 111, ph = 1, spellid = 114052 },
+                    { time = 192, ph = 1, spellid = 98008 },
+                    { time = 358, ph = 1, spellid = 114052 },
+                    { time = 375, ph = 1, spellid = 98008 },
+                },
+            },
+            [270] = {
+                {
+                    { time = 10, ph = 1, spellid = 443028 },
+                    { time = 24, ph = 1, spellid = 322118 },
+                    { time = 74, ph = 1, spellid = 115310 },
+                    { time = 101, ph = 1, spellid = 443028 },
+                    { time = 155, ph = 1, spellid = 322118 },
+                    { time = 192, ph = 1, spellid = 443028 },
+                    { time = 280, ph = 1, spellid = 322118 },
+                    { time = 287, ph = 1, spellid = 115310 },
+                    { time = 294, ph = 1, spellid = 443028 },
+                    { time = 384, ph = 1, spellid = 443028 },
+                    { time = 405, ph = 1, spellid = 322118 },
+                    { time = 476, ph = 1, spellid = 443028 },
+                },
+            },
+            [577] = {
+                {
+                    { time = 98, ph = 1, spellid = 196718 },
+                    { time = 282, ph = 1, spellid = 196718 },
+                },
+            },
+            [1480] = {
+                {
+                    { time = 182, ph = 1, spellid = 196718 },
+                    { time = 364, ph = 1, spellid = 196718 },
                 },
             },
         },
