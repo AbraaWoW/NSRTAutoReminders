@@ -5,9 +5,11 @@
 ### Added
 - **Raid CD**: a new source with one raid cooldown plan per boss, in **Heroic** and
   **Mythic**, for every boss of the WoW Timeline source.
-  - Built from Warcraft Logs: the **3 fastest kills** of each boss are compared, and a
-    cooldown is kept when it lands at the same moment (±10 s) in at least 2 of them.
-    When the 3 kills use different strategies, the plan follows the fastest kill.
+  - Built from Warcraft Logs: 3 kills of each boss are compared, and a cooldown is
+    kept when it lands at the same moment (±10 s) in at least 2 of them. Mythic uses
+    the **3 fastest kills**; Heroic uses **3 kills of typical length**, because the
+    fastest Heroic kills are overgeared and barely use cooldowns. When the 3 kills use
+    different strategies, the plan follows the first one.
   - Every line can be edited: **assign it to a player** (pick a raid member or type
     any name), **change its time**, or **swap the cooldown** for another one. The
     list covers 24 raid cooldowns of every class, with the chosen player's class
@@ -22,10 +24,12 @@
 #### Ajouts
 - **Raid CD** : une nouvelle source avec un plan de CD de raid par boss, en
   **Héroïque** et en **Mythique**, pour tous les boss de la source WoW Timeline.
-  - Construit à partir de Warcraft Logs : les **3 kills les plus rapides** de chaque
-    boss sont comparés, et un CD est gardé s'il tombe au même moment (±10 s) dans au
-    moins 2 d'entre eux. Quand les 3 kills suivent des stratégies différentes, le plan
-    reprend le kill le plus rapide.
+  - Construit à partir de Warcraft Logs : 3 kills de chaque boss sont comparés, et un
+    CD est gardé s'il tombe au même moment (±10 s) dans au moins 2 d'entre eux. Le
+    Mythique utilise les **3 kills les plus rapides** ; l'Héroïque, **3 kills de durée
+    habituelle**, car les kills Héroïque les plus rapides sont surstuffés et n'utilisent
+    presque pas de CD. Quand les 3 kills suivent des stratégies différentes, le plan
+    reprend le premier.
   - Chaque ligne se modifie : **l'attribuer à un joueur** (un membre du raid ou
     n'importe quel pseudo tapé), **changer son temps**, ou **remplacer le CD** par un
     autre. La liste couvre 24 CD de raid de toutes les classes, ceux de la classe du

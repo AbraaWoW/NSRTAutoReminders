@@ -160,7 +160,7 @@ ENCOUNTER_SEASONS = {
     3513: 2,   # Kith'ix — raid "The Unbinding of Kith'ix", sorti le 14 octobre
 }
 
-CURRENT_SEASON = 1
+CURRENT_SEASON = 2
 
 # L'API Warcraft Logs v2 sert à confirmer/valider la saison courante — sans
 # état persistant : une nouvelle zone/raid doit être ajoutée à la main dans
@@ -491,7 +491,9 @@ HEALER_SPECS = {
 # On y lit uniquement le MODELE : quelles phases NSRT ouvre vraiment au
 # runtime, lu dans EncounterAlerts, qui est le code reellement execute en
 # combat. C'est la seule facon de savoir qu'un ph:2 sur Sszorak est injouable.
-NSRT_ALERT_DIRS = ["MidnightS1", "MidnightS2"]
+# Saison courante UNIQUEMENT : les boss de la saison 1 ne sont plus jamais
+# generes. >>> A passer a "MidnightS3" au lancement de la saison 3. <<<
+NSRT_ALERT_DIRS = ["MidnightS2"]
 NSRT_ALERTS_API = ("https://api.github.com/repos/Reloe/"
                    "NorthernSkyRaidTools/contents/NorthernSkyRaidTools/"
                    "EncounterAlerts")
@@ -920,19 +922,9 @@ def metric_for_spec(cls, spec):
     return "dps"
 
 # slug de boss (dans l'URL de la note) -> (EncounterID, nom affiché)
-# Source : UI/BossData.lua de NSRT (Midnight S1 + S2).
+# Source : UI/BossData.lua de NSRT. Saison courante (Midnight S2) uniquement :
+# les boss de la saison 1 ont ete retires, ils ne sont plus generes.
 BOSSES = {
-    "imperator-averzian": (3176, "Imperator Averzian"),
-    "vorasius": (3177, "Vorasius"),
-    "fallen-king-salhadaar": (3179, "Fallen-King Salhadaar"),
-    "vaelgor-and-ezzorak": (3178, "Vaelgor & Ezzorak"),
-    "lightblinded-vanguard": (3180, "Lightblinded Vanguard"),
-    "crown-of-the-cosmos": (3181, "Crown of the Cosmos"),
-    "chimaerus": (3306, "Chimaerus"),
-    "chimaerus-the-undreamt-god": (3306, "Chimaerus"),
-    "beloren-child-of-alar": (3182, "Belo'ren"),
-    "midnight-falls": (3183, "Midnight Falls"),
-    "rotmire": (3159, "Rotmire"),
     "nymrissa-wavecaller": (3379, "Nymrissa Wavecaller"),
     "nekzali-the-soulcoiler": (3470, "Nek'zali the Soulcoiler"),
     "entombed-sentinels": (3445, "Entombed Sentinels"),
@@ -1606,14 +1598,14 @@ def sync_seasons_from_wcl(args):
             enc_id, ename = e["id"], (e.get("name") or "").strip()
             if not ename:
                 continue
+            # `season` : celle du raid si son nom est connu, sinon None
+            # (contenu nouveau). BOSSES n'est complete qu'une fois la saison
+            # courante connue, plus bas : voir « BOSSES : saison courante ».
             WCL_ENCOUNTERS[enc_id] = {
                 "name": ename, "slug": slugify(ename),
                 "zone": zname, "zone_id": zone.get("id"),
+                "season": known_season_for_raid(zname),
             }
-            slug = slugify(ename)
-            if slug and slug not in BOSSES:
-                BOSSES[slug] = (enc_id, ename)
-                discovered += 1
         relevant.append((zone, sorted(e["id"] for e in encounters)))
     relevant.sort(key=lambda item: int(item[0].get("id") or 0))
     if skipped_zones:
@@ -1623,10 +1615,6 @@ def sync_seasons_from_wcl(args):
         print(f"  {skipped_zones} zone(s) ignoree(s) : hors de l'extension "
               f"courante{f' ({exp_name})' if exp_name else ''}, ou sans "
               f"difficulte Mythique/Heroique (Mythique+, Gouffres...).")
-    if discovered:
-        print(f"  {discovered} rencontre(s) decouverte(s) chez Warcraft Logs "
-              f"et absente(s) de la table locale — ajoutees automatiquement.")
-
     detected_seasons = []
     unresolved = []
     for zone, overlap in relevant:
@@ -1649,8 +1637,33 @@ def sync_seasons_from_wcl(args):
     if not relevant:
         print("[WARN] Aucune zone Warcraft Logs ne correspond aux boss NSRT connus.")
 
+    # CHANGEMENT DE SAISON : uniquement par les raids CONNUS de SEASONS.
+    # Une zone inconnue (un raid ou un boss ajoute en cours de saison, comme
+    # Kith'ix le 14 octobre) n'entre jamais dans ce calcul : elle ne peut pas
+    # faire passer a la saison suivante. On change de saison en ajoutant a la
+    # main les raids de la nouvelle saison dans SEASONS.
     current = args.current_season or max(detected_seasons, default=fallback)
     print(f"  Saison courante utilisée : {current}")
+
+    # BOSSES : saison courante. Un boss d'un raid connu d'une AUTRE saison est
+    # ignore. Un boss d'un raid inconnu est du contenu neuf de l'extension en
+    # cours : il appartient a la saison courante.
+    old_season_skipped = 0
+    for enc_id, info in WCL_ENCOUNTERS.items():
+        if info["season"] is not None and info["season"] != current:
+            old_season_skipped += 1
+            continue
+        if info["slug"] and info["slug"] not in BOSSES:
+            BOSSES[info["slug"]] = (enc_id, info["name"])
+            discovered += 1
+            if info["season"] is None:
+                print(f"  [NOUVEAU] {info['name']} ({enc_id}), zone \"{info['zone']}\" "
+                      f"inconnue : rangé dans la saison courante ({current}).")
+    if discovered:
+        print(f"  {discovered} rencontre(s) de la saison courante découverte(s) chez "
+              f"Warcraft Logs et absente(s) de la table locale — ajoutées automatiquement.")
+    if old_season_skipped:
+        print(f"  {old_season_skipped} rencontre(s) d'anciennes saisons ignorée(s).")
     print("  (Ces zones viennent de Warcraft Logs, utilisées ici uniquement "
           "pour confirmer la saison — le découpage réel en raids séparés "
           "vient de RAID_BY_ENCOUNTER.)")
@@ -1686,19 +1699,6 @@ def sync_bosses_from_nsrt(offline=False):
     except requests.RequestException as e:
         print(f"[WARN] BossData NSRT injoignable ({e}) — table locale seulement.")
         return
-    added = 0
-    known_ids = {enc for enc, _ in BOSSES.values()}
-    for enc_id, name in re.findall(r'\[(\d+)\]\s*=\s*"([^"]+)"', r.text):
-        enc_id = int(enc_id)
-        slug = slugify(name)
-        if enc_id not in known_ids and slug not in BOSSES:
-            BOSSES[slug] = (enc_id, name)
-            known_ids.add(enc_id)
-            added += 1
-    if added:
-        print(f"  [SYNC] {added} boss ajoutés depuis le BossData de NSRT.")
-    print(f"  {len({e for e, _ in BOSSES.values()})} boss connus au total.")
-
     # NSRT maintient à la main sa propre liste "saison courante" (voir
     # currentEncounterIDs dans BossData.lua) — un troisième signal
     # indépendant de WCL, tenu à jour par le mainteneur de NSRT
@@ -1709,6 +1709,31 @@ def sync_bosses_from_nsrt(offline=False):
         NSRT_CURRENT_ENCOUNTER_IDS.update(int(n) for n in re.findall(r"\d+", m.group(1)))
         print(f"  {len(NSRT_CURRENT_ENCOUNTER_IDS)} rencontre(s) "
               f"marquée(s) \"saison courante\" par NSRT.")
+
+    # Seuls les boss de la SAISON COURANTE (selon NSRT) sont ajoutes : le
+    # BossData de NSRT garde aussi ceux des saisons passees, qu'on ne genere
+    # plus. Sans la liste "saison courante", on n'ajoute rien plutot que de
+    # faire revenir l'ancienne saison.
+    if not NSRT_CURRENT_ENCOUNTER_IDS:
+        print("  [WARN] Liste \"saison courante\" absente du BossData de NSRT : "
+              "aucun boss ajouté, table du script seulement.")
+    added, skipped_old = 0, 0
+    known_ids = {enc for enc, _ in BOSSES.values()}
+    for enc_id, name in re.findall(r'\[(\d+)\]\s*=\s*"([^"]+)"', r.text):
+        enc_id = int(enc_id)
+        if enc_id not in NSRT_CURRENT_ENCOUNTER_IDS:
+            skipped_old += enc_id not in known_ids
+            continue
+        slug = slugify(name)
+        if enc_id not in known_ids and slug not in BOSSES:
+            BOSSES[slug] = (enc_id, name)
+            known_ids.add(enc_id)
+            added += 1
+    if added:
+        print(f"  [SYNC] {added} boss de la saison courante ajoutés depuis le BossData de NSRT.")
+    if skipped_old:
+        print(f"  {skipped_old} boss d'anciennes saisons ignorés.")
+    print(f"  {len({e for e, _ in BOSSES.values()})} boss connus au total.")
 
 
 
@@ -2354,6 +2379,14 @@ def build_toplogs(args):
                 # Nom de zone inconnu : on rattache par ID de rencontre
                 # plutot que de laisser la saison a 0 (voir ENCOUNTER_SEASONS).
                 boss_season = season or ENCOUNTER_SEASONS.get(enc, 0)
+                # Toujours inconnu : Warcraft Logs tranche. Raid connu de lui
+                # -> sa saison ; raid inconnu de l'extension en cours -> contenu
+                # ajoute en cours de saison, donc saison COURANTE (jamais la
+                # suivante). Absent de Warcraft Logs (ou WCL non configure) :
+                # 0, ignore comme avant.
+                wcl = WCL_ENCOUNTERS.get(enc)
+                if not boss_season and wcl:
+                    boss_season = wcl["season"] if wcl["season"] is not None else current
                 if boss_season and not season:
                     print(f"  [INFO] {name} rattaché à la saison "
                           f"{boss_season} par son ID ({enc}) — zone "
@@ -3018,7 +3051,8 @@ def check_addon_version(hint_dir):
 # spe, un log n'y montre qu'UN joueur, donc jamais tous les CD d'un meme kill.
 #
 # Methode, par boss et par difficulte (Heroique, Mythique) :
-#   1. les RAIDCD_TOP_KILLS kills les plus rapides (classement « speed ») ;
+#   1. RAIDCD_TOP_KILLS kills du classement « speed » : les plus rapides en
+#      Mythique, des kills de duree mediane en Heroique (RAIDCD_SELECTION) ;
 #   2. dans chaque kill, les casts des CD de raid de NOTRE liste
 #      (EP.RaidCDSpells dans Core/RaidCD.lua, lue telle quelle), par tout le
 #      raid, et les changements de phase ;
@@ -3033,6 +3067,11 @@ def check_addon_version(hint_dir):
 #      FENETRE de degats (champ `w`), base du futur rapport de couverture.
 
 RAIDCD_DIFFICULTIES = {"Heroic": 4, "Mythic": 5}   # identifiants WCL
+# Choix des kills compares, par difficulte. Heroique : kills de duree
+# mediane, car les plus rapides sont faits par des groupes surstuffes qui ne
+# lancent presque aucun CD (1er run : 1 CD retenu sur Coiled Altar, 2 sur
+# Ula'tek). Mythique : les plus rapides, qui donnent des plans solides.
+RAIDCD_SELECTION = {"Heroic": "median", "Mythic": "fastest"}
 RAIDCD_TOP_KILLS = 3
 RAIDCD_MIN_AGREE = 2
 RAIDCD_TOLERANCE_MS = 10_000
@@ -3106,9 +3145,9 @@ def wcl_graphql(token, query, variables):
 
 
 _RAIDCD_RANKINGS_QUERY = """
-query RaidCDRankings($enc: Int!, $diff: Int!) {
+query RaidCDRankings($enc: Int!, $diff: Int!, $page: Int!) {
   worldData { encounter(id: $enc) {
-    fightRankings(difficulty: $diff, metric: speed)
+    fightRankings(difficulty: $diff, metric: speed, page: $page)
   } }
 }
 """
@@ -3137,15 +3176,54 @@ query RaidCDMore($code: String!, $fid: Int!, $filter: String!,
 """
 
 
-def raidcd_top_kills(token, enc, diff_id):
-    """[(code du report, fightID)] des kills les plus rapides."""
-    data = wcl_graphql(token, _RAIDCD_RANKINGS_QUERY, {"enc": enc, "diff": diff_id})
+def raidcd_rankings_page(token, enc, diff_id, page):
+    """Une page du classement « speed » : {"rankings": [...], "count", ...}."""
+    data = wcl_graphql(token, _RAIDCD_RANKINGS_QUERY,
+                       {"enc": enc, "diff": diff_id, "page": page})
     rankings = ((((data.get("worldData") or {}).get("encounter") or {})
                  .get("fightRankings")) or {})
     if isinstance(rankings, str):
         rankings = json.loads(rankings)
+    return rankings if isinstance(rankings, dict) else {}
+
+
+def raidcd_select_kills(token, enc, diff_id, mode):
+    """([(code du report, fightID)], description du choix).
+
+    mode "fastest" : les RAIDCD_TOP_KILLS premiers du classement.
+    mode "median"  : des kills de duree NORMALE. Les plus rapides en Heroique
+      sont faits par des groupes surstuffes qui n'ont presque pas besoin de
+      CD (Coiled Altar : 1 CD retenu). On lit la page du MILIEU du
+      classement, puis on garde les kills les plus proches de sa duree
+      mediane. Le classement etant trie par duree, cette page est celle du
+      kill median de tous les groupes. Une requete de plus par difficulte.
+    """
+    first = raidcd_rankings_page(token, enc, diff_id, 1)
+    rows = first.get("rankings") or []
+    how = "les plus rapides"
+    if mode == "median" and rows:
+        try:
+            count = int(first.get("count") or 0)
+        except (TypeError, ValueError):
+            count = 0
+        pages = math.ceil(count / len(rows)) if count else 1
+        middle = max(1, (pages + 1) // 2)
+        if middle > 1:
+            mid_rows = raidcd_rankings_page(token, enc, diff_id, middle).get("rankings") or []
+            if mid_rows:
+                rows = mid_rows
+        durations = [r.get("duration") for r in rows
+                     if isinstance(r.get("duration"), (int, float)) and r["duration"] > 0]
+        if durations:
+            med = statistics.median(durations)
+            rows = sorted(rows, key=lambda r: abs((r.get("duration") or 0) - med)
+                          if isinstance(r.get("duration"), (int, float)) else float("inf"))
+            how = (f"durée médiane ~{round(med / 1000)} s, page {middle}/{pages} "
+                   f"du classement ({count} kills)")
+        else:
+            how = f"page {middle}/{pages} du classement (durées absentes)"
     kills, seen = [], set()
-    for row in rankings.get("rankings") or []:
+    for row in rows:
         report = row.get("report") or {}
         code, fid = report.get("code"), report.get("fightID")
         if code and fid is not None and (code, fid) not in seen:
@@ -3153,7 +3231,7 @@ def raidcd_top_kills(token, enc, diff_id):
             kills.append((code, int(fid)))
         if len(kills) >= RAIDCD_TOP_KILLS:
             break
-    return kills
+    return kills, how
 
 
 def raidcd_fetch_kill(token, code, fid, spells):
@@ -3280,8 +3358,8 @@ def write_raidcd_files(args, hint_dir):
     if not (spells and encounters):
         print("\n[WARN] Raid CD : liste de sorts ou de boss vide — Data/RaidCD/ conservé.")
         return
-    print(f"\n=== Raid CD (Warcraft Logs, top {RAIDCD_TOP_KILLS} kills, "
-          f"accord {RAIDCD_MIN_AGREE}/{RAIDCD_TOP_KILLS}, "
+    print(f"\n=== Raid CD (Warcraft Logs, {RAIDCD_TOP_KILLS} kills : Héroïque durée médiane, "
+          f"Mythique les plus rapides ; accord {RAIDCD_MIN_AGREE}/{RAIDCD_TOP_KILLS}, "
           f"±{RAIDCD_TOLERANCE_MS // 1000} s) ===")
     try:
         token = wcl_access_token(client_id, client_secret)
@@ -3294,9 +3372,12 @@ def write_raidcd_files(args, hint_dir):
         bname = encounters[enc]
         plans, summary = {}, []
         for diff, diff_id in RAIDCD_DIFFICULTIES.items():
+            selection = RAIDCD_SELECTION.get(diff, "fastest")
+            chosen = ""
             try:
                 kills = []
-                for code, fid in raidcd_top_kills(token, enc, diff_id):
+                picked, chosen = raidcd_select_kills(token, enc, diff_id, selection)
+                for code, fid in picked:
                     kill = raidcd_fetch_kill(token, code, fid, spells)
                     if kill and kill["duration"] > 0:
                         kill["source"] = f"{code}#{fid}"
@@ -3309,8 +3390,9 @@ def write_raidcd_files(args, hint_dir):
             if not kills:
                 summary.append(f"{diff} : aucun kill")
                 continue
-            # Kill n°1 : le plus rapide qu'on a pu lire (l'ordre du classement
-            # est conserve par raidcd_top_kills).
+            # Kill n°1 : le premier retenu qu'on a pu lire — le plus rapide en
+            # mode "fastest", le plus proche de la duree mediane en "median"
+            # (l'ordre est conserve par raidcd_select_kills).
             top = kills[0]
             casts = raidcd_compare_kills(kills) if len(kills) >= RAIDCD_MIN_AGREE else []
             # Repli sur le kill n°1 : un seul kill lisible, ou des strategies
@@ -3336,6 +3418,7 @@ def write_raidcd_files(args, hint_dir):
                 "duration": round(statistics.median(k["duration"] for k in used) / 1000),
                 "kills": [k["source"] for k in used],
                 "method": method,
+                "selection": selection,
                 "lines": lines,
             }
             raw = sum(len(k["casts"]) for k in kills) / len(kills)
@@ -3346,7 +3429,7 @@ def write_raidcd_files(args, hint_dir):
             else:
                 how = "REPLI kill n°1 (un seul kill lisible)"
             summary.append(f"{diff} : {len(lines)} CD en {window} fenêtres, {how}, "
-                           f"{raw:.0f} CD par kill en moyenne")
+                           f"{raw:.0f} CD par kill en moyenne, kills : {chosen}")
         if not plans:
             print(f"[SKIP] Raid CD {bname} : " + "; ".join(summary)
                   + " — fichier conservé.")
@@ -3358,8 +3441,9 @@ def write_raidcd_files(args, hint_dir):
         out = [
             "-- Généré par NSRTAutoReminders-build.py — ne pas éditer.",
             "-- Plan Raid CD d'origine de ce boss : Heroique et Mythique.",
-            f"-- Les {RAIDCD_TOP_KILLS} kills les plus rapides sur Warcraft Logs, compares :",
-            f"-- un CD est garde s'il tombe au meme moment (±{RAIDCD_TOLERANCE_MS // 1000} s) "
+            f"-- {RAIDCD_TOP_KILLS} kills Warcraft Logs compares (selection = \"fastest\" :",
+            "-- les plus rapides ; \"median\" : duree proche de la mediane de tous les kills).",
+            f"-- Un CD est garde s'il tombe au meme moment (±{RAIDCD_TOLERANCE_MS // 1000} s) "
             f"dans au moins {RAIDCD_MIN_AGREE} kills.",
             "-- t = secondes depuis le pull, spell = spellID, w = fenetre de degats,",
             "-- n = nombre de kills ou ce CD tombe a ce moment.",
@@ -3380,6 +3464,7 @@ def write_raidcd_files(args, hint_dir):
                 out.append(f"        duration = {plan['duration']},")
                 # "compare" : comparaison des kills ; "top1" : repli sur le kill n°1.
                 out.append(f'        method = "{plan["method"]}",')
+                out.append(f'        selection = "{plan["selection"]}",')
                 out.append("        kills = { "
                            + ", ".join(f'"{lua_escape(s)}"' for s in plan["kills"]) + " },")
                 out.append("        lines = {")
