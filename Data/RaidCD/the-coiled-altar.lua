@@ -1,23 +1,36 @@
 -- Généré par NSRTAutoReminders-build.py — ne pas éditer.
 -- Plan Raid CD d'origine de ce boss : Heroique et Mythique.
--- Les 3 kills les plus rapides sur Warcraft Logs, compares :
--- un CD est garde s'il tombe au meme moment (±10 s) dans au moins 2 kills.
+-- 3 kills Warcraft Logs compares (selection = "fastest" :
+-- les plus rapides ; "median" : duree proche de la mediane de tous les kills).
+-- Un CD est garde s'il tombe au meme moment (±10 s) dans au moins 2 kills.
 -- t = secondes depuis le pull, spell = spellID, w = fenetre de degats,
 -- n = nombre de kills ou ce CD tombe a ce moment.
 local ADDON_NAME, EP = ...
 EP.RaidCDPlans = EP.RaidCDPlans or {}
 EP.RaidCDPlans[3429] = { -- The Coiled Altar
     ["Heroic"] = {
-        duration = 147,
+        duration = 250,
         method = "compare",
-        kills = { "q8tdDW76YPQ2zykC#1", "MLyJ3z8WQjpVwHvP#1", "FQHBqjP4TnmC37VN#7" },
+        selection = "median",
+        kills = { "Yg4xKhHW98dAD63q#34", "RvNg8Mn17zkbC4qd#22", "J72P1H4xMXQK9dVD#11" },
         lines = {
-            { t = 11, spell = 31884, w = 1, n = 2 },
+            { t = 1, spell = 31884, w = 1, n = 2 },
+            { t = 6, spell = 370553, w = 1, n = 3 },
+            { t = 48, spell = 374227, w = 2, n = 2 },
+            { t = 48, spell = 31821, w = 2, n = 2 },
+            { t = 50, spell = 97462, w = 2, n = 2 },
+            { t = 56, spell = 370553, w = 2, n = 3 },
+            { t = 81, spell = 196718, w = 3, n = 3 },
+            { t = 149, spell = 370553, w = 4, n = 3 },
+            { t = 200, spell = 370553, w = 5, n = 3 },
+            { t = 201, spell = 374227, w = 5, n = 3 },
+            { t = 229, spell = 31821, w = 6, n = 2 },
         },
     },
     ["Mythic"] = {
         duration = 376,
         method = "compare",
+        selection = "fastest",
         kills = { "LPW3jycxvfVAprTD#30", "maX38LnWgwcDBRFh#2", "6aWKG3TMm4f1gD9X#23" },
         lines = {
             { t = 1, spell = 374968, w = 1, n = 2 },

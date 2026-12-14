@@ -1,31 +1,32 @@
 -- Généré par NSRTAutoReminders-build.py — ne pas éditer.
 -- Plan Raid CD d'origine de ce boss : Heroique et Mythique.
--- Les 3 kills les plus rapides sur Warcraft Logs, compares :
--- un CD est garde s'il tombe au meme moment (±10 s) dans au moins 2 kills.
+-- 3 kills Warcraft Logs compares (selection = "fastest" :
+-- les plus rapides ; "median" : duree proche de la mediane de tous les kills).
+-- Un CD est garde s'il tombe au meme moment (±10 s) dans au moins 2 kills.
 -- t = secondes depuis le pull, spell = spellID, w = fenetre de degats,
 -- n = nombre de kills ou ce CD tombe a ce moment.
 local ADDON_NAME, EP = ...
 EP.RaidCDPlans = EP.RaidCDPlans or {}
 EP.RaidCDPlans[3420] = { -- Sszorak
     ["Heroic"] = {
-        duration = 166,
-        method = "compare",
-        kills = { "3Dr18ykJh6wgpGtA#3", "Ch4wGmK9YzXcAB6v#38", "cRpzgJTk3AFf98qB#31" },
+        duration = 178,
+        method = "top1",
+        selection = "median",
+        kills = { "7GW8cLvNwFRgVnHr#20" },
         lines = {
-            { t = 6, spell = 31884, w = 1, n = 2 },
-            { t = 6, spell = 31884, w = 1, n = 2 },
-            { t = 6, spell = 31884, w = 1, n = 2 },
-            { t = 7, spell = 370553, w = 1, n = 2 },
-            { t = 7, spell = 370553, w = 1, n = 2 },
-            { t = 61, spell = 31884, w = 2, n = 2 },
-            { t = 121, spell = 374968, w = 3, n = 2 },
-            { t = 122, spell = 31884, w = 3, n = 2 },
-            { t = 125, spell = 97462, w = 3, n = 2 },
+            { t = 6, spell = 391528, w = 1, n = 1 },
+            { t = 10, spell = 391528, w = 1, n = 1 },
+            { t = 18, spell = 740, w = 2, n = 1 },
+            { t = 52, spell = 1044, w = 3, n = 1 },
+            { t = 72, spell = 391528, w = 4, n = 1 },
+            { t = 134, spell = 391528, w = 5, n = 1 },
+            { t = 136, spell = 391528, w = 5, n = 1 },
         },
     },
     ["Mythic"] = {
         duration = 228,
         method = "compare",
+        selection = "fastest",
         kills = { "M7L6bKhryxBc42Yw#27", "maX38LnWgwcDBRFh#5", "JtNBbZr7a6j9nfQv#26" },
         lines = {
             { t = 1, spell = 31884, w = 1, n = 3 },

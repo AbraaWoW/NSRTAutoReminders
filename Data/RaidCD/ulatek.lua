@@ -1,24 +1,44 @@
 -- Généré par NSRTAutoReminders-build.py — ne pas éditer.
 -- Plan Raid CD d'origine de ce boss : Heroique et Mythique.
--- Les 3 kills les plus rapides sur Warcraft Logs, compares :
--- un CD est garde s'il tombe au meme moment (±10 s) dans au moins 2 kills.
+-- 3 kills Warcraft Logs compares (selection = "fastest" :
+-- les plus rapides ; "median" : duree proche de la mediane de tous les kills).
+-- Un CD est garde s'il tombe au meme moment (±10 s) dans au moins 2 kills.
 -- t = secondes depuis le pull, spell = spellID, w = fenetre de degats,
 -- n = nombre de kills ou ce CD tombe a ce moment.
 local ADDON_NAME, EP = ...
 EP.RaidCDPlans = EP.RaidCDPlans or {}
 EP.RaidCDPlans[3492] = { -- Ula'tek
     ["Heroic"] = {
-        duration = 392,
+        duration = 409,
         method = "compare",
-        kills = { "6gz7d8wW9cJ2AhjC#9", "nHFt98mpGN6A3KRC#27", "6B2gCPnfj8FzMvRh#10" },
+        selection = "median",
+        kills = { "nBzvTAV8RjkhPfWm#2", "qgXydYMhp31P9TtB#2", "7FgRY8KczA14Dpwb#14" },
         lines = {
-            { t = 199, spell = 106898, w = 1, n = 2 },
-            { t = 310, spell = 64843, w = 2, n = 2 },
+            { t = 2, spell = 31884, w = 1, n = 2 },
+            { t = 8, spell = 391528, w = 1, n = 2 },
+            { t = 25, spell = 200183, w = 2, n = 2 },
+            { t = 68, spell = 31884, w = 3, n = 2 },
+            { t = 98, spell = 391528, w = 4, n = 2 },
+            { t = 102, spell = 106898, w = 4, n = 2 },
+            { t = 137, spell = 31884, w = 5, n = 2 },
+            { t = 182, spell = 200183, w = 6, n = 2 },
+            { t = 185, spell = 98008, w = 6, n = 2 },
+            { t = 191, spell = 391528, w = 6, n = 2 },
+            { t = 281, spell = 31884, w = 7, n = 2 },
+            { t = 309, spell = 200183, w = 8, n = 2 },
+            { t = 315, spell = 196718, w = 8, n = 2 },
+            { t = 315, spell = 106898, w = 8, n = 2 },
+            { t = 316, spell = 391528, w = 8, n = 2 },
+            { t = 341, spell = 1044, w = 9, n = 2 },
+            { t = 345, spell = 31884, w = 9, n = 2 },
+            { t = 379, spell = 391528, w = 10, n = 2 },
+            { t = 404, spell = 98008, w = 11, n = 2 },
         },
     },
     ["Mythic"] = {
         duration = 483,
         method = "compare",
+        selection = "fastest",
         kills = { "bFQJRDYrLhk4Vpxy#3", "LPW3jycxvfVAprTD#37", "cV1XLQ8fGJpkqbtn#47" },
         lines = {
             { t = 2, spell = 370553, w = 1, n = 3 },
