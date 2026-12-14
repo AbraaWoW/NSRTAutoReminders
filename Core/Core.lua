@@ -551,6 +551,11 @@ end
   fois importée/partagée) persiste, dans NSRT, comme n'importe quelle
   autre note.
 
+  EXCEPTION : les plans Raid CD (Core/RaidCD.lua). Un plan de CD de guilde
+  se prepare une fois et sert toute la saison : ses modificateurs vivent
+  dans NSRTAutoRemindersDB.raidCDMods et survivent au relog. Le bouton de
+  reinitialisation (EP.ResetModifiers) les efface et rend le plan d'origine.
+
   Tout se fait RAPPEL PAR RAPPEL, jamais globalement ni par bloc de spé :
   chaque rappel garde son propre temps, sa propre spé cible et son propre
   sort, indépendamment des autres rappels de la même note.
@@ -558,12 +563,19 @@ end
 
 local sessionMods = {}
 
-local function GetModifiers()
+-- Table qui porte les modificateurs de `key` : sauvegardee pour un plan
+-- Raid CD, en memoire seulement pour tout le reste.
+local function GetModifiers(key)
+    if EP.IsRaidCDModKey and EP.IsRaidCDModKey(key) then
+        local db = DB()
+        db.raidCDMods = db.raidCDMods or {}
+        return db.raidCDMods
+    end
     return sessionMods
 end
 
 local function GetModEntry(key, create)
-    local mods = GetModifiers()
+    local mods = GetModifiers(key)
     local entry = mods[key]
     if not entry and create then
         entry = { timeMap = {}, specMap = {}, spellMap = {}, actorNames = {}, deletedLines = {}, customLines = {} }
@@ -909,7 +921,28 @@ end
 
 function EP.ResetModifiers(key)
     if not key then return end
-    GetModifiers()[key] = nil
+    GetModifiers(key)[key] = nil
+end
+
+-- Premiere ouverture d'un plan Raid CD : ses CD d'origine deviennent des
+-- lignes ajoutees (temps, sort et joueur portes par la ligne elle-meme),
+-- donc modifiables une par une et sauvegardees. Ne fait rien si le plan a
+-- deja ete ouvert : supprimer toutes ses lignes ne les fait pas revenir,
+-- seule la reinitialisation (EP.ResetModifiers) le fait.
+function EP.SeedCustomLines(key, lines)
+    if not key or GetModEntry(key, false) then return end
+    -- Plan d'origine vide : on n'ecrit rien. Sinon l'entree vide, deja
+    -- sauvegardee, empecherait les CD d'une future mise a jour des donnees
+    -- d'apparaitre.
+    if not (lines and lines[1]) then return end
+    local entry = GetModEntry(key, true)
+    for _, line in ipairs(lines or {}) do
+        if tonumber(line.t) and tonumber(line.spell) then
+            local added = EP.AddCustomLine(key, line.target, line.t)
+            added.spellid = tonumber(line.spell)
+        end
+    end
+    return entry
 end
 
 
@@ -1728,6 +1761,9 @@ function EP.GetFullNoteModKey(encID, entry)
     local key = "full|" .. SharedNoteKey(encID, entry)
     if entry.note and entry.note.actorNames then
         actorDefaults[key] = entry.note.actorNames
+    end
+    if entry.note and entry.note.originLines and EP.IsRaidCDModKey(key) then
+        EP.SeedCustomLines(key, entry.note.originLines)
     end
     return key
 end

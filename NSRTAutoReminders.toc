@@ -3,7 +3,7 @@
 ## Notes: Cooldown timelines from top Warcraft Logs (WoW Timeline) straight into Northern Sky Raid Tools, per spec. Import your own NSRT raid notes to edit and share them to the group.
 ## Notes-frFR: Timelines de cooldowns tirées des meilleurs logs Warcraft Logs (WoW Timeline) directement dans Northern Sky Raid Tools, par spécialisation. Importez vos propres notes de raid NSRT pour les modifier et les partager au groupe.
 ## Author: Abraa
-## Version: 14.0.1
+## Version: 15.0.0
 ## Dependencies: NorthernSkyRaidTools
 ## OptionalDeps: NorthernSkyRaidTools_UI
 ## SavedVariables: NSRTAutoRemindersDB
@@ -43,11 +43,24 @@ Data\WowTimeline\ulatek.lua
 Data\WowTimeline\vashnik-the-malignant.lua
 Data\WowTimeline\Register.lua
 # END TOPLOGS DATA
+# BEGIN RAIDCD DATA
+Data\RaidCD\entombed-sentinels.lua
+Data\RaidCD\kithix.lua
+Data\RaidCD\nekzali-the-soulcoiler.lua
+Data\RaidCD\nymrissa-wavecaller.lua
+Data\RaidCD\sszorak.lua
+Data\RaidCD\the-coiled-altar.lua
+Data\RaidCD\the-lost-explorers.lua
+Data\RaidCD\the-twin-fangs.lua
+Data\RaidCD\ulatek.lua
+Data\RaidCD\vashnik-the-malignant.lua
+# END RAIDCD DATA
 Data\Phases.lua
 Data\BossTimelines.lua
 Data\Spells.lua
 Core\Core.lua
 Core\Import.lua
+Core\RaidCD.lua
 Core\UI.lua
 Core\Integration.lua
 Core\Launcher.lua

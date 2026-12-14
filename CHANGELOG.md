@@ -1,5 +1,40 @@
 # Changelog
 
+## v15.0.0 (2026-12-14)
+
+### Added
+- **Raid CD**: a new source with one raid cooldown plan per boss, in **Heroic** and
+  **Mythic**, for every boss of the WoW Timeline source.
+  - Built from Warcraft Logs: the **3 fastest kills** of each boss are compared, and a
+    cooldown is kept when it lands at the same moment (±10 s) in at least 2 of them.
+    When the 3 kills use different strategies, the plan follows the fastest kill.
+  - Every line can be edited: **assign it to a player** (pick a raid member or type
+    any name), **change its time**, or **swap the cooldown** for another one. The
+    list covers 24 raid cooldowns of every class, with the chosen player's class
+    first, so the plan fits your own roster.
+  - Your changes are **saved** between sessions. **Reset all** brings back the
+    original plan.
+  - Share the plan to the raid through NSRT Shared Notes, one player per line.
+  - Spell names follow your game language; every new text is translated.
+
+### Français
+
+#### Ajouts
+- **Raid CD** : une nouvelle source avec un plan de CD de raid par boss, en
+  **Héroïque** et en **Mythique**, pour tous les boss de la source WoW Timeline.
+  - Construit à partir de Warcraft Logs : les **3 kills les plus rapides** de chaque
+    boss sont comparés, et un CD est gardé s'il tombe au même moment (±10 s) dans au
+    moins 2 d'entre eux. Quand les 3 kills suivent des stratégies différentes, le plan
+    reprend le kill le plus rapide.
+  - Chaque ligne se modifie : **l'attribuer à un joueur** (un membre du raid ou
+    n'importe quel pseudo tapé), **changer son temps**, ou **remplacer le CD** par un
+    autre. La liste couvre 24 CD de raid de toutes les classes, ceux de la classe du
+    joueur choisi en premier, pour coller à votre propre roster.
+  - Vos modifications sont **sauvegardées** d'une session à l'autre. **Tout
+    réinitialiser** rend le plan d'origine.
+  - Le plan se partage au raid par les Shared Notes de NSRT, un joueur par ligne.
+  - Les noms de sorts suivent la langue du jeu ; tous les nouveaux textes sont traduits.
+
 ## v14.0.1 (2026-12-14)
 
 - Data update (WoW Timeline) - 2026-12-14 20:37 UTC

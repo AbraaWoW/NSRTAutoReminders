@@ -140,3 +140,14 @@ do
     -- Poignee entre la timeline et la liste.
     L["Drag to resize the timeline and the list — double-click to reset."] = "Arraste para redimensionar a linha do tempo e a lista — clique duplo para restaurar."
 end
+
+-- Raid CD
+do
+    local L = EP.Locales["ptBR"]
+    L["Raid CD"] = "CDs de raide"
+    L["Raid CD plan"] = "Plano de CDs de raide"
+    L["Click to set an exact time (in seconds) for this cooldown — saved in your Raid CD plan."] = "Clique para definir um tempo exato (em segundos) para este CD — salvo no seu plano de CDs de raide."
+    L["Remove this cooldown from your Raid CD plan — saved."] = "Remove este CD do seu plano de CDs de raide — salvo."
+    L["Click to pick another raid cooldown — any class, the chosen player's class first. Saved in your Raid CD plan."] = "Clique para escolher outro CD de raide — qualquer classe, primeiro os da classe do jogador escolhido. Salvo no seu plano de CDs de raide."
+    L["Choose who casts this cooldown: pick a raid member, or type any name. Saved in your Raid CD plan."] = "Escolha quem usa este CD: um membro da raide, ou digite qualquer nome. Salvo no seu plano de CDs de raide."
+end

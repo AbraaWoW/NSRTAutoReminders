@@ -144,6 +144,13 @@ do
     L["Delete %d"] = "Supprimer les %d"
     -- Poignee entre la timeline et la liste.
     L["Drag to resize the timeline and the list — double-click to reset."] = "Glisser pour agrandir la timeline ou la liste — double-clic pour revenir au partage d'origine."
+    -- Raid CD.
+    L["Raid CD"] = "Raid CD"
+    L["Raid CD plan"] = "Plan Raid CD"
+    L["Click to set an exact time (in seconds) for this cooldown — saved in your Raid CD plan."] = "Clique pour définir un temps exact (en secondes) pour ce CD — sauvegardé dans ton plan Raid CD."
+    L["Remove this cooldown from your Raid CD plan — saved."] = "Retire ce CD de ton plan Raid CD — sauvegardé."
+    L["Click to pick another raid cooldown — any class, the chosen player's class first. Saved in your Raid CD plan."] = "Clique pour choisir un autre CD de raid — toutes classes, celle du joueur choisi en premier. Sauvegardé dans ton plan Raid CD."
+    L["Choose who casts this cooldown: pick a raid member, or type any name. Saved in your Raid CD plan."] = "Choisis qui lance ce CD : un joueur du raid, ou tape n'importe quel pseudo. Sauvegardé dans ton plan Raid CD."
     -- Notes importees (14.0.0).
     L["Imported notes"] = "Notes importées"
     L["Import note"] = "Importer une note"

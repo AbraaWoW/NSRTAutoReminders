@@ -221,6 +221,7 @@ end
 local SOURCE_COLORS = {
     wowtimeline = Hex("a78bfa"),   -- violet
     imported = Hex("5eead4"),      -- turquoise
+    raidcd = Hex("f472b6"),        -- rose
 }
 local MIN_SCALE, MAX_SCALE, SCALE_STEP = 0.60, 1.60, 0.05
 local MIN_SCALE_TICK, MAX_SCALE_TICK = 0, 20
@@ -1968,7 +1969,10 @@ local function CreateMainWindow()
         if not (f.selectedBoss and f.selectedEntry) then return end
         local modKey = EP.GetModKeyForSelection(f.selectedBoss, f.selectedEntry)
         if not modKey then return end
-        EP.AddCustomLine(modKey, EP.GetCurrentSpecID())
+        -- Raid CD : pas de spe par defaut. Un CD de raid se donne a UN
+        -- joueur ; tag:<spe> le ferait afficher chez tous ceux de la spe.
+        local raidCD = EP.IsRaidCDModKey and EP.IsRaidCDModKey(modKey)
+        EP.AddCustomLine(modKey, (not raidCD) and EP.GetCurrentSpecID() or nil)
         f:Refresh()
     end)
 
@@ -2610,7 +2614,10 @@ local function CreateMainWindow()
         -- note et sa durée totale, sans notion de spé du joueur.
         local function FullNoteLabel(e)
             local rawPrefix = e.note.difficulty == "Mythic" and "M" or "HC"
-            local name = StripRawPrefix(e.note.name or "", rawPrefix)
+            -- `labelKey` : nom traduit (plans Raid CD). `name` reste fixe,
+            -- car il entre dans la cle des modifications sauvegardees.
+            local name = e.note.labelKey and L[e.note.labelKey]
+                or StripRawPrefix(e.note.name or "", rawPrefix)
             name = ColoredDifficultyPrefix(e.note.difficulty) .. "  " .. name
             return name .. "  (" .. FormatTime(e.note.duration or 0) .. ")"
         end
@@ -2670,6 +2677,8 @@ local function CreateMainWindow()
         -- par rappel (EP.GetLineTime), donc l'aperçu correspond exactement
         -- à ce qui sera importé/partagé.
         local modKey = EP.GetModKeyForSelection(encID, entry)
+        -- Plan Raid CD : modifications sauvegardees, CD de toutes les classes.
+        local raidCD = EP.IsRaidCDModKey and EP.IsRaidCDModKey(modKey) or false
         local reminders, difficulty, titleText, authorText
         -- Duree REELLE du combat : la piste va jusqu'a la fin du pull, pas
         -- jusqu'au dernier rappel. `bounds` ne sert qu'a recoller les donnees
@@ -2677,7 +2686,7 @@ local function CreateMainWindow()
         local noteDuration, bounds
         if fullRaid then
             local note = entry.note
-            titleText = note.name
+            titleText = note.labelKey and L[note.labelKey] or note.name
             difficulty = note.difficulty
             authorText = note.author
             noteDuration = note.duration
@@ -3994,7 +4003,9 @@ local function CreateMainWindow()
                 -- combat, d'un bout a l'autre du fight ; le decoupage en
                 -- phases NSRT est un detail d'implementation de l'export
                 -- (EP.SplitPhase) qui ne doit jamais remonter a l'ecran.
-                Tooltip(line.timeButton, "Click to set an exact time (in seconds) for this reminder — only for this note, nothing is saved.")
+                Tooltip(line.timeButton, raidCD
+                    and "Click to set an exact time (in seconds) for this cooldown — saved in your Raid CD plan."
+                    or "Click to set an exact time (in seconds) for this reminder — only for this note, nothing is saved.")
 
                 line.deleteButton:Show()
                 line.deleteButton:SetScript("OnClick", function()
@@ -4005,7 +4016,9 @@ local function CreateMainWindow()
                     end
                     self:Refresh()
                 end)
-                Tooltip(line.deleteButton, "Remove this reminder from the note — only for this note, nothing is saved.")
+                Tooltip(line.deleteButton, raidCD
+                    and "Remove this cooldown from your Raid CD plan — saved."
+                    or "Remove this reminder from the note — only for this note, nothing is saved.")
             else
                 line.timeButton:EnableMouse(false)
                 line.timeButton:SetScript("OnClick", nil)
@@ -4098,7 +4111,18 @@ local function CreateMainWindow()
                 if displaySpellID then
                     line.spellControl.icon:SetTexture(C_Spell.GetSpellTexture(displaySpellID) or 134400)
                 end
-                line.spellControl:SetSourceItems(GetKnownSpellItems())
+                if raidCD then
+                    -- Raid CD : les CD de raid de toutes les classes, ceux de
+                    -- la classe du joueur deja choisi sur la ligne en tete.
+                    local lineTarget
+                    for _, custom in ipairs(EP.GetCustomLines(modKey)) do
+                        if custom.lineKey == lineKey then lineTarget = custom.target end
+                    end
+                    line.spellControl:SetSourceItems(
+                        EP.GetRaidCDSpellItems(EP.GetRaidMemberClass(lineTarget)))
+                else
+                    line.spellControl:SetSourceItems(GetKnownSpellItems())
+                end
 
                 local origSpellID = reminder.spellid
                 line.spellControl.onSelect = function(item)
@@ -4109,7 +4133,9 @@ local function CreateMainWindow()
                     end
                     self:Refresh()
                 end
-                Tooltip(line.spellControl, "Click to replace this reminder's spell — only for this note, nothing is saved.")
+                Tooltip(line.spellControl, raidCD
+                    and "Click to pick another raid cooldown — any class, the chosen player's class first. Saved in your Raid CD plan."
+                    or "Click to replace this reminder's spell — only for this note, nothing is saved.")
             else
                 line.text:SetPoint("RIGHT", -8, 0)
                 line.spellControl:Hide()
@@ -4178,7 +4204,9 @@ local function CreateMainWindow()
                     end
                     self:Refresh()
                 end
-                Tooltip(line.targetControl, "Choose exactly who should see this reminder — a specific raid member instead of the whole spec. Only for this note, nothing is saved.")
+                Tooltip(line.targetControl, raidCD
+                    and "Choose who casts this cooldown: pick a raid member, or type any name. Saved in your Raid CD plan."
+                    or "Choose exactly who should see this reminder — a specific raid member instead of the whole spec. Only for this note, nothing is saved.")
             else
                 line.targetControl:Hide()
             end

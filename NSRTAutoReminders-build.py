@@ -14,6 +14,11 @@ UNE SEULE SOURCE DE DONNEES :
   déroulement des capacités du boss (`fight.boss.casts`) viennent tous de là,
   mesurés sur des pulls réels.
 
+Exception : les plans Raid CD (Data/RaidCD/<boss>.lua) viennent directement
+de l'API Warcraft Logs (identifiants du .env) : il faut tous les CD de raid
+d'un MEME kill, que l'export par spe de WoW Timeline ne donne pas. Voir
+write_raidcd_files.
+
 Les notes de raid completes ne sont plus generees (14.0.0) : les joueurs
 importent eux-memes leurs notes dans l'addon (voir Core/Import.lua).
 
@@ -48,6 +53,7 @@ import urllib.parse
 import shutil
 import stat as stat_module
 import statistics
+import subprocess
 import sys
 import time
 import unicodedata
@@ -2888,6 +2894,22 @@ def cross_check_wcl_nsrt(args):
 MIN_ADDON_VERSION = (8, 4, 0)
 
 
+def version_is_unpublished(hint_dir, version):
+    """True si le depot git a des tags mais aucun `v<version>`.
+
+    False si git est absent, si le dossier n'est pas un depot ou s'il n'a
+    aucun tag (clone sans tags) : dans le doute, on garde l'incrementation.
+    """
+    try:
+        tags = subprocess.run(
+            ["git", "-C", hint_dir, "tag", "--list"],
+            capture_output=True, text=True, timeout=20, check=True,
+        ).stdout.split()
+    except (OSError, subprocess.SubprocessError):
+        return False
+    return bool(tags) and f"v{version}" not in tags
+
+
 def bump_addon_version(hint_dir):
     """Incremente le dernier nombre de `## Version:` dans NSRTAutoReminders.toc.
 
@@ -2920,6 +2942,15 @@ def bump_addon_version(hint_dir):
         return None
 
     old = m.group(2).decode("ascii")
+    # Version pas encore publiee (aucun tag git vX.Y.Z) : on la garde. C'est
+    # le cas d'une version majeure preparee a la main (15.0.0) : sans ce
+    # test, le bouton Release la publiait en 15.0.1 et sa section du
+    # CHANGELOG n'etait jamais utilisee. Sans git lisible, on incremente
+    # comme avant.
+    if version_is_unpublished(hint_dir, old):
+        print(f"[INFO] Version {old} pas encore publiée (aucun tag v{old}) : "
+              "conservée telle quelle.")
+        return None
     parts = [int(x) for x in old.split(".")]
     while len(parts) < 3:
         parts.append(0)
@@ -2979,6 +3010,421 @@ def check_addon_version(hint_dir):
 
 # Capacites du boss observees, par (encID, difficulte, spellID, occurrence) ->
 # [secondes]. Rempli pendant build_lorrgs, consomme par write_boss_timelines.
+# ---------------------------------------------------------------------------
+# Raid CD : plan de cooldowns de raid par boss (Data/RaidCD/<boss>.lua)
+# ---------------------------------------------------------------------------
+# Source : Warcraft Logs API v2, directement (identifiants du .env).
+# Les donnees WoW Timeline ne suffisent pas ici : elles sont decoupees par
+# spe, un log n'y montre qu'UN joueur, donc jamais tous les CD d'un meme kill.
+#
+# Methode, par boss et par difficulte (Heroique, Mythique) :
+#   1. les RAIDCD_TOP_KILLS kills les plus rapides (classement « speed ») ;
+#   2. dans chaque kill, les casts des CD de raid de NOTRE liste
+#      (EP.RaidCDSpells dans Core/RaidCD.lua, lue telle quelle), par tout le
+#      raid, et les changements de phase ;
+#   3. temps cales sur le debut de chaque phase, puis comparaison : un CD est
+#      retenu s'il tombe au meme moment (± RAIDCD_TOLERANCE_MS) dans au moins
+#      RAIDCD_MIN_AGREE kills. Temps retenu : la mediane. Deux casts du meme
+#      CD au meme moment dans un kill (deux paladins) donnent deux lignes ;
+#   4. REPLI : si la comparaison garde trop peu de CD (strategies
+#      differentes, voir RAIDCD_FALLBACK_SHARE) ou qu'un seul kill est
+#      lisible, le plan reprend tous les CD du kill n°1 (method = "top1") ;
+#   5. les CD a moins de RAIDCD_WINDOW_MS du debut d'un groupe forment une
+#      FENETRE de degats (champ `w`), base du futur rapport de couverture.
+
+RAIDCD_DIFFICULTIES = {"Heroic": 4, "Mythic": 5}   # identifiants WCL
+RAIDCD_TOP_KILLS = 3
+RAIDCD_MIN_AGREE = 2
+RAIDCD_TOLERANCE_MS = 10_000
+RAIDCD_WINDOW_MS = 10_000
+# Repli : si la comparaison garde moins de cette part des CD du kill n°1, les
+# 3 guildes ne jouent pas la meme strategie ; le plan reprend alors le kill
+# n°1 tel quel (meme chose quand un seul kill est lisible).
+RAIDCD_FALLBACK_SHARE = 0.5
+_RAIDCD_SPELLS = None
+
+
+def raidcd_spell_ids(hint_dir):
+    """{spellID: classe} lus dans Core/RaidCD.lua (une seule liste a tenir)."""
+    global _RAIDCD_SPELLS
+    if _RAIDCD_SPELLS is not None:
+        return _RAIDCD_SPELLS
+    _RAIDCD_SPELLS = {}
+    path = os.path.join(hint_dir, "Core", "RaidCD.lua")
+    try:
+        with open(path, encoding="utf-8") as f:
+            text = f.read()
+    except OSError:
+        print(f"[WARN] Raid CD : {path} introuvable — aucun CD de raid relevé.")
+        return _RAIDCD_SPELLS
+    block = re.search(r"EP\.RaidCDSpells\s*=\s*\{(.*?)\n\}", text, flags=re.S)
+    for sid, cls in re.findall(r'id\s*=\s*(\d+)\s*,\s*class\s*=\s*"([A-Z]+)"',
+                               block.group(1) if block else ""):
+        _RAIDCD_SPELLS[int(sid)] = cls
+    if not _RAIDCD_SPELLS:
+        print("[WARN] Raid CD : EP.RaidCDSpells vide ou illisible dans Core/RaidCD.lua.")
+    return _RAIDCD_SPELLS
+
+
+def raidcd_encounters(hint_dir):
+    """{encID: nom} : les boss de l'addon, tels que Data/WowTimeline/Index.lua
+    les declare. Raid CD propose exactement ces boss-la (Core/RaidCD.lua)."""
+    path = os.path.join(hint_dir, "Data", "WowTimeline", "Index.lua")
+    try:
+        with open(path, encoding="utf-8") as f:
+            text = f.read()
+    except OSError:
+        return {}
+    block = re.search(r"EncounterNames\s*=\s*\{(.*?)\n\}", text, flags=re.S)
+    return {int(e): n for e, n in re.findall(r'\[(\d+)\]\s*=\s*"([^"]*)"',
+                                             block.group(1) if block else "")}
+
+
+def wcl_graphql(token, query, variables):
+    """Requete GraphQL WCL ; leve RuntimeError sur toute erreur."""
+    try:
+        response = wcl_post(
+            WCL_API_URL,
+            json_body={"query": query, "variables": variables},
+            headers={**UA, "Authorization": f"Bearer {token}",
+                     "Content-Type": "application/json"},
+            timeout=60,
+        )
+    except requests.RequestException as exc:
+        raise RuntimeError(f"Requête Warcraft Logs impossible : {exc}") from exc
+    if response.status_code != 200:
+        raise RuntimeError(f"API Warcraft Logs en erreur (HTTP {response.status_code}).")
+    try:
+        payload = response.json()
+    except ValueError as exc:
+        raise RuntimeError("Réponse GraphQL Warcraft Logs invalide.") from exc
+    if payload.get("errors"):
+        raise RuntimeError("Warcraft Logs GraphQL : " + "; ".join(
+            str(e.get("message", e)) if isinstance(e, dict) else str(e)
+            for e in payload["errors"]))
+    return payload.get("data") or {}
+
+
+_RAIDCD_RANKINGS_QUERY = """
+query RaidCDRankings($enc: Int!, $diff: Int!) {
+  worldData { encounter(id: $enc) {
+    fightRankings(difficulty: $diff, metric: speed)
+  } }
+}
+"""
+
+_RAIDCD_FIGHT_QUERY = """
+query RaidCDFight($code: String!, $fid: Int!, $filter: String!) {
+  reportData { report(code: $code) {
+    fights(fightIDs: [$fid]) { id startTime endTime kill
+                               phaseTransitions { id startTime } }
+    events(fightIDs: [$fid], dataType: Casts, hostilityType: Friendlies,
+           filterExpression: $filter, limit: 10000) {
+      data nextPageTimestamp }
+  } }
+}
+"""
+
+_RAIDCD_MORE_EVENTS_QUERY = """
+query RaidCDMore($code: String!, $fid: Int!, $filter: String!,
+                 $start: Float!, $end: Float!) {
+  reportData { report(code: $code) {
+    events(fightIDs: [$fid], dataType: Casts, hostilityType: Friendlies,
+           filterExpression: $filter, startTime: $start, endTime: $end,
+           limit: 10000) { data nextPageTimestamp }
+  } }
+}
+"""
+
+
+def raidcd_top_kills(token, enc, diff_id):
+    """[(code du report, fightID)] des kills les plus rapides."""
+    data = wcl_graphql(token, _RAIDCD_RANKINGS_QUERY, {"enc": enc, "diff": diff_id})
+    rankings = ((((data.get("worldData") or {}).get("encounter") or {})
+                 .get("fightRankings")) or {})
+    if isinstance(rankings, str):
+        rankings = json.loads(rankings)
+    kills, seen = [], set()
+    for row in rankings.get("rankings") or []:
+        report = row.get("report") or {}
+        code, fid = report.get("code"), report.get("fightID")
+        if code and fid is not None and (code, fid) not in seen:
+            seen.add((code, fid))
+            kills.append((code, int(fid)))
+        if len(kills) >= RAIDCD_TOP_KILLS:
+            break
+    return kills
+
+
+def raidcd_fetch_kill(token, code, fid, spells):
+    """{"duration", "phases": [(ts_ms, id)], "casts": [(t_ms, spellID)]}, temps
+    depuis le pull ; None si le combat n'est pas un kill lisible."""
+    flt = "ability.id IN (" + ",".join(str(s) for s in sorted(spells)) + ")"
+    data = wcl_graphql(token, _RAIDCD_FIGHT_QUERY,
+                       {"code": code, "fid": fid, "filter": flt})
+    report = (data.get("reportData") or {}).get("report") or {}
+    fights = report.get("fights") or []
+    if not fights:
+        return None
+    fight = fights[0]
+    start, end = fight.get("startTime") or 0, fight.get("endTime") or 0
+    events = list(((report.get("events") or {}).get("data")) or [])
+    next_ts = (report.get("events") or {}).get("nextPageTimestamp")
+    while next_ts:
+        more = wcl_graphql(token, _RAIDCD_MORE_EVENTS_QUERY,
+                           {"code": code, "fid": fid, "filter": flt,
+                            "start": float(next_ts), "end": float(end)})
+        page = (((more.get("reportData") or {}).get("report") or {})
+                .get("events")) or {}
+        events += page.get("data") or []
+        next_ts = page.get("nextPageTimestamp")
+    casts = sorted({
+        (int(ev["timestamp"]) - start, int(ev["abilityGameID"]))
+        for ev in events
+        if ev.get("type") == "cast" and ev.get("abilityGameID") in spells
+        and ev.get("timestamp") is not None})
+    phases = []
+    for tr in fight.get("phaseTransitions") or []:
+        ts = int(tr.get("startTime") or 0) - start
+        pid = tr.get("id")
+        # Meme regle que log_phase_transitions : la phase 1 est implicite.
+        if pid and ts > 0 and not (pid == 1 and not phases):
+            phases.append((ts, int(pid)))
+    return {"duration": end - start, "phases": sorted(phases), "casts": casts}
+
+
+def raidcd_compare_kills(kills):
+    """Compare les kills : [(t_ms, spellID, kills d'accord)], une entree par
+    cast retenu (deux paladins au meme moment = deux entrees)."""
+    n = len(kills)
+    starts = defaultdict(list)
+    for k in kills:
+        for ts, pid in k["phases"]:
+            starts[pid].append(ts)
+    phase_start = {1: 0}
+    phase_start.update({pid: int(statistics.median(v)) for pid, v in starts.items()
+                        if pid != 1 and len(v) >= min(RAIDCD_MIN_AGREE, n)})
+    buckets = defaultdict(list)
+    for i, k in enumerate(kills):
+        for t, sid in k["casts"]:
+            ph, st = _consensus_phase_of(t, k["phases"])
+            buckets[(sid, ph)].append((t - st, i))
+    out = []
+    for (sid, ph), items in buckets.items():
+        if ph not in phase_start:
+            continue
+        items.sort()
+        groups, cur = [], [items[0]]
+        for it in items[1:]:
+            # « Au meme moment » : a moins de la tolerance du cast precedent,
+            # et le groupe ne s'etale jamais au-dela de deux fois la tolerance.
+            if (it[0] - cur[-1][0] <= RAIDCD_TOLERANCE_MS
+                    and it[0] - cur[0][0] <= 2 * RAIDCD_TOLERANCE_MS):
+                cur.append(it)
+            else:
+                groups.append(cur)
+                cur = [it]
+        groups.append(cur)
+        for g in groups:
+            per_kill = defaultdict(int)
+            for _, i in g:
+                per_kill[i] += 1
+            if len(per_kill) < RAIDCD_MIN_AGREE:
+                continue
+            t = phase_start[ph] + int(statistics.median(r for r, _ in g))
+            copies = max(1, int(statistics.median_low(per_kill.values())))
+            out += [(t, sid, len(per_kill))] * copies
+    return sorted(out)
+
+
+def raidcd_previous_blocks(path):
+    """{difficulte: texte du bloc} du fichier Raid CD deja sur le disque.
+
+    Le bloc va de `    ["Mythic"] = {` a sa fermeture `    },` (4 espaces),
+    forme commune aux fichiers generes et a ceux crees a la main. Un fichier
+    absent ou illisible ne donne rien : la difficulte repart alors vide.
+    """
+    try:
+        with open(path, encoding="utf-8") as f:
+            text = f.read().replace("\r\n", "\n")
+    except OSError:
+        return {}
+    blocks = {}
+    for m in re.finditer(r'^    \["(\w+)"\] = \{\n.*?^    \},[ \t]*$', text,
+                         flags=re.M | re.S):
+        if m.group(1) in RAIDCD_DIFFICULTIES:
+            blocks[m.group(1)] = m.group(0)
+    return blocks
+
+
+def write_raidcd_files(args, hint_dir):
+    """Ecrit Data/RaidCD/<boss>.lua (Heroic et Mythic dans le meme fichier)
+    et le bloc « # BEGIN RAIDCD DATA » du .toc.
+
+    Rien n'est ecrase sans donnees : sans identifiants WCL, ou si un boss ne
+    renvoie aucun kill dans AUCUNE difficulte, son fichier reste tel quel. Si
+    UNE seule difficulte n'a rien de neuf (panne, quota, aucun kill, aucun
+    CD), son ancien bloc est recopie tel quel (raidcd_previous_blocks).
+    """
+    data_root = os.path.join(hint_dir, "Data", "RaidCD")
+    if args.no_wcl:
+        return
+    load_dotenv(args.env_file)
+    client_id = os.environ.get("WCL_CLIENT_ID", "").strip()
+    client_secret = os.environ.get("WCL_CLIENT_SECRET", "").strip()
+    if not client_id or not client_secret:
+        print("\n[INFO] Raid CD : Warcraft Logs non configuré — Data/RaidCD/ conservé.")
+        return
+    spells = raidcd_spell_ids(hint_dir)
+    encounters = raidcd_encounters(hint_dir)
+    if not (spells and encounters):
+        print("\n[WARN] Raid CD : liste de sorts ou de boss vide — Data/RaidCD/ conservé.")
+        return
+    print(f"\n=== Raid CD (Warcraft Logs, top {RAIDCD_TOP_KILLS} kills, "
+          f"accord {RAIDCD_MIN_AGREE}/{RAIDCD_TOP_KILLS}, "
+          f"±{RAIDCD_TOLERANCE_MS // 1000} s) ===")
+    try:
+        token = wcl_access_token(client_id, client_secret)
+    except RuntimeError as exc:
+        print(f"[WARN] Raid CD : {exc} — Data/RaidCD/ conservé.")
+        return
+
+    seen_spells, written = set(), 0
+    for enc in sorted(encounters, key=boss_sort_key):
+        bname = encounters[enc]
+        plans, summary = {}, []
+        for diff, diff_id in RAIDCD_DIFFICULTIES.items():
+            try:
+                kills = []
+                for code, fid in raidcd_top_kills(token, enc, diff_id):
+                    kill = raidcd_fetch_kill(token, code, fid, spells)
+                    if kill and kill["duration"] > 0:
+                        kill["source"] = f"{code}#{fid}"
+                        kills.append(kill)
+            except (RuntimeError, WCLRateLimitExhausted) as exc:
+                print(f"[WARN] Raid CD {bname} {diff} : {exc}")
+                kills = []
+            for k in kills:
+                seen_spells.update(sid for _, sid in k["casts"])
+            if not kills:
+                summary.append(f"{diff} : aucun kill")
+                continue
+            # Kill n°1 : le plus rapide qu'on a pu lire (l'ordre du classement
+            # est conserve par raidcd_top_kills).
+            top = kills[0]
+            casts = raidcd_compare_kills(kills) if len(kills) >= RAIDCD_MIN_AGREE else []
+            # Repli sur le kill n°1 : un seul kill lisible, ou des strategies
+            # trop differentes pour que la comparaison garde assez de CD
+            # (moins de RAIDCD_FALLBACK_SHARE des CD du kill n°1).
+            method = "compare"
+            if len(casts) < RAIDCD_FALLBACK_SHARE * len(top["casts"]):
+                casts = [(t, sid, 1) for t, sid in top["casts"]]
+                method = "top1"
+            lines, window, window_start = [], 0, None
+            for t, sid, agree in casts:
+                if window_start is None or t - window_start > RAIDCD_WINDOW_MS:
+                    window += 1
+                    window_start = t
+                lines.append((max(0, round(t / 1000)), sid, window, agree))
+            if not lines:
+                # Des kills, mais aucun CD de la liste dedans : rien de neuf,
+                # l'ancien plan de cette difficulte sera garde.
+                summary.append(f"{diff} : aucun CD relevé dans {len(kills)} kill(s)")
+                continue
+            used = kills if method == "compare" else [top]
+            plans[diff] = {
+                "duration": round(statistics.median(k["duration"] for k in used) / 1000),
+                "kills": [k["source"] for k in used],
+                "method": method,
+                "lines": lines,
+            }
+            raw = sum(len(k["casts"]) for k in kills) / len(kills)
+            if method == "compare":
+                how = f"comparaison de {len(kills)} kills"
+            elif len(kills) >= RAIDCD_MIN_AGREE:
+                how = f"REPLI kill n°1 (stratégies trop différentes entre les {len(kills)} kills)"
+            else:
+                how = "REPLI kill n°1 (un seul kill lisible)"
+            summary.append(f"{diff} : {len(lines)} CD en {window} fenêtres, {how}, "
+                           f"{raw:.0f} CD par kill en moyenne")
+        if not plans:
+            print(f"[SKIP] Raid CD {bname} : " + "; ".join(summary)
+                  + " — fichier conservé.")
+            continue
+
+        base = slugify(canonical_boss_name(enc, bname)) or f"encounter-{enc}"
+        path = os.path.join(data_root, f"{base}.lua")
+        previous = raidcd_previous_blocks(path)
+        out = [
+            "-- Généré par NSRTAutoReminders-build.py — ne pas éditer.",
+            "-- Plan Raid CD d'origine de ce boss : Heroique et Mythique.",
+            f"-- Les {RAIDCD_TOP_KILLS} kills les plus rapides sur Warcraft Logs, compares :",
+            f"-- un CD est garde s'il tombe au meme moment (±{RAIDCD_TOLERANCE_MS // 1000} s) "
+            f"dans au moins {RAIDCD_MIN_AGREE} kills.",
+            "-- t = secondes depuis le pull, spell = spellID, w = fenetre de degats,",
+            "-- n = nombre de kills ou ce CD tombe a ce moment.",
+            "local ADDON_NAME, EP = ...",
+            "EP.RaidCDPlans = EP.RaidCDPlans or {}",
+            f"EP.RaidCDPlans[{enc}] = {{ -- {bname}",
+        ]
+        for diff in RAIDCD_DIFFICULTIES:
+            plan = plans.get(diff)
+            if not plan and diff in previous:
+                # Rien de neuf pour cette difficulte ce run (panne, quota,
+                # aucun kill) : son ancien plan est recopie tel quel.
+                out.append(previous[diff])
+                summary.append(f"{diff} : ancien plan conservé")
+                continue
+            out.append(f'    ["{diff}"] = {{')
+            if plan:
+                out.append(f"        duration = {plan['duration']},")
+                # "compare" : comparaison des kills ; "top1" : repli sur le kill n°1.
+                out.append(f'        method = "{plan["method"]}",')
+                out.append("        kills = { "
+                           + ", ".join(f'"{lua_escape(s)}"' for s in plan["kills"]) + " },")
+                out.append("        lines = {")
+                for t, sid, w, agree in plan["lines"]:
+                    out.append(f"            {{ t = {t}, spell = {sid}, w = {w}, n = {agree} }},")
+                out.append("        },")
+            else:
+                out.append("        lines = {},")
+            out.append("    },")
+        out.append("}")
+        write_file_atomic(path, "\n".join(out) + "\n")
+        written += 1
+        print(f"[OK  ] Raid CD {bname} : " + "; ".join(summary))
+
+    # Sorts de notre liste jamais vus dans aucun kill : identifiant faux ou
+    # change par un patch (le log porte un autre spellID).
+    missing = sorted(set(spells) - seen_spells)
+    if missing and written:
+        print(f"[WARN] Raid CD : {len(missing)} sort(s) de la liste jamais vu(s) "
+              f"dans les kills : {', '.join(map(str, missing))} — vérifier leur "
+              "spellID dans Core/RaidCD.lua (ou personne ne les a joués).")
+
+    if not os.path.isdir(data_root):
+        return
+    entries = sorted(
+        os.path.join("Data", "RaidCD", n).replace(os.sep, "\\")
+        for n in os.listdir(data_root) if n.endswith(".lua"))
+    toc_path = os.path.join(hint_dir, "NSRTAutoReminders.toc")
+    if os.path.isfile(toc_path) and entries:
+        with open(toc_path, encoding="utf-8") as f:
+            toc = f.read()
+        begin, end = "# BEGIN RAIDCD DATA", "# END RAIDCD DATA"
+        block = begin + "\n" + "\n".join(entries) + "\n" + end
+        if begin in toc and end in toc:
+            new_toc = re.sub(re.escape(begin) + r".*?" + re.escape(end),
+                             lambda _m: block, toc, flags=re.S)
+        else:
+            anchor = "# END TOPLOGS DATA"
+            new_toc = (toc.replace(anchor, anchor + "\n" + block, 1) if anchor in toc
+                       else toc.rstrip("\n") + "\n" + block + "\n")
+        if new_toc != toc:
+            write_file_atomic(toc_path, new_toc)
+    print(f"  {written} fichier(s) écrit(s) dans {data_root}.")
+
+
 OBSERVED_BOSS_CASTS = defaultdict(list)
 
 # Une occurrence n'est retenue que si elle apparait dans au moins cette part des
@@ -3299,7 +3745,7 @@ def prune_stale_toc_entries(hint_dir):
         toc = f.read()
 
     removed_lines, removed_blocks = 0, 0
-    for label in ("TOPLOGS", "LORRGS"):
+    for label in ("TOPLOGS", "LORRGS", "RAIDCD"):
         begin, end = f"# BEGIN {label} DATA", f"# END {label} DATA"
         m = re.search(re.escape(begin) + r"(.*?)" + re.escape(end), toc, flags=re.S)
         if not m:
@@ -3719,6 +4165,7 @@ SECURITE
     # timeline absolue en phases NSRT, y compris pour les notes importees.
     write_phase_table(hint_dir)
     write_boss_timelines(hint_dir)
+    write_raidcd_files(args, hint_dir)
     write_spell_table(hint_dir, spell_meta_table(args.cache_hours))
     prune_stale_toc_entries(hint_dir)
 

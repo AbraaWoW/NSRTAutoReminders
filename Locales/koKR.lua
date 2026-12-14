@@ -140,3 +140,14 @@ do
     -- Poignee entre la timeline et la liste.
     L["Drag to resize the timeline and the list — double-click to reset."] = "끌어서 타임라인과 목록 크기 조절 — 두 번 클릭하면 초기화됩니다."
 end
+
+-- Raid CD
+do
+    local L = EP.Locales["koKR"]
+    L["Raid CD"] = "공격대 생존기"
+    L["Raid CD plan"] = "공격대 생존기 계획"
+    L["Click to set an exact time (in seconds) for this cooldown — saved in your Raid CD plan."] = "클릭하여 이 생존기의 정확한 시간(초)을 설정합니다 — 공격대 생존기 계획에 저장됩니다."
+    L["Remove this cooldown from your Raid CD plan — saved."] = "공격대 생존기 계획에서 이 생존기를 제거합니다 — 저장됩니다."
+    L["Click to pick another raid cooldown — any class, the chosen player's class first. Saved in your Raid CD plan."] = "클릭하여 다른 공격대 생존기를 선택합니다 — 모든 직업, 선택한 플레이어의 직업이 먼저 표시됩니다. 공격대 생존기 계획에 저장됩니다."
+    L["Choose who casts this cooldown: pick a raid member, or type any name. Saved in your Raid CD plan."] = "이 생존기를 사용할 사람을 선택하세요: 공격대원을 고르거나 아무 이름이나 입력하세요. 공격대 생존기 계획에 저장됩니다."
+end

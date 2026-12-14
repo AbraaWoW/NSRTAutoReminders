@@ -140,3 +140,14 @@ do
     -- Poignee entre la timeline et la liste.
     L["Drag to resize the timeline and the list — double-click to reset."] = "拖动以调整时间轴和列表的大小——双击恢复默认。"
 end
+
+-- Raid CD
+do
+    local L = EP.Locales["zhCN"]
+    L["Raid CD"] = "团队减伤"
+    L["Raid CD plan"] = "团队减伤方案"
+    L["Click to set an exact time (in seconds) for this cooldown — saved in your Raid CD plan."] = "点击为此技能设置精确时间（秒）——保存在你的团队减伤方案中。"
+    L["Remove this cooldown from your Raid CD plan — saved."] = "从你的团队减伤方案中移除此技能——已保存。"
+    L["Click to pick another raid cooldown — any class, the chosen player's class first. Saved in your Raid CD plan."] = "点击选择另一个团队技能——所有职业，所选玩家的职业优先。保存在你的团队减伤方案中。"
+    L["Choose who casts this cooldown: pick a raid member, or type any name. Saved in your Raid CD plan."] = "选择由谁施放此技能：选择团队成员，或输入任意名字。保存在你的团队减伤方案中。"
+end
