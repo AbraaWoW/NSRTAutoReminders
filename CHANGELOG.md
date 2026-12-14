@@ -2,6 +2,7 @@
 
 ## v15.0.0 (2026-12-14)
 
+- Data update (WoW Timeline) - 2026-12-14 22:29 UTC
 ### Added
 - **Raid CD**: a new source with one raid cooldown plan per boss, in **Heroic** and
   **Mythic**, for every boss of the WoW Timeline source.
