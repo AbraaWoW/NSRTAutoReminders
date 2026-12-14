@@ -151,3 +151,14 @@ do
     L["Click to pick another raid cooldown — any class, the chosen player's class first. Saved in your Raid CD plan."] = "点击选择另一个团队技能——所有职业，所选玩家的职业优先。保存在你的团队减伤方案中。"
     L["Choose who casts this cooldown: pick a raid member, or type any name. Saved in your Raid CD plan."] = "选择由谁施放此技能：选择团队成员，或输入任意名字。保存在你的团队减伤方案中。"
 end
+
+-- Raid CD : frise et degats du raid
+do
+    local L = EP.Locales["zhCN"]
+    L["RAID COOLDOWNS"] = "团队减伤"
+    L["Assigned to %s"] = "分配给 %s"
+    L["No player assigned yet"] = "尚未分配玩家"
+    L["RAID DAMAGE"] = "团队承伤"
+    L["Raid damage taken"] = "团队承受的伤害"
+    L["Darker = more damage taken by the raid at that moment, averaged over the Warcraft Logs kills of the Raid CD plan."] = "颜色越深 = 团队在该时刻承受的伤害越多，取团队减伤方案所用 Warcraft Logs 击杀记录的平均值。"
+end

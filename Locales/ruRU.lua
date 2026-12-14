@@ -151,3 +151,14 @@ do
     L["Click to pick another raid cooldown — any class, the chosen player's class first. Saved in your Raid CD plan."] = "Нажмите, чтобы выбрать другой рейдовый КД — любого класса, сначала КД класса выбранного игрока. Сохраняется в вашем плане рейдовых КД."
     L["Choose who casts this cooldown: pick a raid member, or type any name. Saved in your Raid CD plan."] = "Выберите, кто применяет этот КД: участник рейда или любое введённое имя. Сохраняется в вашем плане рейдовых КД."
 end
+
+-- Raid CD : frise et degats du raid
+do
+    local L = EP.Locales["ruRU"]
+    L["RAID COOLDOWNS"] = "РЕЙДОВЫЕ КД"
+    L["Assigned to %s"] = "Назначено: %s"
+    L["No player assigned yet"] = "Игрок ещё не назначен"
+    L["RAID DAMAGE"] = "УРОН ПО РЕЙДУ"
+    L["Raid damage taken"] = "Урон, полученный рейдом"
+    L["Darker = more damage taken by the raid at that moment, averaged over the Warcraft Logs kills of the Raid CD plan."] = "Темнее = больше урона получает рейд в этот момент, в среднем по убийствам Warcraft Logs из плана рейдовых КД."
+end

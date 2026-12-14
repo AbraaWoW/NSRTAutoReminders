@@ -151,3 +151,14 @@ do
     L["Click to pick another raid cooldown — any class, the chosen player's class first. Saved in your Raid CD plan."] = "Haz clic para elegir otro CD de banda — de cualquier clase, primero los de la clase del jugador elegido. Se guarda en tu plan de CD de banda."
     L["Choose who casts this cooldown: pick a raid member, or type any name. Saved in your Raid CD plan."] = "Elige quién lanza este CD: un miembro de la banda, o escribe cualquier nombre. Se guarda en tu plan de CD de banda."
 end
+
+-- Raid CD : frise et degats du raid
+do
+    local L = EP.Locales["esES"]
+    L["RAID COOLDOWNS"] = "CD DE BANDA"
+    L["Assigned to %s"] = "Asignado a %s"
+    L["No player assigned yet"] = "Aún no hay jugador asignado"
+    L["RAID DAMAGE"] = "DAÑO A LA BANDA"
+    L["Raid damage taken"] = "Daño recibido por la banda"
+    L["Darker = more damage taken by the raid at that moment, averaged over the Warcraft Logs kills of the Raid CD plan."] = "Más oscuro = más daño recibido por la banda en ese momento, promedio de los kills de Warcraft Logs del plan de CD de banda."
+end

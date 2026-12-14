@@ -174,3 +174,14 @@ do
     L["The built-in full raid notes have been removed. Use \"Import note\" to paste your own notes. Details: /ar news"] = "Les notes de raid complètes intégrées ont été retirées. Utilise « Importer une note » pour coller tes propres notes. Détails : /ar news"
     L["AutoReminders 14.0: the built-in full raid notes have been removed from the addon following this message:"] = "AutoReminders 14.0 : les notes de raid complètes intégrées ont été retirées de l'addon suite à ce message :"
 end
+
+-- Raid CD : frise et degats du raid
+do
+    local L = EP.Locales["frFR"]
+    L["RAID COOLDOWNS"] = "CD DE RAID"
+    L["Assigned to %s"] = "Assigné à %s"
+    L["No player assigned yet"] = "Aucun joueur assigné pour l'instant"
+    L["RAID DAMAGE"] = "DÉGÂTS DU RAID"
+    L["Raid damage taken"] = "Dégâts subis par le raid"
+    L["Darker = more damage taken by the raid at that moment, averaged over the Warcraft Logs kills of the Raid CD plan."] = "Plus c'est foncé, plus le raid prend de dégâts à ce moment-là, en moyenne sur les kills Warcraft Logs du plan Raid CD."
+end

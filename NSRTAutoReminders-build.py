@@ -3194,6 +3194,109 @@ query RaidCDMore($code: String!, $fid: Int!, $filter: String!,
 """
 
 
+_RAIDCD_DAMAGE_QUERY = """
+query RaidCDDamage($code: String!, $fid: Int!) {
+  reportData { report(code: $code) {
+    graph(fightIDs: [$fid], dataType: DamageTaken, hostilityType: Friendlies)
+  } }
+}
+"""
+
+RAIDCD_DAMAGE_STEP = 5   # secondes par case de la bande des degats
+
+
+def raidcd_fetch_damage(token, code, fid, start, end):
+    """Degats subis par tout le raid, seconde par seconde depuis le pull
+    (liste de floats), ou None si la courbe est absente ou illisible.
+
+    La reponse de `graph` est une serie par joueur ou par source, chacune
+    avec `pointStart`/`pointInterval` (ms, temps du report) et ses valeurs ;
+    certaines versions donnent des couples [ts, valeur]. Une serie « Total »
+    est prise seule si elle existe, sinon on additionne toutes les series.
+    Seule la FORME de la courbe compte : elle est normalisee ensuite.
+    """
+    try:
+        data = wcl_graphql(token, _RAIDCD_DAMAGE_QUERY, {"code": code, "fid": fid})
+    except RuntimeError as exc:
+        print(f"[WARN] Raid CD : dégâts de {code}#{fid} illisibles ({exc}).")
+        return None
+    graph = ((data.get("reportData") or {}).get("report") or {}).get("graph")
+    if isinstance(graph, str):
+        try:
+            graph = json.loads(graph)
+        except ValueError:
+            return None
+    if not isinstance(graph, dict):
+        return None
+    body = graph.get("data") if isinstance(graph.get("data"), dict) else graph
+    series = [s for s in (body.get("series") or []) if isinstance(s, dict)]
+    totals = [s for s in series if str(s.get("name", "")).lower() == "total"]
+    series = totals[:1] or series
+    seconds = max(1, int((end - start) / 1000) + 1)
+    acc = [0.0] * seconds
+    found = False
+    for s in series:
+        p_start = s.get("pointStart")
+        p_step = s.get("pointInterval")
+        for idx, point in enumerate(s.get("data") or []):
+            if isinstance(point, (list, tuple)) and len(point) >= 2:
+                ts, value = point[0], point[1]
+            elif isinstance(p_start, (int, float)) and isinstance(p_step, (int, float)):
+                ts, value = p_start + idx * p_step, point
+            else:
+                continue
+            if not isinstance(ts, (int, float)) or not isinstance(value, (int, float)):
+                continue
+            sec = int((ts - start) / 1000)
+            if 0 <= sec < seconds and value > 0:
+                acc[sec] += value
+                found = True
+    return acc if found else None
+
+
+def raidcd_damage_profile(kills):
+    """(pas en s, chaine de chiffres 0-9) : degats subis, moyenne des kills,
+    ou None. Meme calage sur les phases que les CD (raidcd_compare_kills),
+    pour que des kills de durees differentes restent comparables. Chaque
+    kill est ramene a son propre pic avant la moyenne : un raid plus fragile
+    ou plus nombreux ne pese pas plus que les autres."""
+    kills = [k for k in kills if k.get("damage")]
+    if not kills:
+        return None
+    n = len(kills)
+    starts = defaultdict(list)
+    for k in kills:
+        for ts, pid in k["phases"]:
+            starts[pid].append(ts)
+    phase_start = {1: 0}
+    phase_start.update({pid: int(statistics.median(v)) for pid, v in starts.items()
+                        if pid != 1 and len(v) >= min(RAIDCD_MIN_AGREE, n)})
+    per_kill = []
+    for k in kills:
+        buckets = defaultdict(float)
+        for sec, value in enumerate(k["damage"]):
+            if value <= 0:
+                continue
+            ph, st = _consensus_phase_of(sec * 1000, k["phases"])
+            if ph not in phase_start:
+                continue
+            at = phase_start[ph] + sec * 1000 - st
+            buckets[int(at / 1000 // RAIDCD_DAMAGE_STEP)] += value
+        peak = max(buckets.values(), default=0)
+        if peak > 0:
+            per_kill.append({b: v / peak for b, v in buckets.items()})
+    if not per_kill:
+        return None
+    last = max(max(b) for b in per_kill)
+    avg = []
+    for b in range(last + 1):
+        # Un kill deja termine a ce moment ne compte pas dans la moyenne.
+        covering = [pk for pk in per_kill if max(pk) >= b]
+        avg.append(sum(pk.get(b, 0.0) for pk in covering) / len(covering))
+    top = max(avg) or 1.0
+    return RAIDCD_DAMAGE_STEP, "".join(str(min(9, round(9 * v / top))) for v in avg)
+
+
 def raidcd_rankings_page(token, enc, diff_id, page):
     """Une page du classement « speed » : {"rankings": [...], "count", ...}."""
     data = wcl_graphql(token, _RAIDCD_RANKINGS_QUERY,
@@ -3286,7 +3389,9 @@ def raidcd_fetch_kill(token, code, fid, spells):
         # Meme regle que log_phase_transitions : la phase 1 est implicite.
         if pid and ts > 0 and not (pid == 1 and not phases):
             phases.append((ts, int(pid)))
-    return {"duration": end - start, "phases": sorted(phases), "casts": casts}
+    return {"duration": end - start, "phases": sorted(phases), "casts": casts,
+            # Requete a part : si elle echoue, seule la bande de degats manque.
+            "damage": raidcd_fetch_damage(token, code, fid, start, end)}
 
 
 def raidcd_compare_kills(kills):
@@ -3432,7 +3537,11 @@ def write_raidcd_files(args, hint_dir):
                 summary.append(f"{diff} : aucun CD relevé dans {len(kills)} kill(s)")
                 continue
             used = kills if method == "compare" else [top]
+            # Degats : TOUS les kills lus, meme en repli sur le kill n°1 —
+            # la courbe ne depend pas de la strategie de CD.
+            damage = raidcd_damage_profile(kills)
             plans[diff] = {
+                "damage": damage,
                 "duration": round(statistics.median(k["duration"] for k in used) / 1000),
                 "kills": [k["source"] for k in used],
                 "method": method,
@@ -3446,8 +3555,11 @@ def write_raidcd_files(args, hint_dir):
                 how = f"REPLI kill n°1 (stratégies trop différentes entre les {len(kills)} kills)"
             else:
                 how = "REPLI kill n°1 (un seul kill lisible)"
+            dmg_kills = sum(1 for k in kills if k.get("damage"))
             summary.append(f"{diff} : {len(lines)} CD en {window} fenêtres, {how}, "
-                           f"{raw:.0f} CD par kill en moyenne, kills : {chosen}")
+                           f"{raw:.0f} CD par kill en moyenne, kills : {chosen}, "
+                           + (f"dégâts sur {dmg_kills} kill(s)" if damage
+                              else "dégâts ABSENTS"))
         if not plans:
             print(f"[SKIP] Raid CD {bname} : " + "; ".join(summary)
                   + " — fichier conservé.")
@@ -3483,6 +3595,12 @@ def write_raidcd_files(args, hint_dir):
                 # "compare" : comparaison des kills ; "top1" : repli sur le kill n°1.
                 out.append(f'        method = "{plan["method"]}",')
                 out.append(f'        selection = "{plan["selection"]}",')
+                if plan["damage"]:
+                    # Degats subis par le raid : un chiffre (0-9) par tranche
+                    # de damageStep secondes depuis le pull ; 9 = le pic.
+                    step, digits = plan["damage"]
+                    out.append(f"        damageStep = {step},")
+                    out.append(f'        damage = "{digits}",')
                 out.append("        kills = { "
                            + ", ".join(f'"{lua_escape(s)}"' for s in plan["kills"]) + " },")
                 out.append("        lines = {")

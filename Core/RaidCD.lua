@@ -103,6 +103,32 @@ end
 
 EP.RegisterSource(def)
 
+--[[ Degats subis par le raid ----------------------------------------------
+  Profil ecrit par le build dans Data/RaidCD/<boss>.lua :
+      damageStep = 5,                -- secondes par case
+      damage = "0013579863...",      -- un chiffre par case, 0 a 9 (9 = pic)
+  Lu une fois puis garde en memoire. Sert a la bande sous la regle de temps,
+  quelle que soit la source affichee.
+------------------------------------------------------------------------]]
+
+local damageCache = {}
+
+function EP.GetDamageProfile(encID, difficulty)
+    local plan = encID and difficulty and OriginPlan(encID, difficulty)
+    local packed = plan and plan.damage
+    if type(packed) ~= "string" or packed == "" then return nil end
+    local key = encID .. "|" .. difficulty
+    local profile = damageCache[key]
+    if not profile then
+        profile = { step = tonumber(plan.damageStep) or 5, values = {} }
+        for digit in packed:gmatch("%d") do
+            profile.values[#profile.values + 1] = tonumber(digit)
+        end
+        damageCache[key] = profile
+    end
+    return profile
+end
+
 function EP.IsRaidCDActive()
     return EP.IsSourceEnabled(SOURCE_ID)
 end

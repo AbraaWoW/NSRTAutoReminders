@@ -70,6 +70,9 @@ local P = {
     selected    = Hex("1d2530", 1),     -- ccSelected : ligne sélectionnée
 
     danger       = Hex("ff9592"),   -- danger : libelle d'une action destructrice
+    -- Bande des degats subis par le raid, sous la regle : plus c'est fort,
+    -- plus c'est opaque.
+    damage       = Hex("ff6b5b"),
     dangerBorder = Hex("7a363b"),   -- dangerSoft : son contour au repos
 
     thumb       = Hex("c2c6cc"),   -- pastille du curseur, au repos
@@ -121,6 +124,7 @@ local LANE = {
     PAD     = 6,    -- marge basse d'un panneau
     GAP     = 10,   -- espace entre deux panneaux
     RULER   = 20,   -- hauteur de la regle de temps
+    BAND    = 14,   -- hauteur de la bande des degats subis par le raid
     CAPTION = 18,   -- hauteur d'un intertitre
     LINE_W  = 306,  -- largeur d'une ligne de rappel en mode colonnes
     GUTTER  = 40,   -- gouttiere entre deux colonnes de rappels
@@ -2726,6 +2730,9 @@ local function CreateMainWindow()
                         time = custom.time,
                         spellid = custom.spellid,
                         origSpecID = nil, lineKey = custom.lineKey, isCustom = true,
+                        -- Joueur assigne : affiche sur la marque de la frise
+                        -- (plans Raid CD).
+                        target = custom.target,
                     })
                 end
             end
@@ -2846,7 +2853,10 @@ local function CreateMainWindow()
         -- menu de cible en plus et garde sa mise en page.
         local listView = laneView and not fullRaid
 
-        if laneView and not fullRaid then
+        -- Raid CD aussi : les CD du plan ont leurs pistes sous celles du boss,
+        -- sur le meme axe, avec le joueur assigne sur chaque marque. La liste
+        -- garde sa mise en page de note complete (menu de joueur).
+        if laneView and (not fullRaid or raidCD) then
             local byID, mine = {}, {}
             for _, r in ipairs(reminders) do
                 local sid = r.spellid
@@ -2854,11 +2864,13 @@ local function CreateMainWindow()
                     local group = byID[sid]
                     if not group then
                         group = { label = C_Spell.GetSpellName(sid) or tostring(sid),
-                                  spellid = sid, times = {}, mine = true }
+                                  spellid = sid, times = {}, who = {}, mine = true }
                         byID[sid] = group
                         table.insert(mine, group)
                     end
                     table.insert(group.times, r.time or 0)
+                    group.who[#group.times] = (type(r.target) == "string"
+                        and r.target ~= "") and r.target or false
                 end
             end
             local function ByFirst(a, b)
@@ -3077,7 +3089,13 @@ local function CreateMainWindow()
                 if group.mine then mineCount = mineCount + 1
                 else bossCount = bossCount + 1 end
             end
-            local blockH = (bossCount > 0 and (LANE.HEAD + bossCount * LANE.H + LANE.PAD + LANE.GAP) or 0)
+            -- Degats subis par le raid au fil du combat (Data/RaidCD, mesures
+            -- sur les kills Warcraft Logs) : une bande sous la regle, pour
+            -- toutes les sources des qu'un profil existe pour ce boss et
+            -- cette difficulte.
+            local damage = EP.GetDamageProfile and EP.GetDamageProfile(encID, difficulty)
+            local blockH = (damage and (LANE.BAND + LANE.GAP) or 0)
+                + (bossCount > 0 and (LANE.HEAD + bossCount * LANE.H + LANE.PAD + LANE.GAP) or 0)
                 + (mineCount > 0 and (LANE.HEAD + mineCount * LANE.H + LANE.PAD) or 0)
 
             -- ----- REGLE DE TEMPS -----
@@ -3172,6 +3190,76 @@ local function CreateMainWindow()
             end
             ly = ly + LANE.RULER
 
+            -- ----- DEGATS SUBIS PAR LE RAID -----
+            -- Une case par tranche de `damage.step` secondes, d'autant plus
+            -- opaque que le raid prend de degats (0 a 9, 9 = le pic du
+            -- combat). Rognee aux bords de la fenetre visible, comme les
+            -- barres de recharge.
+            local band = self.details.damageBand
+            if damage then
+                if not band then
+                    band = CreateFrame("Frame", nil, self.details.timeContent)
+                    band:SetHeight(LANE.BAND)
+                    band.bg = band:CreateTexture(nil, "BACKGROUND")
+                    band.label = Typeset(band:CreateFontString(
+                        nil, "OVERLAY", "GameFontHighlightSmall"), "time")
+                    band.label:SetPoint("LEFT", 10, 0)
+                    band.cells = {}
+                    if band.EnableMouseMotion then
+                        band:EnableMouseMotion(true)
+                    else
+                        band:EnableMouse(true)
+                    end
+                    band:SetScript("OnEnter", function(fr)
+                        GameTooltip:SetOwner(fr, "ANCHOR_NONE")
+                        GameTooltip:SetPoint("BOTTOMLEFT", fr, "TOPLEFT", 8, 2)
+                        GameTooltip:SetText(L["Raid damage taken"], 1, 1, 1)
+                        GameTooltip:AddLine(L["Darker = more damage taken by the raid at that moment, averaged over the Warcraft Logs kills of the Raid CD plan."],
+                            nil, nil, nil, true)
+                        GameTooltip:Show()
+                    end)
+                    band:SetScript("OnLeave", function(fr)
+                        if GameTooltip:IsOwned(fr) then GameTooltip:Hide() end
+                    end)
+                    self.details.damageBand = band
+                end
+                band:Show(); band:ClearAllPoints()
+                band:SetPoint("TOPLEFT", 0, -ly)
+                band:SetPoint("RIGHT", 0, 0)
+                band:SetFrameLevel(contentLevel + 2)
+                ReText(band.label, L["RAID DAMAGE"])
+                Tint(band.label, P.textFaint)
+                band.bg:ClearAllPoints()
+                band.bg:SetPoint("TOPLEFT", LANE.LABEL, 0)
+                band.bg:SetPoint("BOTTOMLEFT", LANE.LABEL, 0)
+                band.bg:SetWidth(trackW)
+                band.bg:SetColorTexture(P.panel[1], P.panel[2], P.panel[3], 1)
+                local cellCount = 0
+                for i, v in ipairs(damage.values) do
+                    local from, to = (i - 1) * damage.step, i * damage.step
+                    local x1 = math.max(X(from), LANE.LABEL)
+                    local x2 = math.min(X(to), LANE.LABEL + trackW)
+                    if v > 0 and x2 > x1 then
+                        cellCount = cellCount + 1
+                        local cell = band.cells[cellCount]
+                        if not cell then
+                            cell = band:CreateTexture(nil, "ARTWORK")
+                            band.cells[cellCount] = cell
+                        end
+                        cell:Show(); cell:ClearAllPoints()
+                        cell:SetPoint("TOPLEFT", band, "TOPLEFT", x1, 0)
+                        cell:SetPoint("BOTTOMLEFT", band, "BOTTOMLEFT", x1, 0)
+                        cell:SetWidth(math.max(x2 - x1, 1))
+                        cell:SetColorTexture(P.damage[1], P.damage[2], P.damage[3],
+                            0.08 + 0.82 * v / 9)
+                    end
+                end
+                for j = cellCount + 1, #band.cells do band.cells[j]:Hide() end
+                ly = ly + LANE.BAND + LANE.GAP
+            elseif band then
+                band:Hide()
+            end
+
             -- ----- PANNEAUX -----
             -- Chaque bloc est une VRAIE carte : fond, en-tete, marge. Les
             -- intertitres en simple texte ne separaient rien, les pistes du
@@ -3215,7 +3303,7 @@ local function CreateMainWindow()
                 if group.mine and not openedMine then
                     openedMine = true
                     ly = ly + LANE.PAD + LANE.GAP
-                    OpenBlock(L["MY COOLDOWNS"], mineCount)
+                    OpenBlock(raidCD and L["RAID COOLDOWNS"] or L["MY COOLDOWNS"], mineCount)
                 end
                 index = index + 1
                 local lane = self.details.lanes[index]
@@ -3286,7 +3374,9 @@ local function CreateMainWindow()
 
                 local shown = 0
                 local laneTop = ly
-                for _, t in ipairs(group.times) do
+                for ti, t in ipairs(group.times) do
+                    -- Raid CD : joueur assigne a ce lancer (false = personne).
+                    local who = group.who and group.who[ti]
                     local x = X(t)
                     local cd = info and (tonumber(info.cd) or 0) or 0
                     local dur = info and (tonumber(info.dur) or 0) or 0
@@ -3334,7 +3424,8 @@ local function CreateMainWindow()
                             mark.icon:SetPoint("CENTER", lane, "LEFT", x, 0)
                             mark.icon:SetTexture(texture)
                             table.insert(hits, { x = x - LANE.LABEL, y = laneTop,
-                                id = group.spellid, t = t })
+                                id = group.spellid, t = t,
+                                raidCD = raidCD, who = who })
                         else
                             mark.icon:Hide()
                         end
@@ -3345,8 +3436,16 @@ local function CreateMainWindow()
                         if group.mine and OnScreen(x) then
                             mark.at:Show(); mark.at:ClearAllPoints()
                             mark.at:SetPoint("LEFT", mark.icon, "RIGHT", 3, 0)
-                            mark.at:SetText(FormatTime(t))
-                            Tint(mark.at, P.textDim)
+                            if raidCD then
+                                -- Le JOUEUR plutot que l'heure, deja lisible
+                                -- sur la regle : c'est l'info qui manque sur
+                                -- la frise. Personne : signale en orange.
+                                mark.at:SetText(who or L["Name needed"])
+                                Tint(mark.at, who and P.textDim or P.warning)
+                            else
+                                mark.at:SetText(FormatTime(t))
+                                Tint(mark.at, P.textDim)
+                            end
                         else
                             mark.at:Hide()
                         end
@@ -3420,6 +3519,15 @@ local function CreateMainWindow()
                                 GameTooltip:AddLine(" ")
                                 GameTooltip:AddLine(string.format(L["Cast at %s"],
                                     FormatTime(best.t)), P.accent[1], P.accent[2], P.accent[3])
+                                if best.raidCD then
+                                    if best.who then
+                                        GameTooltip:AddLine(string.format(
+                                            L["Assigned to %s"], best.who), 1, 1, 1)
+                                    else
+                                        GameTooltip:AddLine(L["No player assigned yet"],
+                                            P.warning[1], P.warning[2], P.warning[3])
+                                    end
+                                end
                                 GameTooltip:Show()
                             elseif GameTooltip:IsOwned(fr) then
                                 GameTooltip:Hide()
@@ -3582,6 +3690,7 @@ local function CreateMainWindow()
             end
         else
             if self.details.ruler then self.details.ruler:Hide() end
+            if self.details.damageBand then self.details.damageBand:Hide() end
             if self.details.legend then self.details.legend:Hide() end
             if self.details.laneSlider then self.details.laneSlider:Hide() end
             if self.details.lanePanner then self.details.lanePanner:Hide() end

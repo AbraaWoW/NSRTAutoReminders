@@ -151,3 +151,14 @@ do
     L["Click to pick another raid cooldown — any class, the chosen player's class first. Saved in your Raid CD plan."] = "클릭하여 다른 공격대 생존기를 선택합니다 — 모든 직업, 선택한 플레이어의 직업이 먼저 표시됩니다. 공격대 생존기 계획에 저장됩니다."
     L["Choose who casts this cooldown: pick a raid member, or type any name. Saved in your Raid CD plan."] = "이 생존기를 사용할 사람을 선택하세요: 공격대원을 고르거나 아무 이름이나 입력하세요. 공격대 생존기 계획에 저장됩니다."
 end
+
+-- Raid CD : frise et degats du raid
+do
+    local L = EP.Locales["koKR"]
+    L["RAID COOLDOWNS"] = "공격대 생존기"
+    L["Assigned to %s"] = "%s에게 배정됨"
+    L["No player assigned yet"] = "아직 배정된 플레이어가 없습니다"
+    L["RAID DAMAGE"] = "공격대 피해"
+    L["Raid damage taken"] = "공격대가 받은 피해"
+    L["Darker = more damage taken by the raid at that moment, averaged over the Warcraft Logs kills of the Raid CD plan."] = "진할수록 그 순간 공격대가 더 많은 피해를 받습니다. 공격대 생존기 계획의 Warcraft Logs 처치 기록 평균입니다."
+end
