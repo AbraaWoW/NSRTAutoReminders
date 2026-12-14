@@ -1703,12 +1703,29 @@ def sync_bosses_from_nsrt(offline=False):
     # currentEncounterIDs dans BossData.lua) — un troisième signal
     # indépendant de WCL, tenu à jour par le mainteneur de NSRT
     # lui-même à chaque nouveau tier.
-    m = re.search(r"currentEncounterIDs\s*=\s*\{(.*?)\}", r.text, re.S)
-    if m:
-        NSRT_CURRENT_ENCOUNTER_IDS.clear()
-        NSRT_CURRENT_ENCOUNTER_IDS.update(int(n) for n in re.findall(r"\d+", m.group(1)))
-        print(f"  {len(NSRT_CURRENT_ENCOUNTER_IDS)} rencontre(s) "
-              f"marquée(s) \"saison courante\" par NSRT.")
+    #
+    # Format actuel (verifie le 14/12/2026) : une liste par saison,
+    #     NSI.EncounterIDsBySeason = { [1] = { 3176, -- Imperator Averzian ... },
+    #                                  [2] = { 3379, ... }, [3] = { ... } }
+    # NSRT y liste deja les boss de la saison SUIVANTE (annonces) : on ne
+    # prend que la liste de NOTRE saison courante (CURRENT_SEASON), jamais
+    # la plus haute. L'ancien format (currentEncounterIDs = {...}) reste lu
+    # en repli.
+    NSRT_CURRENT_ENCOUNTER_IDS.clear()
+    by_season = re.search(r"EncounterIDsBySeason\s*=\s*\{(.*?)\n\}", r.text, re.S)
+    if by_season:
+        body = re.sub(r"--[^\n]*", "", by_season.group(1))   # commentaires = noms
+        for season, ids in re.findall(r"\[(\d+)\]\s*=\s*\{([^}]*)\}", body):
+            if int(season) == CURRENT_SEASON:
+                NSRT_CURRENT_ENCOUNTER_IDS.update(int(n) for n in re.findall(r"\d+", ids))
+    if not NSRT_CURRENT_ENCOUNTER_IDS:
+        m = re.search(r"currentEncounterIDs\s*=\s*\{(.*?)\}", r.text, re.S)
+        if m:
+            NSRT_CURRENT_ENCOUNTER_IDS.update(
+                int(n) for n in re.findall(r"\d+", re.sub(r"--[^\n]*", "", m.group(1))))
+    if NSRT_CURRENT_ENCOUNTER_IDS:
+        print(f"  {len(NSRT_CURRENT_ENCOUNTER_IDS)} rencontre(s) de la saison "
+              f"{CURRENT_SEASON} selon NSRT.")
 
     # Seuls les boss de la SAISON COURANTE (selon NSRT) sont ajoutes : le
     # BossData de NSRT garde aussi ceux des saisons passees, qu'on ne genere
@@ -1732,7 +1749,8 @@ def sync_bosses_from_nsrt(offline=False):
     if added:
         print(f"  [SYNC] {added} boss de la saison courante ajoutés depuis le BossData de NSRT.")
     if skipped_old:
-        print(f"  {skipped_old} boss d'anciennes saisons ignorés.")
+        print(f"  {skipped_old} boss de NSRT hors saison {CURRENT_SEASON} ignorés "
+              "(saisons passées, ou suivante déjà annoncée).")
     print(f"  {len({e for e, _ in BOSSES.values()})} boss connus au total.")
 
 
