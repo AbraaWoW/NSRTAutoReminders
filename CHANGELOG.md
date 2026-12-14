@@ -1,5 +1,9 @@
 # Changelog
 
+## v15.0.2 (2026-12-14)
+
+-  Raid CD: Heroic plans now use kills of typical length - 2026-12-14 22:51 UTC
+
 ## v15.0.1 (2026-12-14)
 
 - Data update (WoW Timeline) - 2026-12-14 22:41 UTC
