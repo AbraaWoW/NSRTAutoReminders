@@ -3,7 +3,7 @@
 ## Notes: Cooldown timelines from top Warcraft Logs (WoW Timeline) straight into Northern Sky Raid Tools, per spec. Import your own NSRT raid notes to edit and share them to the group.
 ## Notes-frFR: Timelines de cooldowns tirées des meilleurs logs Warcraft Logs (WoW Timeline) directement dans Northern Sky Raid Tools, par spécialisation. Importez vos propres notes de raid NSRT pour les modifier et les partager au groupe.
 ## Author: Abraa
-## Version: 15.0.1
+## Version: 15.0.2
 ## Dependencies: NorthernSkyRaidTools
 ## OptionalDeps: NorthernSkyRaidTools_UI
 ## SavedVariables: NSRTAutoRemindersDB

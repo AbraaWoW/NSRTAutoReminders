@@ -1,27 +1,8 @@
 # Changelog
 
-## v15.0.2
+## v15.0.2 (2026-12-14)
 
-### Added
-- **Raid CD on the boss timeline**: the plan's cooldowns now have their own tracks under
-  the boss abilities, on the same time axis, with the assigned player's name on each
-  mark (in orange when nobody is assigned yet). Hover a mark to see the spell, its time
-  and its player.
-- **Raid damage band**: a strip under the time ruler shows when the raid takes the most
-  damage (darker = more), averaged over the Warcraft Logs kills used for the Raid CD
-  plan, in Heroic and Mythic. It also shows on the other sources for the same boss.
-
-### Français
-
-#### Ajouts
-- **Raid CD sur la frise du boss** : les CD du plan ont maintenant leurs propres pistes
-  sous les capacités du boss, sur le même axe de temps, avec le pseudo du joueur assigné
-  sur chaque marque (en orange tant que personne n'est assigné). Au survol d'une marque :
-  le sort, son temps et son joueur.
-- **Bande des dégâts du raid** : une bande sous la règle de temps montre quand le raid
-  prend le plus de dégâts (plus c'est foncé, plus ça tape), en moyenne sur les kills
-  Warcraft Logs du plan Raid CD, en Héroïque et en Mythique. Elle s'affiche aussi sur
-  les autres sources pour le même boss.
+-  Raid CD: Heroic plans now use kills of typical length - 2026-12-14 22:51 UTC
 
 ## v15.0.1 (2026-12-14)
 
