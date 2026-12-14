@@ -1,5 +1,9 @@
 # Changelog
 
+## v14.0.1 (2026-12-14)
+
+- Data update (WoW Timeline) - 2026-12-14 20:37 UTC
+
 ## v14.0.0
 
 > ### ⚠️ Important — the built-in full raid notes have been removed
