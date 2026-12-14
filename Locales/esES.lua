@@ -96,7 +96,7 @@ do
     L["\"%s\" is now active in NSRT."] = "«%s» ya está activa en NSRT ahora."
     L["Sent as %s, but that's not the note currently active in NSRT — open Shared Notes and click it (or check if your NSRT profile changed)."] = "Enviada como %s, pero esa no es la nota actualmente activa en NSRT — abre Notas compartidas y haz clic en ella (o comprueba si tu perfil de NSRT ha cambiado)."
     L["Imported as %s, but it isn't set to load in NSRT right now (check if your NSRT profile changed)."] = "Importada como %s, pero no está configurada para cargarse en NSRT ahora mismo (comprueba si tu perfil de NSRT ha cambiado)."
-    -- Timeline en pistes, composition Viserio, infobulles.
+    -- Timeline en pistes, composition des notes completes, infobulles.
     L["Apply"] = "Aplicar"
     L["MY COOLDOWNS"] = "MIS REUTILIZACIONES"
     L["MY REMINDERS"] = "MIS RECORDATORIOS"
@@ -123,7 +123,7 @@ do
     L["Language: %s"] = "Idioma: %s"
     L["NSRT %s: compatible"] = "NSRT %s: compatible"
     L["%s: data of %s, %d boss(es), %d note(s)"] = "%s: datos del %s, %d jefe(s), %d nota(s)"
-    L["Phase table: %d boss(es); boss timelines: %d (WoW Timeline), %d (Viserio)"] = "Tabla de fases: %d jefe(s); líneas de tiempo del jefe: %d (WoW Timeline), %d (Viserio)"
+    L["Phase table: %d boss(es); boss timelines: %d"] = "Tabla de fases: %d jefe(s); líneas de tiempo del jefe: %d"
     L["Boss names from the Adventure Guide: %d/%d"] = "Nombres de jefes de la guía de aventura: %d/%d"
     L["Specialization: %s — %s"] = "Especialización: %s — %s"
     -- Note active selon la difficulte (/ar diff).

@@ -1,0 +1,54 @@
+# Changelog
+
+## 14.0.0
+
+> ### ⚠️ Important — the built-in full raid notes have been removed
+>
+> We received the following message, which requires us to remove them from the addon,
+> the repository and the published releases:
+>
+> > Hey, Mitch from WoWUtils (Viserio Cooldowns). I've reviewed NSRTAutoReminders and its public repository. The addon bundles plans from our Library, including community-authored plans and our Supporter Templates. WoWUtils has not authorized this collection or redistribution.
+> >
+> > Your build script identifies wowutils.com as its source, collects plans through our internal Library endpoints, ranks them using our copy statistics and republishes them through automated addon releases. This is the type of bulk collection and redistribution prohibited by sections 6 and 7 of our terms: https://wowutils.com/terms-of-service
+> >
+> > We're happy for players to export, share and use individual raid notes. What's not permitted is systematically collecting and redistributing our Library as a bundled dataset. Your CurseForge listing credits Viserio, but does not identify WoWUtils
+> >
+> > Please stop the automated collection and redistribution immediately, and remove the scraped WoWUtils dataset, including the Season 1 archive, from the addon, repository and publicly available releases. Please confirm by Thursday, 17 December, how you're addressing this and when the updated release will be available.
+> >
+> > We're not asking you to discontinue the addon or remove independently sourced data. We'd prefer to resolve this directly, but if we can't, we'll pursue the appropriate platform reporting and legal
+>
+> **WoW Timeline (Warcraft Logs top logs) is not affected.**
+
+### Added
+- **Import note**: paste any NSRT note. It appears under the new **Imported notes**
+  source and can be edited, assigned to players and shared to the raid like before.
+  The original phases are kept exactly as pasted.
+- **Delete this note** button for imported notes.
+- One-time in-game message explaining the change (`/ar news` shows it again).
+- `/ar import` opens the import window.
+
+### Removed
+- The built-in full raid notes source and all its data, including the Season 1 archive.
+
+---
+
+## 14.0.0 (français)
+
+> ### ⚠️ Important — les notes de raid complètes intégrées ont été retirées
+>
+> Nous avons reçu le message ci-dessus (en anglais), qui nous impose de les retirer de
+> l'addon, du dépôt et des versions publiées.
+>
+> **WoW Timeline (top logs Warcraft Logs) n'est pas concerné.**
+
+### Ajouts
+- **Importer une note** : collez n'importe quelle note NSRT. Elle apparaît dans la
+  nouvelle source **Notes importées** et peut être modifiée, attribuée aux joueurs et
+  partagée au raid comme avant. Les phases d'origine sont conservées telles quelles.
+- Bouton **Supprimer cette note** pour les notes importées.
+- Message unique en jeu qui explique le changement (`/ar news` pour le revoir).
+- `/ar import` ouvre la fenêtre d'import.
+
+### Retraits
+- La source de notes de raid complètes intégrée et toutes ses données, archive de la
+  Saison 1 comprise.

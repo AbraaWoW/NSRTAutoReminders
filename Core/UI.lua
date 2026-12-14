@@ -220,7 +220,7 @@ end
 -- P.source ; `def.color` d'une source l'emporte si elle en declare une.
 local SOURCE_COLORS = {
     wowtimeline = Hex("a78bfa"),   -- violet
-    viserio = Hex("f472b6"),   -- rose
+    imported = Hex("5eead4"),      -- turquoise
 }
 local MIN_SCALE, MAX_SCALE, SCALE_STEP = 0.60, 1.60, 0.05
 local MIN_SCALE_TICK, MAX_SCALE_TICK = 0, 20
@@ -1737,6 +1737,16 @@ local function CreateMainWindow()
     f.season = Dropdown(f.controls, f, 150, false)
     f.season:SetPoint("LEFT", f.source, "RIGHT", 8, 0)
 
+    -- Import d'une note NSRT collee par le joueur : voir Core/Import.lua.
+    f.importNote = Button(f.controls, L["Import note"], 130, CTRL_SIZE, false)
+    f.importNote:SetPoint("LEFT", f.season, "RIGHT", 8, 0)
+    Tooltip(f.importNote, "Paste an NSRT raid note. It is stored only on your computer.")
+    f.importNote:SetScript("OnClick", function()
+        local entry = f.selectedEntry
+        local diff = entry and ((entry.note and entry.note.difficulty) or entry.difficulty)
+        EP.OpenImportWindow(f.selectedBoss, diff)
+    end)
+
     f.dataDate = Typeset(f.controls:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall"), "hint")
     f.dataDate:SetPoint("RIGHT", -PAD, 0)
     f.dataDate:SetJustifyH("RIGHT")
@@ -1986,7 +1996,7 @@ local function CreateMainWindow()
 
     -- DEUX CARTES DISTINCTES. La timeline a la sienne, avec son propre
     -- defilement vertical : elle ne partage plus la zone de la liste. Sur une
-    -- note Viserio elle est masquee, et la liste reprend toute la hauteur.
+    -- note complete elle est masquee, et la liste reprend toute la hauteur.
     f.details.timeCard = CreateFrame("Frame", nil, f.details, "BackdropTemplate")
     f.details.timeCard:SetPoint("TOPLEFT", f.details.toolbar, "BOTTOMLEFT", 0, -GAP.cardBody)
     f.details.timeCard:SetPoint("RIGHT", f.details, "RIGHT", 0, 0)
@@ -2125,13 +2135,36 @@ local function CreateMainWindow()
 
     -- Tag des rappels WoW Timeline : spe (defaut) ou nom du personnage.
     -- Un clic bascule ; la note change donc et se reimporte (« mise a jour
-    -- disponible »). Masque sur Viserio, ou chaque ligne a deja sa cible.
+    -- disponible »). Masque sur les notes completes, ou chaque ligne a deja sa cible.
     f.tagMode = Button(f.actionBar, "", 150, CTRL_SIZE, false)
     f.tagMode:SetPoint("RIGHT", f.resetMods, "LEFT", -14, 0)
     Tooltip(f.tagMode, "Tag of your reminders in the NSRT note. Specialization: the note works on every character of that spec. Character name: NSRT's timeline lists the reminders on your line, so you can edit them there — but the note only works for this character.")
     f.tagMode:SetScript("OnClick", function()
         EP.SetTagMode(EP.GetTagMode() == "name" and "spec" or "name")
         f:Refresh()
+    end)
+
+    -- Suppression d'une note importee (SavedVariables du joueur). Occupe la
+    -- place du bouton de tag, masque sur les notes completes.
+    f.deleteNote = Button(f.actionBar, L["Delete this note"], 150, CTRL_SIZE, false, MEDIA .. "UI\\trash")
+    f.deleteNote:SetDanger()
+    f.deleteNote:SetPoint("RIGHT", f.resetMods, "LEFT", -14, 0)
+    f.deleteNote:Hide()
+    Tooltip(f.deleteNote, "Delete this imported note from AutoReminders. Notes already sent to NSRT are not touched.")
+    StaticPopupDialogs["NSRTAUTOREMINDERS_DELETE_IMPORTED"] = {
+        text = L["Delete the imported note \"%s\"?"],
+        button1 = L["Remove"],
+        button2 = L["Cancel"],
+        OnAccept = function(_, data)
+            if data then EP.DeleteImportedNote(data.encID, data.note) end
+        end,
+        timeout = 0, whileDead = true, hideOnEscape = true, preferredIndex = 3,
+    }
+    f.deleteNote:SetScript("OnClick", function()
+        local entry = f.selectedEntry
+        if not (entry and EP.IsImportedEntry(entry)) then return end
+        StaticPopup_Show("NSRTAUTOREMINDERS_DELETE_IMPORTED", entry.note.name or "?", nil,
+            { encID = f.selectedBoss, note = entry.note })
     end)
 
     f.status = Typeset(f.actionBar:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall"), "text")
@@ -2154,7 +2187,7 @@ local function CreateMainWindow()
         StaticPopup_Show("NSRTAUTOREMINDERS_REMOVE_NOTES")
     end)
 
-    -- Édition du temps d'un rappel précis (notes complètes Viserio
+    -- Édition du temps d'un rappel précis (notes complètes
     -- uniquement) : nombre entier de secondes, négatif accepté
     -- (avant-pull). Rien n'est sauvegardé, comme pour le sort.
     local function ApplyTimeChange(popup)
@@ -2334,6 +2367,8 @@ local function CreateMainWindow()
         self.removeNotes:SetText(L["Remove imported notes"])
         self.tagMode:SetText(EP.GetTagMode() == "name" and L["Tag: character name"]
             or L["Tag: specialization"])
+        self.importNote:SetText(L["Import note"])
+        self.deleteNote:SetText(L["Delete this note"])
         Tooltip(self.removeNotes, "Remove only notes created by AutoReminders from NSRT — both Personal Notes and Shared Notes.")
     end
 
@@ -2533,7 +2568,7 @@ local function CreateMainWindow()
         local entry = entries and self.selectedEntryIndex and entries[self.selectedEntryIndex]
         self.selectedEntry = entry
 
-        -- Certaines timelines (Viserio) intègrent déjà "M "/"HC " en clair
+        -- Certaines timelines (notes complètes) intègrent déjà "M "/"HC " en clair
         -- dans leur nom ; d'autres (WoW Timeline) ne l'ont pas. Dans les deux
         -- cas on retire un éventuel préfixe brut existant puis on remet un
         -- préfixe COLORÉ uniforme (mêmes couleurs que les badges :
@@ -2605,8 +2640,11 @@ local function CreateMainWindow()
             self.details.trackStart:SetText("")
             self.details.trackEnd:SetText("")
             self.details.track:Hide()
-            self.details.hint:SetText(encID and L["Select a timeline"] or L["Select a boss"])
+            self.details.hint:SetText(not encID and L["Select a boss"]
+                or (fullRaid and L["No note for this boss yet: click \"Import note\" to paste one."])
+                or L["Select a timeline"])
             self.details.hint:Show()
+            self.deleteNote:Hide()
             for _, line in ipairs(self.details.lines) do line:Hide() end
             if self.details.listHead then self.details.listHead:Hide() end
             if self.details.selBar then self.details.selBar:Hide() end
@@ -2644,10 +2682,10 @@ local function CreateMainWindow()
             authorText = note.author
             noteDuration = note.duration
             reminders = {}
-            -- Une note Viserio peut contenir DEUX joueurs de la meme spe.
+            -- Une note complete peut contenir DEUX joueurs de la meme spe.
             -- On n'affiche (et on n'exporte) que celui qui est selectionne,
             -- sinon le joueur recevrait aussi le plan de son homologue.
-            -- Une note Viserio peut contenir DEUX joueurs de la meme spe.
+            -- Une note complete peut contenir DEUX joueurs de la meme spe.
             -- On affiche les deux (une note de raid couvre tout le monde),
             -- mais chaque bloc devra recevoir un pseudo avant l'envoi.
             for specID, block in pairs(note.specs) do
@@ -2659,7 +2697,7 @@ local function CreateMainWindow()
                         if not EP.IsLineDeleted(modKey, lineKey) then
                             table.insert(reminders, {
                                 -- Temps ABSOLU depuis le debut du combat : les
-                                -- pages Viserio ne portent aucune phase.
+                                -- notes completes ne portent aucune phase.
                                 time = EP.GetLineTime(modKey, lineKey, r.time),
                                 spellid = r.spellid, bossSpell = r.bossSpell,
                                 origSpecID = specID, lineKey = lineKey,
@@ -2693,7 +2731,7 @@ local function CreateMainWindow()
             -- Bornes de phase DE CE pull : servent a recoller les temps
             -- relatifs stockes en une timeline absolue continue.
             bounds = EP.PhaseBoundaries(encID, difficulty, entry.variant)
-            -- Même mécanisme que la branche Viserio ci-dessus (lineKey +
+            -- Même mécanisme que la branche des notes completes ci-dessus (lineKey +
             -- EP.GetLineTime/IsLineDeleted). Seule différence : pas de
             -- notion de spé par ligne — une variante WoW Timeline est déjà
             -- mono-spé — donc pas de remap vers un joueur précis, qui n'a
@@ -2711,7 +2749,7 @@ local function CreateMainWindow()
                 end
             end
             -- Rappels ajoutes a la main. Ils n'etaient rendus que dans la
-            -- branche Viserio, et BuildNoteString ne les ecrivait pas : le
+            -- branche des notes completes, et BuildNoteString ne les ecrivait pas : le
             -- bouton etait donc masque ici. Les deux sont corriges.
             for _, custom in ipairs(EP.GetCustomLines(modKey)) do
                 if not EP.IsLineDeleted(modKey, custom.lineKey) then
@@ -2733,9 +2771,9 @@ local function CreateMainWindow()
         -- note envoyee a NSRT (voir BuildNoteString / BuildFullNoteString, qui
         -- n'iterent que sur les rappels).
         --
-        -- SOURCES SPE-FILTREES UNIQUEMENT (WoW Timeline). Sur une note Viserio, le
+        -- SOURCES SPE-FILTREES UNIQUEMENT (WoW Timeline). Sur une note complete, le
         -- deroulement n'a rien a quoi se raccrocher : les rappels n'y portent
-        -- pas de champ bossSpell (Viserio est du HTML scrape, pas un log), et
+        -- pas de champ bossSpell (ce n'est pas un log), et
         -- on a decide de ne pas le deduire. Les lignes de boss n'y etaient
         -- donc qu'un deuxieme jeu de lignes melange au plan, sans lien avec
         -- lui — sur Nek'zali, 169 rappels auxquels s'ajoutaient les capacites.
@@ -2743,16 +2781,9 @@ local function CreateMainWindow()
         -- les rappels et se lit donc avec eux.
         local bossRows = 0
         local lanes, laneView = {}, false
-        -- Frise du boss : mesuree sur les top logs pour WoW Timeline, celle
-        -- de Viserio (Data/Viserio/BossTimeline.lua) pour une note Viserio.
-        local timeline
-        if fullRaid then
-            local byDiff = EP.ViserioBossTimeline and EP.ViserioBossTimeline[encID]
-            timeline = byDiff and byDiff[difficulty]
-            if timeline and #timeline == 0 then timeline = nil end
-        else
-            timeline = EP.GetBossTimeline and EP.GetBossTimeline(encID, difficulty)
-        end
+        -- Frise du boss : mesuree sur les top logs (Data/BossTimelines.lua),
+        -- pour toutes les sources, notes importees comprises.
+        local timeline = EP.GetBossTimeline and EP.GetBossTimeline(encID, difficulty)
         if timeline and EP.ShowBossTimeline() then
             -- Borne : on ne montre pas des capacites au-dela de ce que dure
             -- la note, sinon la piste s'etire sur un combat plus long que le
@@ -2802,7 +2833,7 @@ local function CreateMainWindow()
         -- sur le MEME axe : c'est ce qui montre d'un coup d'oeil qu'un sort
         -- reste en recharge pendant trois minutes.
         -- Mise en page compacte de la liste (colonnes, menu fusionne, bouton
-        -- dans la carte) : WoW Timeline seulement. Une ligne Viserio porte un
+        -- dans la carte) : WoW Timeline seulement. Une ligne de note complete porte un
         -- menu de cible en plus et garde sa mise en page.
         local listView = laneView and not fullRaid
 
@@ -2831,10 +2862,11 @@ local function CreateMainWindow()
 
         -- Le nom du BOSS, pas celui de la variante : celle-ci se lit deja
         -- dans le selecteur a droite de l'en-tete. `titleText` reste utilise
-        -- plus bas pour la pastille d'auteur des notes Viserio.
+        -- plus bas pour la pastille d'auteur des notes completes.
         ReText(self.details.title, encID and EP.GetEncounterDisplayName(encID) or titleText)
         self.resetMods:Show()
         self.tagMode:SetShown(not fullRaid)
+        self.deleteNote:SetShown(EP.IsImportedEntry and EP.IsImportedEntry(entry) or false)
         -- Visible sur les deux sources depuis que BuildNoteString ecrit
         -- lui aussi les lignes ajoutees.
         self.addLineButton:SetShown(true)
@@ -2872,7 +2904,7 @@ local function CreateMainWindow()
         local badges = {
             { difficulty == "Mythic" and L["Mythic"] or L["Heroic"],
               difficulty == "Mythic" and P.mythic or P.heroic },
-            -- Note Viserio : la pastille porte l'auteur, dont on ignore la
+            -- Note complete : la pastille porte l'auteur, dont on ignore la
             -- classe, donc teinte neutre. Note WoW Timeline : c'est NOTRE spe, on
             -- la peint a la couleur de classe.
             fullRaid and { authorText or "?", P.spec }
@@ -2887,7 +2919,7 @@ local function CreateMainWindow()
         self.details.trackStart:SetText(lo < 0 and (FormatTime(lo) .. "  " .. L["pre-pull"]) or "0:00")
         self.details.trackEnd:SetText(FormatTime(hi))
 
-        -- Calcule une seule fois par rafraichissement : une note Viserio
+        -- Calcule une seule fois par rafraichissement : une note complete
         -- depasse la centaine de lignes, reconstruire le roster a chaque
         -- ligne serait du gaspillage.
         local raidNames = fullRaid and EP.BuildRaidNameSet() or nil
@@ -2903,7 +2935,7 @@ local function CreateMainWindow()
         -- lignes : une note longue en compte plusieurs centaines.
         local hasCompo = fullRaid and entry.note and entry.note.composition
             and #entry.note.composition > 0
-        -- Carte du haut d'une note Viserio : composition (joueurs ayant au
+        -- Carte du haut d'une note complete : composition (joueurs ayant au
         -- moins un sort), rangee par role. Renvoie sa hauteur.
         local function RenderCompo()
                 local compo = self.details.compo
@@ -3584,7 +3616,7 @@ local function CreateMainWindow()
         elseif fullRaid and entry.note and entry.note.composition
                 and #entry.note.composition > 0 then
             self.details.splitter:Hide()
-            -- COMPOSITION d'une note Viserio, dans la carte du haut : les
+            -- COMPOSITION d'une note complete, dans la carte du haut : les
             -- joueurs qui ont au moins un sort dans la note, ranges par role,
             -- une pastille par spe a la couleur de sa classe, ×n si la spe est
             -- en double. C'est la seule information de la note reprise ici.
@@ -3610,7 +3642,7 @@ local function CreateMainWindow()
             self.details.listCard:SetPoint("BOTTOMRIGHT", self.details,
                 "BOTTOMRIGHT", 0, 0)
         end
-        -- La composition ne vit que sur une note Viserio qui en porte une.
+        -- La composition ne vit que sur une note complete qui en porte une.
         if self.details.compo and not (fullRaid and entry.note
                 and entry.note.composition and #entry.note.composition > 0) then
             self.details.compo:Hide()
@@ -3834,7 +3866,7 @@ local function CreateMainWindow()
                 end
                 line:SetScript("OnEnter", function(self) self.hover:SetShown(true) end)
                 line:SetScript("OnLeave", function(self) self.hover:SetShown(false) end)
-                -- Le temps est cliquable (notes complètes Viserio
+                -- Le temps est cliquable (notes complètes
                 -- uniquement) : bouton invisible superposé au texte, seul
                 -- moyen de capter un clic sur un FontString.
                 line.check = CheckBox(line, 14)
@@ -3864,7 +3896,7 @@ local function CreateMainWindow()
                 line.deleteButton:SetPoint("RIGHT", -6, 0)
                 line.deleteButton:Hide()
                 -- Remplacement de sort rappel par rappel (notes complètes
-                -- Viserio uniquement) : la note dit "Spirale temporelle"
+                -- uniquement) : la note dit "Spirale temporelle"
                 -- mais chez nous c'est un autre sort qui couvre ce
                 -- créneau — recherche filtrée, pas une liste à parcourir.
                 -- Rien n'est sauvegardé (voir EP.SetLineSpell).
@@ -4025,9 +4057,9 @@ local function CreateMainWindow()
             line.text:ClearAllPoints()
             line.text:SetPoint("LEFT", line.icon:IsShown() and line.icon or line.timeButton, "RIGHT", 8, 0)
 
-            -- Édition du sort : dispo dès qu'il y a un lineKey (Viserio ET
+            -- Édition du sort : dispo dès qu'il y a un lineKey (notes completes ET
             -- WoW Timeline désormais). Le remap vers un joueur précis reste
-            -- Viserio-only (origSpecID par ligne n'existe pas pour une
+            -- notes completes seulement (origSpecID par ligne n'existe pas pour une
             -- variante WoW Timeline, déjà mono-spé — voir plus haut).
             local canEditSpell = lineKey ~= nil and not reminder.isBoss
             local canEditTarget = fullRaid and lineKey ~= nil and not reminder.isBoss
@@ -4041,7 +4073,7 @@ local function CreateMainWindow()
             -- libelle en double disparait.
             --
             -- Seulement en mode deux colonnes (source WoW Timeline). Une note
-            -- Viserio garde sa mise en page : son libelle n'est pas un doublon,
+            -- complete garde sa mise en page : son libelle n'est pas un doublon,
             -- il n'y a pas de colonne de boss pour l'adosser, et son menu de
             -- cible occupe la droite de la ligne.
             local mergedControl = listView and canEditSpell
@@ -4128,7 +4160,7 @@ local function CreateMainWindow()
                 } or nil)
                 line.targetControl.onSelect = function(item)
                     -- Choisir un pseudo nomme TOUT le bloc de ce joueur, pas
-                    -- seulement la ligne : une note Viserio compte plus de
+                    -- seulement la ligne : une note complete compte plus de
                     -- cent rappels, les assigner un par un serait
                     -- inutilisable.
                     if not isCustom then
@@ -4247,7 +4279,7 @@ local function CreateMainWindow()
         end
 
         -- Les lignes sont des widgets réutilisés d'un rafraîchissement à
-        -- l'autre : sans ça, passer d'une note à 116 rappels (Viserio) à
+        -- l'autre : sans ça, passer d'une note à 116 rappels (notes complètes) à
         -- une note à 8 rappels (WoW Timeline) laissait les lignes 9 à 116
         -- affichées avec leur ancien contenu (spé, sort, contrôles...).
         for j = #reminders + 1, #self.details.lines do
@@ -4387,6 +4419,24 @@ end
 
 function EP.RefreshUI()
     if UI and UI:IsShown() then UI:Refresh() end
+end
+
+-- Apres un import : ouvre la fenetre sur le boss et la note importes.
+function EP.FocusEncounter(encID, entryIndex)
+    for _, raid in ipairs(EP.GetRaid()) do
+        for _, enc in ipairs(raid.encounters or {}) do
+            if enc == encID then
+                local s = SEL()
+                s.season, s.raidName, s.encID, s.entryIndex =
+                    raid.season, raid.name, encID, entryIndex
+                local ui = DB()
+                ui.treeOpen = ui.treeOpen or {}
+                ui.treeOpen[raid.name] = true
+            end
+        end
+    end
+    EP.ShowMainWindow()
+    EP.RefreshUI()
 end
 
 function EP.RefreshStates()

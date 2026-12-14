@@ -96,7 +96,7 @@ do
     L["\"%s\" is now active in NSRT."] = "「%s」現已在 NSRT 中啟用。"
     L["Sent as %s, but that's not the note currently active in NSRT — open Shared Notes and click it (or check if your NSRT profile changed)."] = "已作為 %s 傳送，但這不是 NSRT 中目前啟用的筆記 — 請開啟共用筆記並點擊它（或檢查你的 NSRT 設定檔是否已變更）。"
     L["Imported as %s, but it isn't set to load in NSRT right now (check if your NSRT profile changed)."] = "已作為 %s 匯入，但目前未設定為在 NSRT 中載入（請檢查你的 NSRT 設定檔是否已變更）。"
-    -- Timeline en pistes, composition Viserio, infobulles.
+    -- Timeline en pistes, composition des notes completes, infobulles.
     L["Apply"] = "套用"
     L["MY COOLDOWNS"] = "我的冷卻"
     L["MY REMINDERS"] = "我的提醒"
@@ -123,7 +123,7 @@ do
     L["Language: %s"] = "語言：%s"
     L["NSRT %s: compatible"] = "NSRT %s：相容"
     L["%s: data of %s, %d boss(es), %d note(s)"] = "%s：%s 的資料，%d 個首領，%d 則筆記"
-    L["Phase table: %d boss(es); boss timelines: %d (WoW Timeline), %d (Viserio)"] = "階段表：%d 個首領；首領時間軸：%d（WoW Timeline），%d（Viserio）"
+    L["Phase table: %d boss(es); boss timelines: %d"] = "階段表：%d 個首領；首領時間軸：%d"
     L["Boss names from the Adventure Guide: %d/%d"] = "冒險指南中的首領名稱：%d/%d"
     L["Specialization: %s — %s"] = "專精：%s — %s"
     -- Note active selon la difficulte (/ar diff).

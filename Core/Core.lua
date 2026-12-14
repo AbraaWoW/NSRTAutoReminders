@@ -4,10 +4,11 @@ local L = setmetatable({}, { __index = function(_, k) return (EP.L or {})[k] or 
 --[[----------------------------------------------------------------------
   NSRT AutoReminders — Core
 
-  Ce que fait l'addon : il expose les plans de cooldowns publiés (Library
-  Viserio, Warcraft Logs via WoW Timeline) pour le boss et la spécialisation
-  courants, et écrit celui que le joueur choisit dans les notes
-  personnelles de Northern Sky Raid Tools.
+  Ce que fait l'addon : il expose les plans de cooldowns mesures sur
+  Warcraft Logs (via WoW Timeline) pour le boss et la specialisation
+  courants, ainsi que les notes de raid que le joueur importe lui-meme
+  (Core/Import.lua), et ecrit celle qu'il choisit dans Northern Sky Raid
+  Tools.
 
   IMPORTANT — l'import est MANUEL. Rien n'est injecté tout seul :
   une note n'est écrite que sur action explicite du joueur (bouton
@@ -279,7 +280,7 @@ end
 -- Arborescence raid -> boss, construite sur TOUTES les sources enregistrees
 -- et non sur la seule source active.
 --
--- C'est volontaire : le menu doit etre identique sous Viserio et sous
+-- C'est volontaire : le menu doit etre identique sous les notes importees et sous
 -- WoW Timeline. Seules les DONNEES dependent de la source (nombre de notes, etat
 -- d'import, disponibilite pour la spe) ; un boss qu'elle ne couvre pas
 -- reste visible, grise, avec son libelle "aucune timeline". Avant, chaque
@@ -415,7 +416,7 @@ end
 --[[ Base de sorts connus -------------------------------------------------
   Pour le remplacement de sort (voir plus bas) : plutôt qu'une liste codée
   en dur à maintenir, on scanne une fois tous les sorts qui apparaissent
-  réellement dans les données chargées (WoW Timeline + Viserio, toutes sources,
+  réellement dans les données chargées (WoW Timeline + notes importees, toutes sources,
   pas seulement celle active) et on résout nom/icône via l'API native.
   Ça donne naturellement une liste pertinente (des cooldowns de raid, pas
   n'importe quel sort du jeu) sans entretien manuel.
@@ -443,7 +444,7 @@ local function CollectSpellIDs(seen)
                     -- note.specs[specID] contient une liste PAR JOUEUR
                     -- depuis 8.2.0 (EP.SpecActors gere aussi l'ancien
                     -- format plat) : parcourir a plat perdrait tous les
-                    -- sorts des notes Viserio dans le selecteur.
+                    -- sorts des notes completes dans le selecteur.
                     for _, block in pairs(note.specs or {}) do
                         for _, casts in ipairs(EP.SpecActors(block)) do
                             for _, r in ipairs(casts) do
@@ -592,7 +593,7 @@ function EP.SetLineTime(key, lineKey, origTime, newTime)
     GetModEntry(key, true).timeMap[lineKey] = newTime
 end
 
--- Réassignation d'un rappel (notes complètes Viserio uniquement), RAPPEL
+-- Réassignation d'un rappel (notes complètes uniquement), RAPPEL
 -- PAR RAPPEL — pas par bloc de spé entier. `lineKey` identifie un rappel
 -- précis dans la note (voir EP.LineKey plus bas). Le "target" peut être
 -- soit un SpecID (nombre, toute la spé reçoit l'alerte) soit un nom de
@@ -651,7 +652,7 @@ function EP.GetLineTimeMap(key)
     return (entry and entry.timeMap) or nil
 end
 
--- Suppression d'un rappel précis (notes complètes Viserio uniquement) :
+-- Suppression d'un rappel précis (notes complètes uniquement) :
 -- il disparaît de l'aperçu et de la note générée, sans affecter les
 -- autres rappels de la même note. Réversible tant que la note n'a pas
 -- été partagée (rien n'est sauvegardé, comme le reste des modificateurs).
@@ -675,7 +676,7 @@ function EP.GetDeletedLines(key)
     return (entry and entry.deletedLines) or nil
 end
 
--- Ajout d'un rappel personnalisé (notes complètes Viserio uniquement) :
+-- Ajout d'un rappel personnalisé (notes complètes uniquement) :
 -- contrairement aux rappels d'origine, il n'a pas de "valeur de base" à
 -- écraser — temps, sort et cible sont stockés directement sur l'objet,
 -- modifiables ensuite avec les mêmes contrôles que les autres lignes.
@@ -730,7 +731,7 @@ end
 -- pour l'affichage (UI.lua) et pour la génération de la note (ci-dessous) —
 -- les deux parcourent note.specs[specID] dans le même ordre (ipairs sur des
 -- données statiques), donc la clé reste stable d'un rafraîchissement à l'autre.
--- `actorIndex` distingue deux joueurs de la MEME spe dans une note Viserio.
+-- `actorIndex` distingue deux joueurs de la MEME spe dans une note complete.
 -- Le joueur 1 garde l'ancienne forme de cle, pour que les modificateurs
 -- poses sur une note mono-joueur restent valides.
 function EP.LineKey(origSpecID, indexInSpec, actorIndex)
@@ -740,8 +741,8 @@ function EP.LineKey(origSpecID, indexInSpec, actorIndex)
     return origSpecID .. ":" .. indexInSpec
 end
 
---[[ Joueurs multiples d'une meme spe (notes Viserio) -------------------
-  Viserio publie une section par JOUEUR. Une note de raid peut donc
+--[[ Joueurs multiples d'une meme spe (notes complètes) -------------------
+  Une note de raid porte une section par JOUEUR. Elle peut donc
   contenir deux Paladins Sacres, deux Chasseurs BM, etc. Jusqu'en 8.1.10
   ces sections etaient fusionnees en une seule timeline par spe : chacun
   recevait aussi les assignations de son homologue, d'ou des cooldowns de
@@ -774,10 +775,18 @@ local function ActorKey(specID, actorIndex)
     return specID .. "#" .. (actorIndex or 1)
 end
 
+-- Noms par defaut d'une note importee (voir Core/Import.lua) : une ligne
+-- d'export deja marquee par un pseudo (tag:Abraa) garde ce pseudo comme cible
+-- sans que le RL ait a le ressaisir. Renseigne par EP.GetFullNoteModKey.
+local actorDefaults = {}
+
 function EP.GetActorName(key, specID, actorIndex)
     local entry = key and GetModEntry(key, false)
     local map = entry and entry.actorNames
-    return map and map[ActorKey(specID, actorIndex)] or nil
+    local name = map and map[ActorKey(specID, actorIndex)]
+    if name then return name end
+    local defaults = key and actorDefaults[key]
+    return defaults and defaults[ActorKey(specID, actorIndex)] or nil
 end
 
 function EP.SetActorName(key, specID, actorIndex, name)
@@ -806,7 +815,7 @@ end
 
 -- Blocs qui partiraient encore avec tag:<specID>. TOUS les blocs sont
 -- concernes, pas seulement ceux des spes en double : la composition d'une
--- note Viserio est celle du raid de son AUTEUR. Meme si la note ne contient
+-- note complete est celle du raid de son AUTEUR. Meme si la note ne contient
 -- qu'un seul Paladin Sacre, TON raid peut en aligner deux — le marquage par
 -- spe afficherait alors la ligne chez les deux. Seul un pseudo leve
 -- l'ambiguite, d'ou l'obligation pour le RL de nommer chaque bloc.
@@ -905,7 +914,7 @@ function EP.ResetModifiers(key)
 end
 
 
---[[ Notes complètes (Viserio) --------------------------------------------
+--[[ Notes complètes --------------------------------------------
   Contrairement à `Plans` (filtré par spé du joueur), `FullNotes` couvre
   tout le raid d'un coup : on les liste sans tenir compte de la spé du
   joueur, et on les partage au groupe plutôt que de les charger en note
@@ -922,8 +931,8 @@ local function FullRaidDefs()
 end
 
 -- Vrai quand la (les) source(s) actives sont toutes en modèle "note
--- complète" (Viserio) — la sélection étant exclusive, ça revient en
--- pratique à savoir si Viserio ou WoW Timeline est actif.
+-- complète" (notes complètes) — la sélection étant exclusive, ça revient en
+-- pratique à savoir si les notes importées ou WoW Timeline sont actives.
 function EP.IsFullRaidActive()
     local defs = EnabledDefs()
     if #defs == 0 then return false end
@@ -1051,7 +1060,7 @@ end
 -- Tag des notes WoW Timeline : "spec" (defaut, ID de spe) ou "name" (nom du
 -- personnage). Le nom permet de retrouver et de modifier les rappels dans
 -- la timeline de NSRT, qui les range par joueur ; en contrepartie, la note
--- ne vaut plus que pour CE personnage. Les notes Viserio ne sont pas
+-- ne vaut plus que pour CE personnage. Les notes completes ne sont pas
 -- concernees : chaque ligne y porte deja sa propre cible.
 function EP.GetTagMode()
     local db = NSRTAutoRemindersDB
@@ -1145,11 +1154,11 @@ local function BuildNoteString(encID, difficulty, reminders, bounds, specID, mod
 
     -- Rappels ajoutes a la main sur une timeline WoW Timeline.
     --
-    -- Seul BuildFullNoteString (Viserio) les ecrivait : le bouton etait donc
+    -- Seul BuildFullNoteString (notes complètes) les ecrivait : le bouton etait donc
     -- masque ici, sans quoi on aurait pu ajouter des lignes qui
     -- disparaissaient silencieusement a l'import.
     --
-    -- Pas de cible, contrairement a Viserio : une note WoW Timeline est
+    -- Pas de cible, contrairement aux notes completes : une note WoW Timeline est
     -- PERSONNELLE et porte deja le tag de la spe. Une ligne qu'on y ajoute
     -- est donc forcement pour soi — il n'y a personne d'autre a designer.
     -- On exige seulement un sort : une ligne sans sort n'est pas ecrite.
@@ -1190,7 +1199,7 @@ local function CleanupOwnNotes(charKey)
     return removed
 end
 
--- Shared Notes : notes complètes Viserio partagées au groupe (voir
+-- Shared Notes : notes complètes partagées au groupe (voir
 -- EP.ShareFullNote). Pas de scope par personnage — une note partagée
 -- n'appartient à personne en particulier.
 local function CleanupOwnSharedNotes()
@@ -1271,7 +1280,7 @@ end
 -- Calcule la liste finale des rappels d'une variante WoW Timeline, en appliquant
 -- les modifications de session (temps/sort) et en retirant les rappels
 -- supprimés — mêmes règles que l'aperçu (UI.lua, Refresh()) et que
--- BuildFullNoteString pour les notes complètes Viserio. Utilisée à la fois
+-- BuildFullNoteString pour les notes complètes. Utilisée à la fois
 -- pour générer la note réellement importée (EP.LoadVariant) et pour
 -- détecter si une note déjà importée est à jour (EP.GetRowState) : les
 -- deux DOIVENT produire exactement le même résultat, sinon une note
@@ -1474,7 +1483,7 @@ end
   dans l'instance, ou en changeant de spe), on remet comme note active celle
   qui correspond — seulement parmi les notes que le joueur a deja importees.
   Rien n'est cree ni renvoye : on change le meme champ que le bouton
-  « Charger ». Les notes partagees (Viserio) ne sont pas touchees : c'est le
+  « Charger ». Les notes partagees (notes complètes) ne sont pas touchees : c'est le
   meneur qui choisit la note active du raid.
 ------------------------------------------------------------------------]]
 local DIFFICULTY_BY_ID = { [16] = "Mythic", [15] = "Heroic" }
@@ -1592,13 +1601,13 @@ end
 
 
 --[[ Notes complètes -> Shared Notes NSRT --------------------------------
-  Une note Viserio couvre tout le raid : on la pousse telle quelle dans
+  Une note complete couvre tout le raid : on la pousse telle quelle dans
   NSRT.Reminders (les « Shared Notes » de NSRT, onglet séparé des notes
   personnelles), avec chaque rappel étiqueté par SpecID (tag:<specID>).
   C'est le mécanisme natif de NSRT (NSI:EvaluateLoad / TagMatchesPlayer)
   qui redistribue ensuite automatiquement à chaque joueur du raid ses
   propres rappels selon sa spé — exactement comme s'partager manuellement
-  une note Viserio "Copy -> From NSRT" puis Shared Notes -> Import.
+  une note complete "Copy -> From NSRT" puis Shared Notes -> Import.
 
   On ne l'active PAS automatiquement (NSRT.ActiveReminder) : ça reste au
   meneur de raid de choisir/synchroniser la note active depuis NSRT
@@ -1611,12 +1620,12 @@ local function BuildFullNoteString(encID, note, modKey)
     local specMap = EP.GetSpecRemap(modKey)
     local spellMap = EP.GetLineSpellMap(modKey)
     local deletedLines = EP.GetDeletedLines(modKey)
-    -- Les pages Viserio ne portent aucune phase : leurs temps sont absolus
+    -- Les notes completes ne portent aucune phase : leurs temps sont absolus
     -- depuis le debut du combat. Jusqu'ici tout partait donc en ph:1, et sur
     -- un boss a phases NSRT detruisait tout ce qui tombait apres le premier
     -- changement de phase. On decoupe maintenant avec la table de reference
     -- (Data/Phases.lua), deja filtree des phases que NSRT n'atteint jamais.
-    -- Une note lue par l'API Viserio porte ses propres debuts de phase
+    -- Une note lue par l'export porte ses propres debuts de phase
     -- (`phaseStarts`, mesures dans le plan de l'auteur) : PhaseBoundaries les
     -- prend en priorite. Sans eux (note lue par le HTML), repli sur la table.
     local bounds = EP.PhaseBoundaries(encID, note.difficulty, note)
@@ -1627,8 +1636,13 @@ local function BuildFullNoteString(encID, note, modKey)
     }
 
     -- `time` est ABSOLU ; la phase est deduite ici, jamais choisie a la main.
-    local function EmitLine(time, bossSpell, target, spellID)
+    -- `exactPh`/`exactRel` : phase et temps d'origine d'une note importee,
+    -- tant que le joueur n'a pas deplace le rappel. Les reprendre tels quels
+    -- garantit que la note partagee est celle que l'auteur a exportee, meme
+    -- quand nos bornes de phase different des siennes.
+    local function EmitLine(time, bossSpell, target, spellID, exactPh, exactRel)
         local ph, rel = EP.SplitPhase(time, bounds)
+        if exactPh and exactRel then ph, rel = exactPh, exactRel end
         local parts = { ("time:%d"):format(rel), "ph:" .. FormatPhase(ph) }
         if bossSpell then
             parts[#parts + 1] = ("bossSpell:%d"):format(bossSpell)
@@ -1666,10 +1680,13 @@ local function BuildFullNoteString(encID, note, modKey)
             local lineKey = EP.LineKey(specID, idx, actorIdx)
             if not (deletedLines and deletedLines[lineKey]) then
                 local targetTime = (timeMap and timeMap[lineKey])
+                local moved = targetTime ~= nil
                 if targetTime == nil then targetTime = r.time end
                 local target = (specMap and specMap[lineKey]) or actorTarget
                 local targetSpellID = (spellMap and spellMap[lineKey]) or r.spellid
-                EmitLine(targetTime, r.bossSpell, target, targetSpellID)
+                EmitLine(targetTime, r.bossSpell, target, targetSpellID,
+                    not moved and r.rel ~= nil and r.ph or nil,
+                    not moved and r.rel or nil)
             end
           end
         end
@@ -1709,11 +1726,15 @@ local function SharedNoteKey(encID, entry)
 end
 
 function EP.GetFullNoteModKey(encID, entry)
-    return "full|" .. SharedNoteKey(encID, entry)
+    local key = "full|" .. SharedNoteKey(encID, entry)
+    if entry.note and entry.note.actorNames then
+        actorDefaults[key] = entry.note.actorNames
+    end
+    return key
 end
 
 -- Point d'entrée unique pour l'UI : calcule la bonne clé de modificateurs
--- selon le modèle actif (note complète Viserio ou variante perso WoW Timeline),
+-- selon le modèle actif (note complète ou variante perso WoW Timeline),
 -- sans que UI.lua ait à connaître la distinction.
 function EP.GetModKeyForSelection(encID, entry)
     if not entry then return nil end
@@ -1732,7 +1753,7 @@ end
 -- Bouton « Partager au groupe » : pousse la note complète (toutes spés)
 -- dans les Shared Notes de NSRT. N'importe quel joueur peut le faire, pas
 -- seulement celui qui a la spé concernée — la note couvre tout le raid.
--- Statut d'activation réel côté NSRT pour une note complète Viserio déjà
+-- Statut d'activation réel côté NSRT pour une note complète déjà
 -- partagée : true si NSRT.ActiveReminder pointe bien vers NOTRE note pour
 -- CE plan précis. nil si on n'a jamais partagé ce plan (pas encore de nom
 -- suivi), donc pas d'avertissement à afficher dans ce cas — juste "pas
@@ -1868,7 +1889,13 @@ f:SetScript("OnEvent", function(_, event, unit)
             -- L'archive de l'addon n'en livre plus (ils appartiennent a ton
             -- dossier et sont regeneres par le script) : sans ce message, la
             -- fenetre s'ouvrait vide sans rien expliquer.
-            if #(EP.SourceOrder or {}) == 0 then
+            -- La source « notes importees » est toujours enregistree : elle ne
+            -- compte pas comme donnees livrees.
+            local generated = 0
+            for _, id in ipairs(EP.SourceOrder or {}) do
+                if id ~= "imported" then generated = generated + 1 end
+            end
+            if generated == 0 then
                 Warn(L["No data loaded. Run NSRTAutoReminders-build.py to generate it."])
             end
         end)
@@ -1920,8 +1947,8 @@ function EP.PrintDiagnostic()
         Say(L["%s: data of %s, %d boss(es), %d note(s)"]:format(
             def.label or id, tostring(def.GeneratedAt or "?"), Count(tbl), notes))
     end
-    Say(L["Phase table: %d boss(es); boss timelines: %d (WoW Timeline), %d (Viserio)"]:format(
-        Count(EP.PhaseTable), Count(EP.BossTimeline), Count(EP.ViserioBossTimeline)))
+    Say(L["Phase table: %d boss(es); boss timelines: %d"]:format(
+        Count(EP.PhaseTable), Count(EP.BossTimeline)))
     Say(L["Boss names from the Adventure Guide: %d/%d"]:format(EP.GetJournalStats()))
     local difficulty = EP.GetCurrentDifficulty()
     Say(L["Difficulty: %s — automatic note switch: %s"]:format(
@@ -1943,6 +1970,10 @@ SlashCmdList["NSRTAUTOREMINDERS"] = function(msg)
         Say(("|cFFFFFFFFv%s|r"):format(EP.GetVersion()))
     elseif cmd == "check" then
         EP.PrintDiagnostic()
+    elseif cmd == "import" then
+        if EP.OpenImportWindow then EP.OpenImportWindow() end
+    elseif cmd == "news" then
+        if EP.ShowRemovalNotice then EP.ShowRemovalNotice(true) end
     elseif cmd == "diff" then
         -- /ar diff : active/desactive le changement de note selon la difficulte.
         local on = not EP.IsAutoDifficulty()
@@ -1962,7 +1993,7 @@ SlashCmdList["NSRTAUTOREMINDERS"] = function(msg)
         -- affiche par defaut, mais debrayable.
         --
         -- N'a d'effet visible que sur les sources spe-filtrees (WoW Timeline) :
-        -- une note Viserio n'affiche plus le deroulement du tout, ses
+        -- une note complete n'affiche plus le deroulement du tout, ses
         -- rappels n'ayant aucun lien avec les capacites (voir le bloc
         -- `local timeline = (not fullRaid) ...` dans UI.lua).
         local on = not EP.ShowBossTimeline()

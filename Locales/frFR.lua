@@ -109,12 +109,12 @@ do
     L["Zoom in"] = "Agrandir la timeline"
     L["Zoom out"] = "Réduire la timeline"
 
-    -- Composition d'une note Viserio
+    -- Composition d'une note complete
     L["COMPOSITION"] = "COMPOSITION"
     L["TANKS"] = "TANKS"
     L["HEALERS"] = "SOIGNEURS"
     L["DPS"] = "DPS"
-    -- Timeline en pistes, composition Viserio, infobulles.
+    -- Timeline en pistes, composition des notes completes, infobulles.
     L["Apply"] = "Appliquer"
     L["Consensus plan (top %d)"] = "Plan consensus (top %d)"
     -- Tag des notes WoW Timeline (spe ou nom du personnage).
@@ -128,7 +128,7 @@ do
     L["Language: %s"] = "Langue : %s"
     L["NSRT %s: compatible"] = "NSRT %s : compatible"
     L["%s: data of %s, %d boss(es), %d note(s)"] = "%s : données du %s, %d boss, %d note(s)"
-    L["Phase table: %d boss(es); boss timelines: %d (WoW Timeline), %d (Viserio)"] = "Table des phases : %d boss ; frises du boss : %d (WoW Timeline), %d (Viserio)"
+    L["Phase table: %d boss(es); boss timelines: %d"] = "Table des phases : %d boss ; frises du boss : %d"
     L["Boss names from the Adventure Guide: %d/%d"] = "Noms de boss trouvés dans le journal d'aventure : %d/%d"
     L["Specialization: %s — %s"] = "Spécialisation : %s — %s"
     -- Note active selon la difficulte (/ar diff).
@@ -144,4 +144,26 @@ do
     L["Delete %d"] = "Supprimer les %d"
     -- Poignee entre la timeline et la liste.
     L["Drag to resize the timeline and the list — double-click to reset."] = "Glisser pour agrandir la timeline ou la liste — double-clic pour revenir au partage d'origine."
+    -- Notes importees (14.0.0).
+    L["Imported notes"] = "Notes importées"
+    L["Import note"] = "Importer une note"
+    L["Import a raid note"] = "Importer une note de raid"
+    L["Import"] = "Importer"
+    L["Name (optional):"] = "Nom (facultatif) :"
+    L["Delete this note"] = "Supprimer cette note"
+    L["Delete the imported note \"%s\"?"] = "Supprimer la note importée « %s » ?"
+    L["\"%s\" deleted."] = "« %s » supprimée."
+    L["\"%s\" imported: %d reminder(s)."] = "« %s » importée : %d rappel(s)."
+    L["%d text-only line(s) ignored."] = "%d ligne(s) de texte seul ignorée(s)."
+    L["Paste a note first."] = "Colle d'abord une note."
+    L["No EncounterID line found and no boss selected: select a boss in the main window first."] = "Aucune ligne EncounterID et aucun boss sélectionné : choisis d'abord un boss dans la fenêtre principale."
+    L["No spell reminder found in this text (lines with time: and spellid:)."] = "Aucun rappel de sort dans ce texte (lignes avec time: et spellid:)."
+    L["If the text has no EncounterID line, it will be attached to: %s"] = "Si le texte n'a pas de ligne EncounterID, il sera rattaché à : %s"
+    L["The text must start with its EncounterID line (NSRT export header)."] = "Le texte doit commencer par sa ligne EncounterID (en-tête d'export NSRT)."
+    L["No note for this boss yet: click \"Import note\" to paste one."] = "Aucune note pour ce boss : clique sur « Importer une note » pour en coller une."
+    L["Paste an NSRT note below (the same text NSRT accepts in Shared Notes -> Import). The note is stored only on your computer."] = "Colle une note NSRT ci-dessous (le même texte que NSRT accepte dans Shared Notes -> Import). La note est enregistrée uniquement sur ton ordinateur."
+    L["Paste an NSRT raid note. It is stored only on your computer."] = "Colle une note de raid NSRT. Elle est enregistrée uniquement sur ton ordinateur."
+    L["Delete this imported note from AutoReminders. Notes already sent to NSRT are not touched."] = "Supprime cette note importée d'AutoReminders. Les notes déjà envoyées à NSRT ne sont pas touchées."
+    L["The built-in full raid notes have been removed. Use \"Import note\" to paste your own notes. Details: /ar news"] = "Les notes de raid complètes intégrées ont été retirées. Utilise « Importer une note » pour coller tes propres notes. Détails : /ar news"
+    L["AutoReminders 14.0: the built-in full raid notes have been removed from the addon following this message:"] = "AutoReminders 14.0 : les notes de raid complètes intégrées ont été retirées de l'addon suite à ce message :"
 end

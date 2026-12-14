@@ -24,13 +24,13 @@ local ADDON_NAME, EP = ...
          Plans = { [encID] = { [difficulty] = { [specID] = { variantes } } } },
      })
 
-  2. Note complète (Viserio) : `fullRaid = true`, `FullNotes` contient des
-     notes couvrant tout le raid (toutes les spés d'un coup, comme publiées
-     sur Viserio) — pas de filtrage par spé du joueur, elles se partagent
+  2. Note complète (notes importées, Core/Import.lua) : `fullRaid = true`,
+     `FullNotes` contient des notes couvrant tout le raid (toutes les spés
+     d'un coup) — pas de filtrage par spé du joueur, elles se partagent
      au groupe entier plutôt que de se charger en note personnelle.
      EP.RegisterSource({
-         id = "viserio",
-         label = "Viserio CD Raid",
+         id = "imported",
+         label = "Imported notes",
          GeneratedAt = "2026-07-23",
          CurrentSeason = 1,
          Raid = { { name, season, current, encounters = {...} }, ... },
