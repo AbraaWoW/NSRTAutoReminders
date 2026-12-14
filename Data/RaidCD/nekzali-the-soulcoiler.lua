@@ -12,6 +12,8 @@ EP.RaidCDPlans[3470] = { -- Nek'zali the Soulcoiler
         duration = 175,
         method = "compare",
         selection = "median",
+        damageStep = 5,
+        damage = "000040000040400000004000004009",
         kills = { "WAyTwFz2VZrCcMJK#13", "L1GbdQzPA8vWaHmM#56", "cvgDkQVHm4w3xFbr#225" },
         lines = {
             { t = 1, spell = 31884, w = 1, n = 3 },
@@ -31,6 +33,8 @@ EP.RaidCDPlans[3470] = { -- Nek'zali the Soulcoiler
         duration = 201,
         method = "compare",
         selection = "fastest",
+        damageStep = 5,
+        damage = "200300033000003003003300000030000349",
         kills = { "M7L6bKhryxBc42Yw#3", "maX38LnWgwcDBRFh#1", "RAtQf1rGYmpzCT82#5" },
         lines = {
             { t = 1, spell = 31884, w = 1, n = 3 },

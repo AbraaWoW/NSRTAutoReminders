@@ -12,6 +12,8 @@ EP.RaidCDPlans[3497] = { -- The Lost Explorers
         duration = 144,
         method = "compare",
         selection = "median",
+        damageStep = 5,
+        damage = "336230303006033000390009",
         kills = { "R1CFBmyhnjk2LP79#5", "gzaXA9V2xwbR3Wc7#21", "9vQbJ7R1wY2tNVqK#12" },
         lines = {
             { t = 5, spell = 31884, w = 1, n = 2 },
@@ -32,6 +34,8 @@ EP.RaidCDPlans[3497] = { -- The Lost Explorers
         duration = 184,
         method = "compare",
         selection = "fastest",
+        damageStep = 5,
+        damage = "044400004090400000907",
         kills = { "M7L6bKhryxBc42Yw#16", "1yRYVnr9g24tJWFp#27", "maX38LnWgwcDBRFh#4" },
         lines = {
             { t = 6, spell = 31884, w = 1, n = 2 },
