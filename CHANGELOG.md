@@ -1,6 +1,6 @@
 # Changelog
 
-## 14.0.0
+## v14.0.0
 
 > ### ⚠️ Important — the built-in full raid notes have been removed
 >
@@ -30,9 +30,7 @@
 ### Removed
 - The built-in full raid notes source and all its data, including the Season 1 archive.
 
----
-
-## 14.0.0 (français)
+### Français
 
 > ### ⚠️ Important — les notes de raid complètes intégrées ont été retirées
 >
@@ -41,7 +39,7 @@
 >
 > **WoW Timeline (top logs Warcraft Logs) n'est pas concerné.**
 
-### Ajouts
+#### Ajouts
 - **Importer une note** : collez n'importe quelle note NSRT. Elle apparaît dans la
   nouvelle source **Notes importées** et peut être modifiée, attribuée aux joueurs et
   partagée au raid comme avant. Les phases d'origine sont conservées telles quelles.
@@ -49,6 +47,6 @@
 - Message unique en jeu qui explique le changement (`/ar news` pour le revoir).
 - `/ar import` ouvre la fenêtre d'import.
 
-### Retraits
+#### Retraits
 - La source de notes de raid complètes intégrée et toutes ses données, archive de la
   Saison 1 comprise.
