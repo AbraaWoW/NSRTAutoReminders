@@ -7,15 +7,14 @@ UNE SEULE COMMANDE, AUCUN ARGUMENT NÉCESSAIRE :
 
     python3 NSRTAutoReminders-build.py --addon-dir <dossier de l'addon>
 
-UNE SEULE SOURCE DE DONNEES :
+DEUX SOURCES, ET UNE SEULE POUR LES TIMELINES DE BOSS :
 
-  WoW Timeline (https://wowtimeline.fr/api) — les top logs Warcraft Logs.
-  Les cooldowns joueurs, les bornes de phase (`fight.phases`) et le
-  déroulement des capacités du boss (`fight.boss.casts`) viennent tous de là,
-  mesurés sur des pulls réels.
-
-Les notes de raid completes ne sont plus generees (14.0.0) : les joueurs
-importent eux-memes leurs notes dans l'addon (voir Core/Import.lua).
+  1. WoW Timeline (https://wowtimeline.fr/api) — les top logs Warcraft Logs.
+     C'est la SEULE source des timelines de boss : les cooldowns joueurs, les
+     bornes de phase (`fight.phases`) et le déroulement des capacités du boss
+     (`fight.boss.casts`) viennent tous de là, mesurés sur des pulls réels.
+  2. Viserio CD Raid (https://wowutils.com) — les notes publiées, qui couvrent
+     tout le raid d'un coup.
 
 Ce que le script va encore chercher chez NSRT, et pourquoi ce n'est PAS une
 source de timeline :
@@ -40,6 +39,7 @@ Warcraft Logs API v2 (optionnel, fichier .env local) :
 import argparse
 import datetime
 import email.utils
+import html as htmllib
 import json
 import math
 import os
@@ -60,7 +60,7 @@ except ImportError:
 
 import builtins
 
-SCRIPT_VERSION = "6.0.0"
+SCRIPT_VERSION = "5.10.0"
 
 
 def console_text(value):
@@ -97,6 +97,7 @@ print = console_print
 #     1. Passe CURRENT_SEASON au nouveau numéro (ex: 2)
 #     2. Si le nouveau raid n'est pas dans SEASONS, ajoute sa ligne
 #     3. Relance simplement :  python3 build_data.py
+#   Cette valeur s'applique aux DEUX sources (Viserio et WoW Timeline).
 #
 ###############################################################################
 
@@ -124,12 +125,14 @@ SEASONS = {
     "the-venomous-abyss": 2,
     "venomous-abyss": 2,
     # Kith'ix est un RAID a lui seul, et non le 9e boss de Venomous Abyss
-    # comme je l'avais suppose avant sa sortie. Deux formes du slug existent :
-    # "the-unbinding-of-kithix" et "unbinding-of-kithix".
+    # comme je l'avais suppose avant sa sortie. Viserio emploie deux formes
+    # du slug : "the-unbinding-of-kithix" dans les chemins d'image,
+    # "unbinding-of-kithix" dans les liens de note.
     "the-unbinding-of-kithix": 2,
     "unbinding-of-kithix": 2,
-    # Deuxième raid de la saison 2 (Nymrissa Wavecaller : tombait sinon en
-    # saison 0/"Autre" faute de correspondance dans cette table).
+    # Deuxième raid de la saison 2 (confirmé : Nymrissa Wavecaller y était
+    # rattachée sous ce slug côté Viserio, tombait sinon en saison 0/"Autre"
+    # faute de correspondance dans cette table).
     "the-tidebound-grotto": 2,
     "tidebound-grotto": 2,
     # Ula'tek : confirmé être un BOSS dans The Venomous Abyss, pas un
@@ -142,7 +145,7 @@ SEASONS = {
 }
 # Saison d'une RENCONTRE, par ID. Sert de repli quand le nom de zone ne
 # correspond a rien dans SEASONS : un contenu annonce avant sa sortie apparait
-# chez l'API sous un nom de raid qu'on ne connait pas encore, et
+# chez l'API/Viserio sous un nom de raid qu'on ne connait pas encore, et
 # tombait alors en "saison 0 / Autre", donc invisible dans l'addon.
 #
 # Rattacher par ID plutot que par nom evite d'avoir a deviner le nom a l'avance
@@ -159,7 +162,7 @@ CURRENT_SEASON = 1
 # L'API Warcraft Logs v2 sert à confirmer/valider la saison courante — sans
 # état persistant : une nouvelle zone/raid doit être ajoutée à la main dans
 # SEASONS et RAID_NAMES ci-dessus (voir sync_seasons_from_wcl et le
-# cross-check avec NSRT plus bas, qui signalent clairement quand
+# cross-check avec Viserio/NSRT plus bas, qui signalent clairement quand
 # quelque chose d'inconnu apparaît).
 WCL_TOKEN_URL = "https://www.warcraftlogs.com/oauth/token"
 WCL_API_URL = "https://www.warcraftlogs.com/api/v2/client"
@@ -183,10 +186,10 @@ class WCLRateLimitExhausted(RuntimeError):
 
 
 class SourceBuildAborted(RuntimeError):
-    """La source (WoW Timeline) n'a rien eu à générer.
+    """Une source (Viserio ou WoW Timeline) n'a rien eu à générer.
 
-    Utilisée à la place de sys.exit() À L'INTÉRIEUR de build_toplogs() :
-    un sys.exit() y lève SystemExit, qui remonte direct
+    Utilisée à la place de sys.exit() À L'INTÉRIEUR de build_viserio() et
+    build_toplogs() : un sys.exit() y lève SystemExit, qui remonte direct
     hors de main() et saute prune_stale_toc_entries() en fin de script.
     Résultat observé : si par exemple l'API ne renvoie rien un jour
     donné, tout le script s'arrête AVANT le nettoyage final du .toc, qui
@@ -939,8 +942,9 @@ BOSSES = {
     # Kith'ix : rencontre 3513, seul boss du raid "The Unbinding of Kith'ix".
     # Avant sa sortie je l'avais range comme 9e boss de The Venomous Abyss et
     # suppose qu'il partageait sa zone — c'etait faux, il a son propre raid.
-    # "kith-ix" reste comme variante defensive : un slug sans
-    # correspondance est sans effet.
+    # Le slug "kithix" est en revanche confirme sur Viserio, qui nomme ses
+    # notes "unbinding-of-kithix-kithix-mythic-...". "kith-ix" reste comme
+    # variante defensive : un slug sans correspondance est sans effet.
     "kithix": (3513, "Kith'ix"),
     "kith-ix": (3513, "Kith'ix"),
 }
@@ -983,11 +987,11 @@ def boss_sort_key(enc_id):
 
 def canonical_boss_name(enc_id, fallback):
     """Nom de boss stable pour un enc_id donné, utilisé pour nommer les
-    fichiers Data/WowTimeline/<Boss>.lua.
+    fichiers Data/Viserio/<Boss>.lua et Data/WowTimeline/<Boss>.lua.
 
-    Les sources peuvent renvoyer des libellés différents pour le
+    Viserio et l'API/WCL peuvent renvoyer des libellés différents pour le
     même boss (ex. "Chimaerus, the Undreamt God" vs le nom court
-    "Chimaerus" utilisé par NSRT) : sans ça, le même enc_id produit
+    "Chimaerus" utilisé par Viserio/NSRT) : sans ça, le même enc_id produit
     deux noms de fichier différents selon la source, ce qui casse le lien
     visuel entre les deux dossiers pour un même boss. BOSSES (complété par
     sync_bosses_from_nsrt) reste la référence commune aux deux sources ;
@@ -1009,7 +1013,8 @@ RAID_NAMES = {
     "dreamrift": "The Dreamrift",
     "the-venomous-abyss": "The Venomous Abyss",
     "venomous-abyss": "The Venomous Abyss",
-    # Variante de slug pour ce même deuxième raid de saison 2 — unifié sous le même nom d'affichage que ci-dessus plutôt
+    # Slug interne utilisé par Viserio pour ce même deuxième raid de
+    # saison 2 — unifié sous le même nom d'affichage que ci-dessus plutôt
     # que de laisser apparaître le slug brut "the-tidebound-grotto".
     "the-tidebound-grotto": "The Tidebound Grotto",
     "tidebound-grotto": "The Tidebound Grotto",
@@ -1497,23 +1502,11 @@ def wcl_zones(client_id, client_secret):
 # sync_seasons_from_wcl. Source d'identite du script : id, nom, zone.
 WCL_ENCOUNTERS = {}
 
-# Raid d'une rencontre. Warcraft Logs ne publie pas ce decoupage : sa "zone"
-# est un conteneur de classements, et la 53 contient les trois raids de la
-# saison 2. Table tenue a la main d'apres le Guide d'aventure du jeu ; un boss
-# absent garde le nom de sa zone Warcraft Logs (visible, au pire mal range).
-# L'addon affiche de toute facon le nom localise du Guide d'aventure.
-RAID_BY_ENCOUNTER = {
-    3470: "The Venomous Abyss",   # Nek'zali the Soulcoiler
-    3445: "The Venomous Abyss",   # Entombed Sentinels
-    3497: "The Venomous Abyss",   # The Lost Explorers
-    3455: "The Venomous Abyss",   # Vashnik the Malignant
-    3420: "The Venomous Abyss",   # Sszorak
-    3421: "The Venomous Abyss",   # The Twin Fangs
-    3429: "The Venomous Abyss",   # The Coiled Altar
-    3492: "The Venomous Abyss",   # Ula'tek
-    3379: "The Tidebound Grotto",  # Nymrissa Wavecaller
-    3513: "The Unbinding of Kith'ix",  # Kith'ix
-}
+# Raid d'une rencontre, d'apres le raidSlug des notes Viserio (voir
+# sync_raids_from_viserio). Warcraft Logs ne publie pas ce decoupage : sa
+# "zone" est un conteneur de classements, et la 53 contient les trois raids
+# de la saison 2. Viserio, lui, suit les vrais raids.
+RAID_BY_ENCOUNTER = {}
 
 
 def sync_seasons_from_wcl(args):
@@ -1554,7 +1547,8 @@ def sync_seasons_from_wcl(args):
     # connaissait et que la table ignorait etait silencieusement ecarte.
     # C'est ce verrou qui a rendu Kith'ix invisible jusqu'a ce que la table
     # soit editee. On prend desormais TOUTES ses rencontres, et le slug se
-    # deduit du nom par slugify() — verifie sur les dix boss de la saison 2.
+    # deduit du nom par slugify() — verifie sur les dix boss de la saison 2,
+    # ou les dix slugs obtenus correspondent a ceux de Viserio.
     # BORNE : extension courante, et raids seulement.
     #
     # Sans borne, /zones remonte tout l'historique de Warcraft Logs : 310
@@ -1647,7 +1641,8 @@ def sync_seasons_from_wcl(args):
     print(f"  Saison courante utilisée : {current}")
     print("  (Ces zones viennent de Warcraft Logs, utilisées ici uniquement "
           "pour confirmer la saison — le découpage réel en raids séparés "
-          "vient de RAID_BY_ENCOUNTER.)")
+          "vient de Viserio lui-même, voir plus bas. Les deux peuvent "
+          "grouper les rencontres différemment : normal, pas une erreur.)")
     return current
 
 
@@ -1695,7 +1690,7 @@ def sync_bosses_from_nsrt(offline=False):
 
     # NSRT maintient à la main sa propre liste "saison courante" (voir
     # currentEncounterIDs dans BossData.lua) — un troisième signal
-    # indépendant de WCL, tenu à jour par le mainteneur de NSRT
+    # indépendant de WCL et Viserio, tenu à jour par le mainteneur de NSRT
     # lui-même à chaque nouveau tier.
     m = re.search(r"currentEncounterIDs\s*=\s*\{(.*?)\}", r.text, re.S)
     if m:
@@ -1708,12 +1703,16 @@ def sync_bosses_from_nsrt(offline=False):
 
 
 # ---------------------------------------------------------------------------
-# Requetes HTTP
+# Découverte de la Library
 # ---------------------------------------------------------------------------
 
-UA = {"User-Agent": "NSRTAutoReminders-pipeline/0.2 (addon companion; contact via CurseForge)"}
+BASE = "https://wowutils.com"
+LIBRARY = BASE + "/viserio-cooldowns/library"
+UA = {"User-Agent": "NSRTAutoReminders-pipeline/0.1 (addon companion; contact via CurseForge)"}
 SLEEP = 1.0
 DEFAULT_CACHE_HOURS = 0
+
+RE_NOTE_PATH = re.compile(r"/viserio-cooldowns/library/([a-z0-9-]+)")
 
 
 def request_get(url, timeout=30, attempts=3):
@@ -1734,12 +1733,289 @@ def request_get(url, timeout=30, attempts=3):
     return None
 
 
+def get(url, as_text=True):
+    time.sleep(SLEEP)
+    r = request_get(url)
+    if r is not None and r.status_code == 200:
+        return r.text if as_text else r.content
+    if r is not None:
+        print(f"[http {r.status_code}] {url}")
+    return None
+
+
 def cache_is_fresh(path, max_age_hours):
     if max_age_hours <= 0 or not os.path.exists(path):
         return False
     age = time.time() - os.path.getmtime(path)
     return age <= max_age_hours * 3600
 
+
+# ---------------------------------------------------------------------------
+# Stratégie 1 : sitemaps
+# ---------------------------------------------------------------------------
+
+# ---------------------------------------------------------------------------
+# Stratégie 2 : données Next.js
+# ---------------------------------------------------------------------------
+
+def from_next_data():
+    urls = set()
+    html = get(LIBRARY)
+    if not html:
+        return urls
+
+    # Les liens directement présents dans la page (notes récentes)
+    for m in RE_NOTE_PATH.finditer(html):
+        urls.add(BASE + "/viserio-cooldowns/library/" + m.group(1))
+
+    # __NEXT_DATA__ embarque parfois la liste initiale + le buildId
+    m = re.search(r'__NEXT_DATA__"?\s*(?:type="application/json"[^>]*>|=\s*)({.*?})</script>',
+                  html, re.DOTALL)
+    build_id = None
+    if m:
+        try:
+            data = json.loads(m.group(1))
+            build_id = data.get("buildId")
+            blob = json.dumps(data)
+            for p in RE_NOTE_PATH.finditer(blob):
+                urls.add(BASE + "/viserio-cooldowns/library/" + p.group(1))
+        except json.JSONDecodeError:
+            pass
+    else:
+        b = re.search(r'"buildId"\s*:\s*"([^"]+)"', html)
+        build_id = b.group(1) if b else None
+
+    # Route de données JSON de la page Library
+    if build_id:
+        data_url = f"{BASE}/_next/data/{build_id}/viserio-cooldowns/library.json"
+        blob = get(data_url)
+        if blob:
+            print(f"[next-data] {data_url}")
+            for p in RE_NOTE_PATH.finditer(blob):
+                urls.add(BASE + "/viserio-cooldowns/library/" + p.group(1))
+    return urls
+
+
+
+
+
+API_LIBRARY = BASE + "/viserio-cooldowns/api/library?sort=recent"
+
+
+# La Library etait paginee DEUX fois par run : une fois pour la verification
+# croisee avec Warcraft Logs, une fois pour la generation. Soit 40 requetes
+# HTTP et 40 attentes la ou 20 suffisent — la liste ne change pas entre les
+# deux appels, qui tombent a quelques secondes d'intervalle.
+_LIBRARY_CACHE = None
+
+
+def discover_api():
+    """Pagine l'API de la Library et retourne toutes les notes (métadonnées).
+
+    Le resultat est garde en memoire pour la duree du run : le deuxieme
+    appel le reutilise au lieu de tout retelecharger.
+
+    L'avancement s'ecrit sur UNE ligne reecrite en place quand la sortie est
+    un terminal ; rediriger vers un fichier donne juste la ligne de bilan,
+    au lieu d'une page de "page 7 : +24 notes".
+    """
+    global _LIBRARY_CACHE
+    if _LIBRARY_CACHE is not None:
+        print(f"  Library deja en memoire : {len(_LIBRARY_CACHE)} notes "
+              f"(pas de nouvelle requete)")
+        return _LIBRARY_CACHE
+
+    items, seen, cursor, page = [], set(), None, 0
+    live = sys.stdout.isatty()
+    print("  interrogation de l'API de la Library…")
+    while True:
+        url = API_LIBRARY + (("&cursor=" + cursor) if cursor else "")
+        time.sleep(SLEEP)
+        try:
+            r = request_get(url)
+        except Exception as e:
+            print(f"[erreur] {e} — pagination interrompue")
+            break
+        if r is None:
+            break
+        if r.status_code != 200:
+            print(f"[http {r.status_code}] pagination interrompue")
+            break
+        try:
+            data = r.json()
+        except ValueError:
+            print("[WARN] réponse non-JSON — pagination interrompue")
+            break
+        batch = [it for it in data.get("items", []) if it.get("slug") not in seen]
+        for it in batch:
+            seen.add(it["slug"])
+        items += batch
+        page += 1
+        if live:
+            print(f"\r  page {page}, {len(items)} notes…", end="")
+        cursor = data.get("nextCursor")
+        if not cursor or not batch:
+            break
+    if live:
+        print("\r" + " " * 40, end="\r")
+    print(f"  {len(items)} notes trouvees en {page} page(s)")
+    _LIBRARY_CACHE = items
+    return items
+
+
+# ---------------------------------------------------------------------------
+# Parsing d'une page de note
+# ---------------------------------------------------------------------------
+
+# Icône de spé = début d'une section d'acteur (ou de la compo)
+RE_SPEC_ICON = re.compile(r"spec-icons%2F([a-z-]+)%2F([a-z-]+)\.png|spec-icons/([a-z-]+)/([a-z-]+)\.png")
+# Icône de sort de joueur : images/<classe>/<spellID>.jpg (les sorts du boss
+# sont sous boss-abilities/ et sont exclus par la classe)
+RE_CAST = re.compile(r"images%2F([a-z]+)%2F(\d+)\.jpg|images/([a-z]+)/(\d+)\.jpg")
+RE_TIME = re.compile(r"(\d+):(\d{2})")
+PLAYER_CLASSES = {c for c, _ in SPEC_IDS} | {"demonhunter"}
+
+
+
+def raid_display_name(raid_slug, fallback=""):
+    """Nom affichable d'un raid a partir de son slug Viserio.
+
+    RAID_NAMES ne sert plus de filtre, seulement d'orthographe : elle porte
+    les apostrophes et la casse exacte, qu'un slug ne peut pas restituer
+    ("the-unbinding-of-kithix" ne redonne pas "Kith'ix"). Un slug absent de
+    la table produit donc un titre approchant plutot que rien du tout — le
+    raid reste visible, c'est son libelle qui est imparfait.
+    """
+    if not raid_slug:
+        return fallback
+    known = RAID_NAMES.get(raid_slug)
+    if known:
+        return known
+    small = {"of", "the", "and", "on", "in"}
+    words = [w for w in raid_slug.split("-") if w]
+    return " ".join(w if i and w in small else w.capitalize()
+                    for i, w in enumerate(words)) or fallback
+
+
+def sync_raids_from_viserio():
+    """Remplit RAID_BY_ENCOUNTER depuis les raidSlug publies par Viserio.
+
+    C'est la seule source vivante du decoupage en raids. Warcraft Logs
+    regroupe par zone de classement (la 53 porte les dix rencontres de la
+    saison 2, soit trois raids), Viserio publie le vrai raid de chaque note.
+    Un boss dont personne n'a encore publie de note garde le nom de sa zone
+    Warcraft Logs : visible, au pire mal range.
+    """
+    try:
+        items = discover_api()
+    except Exception as exc:                      # noqa: BLE001
+        print(f"[WARN] Decoupage en raids indisponible ({exc.__class__.__name__}) : "
+              f"les noms de zone Warcraft Logs serviront de raids.")
+        return RAID_BY_ENCOUNTER
+    seen = {}
+    for it in items or []:
+        raid_slug = (it.get("raidSlug") or "").strip()
+        resolved = resolve_boss(it.get("bossSlug"))
+        if raid_slug and resolved:
+            seen.setdefault(resolved[0], raid_slug)
+    for enc_id, raid_slug in seen.items():
+        RAID_BY_ENCOUNTER[enc_id] = raid_display_name(raid_slug)
+    if RAID_BY_ENCOUNTER:
+        groupes = {}
+        for enc_id, raid in RAID_BY_ENCOUNTER.items():
+            groupes.setdefault(raid, []).append(enc_id)
+        print(f"  Decoupage Viserio : {len(groupes)} raid(s) pour "
+              f"{len(RAID_BY_ENCOUNTER)} rencontre(s)")
+        for raid in sorted(groupes):
+            print(f"    - {raid} : {len(groupes[raid])} boss")
+    return RAID_BY_ENCOUNTER
+
+
+def resolve_boss(boss_slug):
+    """Résout un bossSlug de l'API vers (encID, nom), avec tolérance.
+
+    Les slugs Viserio utilisent parfois le nom complet du boss
+    (ex. chimaerus-the-undreamt-god) là où NSRT utilise le nom court
+    (chimaerus). On matche donc par inclusion, au plus long d'abord.
+    """
+    if not boss_slug:
+        return None
+    hit = BOSSES.get(boss_slug)
+    if hit:
+        return hit
+    best = None
+    for slug, pair in BOSSES.items():
+        if (slug in boss_slug or boss_slug in slug) and \
+                (best is None or len(slug) > len(best[0])):
+            best = (slug, pair)
+    return best[1] if best else None
+
+
+def parse_note_url(url):
+    m = re.search(r"/library/([a-z0-9-]+)-(mythic|heroic)-([a-z0-9-]+)$", url)
+    if not m:
+        return None, None, None, None
+    prefix, difficulty = m.group(1), m.group(2)
+    best = None
+    for slug, (enc_id, name) in BOSSES.items():
+        if slug in prefix and (best is None or len(slug) > len(best[0])):
+            best = (slug, enc_id, name)
+    if best:
+        slug, enc_id, name = best
+        raid_slug = prefix.split(slug)[0].rstrip("-")
+        raid = RAID_NAMES.get(raid_slug, raid_slug or "?")
+        return enc_id, name, difficulty.capitalize(), raid
+    return None, None, difficulty.capitalize(), None
+
+
+def parse_page(html):
+    """Retourne { (class_slug, spec_slug): [(seconds, spellid), ...] }.
+
+    La page liste, après la timeline du boss, une section par acteur :
+    icône de spé, puis la suite de casts (icône du sort + horodatage m:ss).
+    On avance linéairement : chaque icône de spé ouvre une section, chaque
+    icône de sort de classe joueur suivie d'un horodatage ajoute un cast.
+    Les icônes de la section Composition n'ont pas de casts entre elles :
+    elles produisent des sections vides qu'on ignore au final.
+    """
+    events = []  # (position, type, payload)
+    for m in RE_SPEC_ICON.finditer(html):
+        cls = m.group(1) or m.group(3)
+        spec = m.group(2) or m.group(4)
+        events.append((m.start(), "spec", (cls, spec)))
+    for m in RE_CAST.finditer(html):
+        cls = m.group(1) or m.group(3)
+        spell = int(m.group(2) or m.group(4))
+        if cls in PLAYER_CLASSES:
+            # horodatage : premier m:ss dans les ~300 caractères qui suivent
+            window = html[m.end(): m.end() + 300]
+            t = RE_TIME.search(window)
+            if t:
+                seconds = int(t.group(1)) * 60 + int(t.group(2))
+                events.append((m.start(), "cast", (cls, spell, seconds)))
+
+    events.sort(key=lambda e: e[0])
+    # Une section par ACTEUR, jamais fusionnees par spe : une note Viserio
+    # peut contenir deux joueurs de la meme specialisation (comps avec
+    # "Beast Mastery x2", deux Holy, etc.). Les fusionner melangeait leurs
+    # deux plans de cooldowns dans une seule timeline — le joueur recevait
+    # aussi les assignations de l'autre, d'ou des cooldowns de plusieurs
+    # minutes reclames a une seconde d'intervalle.
+    actors = []            # [(spec_key, [casts...]), ...] dans l'ordre de la page
+    current = None
+    for _, kind, payload in events:
+        if kind == "spec":
+            current = (payload, [])
+            actors.append(current)
+        elif kind == "cast" and current is not None:
+            cls, spell, seconds = payload
+            current[1].append((seconds, spell))
+    # sections vides (compo) eliminees ; tri temporel ; dedoublonnage exact
+    grouped = defaultdict(list)
+    for spec_key, casts in actors:
+        if casts:
+            grouped[spec_key].append(sorted(set(casts)))
+    return dict(grouped)
 
 # ---------------------------------------------------------------------------
 # Génération du Lua
@@ -1777,7 +2053,7 @@ def validate_plans(plans, encounter_names, source_label, allow_dense=False):
             seen = set()
             for cast in casts:
                 # Les top logs produisent des casts (secondes, spellID, phase) depuis
-                # l'ajout du support des phases ; l'ancien format est
+                # l'ajout du support des phases ; Viserio reste sur
                 # (secondes, spellID). On accepte les deux plutot que de
                 # supposer une forme unique — un unpack fige a 2 elements
                 # plantait ici alors que TOUTES les donnees etaient deja
@@ -1816,6 +2092,75 @@ def validate_plans(plans, encounter_names, source_label, allow_dense=False):
 
     print(f"\n=== Validation {source_label} ===")
     print(f"  {timeline_count} timelines, {reminder_count} rappels")
+    for message in warnings[:25]:
+        print(f"[WARN] {message}")
+    if len(warnings) > 25:
+        print(f"[WARN] … {len(warnings) - 25} avertissements supplémentaires")
+    for message in errors:
+        print(f"[ERR ] {message}")
+    if errors:
+        raise RuntimeError(
+            f"Validation échouée : {len(errors)} erreur(s), aucun fichier produit.")
+    print(f"  Validation réussie ({len(warnings)} avertissement(s)).")
+
+
+def validate_full_notes(full_notes, encounter_names, source_label):
+    """Contrôle les notes Viserio complètes (toutes spés dans une note)
+    avant écriture — pendant équivalent de validate_plans pour ce schéma."""
+    errors, warnings = [], []
+    note_count = spec_section_count = reminder_count = 0
+    for enc_id, notes in sorted(full_notes.items()):
+        if enc_id not in encounter_names:
+            errors.append(f"EncounterID {enc_id} sans nom")
+        if not notes:
+            errors.append(f"{enc_id} : aucune note")
+            continue
+        for note in notes:
+            note_count += 1
+            name = note.get("name", "?")
+            if note.get("difficulty") not in {"Mythic", "Heroic"}:
+                errors.append(
+                    f"{enc_id}/{name} : difficulté invalide {note.get('difficulty')!r}")
+            specs = note.get("specs") or {}
+            if not specs:
+                errors.append(f"{enc_id}/{name} : aucune spécialisation")
+                continue
+            for spec_id, spec_actors in specs.items():
+                if not isinstance(spec_id, int) or spec_id <= 0:
+                    errors.append(f"{enc_id}/{name} : specID invalide {spec_id!r}")
+                if not spec_actors:
+                    errors.append(f"{enc_id}/{spec_id}/{name} : vide")
+                    continue
+                # spec_actors = une liste de rappels PAR JOUEUR de cette spe.
+                for actor_idx, casts in enumerate(spec_actors, start=1):
+                    spec_section_count += 1
+                    if not casts:
+                        errors.append(
+                            f"{enc_id}/{spec_id}/{name} : joueur {actor_idx} vide")
+                        continue
+                    seen = set()
+                    for seconds, spell_id in casts:
+                        reminder_count += 1
+                        if (
+                            not isinstance(seconds, (int, float))
+                            or isinstance(seconds, bool)
+                            or seconds < -60
+                            or seconds > 7200
+                        ):
+                            warnings.append(
+                                f"{enc_id}/{spec_id} : temps inhabituel {seconds!r}")
+                        if not isinstance(spell_id, int) or spell_id <= 0:
+                            errors.append(
+                                f"{enc_id}/{spec_id} : spellID invalide {spell_id!r}")
+                        if (seconds, spell_id) in seen:
+                            warnings.append(
+                                f"{enc_id}/{spec_id} : rappel dupliqué "
+                                f"{seconds}/{spell_id}")
+                        seen.add((seconds, spell_id))
+
+    print(f"\n=== Validation {source_label} ===")
+    print(f"  {note_count} notes complètes, {spec_section_count} sections de spé, "
+          f"{reminder_count} rappels")
     for message in warnings[:25]:
         print(f"[WARN] {message}")
     if len(warnings) > 25:
@@ -1961,6 +2306,43 @@ def write_file_atomic(path, content):
 # Main
 # ---------------------------------------------------------------------------
 
+def fetch_note(url, cache_hours):
+    # cache_hours == 0 (defaut) : pas de cache DU TOUT — ni lecture, ni
+    # ecriture, ni meme creation du dossier .cache_viserio/. Avant : le
+    # dossier etait toujours cree et rempli, meme quand cache_hours=0
+    # servait juste a "ne jamais relire" — le disque se remplissait quand
+    # meme pour rien. Voir --cache-hours.
+    if cache_hours <= 0:
+        print(f"  … téléchargement : {url.rsplit('/', 1)[-1]}")
+        time.sleep(1.0)
+        r = request_get(url)
+        if r is None:
+            return None
+        if r.status_code != 200:
+            print(f"[ERR ] HTTP {r.status_code} pour {url}")
+            return None
+        return r.text
+
+    cache_dir = ".cache_viserio"
+    os.makedirs(cache_dir, exist_ok=True)
+    cache_file = os.path.join(cache_dir, url.rsplit("/", 1)[-1] + ".html")
+    if cache_is_fresh(cache_file, cache_hours):
+        with open(cache_file, encoding="utf-8") as cf:
+            return cf.read()
+    print(f"  … téléchargement : {url.rsplit('/', 1)[-1]}")
+    time.sleep(1.0)
+    r = request_get(url)
+    if r is None:
+        return None
+    if r.status_code != 200:
+        print(f"[ERR ] HTTP {r.status_code} pour {url}")
+        return None
+    with open(cache_file, "w", encoding="utf-8") as cf:
+        cf.write(r.text)
+    return r.text
+
+
+
 # ---------------------------------------------------------------------------
 # Source WoW Timeline : top parses Warcraft Logs par spé et par boss
 # ---------------------------------------------------------------------------
@@ -2050,8 +2432,8 @@ def api_fetch(url, cache_hours):
         (une spe sans parse sur ce boss), pas des pannes. Replier dessus
         doublerait le nombre d'appels pour toutes les spes sans donnee.
     """
-    # cache_hours <= 0 (defaut) : pas de cache DU TOUT — ni lecture, ni
-    # ecriture, ni meme creation du dossier de cache.
+    # cache_hours <= 0 (defaut) : pas de cache DU TOUT — voir le meme
+    # commentaire dans fetch_note().
     cache_dir = ".cache_wowtimeline"
     cache_file = None
     if cache_hours > 0:
@@ -2160,17 +2542,15 @@ def _write_toplogs_boss_file(data_root, enc_id, plans, encounter_names):
                         f"[{format_lua_phase(p)}] = {int(v)}"
                         for p, v in sorted(starts.items()))
                     lines.append(f"                phaseStarts = {{ {pairs} }},")
-                lines.append("                reminders = {")
+                packed = []
                 for cast in variant["casts"]:
                     seconds, spell, phase = cast[0], cast[1], cast[2]
                     # spellID 0 : aucun sort reel (NSRT n'afficherait rien).
                     if not spell or int(spell) <= 0:
                         continue
-                    lines.append(
-                        f"                    {{ time = {seconds}, "
-                        f"ph = {format_lua_phase(phase)}, "
-                        f"spellid = {spell} }},")
-                lines.append("                },")
+                    packed.append(
+                        f"{seconds},{format_lua_phase(phase)},{int(spell)}")
+                lines.append(f'                r = "{";".join(packed)}",')
                 lines.append("            },")
             lines.append("        },")
         lines.append("    },")
@@ -2300,14 +2680,14 @@ EP.RegisterSource({{
 # Debuts de phase REELLEMENT observes dans les top logs, par (encID,
 # difficulte, phase) -> [secondes]. Rempli pendant build_toplogs, consomme par
 # write_phase_table : la mediane des vrais pulls est la seule reference
-# pour les notes completes, la ou BossTimelines n'etait qu'UN pull
+# pour les notes Viserio, la ou BossTimelines n'etait qu'UN pull
 # enregistre a la main. Ecart mesure sur Nek'zali Mythique : la table figee
 # annonce l'intermission a 197,9 s, les logs la placent entre 102 et 163 s.
 OBSERVED_PHASE_STARTS = defaultdict(list)
 
 
 def build_toplogs(args):
-    out_file = args.out
+    out_file = args.out if args.out != "Data_Viserio.lua" else "Data_WowTimeline.lua"
     current = args.current_season
 
     # Calculé ici (même logique que dans write_toplogs_boss_files) pour
@@ -2323,7 +2703,7 @@ def build_toplogs(args):
     data_root = os.path.join(hint_dir, "Data", "WowTimeline")
 
     # Les phases d'une timeline viennent du log lui-meme (phase_id + ts).
-    # Les bornes servies aux notes importees (Data/Phases.lua) en sont la
+    # Les bornes servies aux notes Viserio (Data/Phases.lua) en sont la
     # mediane, relevee ici dans OBSERVED_PHASE_STARTS — voir
     # write_phase_table. Aucune table de reference n'intervient.
 
@@ -2354,7 +2734,7 @@ def build_toplogs(args):
                     print(f"  [INFO] {name} rattaché à la saison "
                           f"{boss_season} par son ID ({enc}) — zone "
                           f"\"{zname}\" absente de SEASONS.")
-                # Le raid vient de RAID_BY_ENCOUNTER ; le nom de
+                # Le raid vient de Viserio (RAID_BY_ENCOUNTER) ; le nom de
                 # zone de l'API des top logs n'est qu'un repli, car il suit
                 # le decoupage de Warcraft Logs et peut couvrir plusieurs
                 # raids a la fois.
@@ -2787,21 +3167,19 @@ def migrate_lorrgs_layout(hint_dir):
     return removed_files, removed_block
 
 
-
-
 def archive_previous_season_if_needed(args):
     """Si la saison qu'on s'apprête à générer est plus récente que celle
     actuellement enregistrée dans Register.lua, archive tout le contenu
-    existant de Data/WowTimeline (au lieu de le laisser se faire
+    existant de Data/Viserio et Data/WowTimeline (au lieu de le laisser se faire
     silencieusement écraser/supprimer par le nettoyage normal des fichiers
     orphelins) dans Data/Archive/Season<ancienne>/, puis vide les dossiers
-    Data/WowTimeline pour que la génération reparte sur une base
+    Data/Viserio et Data/WowTimeline pour que la génération reparte sur une base
     propre, saison courante uniquement.
     """
     hint_dir = addon_root(args)
 
     old_season = None
-    register_path = os.path.join(hint_dir, "Data", "WowTimeline", "Register.lua")
+    register_path = os.path.join(hint_dir, "Data", "Viserio", "Register.lua")
     if os.path.isfile(register_path):
         with open(register_path, encoding="utf-8") as f:
             m = re.search(r"CurrentSeason\s*=\s*(\d+)", f.read())
@@ -2815,7 +3193,7 @@ def archive_previous_season_if_needed(args):
     print(f"\n=== Nouvelle saison détectée ({old_season} -> {new_season}) : "
           f"archivage de la saison {old_season} ===")
     archive_root = os.path.join(hint_dir, "Data", "Archive", f"Season{old_season}")
-    for sub in ("WowTimeline", "Lorrgs"):
+    for sub in ("Viserio", "WowTimeline", "Lorrgs"):
         src = os.path.join(hint_dir, "Data", sub)
         if not os.path.isdir(src):
             continue
@@ -2831,9 +3209,15 @@ def archive_previous_season_if_needed(args):
           f"saison {new_season} uniquement).")
 
 
-def cross_check_wcl_nsrt(args):
-    """Compare tot la saison courante selon Warcraft Logs et selon NSRT."""
-    print("\n=== Vérification croisée Warcraft Logs <-> NSRT ===")
+def cross_check_wcl_viserio(args):
+    """Compare tôt, avant toute génération, ce que Warcraft Logs et Viserio
+    disent chacun de leur côté sur la saison de chaque rencontre connue —
+    plutôt que de laisser une divergence (comme "the-tidebound-grotto" au
+    départ) passer inaperçue jusqu'à l'inspection du fichier généré.
+    N'utilise que l'API de découverte Viserio (légère, liste seulement —
+    pas de téléchargement du contenu de chaque note), donc reste rapide.
+    """
+    print("\n=== Vérification croisée Warcraft Logs <-> Viserio ===")
     if args.no_wcl:
         print("  --no-wcl actif : vérification ignorée.")
         return
@@ -2863,8 +3247,45 @@ def cross_check_wcl_nsrt(args):
             if isinstance(enc_id, int) and enc_id in known_encounters:
                 wcl_season_of[enc_id] = (season, zone_name)
 
-    # La liste "saison courante" tenue à la main par NSRT lui-même (voir
-    # sync_bosses_from_nsrt).
+    items = discover_api()
+    if not items:
+        print("  Library Viserio indisponible : vérification ignorée.")
+        return
+
+    mismatches = []
+    checked = 0
+    for it in items:
+        resolved = resolve_boss(it.get("bossSlug"))
+        if not resolved:
+            continue
+        enc_id, boss_name = resolved
+        raw_slug = it.get("raidSlug") or ""
+        viserio_season = SEASONS.get(raw_slug)
+        wcl_entry = wcl_season_of.get(enc_id)
+        if wcl_entry is None:
+            continue
+        checked += 1
+        wcl_season, wcl_zone_name = wcl_entry
+        if viserio_season != wcl_season:
+            mismatches.append((boss_name, raw_slug, viserio_season, wcl_zone_name, wcl_season))
+
+    print(f"  {checked} rencontre(s) comparée(s) entre les deux sources.")
+    if not mismatches:
+        print("  [OK] Aucune divergence — Warcraft Logs et Viserio sont d'accord.")
+    else:
+        print(f"  [WARN] {len(mismatches)} divergence(s) détectée(s) :")
+        seen_slugs = set()
+        for boss_name, raw_slug, viserio_season, wcl_zone_name, wcl_season in mismatches:
+            print(f"       - {boss_name} : Viserio dit saison {viserio_season} "
+                  f"(slug \"{raw_slug}\") mais Warcraft Logs dit saison "
+                  f"{wcl_season} (zone \"{wcl_zone_name}\")")
+            seen_slugs.add(raw_slug)
+        print("       -> vérifie/ajoute ces slugs dans SEASONS et RAID_NAMES "
+              "si le nom ou la saison affichée ne te semble pas correcte : "
+              + ", ".join(sorted(f'"{s}"' for s in seen_slugs)))
+
+    # Troisième signal, indépendant des deux autres : la liste "saison
+    # courante" tenue à la main par NSRT lui-même (voir sync_bosses_from_nsrt).
     if NSRT_CURRENT_ENCOUNTER_IDS:
         current_season_ids = {
             enc_id for enc_id, (season, _) in wcl_season_of.items()
@@ -3005,8 +3426,8 @@ def write_boss_timelines(hint_dir):
     voir a quelle capacite chacun repond et pouvoir en placer un soi-meme.
     """
     # Les capacites du boss ne viennent QUE de l'API : elles sont lues dans
-    # `fight.boss.casts`. Un run ou l'API n'a rien renvoye laisse donc cette
-    # table vide.
+    # `fight.boss.casts`. Un run Viserio seul, ou un run ou l'API n'a rien
+    # renvoye, laisse donc cette table vide.
     #
     # Avant, on sortait ici sans rien dire : la timeline du boss disparaissait
     # de l'addon sans le moindre message, et plus rien n'expliquait pourquoi
@@ -3022,8 +3443,8 @@ def write_boss_timelines(hint_dir):
                   "Data/BossTimelines.lua n'existe pas.")
             print("       L'addon n'affichera donc aucune ligne de capacite "
                   "de boss dans la timeline.")
-        print("       Ces donnees ne viennent que de WoW Timeline : verifier "
-              "que le service repond.")
+        print("       Ces donnees ne viennent que de WoW Timeline : relancer "
+              "sans --source viserio.")
         return
 
     logs_seen = defaultdict(int)
@@ -3113,7 +3534,7 @@ def write_phase_table(hint_dir):
 
     Pour les timelines issues des top logs, les bornes exactes du pull sont
     deja embarquees dans chaque variante (`phaseStarts`) et ont la priorite.
-    Cette table sert aux notes importees, qui ne viennent d'aucun log et
+    Cette table sert aux notes VISERIO, qui ne viennent d'aucun log et
     n'avaient donc aucune phase du tout : tout etait ecrit en ph:1, donc perdu
     des le premier changement de phase.
 
@@ -3172,7 +3593,7 @@ def write_phase_table(hint_dir):
 
     if not phases:
         print("[WARN] Aucune borne de phase mesurée dans les top logs : "
-              "Data/Phases.lua non écrit (les notes completes resteront en ph:1).")
+              "Data/Phases.lua non écrit (les notes Viserio resteront en ph:1).")
         return
     print(f"[OK  ] {measured} bornes de phase mesurées sur la médiane des "
           f"top logs ({len(phases)} boss"
@@ -3203,7 +3624,7 @@ def write_phase_table(hint_dir):
         detail = ", ".join(f"{enc} {short.get(diff, diff)} ({' '.join(phs)})"
                            for (enc, diff), phs in sorted(by_boss.items()))
         print(f"[INFO] Phases à durée variable selon les dégâts : {detail} — "
-              f"notes completes : vérifier en raid les rappels proches d'une transition.")
+              f"notes Viserio : vérifier en raid les rappels proches d'une transition.")
 
     lines = [
         "-- Généré automatiquement par NSRTAutoReminders-build.py — NE PAS ÉDITER.",
@@ -3303,7 +3724,7 @@ def prune_stale_toc_entries(hint_dir):
         toc = f.read()
 
     removed_lines, removed_blocks = 0, 0
-    for label in ("TOPLOGS", "LORRGS"):
+    for label in ("VISERIO", "TOPLOGS", "LORRGS"):
         begin, end = f"# BEGIN {label} DATA", f"# END {label} DATA"
         m = re.search(re.escape(begin) + r"(.*?)" + re.escape(end), toc, flags=re.S)
         if not m:
@@ -3372,7 +3793,7 @@ def main():
         prog="NSRTAutoReminders-build.py",
         description=(
             "Construit les fichiers de donnees Lua de NSRT AutoReminders "
-            "depuis WoW Timeline. Le script detecte aussi les nouveaux "
+            "depuis Viserio et WoW Timeline. Le script detecte aussi les nouveaux "
             "raids et les associe a leur saison via Warcraft Logs API v2."
         ),
         epilog="""EXEMPLES
@@ -3382,11 +3803,14 @@ def main():
   Verifier uniquement les raids et saisons Warcraft Logs :
     python3 NSRTAutoReminders-build.py --wcl-only
 
-  Generer les donnees avec les reglages recommandes :
+  Generer les deux sources avec les reglages recommandes :
     python3 NSRTAutoReminders-build.py
 
+  Generer uniquement Viserio pour le raid The Voidspire :
+    python3 NSRTAutoReminders-build.py --source viserio --raid the-voidspire
+
   Generer uniquement les trois meilleurs logs :
-    python3 NSRTAutoReminders-build.py --top 3
+    python3 NSRTAutoReminders-build.py --source wowtimeline --top 3
 
   Ignorer Warcraft Logs et utiliser les saisons locales :
     python3 NSRTAutoReminders-build.py --no-wcl
@@ -3401,15 +3825,18 @@ LIMITES WARCRAFT LOGS (HTTP 429)
   --wcl-delay permet de ralentir davantage; --wcl-max-retries controle le
   nombre de reprises. Il ne faut pas relancer le script pendant une [PAUSE].
 
-GESTION DES TIMELINES INVALIDES
-  Par defaut, WoW Timeline garde jusqu'a 5 logs par boss/spe/difficulte
-  (--top). Un log vide ou illisible est ignore sans consommer le quota. Le script continue alors
+GESTION DES TIMELINES INVALIDES (VISERIO ET WOW TIMELINE)
+  Par defaut, Viserio propose jusqu'a 10 notes par boss (--viserio-top) et
+  WoW Timeline jusqu'a 5 logs par boss/spe/difficulte (--top). Une note vide,
+  illisible ou sans specialisation
+  reconnue est ignoree sans consommer le quota. Le script continue alors
   avec la candidate suivante classee par popularite. Un bilan n'est affiche
   que si toutes les candidates sont epuisees avant d'obtenir le quota
   demande.
 
 FICHIERS LOCAUX
   .env                 contient WCL_CLIENT_ID et WCL_CLIENT_SECRET
+  .cache_viserio/      cree seulement si --cache-hours > 0 (voir plus haut)
   .cache_wowtimeline/  cree seulement si --cache-hours > 0 (voir plus haut)
 
 SECURITE
@@ -3432,21 +3859,23 @@ SECURITE
 
     generation = ap.add_argument_group("Generation des donnees")
     generation.add_argument(
-        "--source", choices=["wowtimeline", "lorrgs", "both"],
-        default="wowtimeline",
+        "--source", choices=["viserio", "wowtimeline", "lorrgs", "both"],
+        default="both",
         help=(
-            "Source a generer. Seule 'wowtimeline' existe depuis la 14.0.0 "
-            "; 'both' et 'lorrgs' restent "
-            "acceptes comme synonymes pour ne pas casser les scripts."
+            "Source a generer : 'viserio', 'wowtimeline' ou 'both'. "
+            "Viserio pour les plans publies, WoW Timeline pour les "
+            "timelines issues des meilleurs logs. Defaut : both. "
+            "'lorrgs' reste accepte comme ancien nom de 'wowtimeline'."
         ),
     )
     generation.add_argument(
-        "--out", default="Data_WowTimeline.lua", metavar="FICHIER",
+        "--out", default="Data_Viserio.lua", metavar="FICHIER",
         help=(
             "Chemin indicatif (utilise seulement pour retrouver le dossier "
             "de l'addon si --addon-dir n'est pas fourni). Les donnees sont "
-            "ecrites sous Data/WowTimeline/<Boss>.lua et le .toc est mis a "
-            "jour automatiquement. Defaut : Data_WowTimeline.lua."
+            "ecrites sous Data/Viserio/<Boss>.lua et Data/WowTimeline/<Boss>.lua "
+            "(un fichier par boss pour chaque source) et le .toc est mis a "
+            "jour automatiquement. Defaut : Data_Viserio.lua."
         ),
     )
     generation.add_argument(
@@ -3470,13 +3899,17 @@ SECURITE
     )
     generation.add_argument(
         "--difficulty", choices=["mythic", "heroic"],
-        help="Sans effet depuis la 14.0.0.",
+        help=(
+            "Limiter les notes Viserio a une difficulte. Les top logs sont "
+            "collectes en Mythique et en Heroique."
+        ),
     )
     generation.add_argument(
         "--season", choices=["current", "all"], default=None,
         help=(
             "Choisir la saison courante seulement ou toutes les saisons. "
-            "Sans cette option : saison courante seulement."
+            "Sans cette option : Viserio garde toutes les saisons Midnight "
+            "et WoW Timeline garde la saison courante."
         ),
     )
     generation.add_argument(
@@ -3551,9 +3984,27 @@ SECURITE
             "Quota de donnees valides pour les top logs : N logs par boss, "
             "specialisation ET difficulte (Mythic et Heroic sont gardes "
             "separement, l'un n'exclut plus l'autre). Utilise 0 pour tout "
-            "conserver. Defaut : 5."
+            "conserver. Defaut : 5. Pour Viserio, voir --viserio-top."
         ),
     )
+    generation.add_argument(
+        "--viserio-top", type=int, default=10, metavar="N",
+        help=(
+            "Quota de notes completes Viserio par boss, toutes difficultes "
+            "confondues (une note Viserio couvre deja tout le raid, pas "
+            "une seule specialisation). Classement par popularite ; une "
+            "candidate invalide est remplacee automatiquement par la "
+            "suivante. Utilise 0 pour tout conserver. Defaut : 10."
+        ),
+    )
+    generation.add_argument(
+        "--limit", type=int, metavar="N",
+        help=(
+            "Limiter le nombre total de notes Viserio. Utile pour un test "
+            "rapide; ne pas utiliser pour une generation finale."
+        ),
+    )
+
     wcl = ap.add_argument_group("Warcraft Logs et saisons")
     wcl.add_argument(
         "--wcl-only", action="store_true",
@@ -3608,9 +4059,9 @@ SECURITE
         "--cache-hours", type=float, default=DEFAULT_CACHE_HOURS,
         metavar="HEURES",
         help=(
-            "Duree de validite du cache WoW Timeline. Par defaut (0), "
+            "Duree de validite des caches Viserio/WoW Timeline. Par defaut (0), "
             "le cache est entierement desactive : rien n'est lu ni ecrit, "
-            "le dossier .cache_wowtimeline n'est meme "
+            "les dossiers .cache_viserio/.cache_wowtimeline ne sont meme "
             "crees, chaque execution retelecharge tout. Mets une valeur "
             "positive (ex. 24) pour reactiver le cache et eviter de "
             "retelecharger a chaque run."
@@ -3632,7 +4083,7 @@ SECURITE
     WOWTIMELINE_CA = ca or None
     EXPORT_CONSENSUS = not args.no_consensus
     EXPORT_CONSENSUS_SHARE = args.consensus_share
-    if wt_api:
+    if wt_api and args.source in ("wowtimeline", "both"):
         WOWTIMELINE_BASE = wt_api
         ok, why = wowtimeline_alive(wt_api)
         if ok:
@@ -3660,6 +4111,10 @@ SECURITE
             print(f"[ERR ] WoW Timeline indisponible ({wt_api}) : {why}.")
             print("       L'etape des top logs est abandonnee ; les fichiers "
                   "existants sont conserves.")
+            if args.source == "wowtimeline":
+                print("       Rien d'autre a generer (--source wowtimeline).")
+            else:
+                print("       Seul Viserio sera genere ce run.")
 
     if requests is None:
         ap.error(
@@ -3670,10 +4125,10 @@ SECURITE
         ap.error("--wcl-only et --no-wcl ne peuvent pas etre utilises ensemble")
     # "lorrgs" reste accepte comme ancien nom de la source des top logs, pour
     # ne pas casser les scripts et les habitudes. Un seul nom circule ensuite.
-    if args.source in ("lorrgs", "both"):
+    if args.source == "lorrgs":
         args.source = "wowtimeline"
-    if args.difficulty:
-        print("[INFO] --difficulty : sans effet depuis la 14.0.0, ignoree.")
+        print("[INFO] --source lorrgs : Lorrgs a ete retire, "
+              "la source des top logs est WoW Timeline.")
     if args.current_season is not None and args.current_season <= 0:
         ap.error("--current-season doit etre superieur a zero")
     if args.wcl_delay < 0:
@@ -3682,6 +4137,10 @@ SECURITE
         ap.error("--wcl-max-retries doit etre superieur a zero")
     if args.top < 0:
         ap.error("--top doit etre egal ou superieur a zero")
+    if args.viserio_top < 0:
+        ap.error("--viserio-top doit etre egal ou superieur a zero")
+    if args.limit is not None and args.limit <= 0:
+        ap.error("--limit doit etre superieur a zero")
     if args.cache_hours < 0:
         ap.error("--cache-hours doit etre egal ou superieur a zero")
 
@@ -3695,32 +4154,49 @@ SECURITE
     # tous ses appels sans avoir a le propager partout.
     nsrt_phase_models(offline=args.no_nsrt_fetch)
     args.current_season = sync_seasons_from_wcl(args)
-    cross_check_wcl_nsrt(args)
+    # Decoupage en raids : apres Warcraft Logs, qui a fourni l'identite des
+    # rencontres (resolve_boss en depend), et avant les deux generateurs, qui
+    # consomment tous deux RAID_BY_ENCOUNTER. La Library est memorisee, donc
+    # build_viserio ne la retelecharge pas.
+    print("\n=== Decoupage en raids (Viserio) ===")
+    sync_raids_from_viserio()
+    cross_check_wcl_viserio(args)
     if args.wcl_only:
         print("\nDétection Warcraft Logs terminée.")
         return
     archive_previous_season_if_needed(args)
     aborted_sources = []
-    if not WOWTIMELINE_API:
-        # Service injoignable : signale comme un abandon, pour que
-        # l'incrementation de version en tienne compte et que le
-        # nettoyage du .toc ne retire pas les fichiers existants.
-        aborted_sources.append("WoW Timeline")
-        print("[ABANDON] WoW Timeline : service injoignable, "
-              "donnees existantes conservees.")
-    else:
+    if args.source in ("viserio", "both"):
+        print("################ SOURCE 1/2 : VISERIO CD RAID ################\n"
+              if args.source == "both" else "", end="")
         try:
-            build_toplogs(args)
+            build_viserio(args)
         except SourceBuildAborted as exc:
+            aborted_sources.append("Viserio")
+            print(f"[ABANDON] Viserio : {exc}")
+    if args.source in ("wowtimeline", "both"):
+        print("\n########### SOURCE 2/2 : WOW TIMELINE (TOP LOGS) ###########\n"
+              if args.source == "both" else "", end="")
+        if not WOWTIMELINE_API:
+            # Service injoignable : signale comme un abandon, pour que
+            # l'incrementation de version en tienne compte et que le
+            # nettoyage du .toc ne retire pas les fichiers existants.
             aborted_sources.append("WoW Timeline")
-            print(f"[ABANDON] WoW Timeline : {exc}")
+            print("[ABANDON] WoW Timeline : service injoignable, "
+                  "donnees existantes conservees.")
+        else:
+            try:
+                build_toplogs(args)
+            except SourceBuildAborted as exc:
+                aborted_sources.append("WoW Timeline")
+                print(f"[ABANDON] WoW Timeline : {exc}")
 
     # Le nettoyage doit tourner meme si une (ou les deux) source(s) ci-dessus
     # n'a rien eu a generer : sinon le .toc garde des lignes fantomes vers
     # des fichiers qui ne seront jamais regeneres (voir SourceBuildAborted).
     hint_dir = addon_root(args)
     # Independant des sources : l'addon en a besoin pour redecouper une
-    # timeline absolue en phases NSRT, y compris pour les notes importees.
+    # timeline absolue en phases NSRT, y compris pour les notes Viserio.
     write_phase_table(hint_dir)
     write_boss_timelines(hint_dir)
     write_spell_table(hint_dir, spell_meta_table(args.cache_hours))
@@ -3731,7 +4207,8 @@ SECURITE
     # Incrementation de version : seulement si la generation a produit quelque
     # chose. Un run ou toutes les sources ont echoue ne doit pas faire croire,
     # par un numero neuf, que les donnees ont ete rafraichies.
-    all_failed = bool(aborted_sources)
+    all_failed = bool(aborted_sources) and len(aborted_sources) == len(
+        ["viserio", "wowtimeline"] if args.source == "both" else [args.source])
     if not (all_failed or args.no_version_bump):
         bumped = bump_addon_version(hint_dir)
         if bumped:
@@ -3745,6 +4222,630 @@ SECURITE
             f"\nAucune source n'a produit de donnees ({', '.join(aborted_sources)}). "
             f"Le .toc a quand meme ete nettoye des fichiers absents."
         )
+
+
+def write_viserio_boss_files(output_hint, full_notes, raids_order, current_season,
+                              plans_raid_map, encounter_names, raid_metadata,
+                              addon_dir=None):
+    """Écrit les notes Viserio complètes : un fichier Lua par boss
+    (Data/Viserio/<Boss>.lua), chacun contenant jusqu'à --viserio-top notes
+    complètes (toutes spécialisations confondues, comme publiées sur
+    Viserio — pas de découpage par spé). Régénère systématiquement tous les
+    fichiers de boss présents dans full_notes et supprime les fichiers de
+    boss orphelins (boss retiré de la Library). Le .toc est reconstruit
+    automatiquement en scannant Data/Viserio/*.lua, et l'ancien fichier
+    monolithique Data_Viserio.lua est retiré du .toc et supprimé du disque
+    s'il traîne encore d'une version précédente."""
+    hint_dir = os.path.abspath(addon_dir) if addon_dir else os.path.dirname(os.path.abspath(output_hint))
+    data_root = os.path.join(hint_dir, "Data", "Viserio")
+    os.makedirs(data_root, exist_ok=True)
+
+    index = [
+        "-- Généré par NSRTAutoReminders-build.py — ne pas éditer.",
+        "-- Source : Viserio CD Raid",
+        "local ADDON_NAME, EP = ...",
+        "EP.ViserioRaid = {",
+    ]
+    ordered = (
+        [r for r in raids_order
+         if raid_metadata.get(r, {}).get("season") == current_season]
+        + [r for r in raids_order
+           if raid_metadata.get(r, {}).get("season") != current_season]
+    )
+    for raid in ordered:
+        encs = sorted(
+            (e for e in encounter_names if plans_raid_map.get(e) == raid),
+            key=boss_sort_key)
+        meta = raid_metadata.get(raid, {})
+        index.append(
+            f'    {{ name = "{lua_escape(raid)}", '
+            f'season = {meta.get("season") or 0}, '
+            f'current = {"true" if meta.get("season") == current_season else "false"}, '
+            f'encounters = {{ {", ".join(map(str, encs))} }} }},')
+    index.extend(("}", "EP.ViserioEncounterNames = {"))
+    for enc_id in sorted(encounter_names):
+        index.append(f'    [{enc_id}] = "{lua_escape(encounter_names[enc_id])}",')
+    index.extend(("}", ""))
+    write_file_atomic(os.path.join(data_root, "Index.lua"), "\n".join(index))
+
+    kept_filenames = set()
+    for enc_id, notes in full_notes.items():
+        base = slugify(canonical_boss_name(enc_id, encounter_names.get(enc_id, ""))) or f"encounter-{enc_id}"
+        filename = f"{base}.lua"
+        kept_filenames.add(filename)
+        lines = [
+            "-- Généré par NSRTAutoReminders-build.py — ne pas éditer.",
+            "local ADDON_NAME, EP = ...",
+            "EP.ViserioFullNotes = EP.ViserioFullNotes or {}",
+            f"EP.ViserioFullNotes[{enc_id}] = {{",
+        ]
+        for note in notes:
+            duration = max(
+                (t for spec_actors in note["specs"].values()
+                 for casts in spec_actors for t, _ in casts), default=0)
+            lines.append("    {")
+            lines.append(f'        name = "{lua_escape(note["name"])}",')
+            lines.append(f'        author = "{lua_escape(note["author"])}",')
+            lines.append(f'        difficulty = "{note["difficulty"]}",')
+            lines.append(f"        duration = {duration},")
+            # Details de la note, lus dans l'API Viserio (absents si la note a
+            # ete lue par le HTML de secours).
+            d = note.get("details") or {}
+            starts = d.get("phase_starts") or {}
+            if starts:
+                pairs = ", ".join(f"[{format_lua_phase(p)}] = {v:g}"
+                                  for p, v in sorted(starts.items()))
+                # Debut de chaque phase DANS LE PLAN DE L'AUTEUR : l'addon
+                # redecoupe la note avec, au lieu de la table moyenne.
+                lines.append(f"        phaseStarts = {{ [1] = 0, {pairs} }},")
+            # Seule la composition est reprise des details de la note : c'est
+            # la seule information que l'addon affiche (decision du projet).
+            if d.get("composition"):
+                lines.append("        composition = { "
+                             + ", ".join(str(x) for x in d["composition"]) + " },")
+            lines.append("        specs = {")
+            for spec_id in sorted(note["specs"]):
+                # Un sous-bloc par ACTEUR. L'addon lit indifferemment
+                # l'ancien format (liste de rappels) et celui-ci (liste de
+                # listes) — voir SpecActors() dans Core.lua.
+                lines.append(f"            [{spec_id}] = {{")
+                for casts in note["specs"][spec_id]:
+                    lines.append("                {")
+                    for seconds, spell in casts:
+                        if not spell or int(spell) <= 0:
+                            continue
+                        lines.append(
+                            f"                    {{ time = {seconds}, ph = 1, "
+                            f"spellid = {spell} }},")
+                    lines.append("                },")
+                lines.append("            },")
+            lines.append("        },")
+            lines.append("    },")
+        lines.extend(("}", ""))
+        write_file_atomic(os.path.join(data_root, filename), "\n".join(lines))
+
+    # Fichiers de boss orphelins (boss retiré de la Library depuis la
+    # dernière génération) : supprimés pour ne pas garder de données mortes.
+    for existing in os.listdir(data_root):
+        if existing in ("Index.lua", "Register.lua", "BossTimeline.lua"):
+            continue
+        if existing.endswith(".lua") and existing not in kept_filenames:
+            os.remove(os.path.join(data_root, existing))
+
+    register = f"""local ADDON_NAME, EP = ...
+EP.RegisterSource({{
+    id = "viserio",
+    label = "Viserio CD Raid",
+    GeneratedAt = "{datetime.date.today().isoformat()}",
+    CurrentSeason = {current_season},
+    Raid = EP.ViserioRaid,
+    EncounterNames = EP.ViserioEncounterNames,
+    Plans = {{}},
+    FullNotes = EP.ViserioFullNotes,
+    fullRaid = true,
+}})
+"""
+    write_file_atomic(os.path.join(data_root, "Register.lua"), register)
+
+    toc_entries = [r"Data\Viserio\Index.lua"]
+    for filename in sorted(kept_filenames):
+        toc_entries.append(os.path.join("Data", "Viserio", filename).replace(os.sep, "\\"))
+    if os.path.isfile(os.path.join(data_root, "BossTimeline.lua")):
+        toc_entries.append(r"Data\Viserio\BossTimeline.lua")
+    toc_entries.append(r"Data\Viserio\Register.lua")
+
+    toc_path = os.path.join(hint_dir, "NSRTAutoReminders.toc")
+    old_monolith = os.path.join(hint_dir, "Data_Viserio.lua")
+    if os.path.isfile(toc_path):
+        with open(toc_path, encoding="utf-8") as f:
+            toc = f.read()
+        begin, end = "# BEGIN VISERIO DATA", "# END VISERIO DATA"
+        block = begin + "\n" + "\n".join(toc_entries) + "\n" + end
+        if begin in toc and end in toc:
+            toc = re.sub(
+                re.escape(begin) + r".*?" + re.escape(end), lambda _: block, toc, flags=re.S)
+        elif "Data_Viserio.lua" in toc:
+            # Migration : remplace l'ancienne ligne unique par le nouveau bloc.
+            toc = toc.replace("Data_Viserio.lua", block, 1)
+        else:
+            anchor = "Sources.lua"
+            toc = toc.replace(anchor, anchor + "\n" + block, 1) if anchor in toc else (
+                toc.rstrip("\n") + "\n" + block + "\n")
+        write_file_atomic(toc_path, toc)
+        if os.path.isfile(old_monolith):
+            os.remove(old_monolith)
+            print(f"  [MIGRATION] Ancien {old_monolith} supprimé (remplacé par {data_root}).")
+    else:
+        write_file_atomic(
+            os.path.join(data_root, "TOC_entries.txt"),
+            "\n".join(toc_entries) + "\n")
+        print(
+            f"  [ATTENTION] Aucun NSRTAutoReminders.toc trouvé dans "
+            f"{hint_dir} — le .toc N'A PAS été mis à jour automatiquement. "
+            f"La liste des fichiers a été écrite dans "
+            f"{os.path.join(data_root, 'TOC_entries.txt')} à défaut. "
+            f"Relance avec --addon-dir pointant vers le dossier de l'addon "
+            f"en jeu pour que ce soit fait automatiquement la prochaine fois."
+        )
+
+    return data_root, len(toc_entries) - 2
+
+
+# ---------------------------------------------------------------------------
+# Viserio : lecture par l'API d'une note (source Viserio UNIQUEMENT)
+# ---------------------------------------------------------------------------
+# /viserio-cooldowns/api/library/<slug> renvoie la note en JSON. On y prend :
+#   - listing.mrtString : la note telle que l'auteur l'a ecrite, au format
+#     NSRT (time;ph;tag;spellid), phases comprises ;
+#   - listing.snapshot.userSpells : les memes sorts, en temps ABSOLU ;
+#   - les details : publisherName, stats, updatedAt, classComposition.
+#
+# `mrtString` donne des temps RELATIFS a la phase, l'addon travaille en temps
+# absolu. Pour un meme joueur, les sorts de `userSpells` et ceux de
+# `mrtString` sont les memes, dans le meme ordre : la difference entre le
+# temps absolu et le temps relatif donne donc, pour chaque phase, l'instant
+# ou elle commence dans le plan de l'auteur. C'est une MESURE : si les ecarts
+# d'une meme phase ne concordent pas a la seconde pres, la note est rejetee
+# pour cette voie et on retombe sur l'ancienne lecture HTML.
+VISERIO_API_NOTE = BASE + "/viserio-cooldowns/api/library/"
+_RE_MRT = {k: re.compile(v) for k, v in {
+    "time": r"time:(-?\d+(?:\.\d+)?)", "ph": r"ph:(\d*\.?\d+)",
+    "tag": r"tag:([^;]+)", "spell": r"spellid:(\d+)"}.items()}
+
+
+def _norm_actor(name):
+    """« Holy priest #1 » et « holy priest #1- » -> « holy priest #1 »."""
+    return (name or "").strip().rstrip("-").strip().lower()
+
+
+def _spec_id_from_name(name):
+    """« Holy Priest », « Beast Mastery Hunter » -> specID, par SPEC_IDS."""
+    key = re.sub(r"[^a-z]", "", (name or "").lower())
+    for (cls, spec), spec_id in SPEC_IDS.items():
+        if key == re.sub(r"[^a-z]", "", spec + cls):
+            return spec_id
+    return None
+
+
+def fetch_note_api(slug, cache_hours):
+    """Le `listing` JSON d'une note, ou None si l'API ne repond pas."""
+    data, ok = api_fetch(VISERIO_API_NOTE + slug, cache_hours)
+    if not ok or not isinstance(data, dict):
+        return None
+    listing = data.get("listing")
+    return listing if isinstance(listing, dict) else None
+
+
+def parse_note_api(listing):
+    """(specs, details) depuis l'API, ou (None, raison) si inexploitable.
+
+    specs : {specID: [[(secondes_absolues, spellID), ...] par joueur]}, la
+    meme forme que parse_page() — le reste du pipeline ne change pas.
+    """
+    snap = listing.get("snapshot") or {}
+    mrt = listing.get("mrtString") or ""
+
+    # Joueurs : nom de la note -> specID.
+    actor_spec = {}
+    for actor in snap.get("actors") or []:
+        spec_name = ((actor.get("playerSpec") or {}).get("name") or "")
+        spec_id = _spec_id_from_name(spec_name)
+        if spec_id:
+            actor_spec[_norm_actor(actor.get("name"))] = spec_id
+    if not actor_spec:
+        return None, "aucun joueur reconnu"
+
+    # Lignes de sort de mrtString, par joueur. Les lignes texte (tag:everyone,
+    # text:...) ne portent pas de spellid et sont laissees de cote ici.
+    rel = defaultdict(list)
+    for line in mrt.splitlines():
+        sp, tg, tm = (_RE_MRT[k].search(line) for k in ("spell", "tag", "time"))
+        if not (sp and tg and tm):
+            continue
+        ph = _RE_MRT["ph"].search(line)
+        rel[_norm_actor(tg.group(1))].append(
+            (float(ph.group(1)) if ph else 1.0, float(tm.group(1)), int(sp.group(1))))
+    if not rel:
+        return None, "mrtString sans ligne de sort"
+
+    absolute = defaultdict(list)
+    for us in snap.get("userSpells") or []:
+        if us.get("startTime") is not None:
+            absolute[_norm_actor(us.get("actorId"))].append(float(us["startTime"]))
+
+    # Debut de chaque phase, mesure joueur par joueur.
+    offsets = defaultdict(list)
+    for actor, lines in rel.items():
+        lines.sort(key=lambda r: (r[0], r[1]))
+        abs_times = sorted(absolute.get(actor) or [])
+        if len(abs_times) != len(lines):
+            continue
+        for (ph, t, _), a in zip(lines, abs_times):
+            offsets[ph].append(a - t)
+    phase_starts = {}
+    for ph, values in offsets.items():
+        values.sort()
+        mid = values[len(values) // 2]
+        if max(values) - min(values) > 1.0:
+            return None, f"phase {format_lua_phase(ph)} : debut incoherent ({min(values):g}-{max(values):g} s)"
+        phase_starts[ph] = round(mid, 2)
+    used = {ph for lines in rel.values() for ph, _, _ in lines}
+    missing = sorted(p for p in used if p not in phase_starts)
+    if missing:
+        return None, f"debut de phase non mesurable : {[format_lua_phase(p) for p in missing]}"
+    if phase_starts.get(1.0, 0) != 0:
+        return None, f"phase 1 qui ne demarre pas a 0 ({phase_starts[1.0]:g} s)"
+
+    specs = defaultdict(list)
+    for actor in sorted(rel, key=lambda a: (a.split("#")[0], a)):
+        spec_id = actor_spec.get(actor)
+        if not spec_id:
+            continue
+        casts = sorted({(int(round(phase_starts[ph] + t)), sid)
+                        for ph, t, sid in rel[actor]})
+        if casts:
+            specs[spec_id].append(casts)
+    if not specs:
+        return None, "aucun sort rattache a une specialisation"
+
+    # Composition = les joueurs qui ont AU MOINS UN sort dans la note, comme le
+    # bloc « Details » de la page. Pas `classComposition`, qui liste tout le
+    # roster : verifie sur la note rz8p1d7 de Nek'zali, 29 joueurs dans
+    # classComposition (tanks compris) mais 13 affiches, soit exactement les 13
+    # joueurs distincts de userSpells.
+    composition = [spec_id for spec_id in sorted(specs)
+                   for _ in specs[spec_id]]
+    details = {
+        "phase_starts": {p: s for p, s in phase_starts.items() if p != 1.0},
+        "composition": composition,
+    }
+    return dict(specs), details
+
+
+# ---------------------------------------------------------------------------
+# Viserio : frise du boss (source Viserio UNIQUEMENT)
+# ---------------------------------------------------------------------------
+# La frise « Boss timeline » d'une note Viserio n'est pas dans l'API de la note :
+# Viserio la dessine depuis les BossTimelines de NSRT. Verifie, pas suppose :
+# sur The Coiled Altar, les 12 premieres capacites de la frise Viserio et de
+# BossTimelines/MidnightS2/TheCoiledAltar.lua sont identiques, dans le meme
+# ordre, memes spellID, jusqu'aux paires Sever + Venom Rupture a la meme
+# seconde. On lit donc ce fichier, et uniquement pour la source Viserio : la
+# frise des timelines WoW Timeline reste celle mesuree sur les top logs.
+NSRT_BOSSTIMELINES_API = ("https://api.github.com/repos/Reloe/"
+                          "NorthernSkyRaidTools/contents/NorthernSkyRaidTools/"
+                          "BossTimelines")
+NSRT_BOSSTIMELINES_RAW = ("https://raw.githubusercontent.com/Reloe/"
+                          "NorthernSkyRaidTools/main/NorthernSkyRaidTools/"
+                          "BossTimelines")
+# Noms des fichiers BossTimelines de NSRT, utilises seulement si l'API GitHub
+# ne repond pas. Tous verifies (HTTP 200) sur raw.githubusercontent.com.
+NSRT_BOSSTIMELINE_FILES = {
+    "MidnightS1": ["Beloren", "Chimaerus", "CrownOfTheCosmos",
+                   "FallenKingSalhadaar", "ImperatorAverzian",
+                   "LightblindedVanguard", "MidnightFalls", "Rotmire",
+                   "VaelgorEzzorak", "Vorasius"],
+    "MidnightS2": ["EntombedSentinels", "Kithix", "NekzaliTheSoulcoiler",
+                   "NymrissaWavecaller", "Sszorak", "TheCoiledAltar",
+                   "TheLostExplorers", "TheTwinFangs", "Ulatek",
+                   "VashnikTheMalignant"],
+}
+_RE_ABILITY = re.compile(
+    r'name\s*=\s*"((?:[^"\\]|\\.)*)"\s*,\s*spellID\s*=\s*(\d+).*?'
+    r'phase\s*=\s*([\d.]+)\s*,\s*times\s*=\s*\{([^}]*)\}'
+    r'(?:\s*,\s*duration\s*=\s*([\d.]+))?')
+
+
+def parse_viserio_frise(src):
+    """{encID: {difficulte: [(t_absolu, spellID, duree, nom), ...]}}.
+
+    Temps ABSOLU = debut de la phase (bloc `phases`) + temps dans la phase.
+    """
+    m = re.search(r"NSI\.BossTimelines\[(\d+)\]\s*=\s*\{(.*?)\}", src, re.S)
+    if not m:
+        return {}
+    enc, out = int(m.group(1)), {}
+    for diff, var in re.findall(r"(\w+)\s*=\s*(\w+)", m.group(2)):
+        blk = re.search(r"local\s+" + var + r"\s*=\s*\{(.*?)\n\}", src, re.S)
+        if not blk:
+            continue
+        body = blk.group(1)
+        phases = {float(k): float(v) for k, v in re.findall(
+            r"\[([\d.]+)\]\s*=\s*\{\s*start\s*=\s*([\d.]+)\s*\}", body)}
+        events = []
+        for name, sid, ph, times, dur in _RE_ABILITY.findall(body):
+            base = phases.get(float(ph))
+            if base is None:
+                continue
+            for t in times.split(","):
+                t = t.strip()
+                if t:
+                    events.append((round(base + float(t), 2), int(sid),
+                                   float(dur or 0), name))
+        if events:
+            out[diff] = sorted(events)
+    return {enc: out} if out else {}
+
+
+def write_viserio_frise(hint_dir, encounters):
+    """Ecrit Data/Viserio/BossTimeline.lua pour les boss qui ont des notes.
+
+    Un boss absent des BossTimelines de NSRT n'a simplement pas de frise :
+    rien n'est complete ni invente.
+    """
+    found = {}
+    for folder in NSRT_ALERT_DIRS:
+        names, origine = None, "API GitHub"
+        try:
+            r = request_get(f"{NSRT_BOSSTIMELINES_API}/{folder}", timeout=20)
+            entries = r.json() if r is not None and r.status_code == 200 else None
+        except Exception:                                    # noqa: BLE001
+            entries = None
+        if isinstance(entries, list):
+            names = [it.get("name") or "" for it in entries
+                     if it.get("type") == "file"
+                     and (it.get("name") or "").endswith(".lua")]
+        else:
+            # L'API GitHub non authentifiee est limitee a 60 requetes par
+            # heure : quand elle refuse, on lit directement les fichiers dont
+            # le nom est connu (verifies un par un sur raw.githubusercontent).
+            names = [f"{n}.lua" for n in NSRT_BOSSTIMELINE_FILES.get(folder, [])]
+            origine = "noms connus (API GitHub indisponible)"
+        lus = 0
+        for name in names:
+            rf = request_get(f"{NSRT_BOSSTIMELINES_RAW}/{folder}/{name}", timeout=20)
+            if rf is None or rf.status_code != 200:
+                print(f"[WARN] Frise Viserio : {folder}/{name} illisible.")
+                continue
+            lus += 1
+            for enc, per_diff in parse_viserio_frise(rf.text).items():
+                if enc in encounters:
+                    found[enc] = per_diff
+        print(f"[INFO] Frise Viserio : {folder} — {lus}/{len(names)} fichier(s) "
+              f"lu(s) via {origine}.")
+    manquants = sorted(set(encounters) - set(found))
+    if manquants:
+        print("[INFO] Frise Viserio : pas de frise NSRT pour "
+              + ", ".join(str(e) for e in manquants) + ".")
+
+    path = os.path.join(hint_dir, "Data", "Viserio", "BossTimeline.lua")
+    if not found:
+        print("[WARN] Frise Viserio : aucune frise recuperee — "
+              + ("fichier existant conserve." if os.path.isfile(path)
+                 else "pas de fichier ecrit."))
+        return
+    lines = [
+        "-- Généré par NSRTAutoReminders-build.py — ne pas éditer.",
+        "-- Frise du boss des notes Viserio : Viserio la dessine depuis les",
+        "-- BossTimelines de NSRT, reprises telles quelles (temps absolus).",
+        "local ADDON_NAME, EP = ...",
+        "EP.ViserioBossTimeline = {",
+    ]
+    for enc in sorted(found, key=boss_sort_key):
+        lines.append(f"    [{enc}] = {{")
+        for diff in sorted(found[enc]):
+            lines.append(f'        ["{diff}"] = {{')
+            for t, sid, dur, name in found[enc][diff]:
+                lines.append(f"            {{ t = {t:g}, id = {sid}, dur = {dur:g} }},"
+                             f"  -- {name}")
+            lines.append("        },")
+        lines.append("    },")
+    lines.append("}")
+    write_file_atomic(path, "\n".join(lines) + "\n")
+    print(f"[OK  ] Data/Viserio/BossTimeline.lua : {len(found)} boss.")
+
+
+def build_viserio(args):
+    print("=== Étape 1/2 : découverte de la Library (API paginée) ===")
+    items = discover_api()
+    if not items:
+        print("  API indisponible, repli sur la page Library…")
+        for u in sorted(from_next_data()):
+            slug = u.rsplit("/", 1)[-1]
+            items.append({"slug": slug})
+    if not items:
+        raise SourceBuildAborted(
+            "Aucune note découverte. Envoie-moi ce message, on ajustera.")
+
+    if args.season == "current":
+        items = [it for it in items
+                 if SEASONS.get(it.get("raidSlug") or "") == args.current_season]
+    if args.raid:
+        items = [it for it in items if args.raid in (it.get("raidSlug") or "")]
+    if args.difficulty:
+        items = [it for it in items if (it.get("difficulty") or "") == args.difficulty]
+    if args.viserio_top:
+        # Une note Viserio couvre déjà tout le raid (toutes les spés d'un
+        # coup) : le quota se compte donc par BOSS, toutes difficultés
+        # confondues — pas par (boss, difficulté) comme pour Lorrgs. On ne
+        # tronque pas avant analyse : une note peut être publiée mais vide
+        # ou illisible, donc on garde toutes les candidates, classées
+        # d'abord par difficulté (Mythic AVANT Heroic — exigence du
+        # projet, cf. difficulties_to_try dans build_lorrgs pour la même
+        # règle côté Lorrgs) puis par popularité au sein d'une même
+        # difficulté. Avant : tri par popularité seule, toutes difficultés
+        # mélangées — une note Heroic très copiée pouvait consommer le
+        # quota avant même qu'une note Mythic moins populaire soit
+        # essayée, avec le risque d'exclure complètement le Mythic pour ce
+        # boss. Le quota n'est consommé qu'après conversion réussie dans
+        # la boucle ci-dessous.
+        DIFFICULTY_PRIORITY = {"mythic": 0, "heroic": 1}
+        by_boss = defaultdict(list)
+        for it in items:
+            by_boss[it.get("bossSlug")].append(it)
+        items = []
+        for group in by_boss.values():
+            group.sort(
+                key=lambda it: (
+                    DIFFICULTY_PRIORITY.get((it.get("difficulty") or "").lower(), 99),
+                    -((it.get("stats") or {}).get("copies", 0)),
+                ))
+            items += group
+    if args.limit:
+        items = items[: args.limit]
+    print(f"  {len(items)} notes retenues")
+
+    print("\n=== Étape 2/2 : téléchargement et conversion ===")
+    full_notes = defaultdict(list)
+    plans_raid, enc_names, raids_meta = {}, {}, {}
+    raids_order = []
+    # Slugs de raid renvoyés par Viserio mais absents de RAID_NAMES/SEASONS
+    # (voir avertissement en fin de fonction) : sert à repérer un cas comme
+    # "the-tidebound-grotto" avant qu'il ne finisse silencieusement en
+    # saison 0/"Autre" dans l'addon généré.
+    unknown_raid_slugs = {}
+    valid_notes_by_boss = defaultdict(int)
+    rejected_notes_by_boss = defaultdict(int)
+
+    for it in items:
+        boss_slug = it.get("bossSlug")
+        if args.viserio_top and valid_notes_by_boss[boss_slug] >= args.viserio_top:
+            continue
+
+        slug = it["slug"]
+        url = BASE + "/viserio-cooldowns/library/" + slug
+        resolved = resolve_boss(boss_slug)
+        if resolved:
+            enc_id, boss_name = resolved
+            difficulty = (it.get("difficulty") or "mythic").capitalize()
+            raw_slug = it.get("raidSlug") or ""
+            raid = RAID_NAMES.get(raw_slug, raw_slug or "?")
+            if raw_slug and (raw_slug not in RAID_NAMES or raw_slug not in SEASONS):
+                unknown_raid_slugs.setdefault(raw_slug, set()).add(boss_name)
+        else:
+            enc_id, boss_name, difficulty, raid = parse_note_url(url)
+        if not enc_id:
+            print(f"[SKIP] Boss non reconnu ({boss_slug or '?'}) : {url}")
+            print("       -> ajoute son slug dans la table BOSSES du script.")
+            continue
+
+        note_name = htmllib.unescape(it.get("title") or boss_name)
+        publisher = it.get("publisherName")
+        note_author = htmllib.unescape(publisher) if publisher else "Viserio CD Raid"
+
+        # L'API d'abord : la note telle que l'auteur l'a ecrite, avec ses
+        # phases. La lecture du HTML ne sert plus que de secours.
+        details = {}
+        listing = fetch_note_api(slug, args.cache_hours)
+        parsed, why = parse_note_api(listing) if listing else (None, "API muette")
+        if parsed:
+            specs = parsed
+            details = why
+        else:
+            print(f"[INFO] {note_name} : lecture HTML ({why}).")
+            html = fetch_note(url, args.cache_hours)
+            if not html:
+                continue
+            sections = parse_page(html)
+            specs = None
+        if specs is None and not sections:
+            print(f"[SKIP] Timeline vide ou illisible : {note_name} — {url}")
+            rejected_notes_by_boss[boss_slug] += 1
+            if args.viserio_top:
+                print("       -> quota inchangé, recherche d'une remplaçante valide.")
+            continue
+
+        if specs is None:
+            specs = {}
+            for (cls, spec), spec_actors in sections.items():
+                spec_id = SPEC_IDS.get((cls, spec))
+                if not spec_id:
+                    continue
+                # Liste d'acteurs (un par joueur de cette spe dans la note).
+                specs[spec_id] = spec_actors
+        if not specs:
+            print(f"[SKIP] Timeline sans spécialisation reconnue : {note_name} — {url}")
+            rejected_notes_by_boss[boss_slug] += 1
+            if args.viserio_top:
+                print("       -> quota inchangé, recherche d'une remplaçante valide.")
+            continue
+
+        enc_names[enc_id] = boss_name
+        plans_raid[enc_id] = raid
+        if raid not in raids_order:
+            raids_order.append(raid)
+        raids_meta[raid] = {"season": SEASONS.get(raw_slug, 0)}
+        full_notes[enc_id].append({
+            "name": note_name, "author": note_author,
+            "difficulty": difficulty, "specs": specs,
+            "details": details,
+        })
+        valid_notes_by_boss[boss_slug] += 1
+        copies = (it.get("stats") or {}).get("copies")
+        pop = f", {copies} copies" if copies is not None else ""
+        quota = (
+            f", valide {valid_notes_by_boss[boss_slug]}/{args.viserio_top}"
+            if args.viserio_top else ""
+        )
+        print(
+            f"[OK  ] {boss_name} [{raid}] ({difficulty}) — {note_name} : "
+            f"{len(specs)} spés{pop}{quota}"
+        )
+
+    if unknown_raid_slugs:
+        print(f"\n[WARN] {len(unknown_raid_slugs)} slug(s) de raid Viserio "
+              f"non reconnu(s) par SEASONS/RAID_NAMES — comme pour "
+              f"\"the-tidebound-grotto\" plus tôt, ça finit sinon en saison "
+              f"0/\"Autre\" avec le slug brut affiché tel quel :")
+        for slug, bosses in sorted(unknown_raid_slugs.items()):
+            print(f"       - \"{slug}\" (boss concerné(s) : {', '.join(sorted(bosses))})")
+        print("       -> ajoute ce slug dans les tables SEASONS et "
+              "RAID_NAMES du script avec le bon nom d'affichage et la "
+              "bonne saison, puis relance.")
+
+    if args.viserio_top:
+        for boss_slug, rejected in sorted(rejected_notes_by_boss.items()):
+            if not rejected:
+                continue
+            valid = valid_notes_by_boss[boss_slug]
+            if valid < args.viserio_top:
+                print(
+                    f"[INCOMPLET] {boss_slug or '?'} : "
+                    f"{valid}/{args.viserio_top} notes valides après épuisement "
+                    f"des candidates ({rejected} rejetée(s)).")
+
+    if not full_notes:
+        raise SourceBuildAborted("Rien à générer.")
+
+    validate_full_notes(full_notes, enc_names, "Viserio CD Raid")
+    if not args.no_nsrt_fetch:
+        hint = addon_root(args)
+        os.makedirs(os.path.join(hint, "Data", "Viserio"), exist_ok=True)
+        write_viserio_frise(hint, set(full_notes))
+    data_root, file_count = write_viserio_boss_files(
+        args.out, full_notes, raids_order, args.current_season,
+        plans_raid, enc_names, raids_meta, addon_dir=args.addon_dir)
+
+    bosses = set(full_notes)
+    specs_seen = {s for notes in full_notes.values() for n in notes for s in n["specs"]}
+    note_count = sum(len(v) for v in full_notes.values())
+    print(f"\n=== Terminé : {data_root} ===")
+    print(f"  {len(raids_order)} raid(s), {len(bosses)} boss, "
+          f"{note_count} notes complètes, {len(specs_seen)} spécialisations couvertes")
+    print(f"  {file_count} fichier(s) de boss dans {data_root}, "
+          "un seul par boss (toutes spés et difficultés confondues).")
+    print("  Le fichier NSRTAutoReminders.toc a été mis à jour automatiquement "
+          "lorsqu'il est trouvé (--addon-dir ou dossier de --out).")
 
 
 if __name__ == "__main__":
