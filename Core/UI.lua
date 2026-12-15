@@ -70,9 +70,11 @@ local P = {
     selected    = Hex("1d2530", 1),     -- ccSelected : ligne sélectionnée
 
     danger       = Hex("ff9592"),   -- danger : libelle d'une action destructrice
-    -- Bande des degats subis par le raid, sous la regle : plus c'est fort,
-    -- plus c'est opaque.
-    damage       = Hex("ff6b5b"),
+    -- Barres des degats subis par le raid, sous la regle : jaune = faible,
+    -- orange = moyen, rouge = pic (voir LANE.DamageColor).
+    damageLow    = Hex("ffcf5c"),
+    damageMid    = Hex("ff9142"),
+    damageHigh   = Hex("f2433f"),
     dangerBorder = Hex("7a363b"),   -- dangerSoft : son contour au repos
 
     thumb       = Hex("c2c6cc"),   -- pastille du curseur, au repos
@@ -124,7 +126,8 @@ local LANE = {
     PAD     = 6,    -- marge basse d'un panneau
     GAP     = 10,   -- espace entre deux panneaux
     RULER   = 20,   -- hauteur de la regle de temps
-    BAND    = 14,   -- hauteur de la bande des degats subis par le raid
+    BAND    = 50,   -- hauteur de la carte des degats subis par le raid
+    PEAK    = 7,    -- a partir de ce niveau (sur 9), c'est un pic de degats
     CAPTION = 18,   -- hauteur d'un intertitre
     LINE_W  = 306,  -- largeur d'une ligne de rappel en mode colonnes
     GUTTER  = 40,   -- gouttiere entre deux colonnes de rappels
@@ -224,7 +227,6 @@ end
 -- P.source ; `def.color` d'une source l'emporte si elle en declare une.
 local SOURCE_COLORS = {
     wowtimeline = Hex("a78bfa"),   -- violet
-    imported = Hex("5eead4"),      -- turquoise
     raidcd = Hex("f472b6"),        -- rose
 }
 local MIN_SCALE, MAX_SCALE, SCALE_STEP = 0.60, 1.60, 0.05
@@ -1426,8 +1428,8 @@ local function ActiveSourceId()
 end
 
 local function EntrySourceLabel(entry)
-    local def = entry and entry.sourceId and EP.Sources[entry.sourceId]
-    return def and def.label or (entry and entry.sourceId) or "?"
+    local id = entry and entry.sourceId
+    return EP.GetSourceLabel(id) or id or "?"
 end
 
 -- Teinte de la source d'une entree : celle qu'elle declare, sinon la table
@@ -1473,6 +1475,145 @@ end
 local function GetSpecDisplay(specID)
     local _, name = GetSpecializationInfoByID(specID)
     return name or ("#" .. tostring(specID))
+end
+
+--[[ Degats subis par le raid ------------------------------------------------
+  Une barre par tranche de `damage.step` secondes : hauteur ET couleur disent
+  la meme chose (jaune -> orange -> rouge), donc la carte se lit aussi sans
+  distinguer les couleurs. Les pics descendent en colonne claire a travers les
+  pistes, pour voir d'un coup d'oeil quel CD les couvre.
+
+  Ranges dans LANE et non en locaux : CreateMainWindow frole la limite de 60
+  upvalues de Lua 5.1 (voir plus haut).
+------------------------------------------------------------------------]]
+
+-- `v` : niveau de 0 a 9.
+function LANE.DamageColor(v)
+    local from, to, k = P.damageLow, P.damageMid, v / 4.5
+    if k > 1 then from, to, k = P.damageMid, P.damageHigh, k - 1 end
+    return from[1] + (to[1] - from[1]) * k,
+           from[2] + (to[2] - from[2]) * k,
+           from[3] + (to[3] - from[3]) * k
+end
+
+function LANE.CreateDamageBand(parent)
+    local band = CreateFrame("Frame", nil, parent)
+    band:SetHeight(LANE.BAND)
+    RoundedFill(band, "BACKGROUND", P.panel, CTRL_R):SetShown(true)
+    band.label = Typeset(band:CreateFontString(
+        nil, "OVERLAY", "GameFontHighlightSmall"), "time")
+    band.label:SetPoint("TOPLEFT", 10, -8)
+    -- Legende : Faible [jaune][orange][rouge] Fort.
+    band.low = Typeset(band:CreateFontString(
+        nil, "OVERLAY", "GameFontDisableSmall"), "hint")
+    band.low:SetPoint("BOTTOMLEFT", 10, 8)
+    local previous = band.low
+    for i, v in ipairs({ 1, 4.5, 9 }) do
+        local swatch = band:CreateTexture(nil, "ARTWORK")
+        swatch:SetSize(10, 8)
+        swatch:SetPoint("LEFT", previous, "RIGHT", i == 1 and 6 or 2, 0)
+        local r, g, b = LANE.DamageColor(v)
+        swatch:SetColorTexture(r, g, b, 1)
+        previous = swatch
+    end
+    band.high = Typeset(band:CreateFontString(
+        nil, "OVERLAY", "GameFontDisableSmall"), "hint")
+    band.high:SetPoint("LEFT", previous, "RIGHT", 6, 0)
+    band.base = band:CreateTexture(nil, "BORDER")
+    band.base:SetHeight(1)
+    band.hover = band:CreateTexture(nil, "BORDER")
+    band.hover:SetColorTexture(1, 1, 1, 0.10)
+    band.hover:Hide()
+    band.cells = {}
+    return band
+end
+
+-- Dessine les barres et renvoie les zones survolables. `X` convertit un temps
+-- en abscisse ; `beamH` = hauteur des pistes sous la carte.
+function LANE.DrawDamage(band, damage, X, trackW, top, beamH)
+    ReText(band.label, L["RAID DAMAGE"])
+    Tint(band.label, P.text)
+    ReText(band.low, L["Low"])
+    Tint(band.low, P.textFaint)
+    ReText(band.high, L["High"])
+    Tint(band.high, P.textFaint)
+    band.hover:Hide()
+    band.base:ClearAllPoints()
+    band.base:SetPoint("BOTTOMLEFT", LANE.LABEL, 5)
+    band.base:SetWidth(trackW)
+    band.base:SetColorTexture(P.border[1], P.border[2], P.border[3], 1)
+
+    local hits, count = {}, 0
+    for i, v in ipairs(damage.values) do
+        local from, to = (i - 1) * damage.step, i * damage.step
+        -- Rogne aux bords de la fenetre visible, comme les barres de recharge.
+        local x1 = math.max(X(from), LANE.LABEL)
+        local x2 = math.min(X(to), LANE.LABEL + trackW)
+        if x2 > x1 then
+            hits[#hits + 1] = { damage = true, y = top, v = v, from = from, to = to,
+                                x1 = x1 - LANE.LABEL, x2 = x2 - LANE.LABEL }
+        end
+        if v > 0 and x2 > x1 then
+            count = count + 1
+            local cell = band.cells[count]
+            if not cell then
+                cell = { bar = band:CreateTexture(nil, "ARTWORK"),
+                         cap = band:CreateTexture(nil, "OVERLAY"),
+                         beam = band:CreateTexture(nil, "BACKGROUND") }
+                cell.bar:SetColorTexture(1, 1, 1, 1)
+                cell.cap:SetHeight(2)
+                band.cells[count] = cell
+            end
+            local r, g, b = LANE.DamageColor(v)
+            -- Un pixel d'air entre deux barres, des qu'il y a la place.
+            local w = math.max(x2 - x1 - (x2 - x1 > 4 and 1 or 0), 1)
+            local h = math.max((LANE.BAND - 14) * v / 9, 3)
+            cell.bar:Show(); cell.bar:ClearAllPoints()
+            cell.bar:SetPoint("BOTTOMLEFT", x1, 6)
+            cell.bar:SetSize(w, h)
+            cell.bar:SetGradient("VERTICAL",
+                CreateColor(r, g, b, 0.30), CreateColor(r, g, b, 0.85))
+            cell.cap:Show(); cell.cap:ClearAllPoints()
+            cell.cap:SetPoint("BOTTOMLEFT", x1, 6 + h - 2)
+            cell.cap:SetWidth(w)
+            cell.cap:SetColorTexture(r, g, b, 1)
+            cell.beam:SetShown(v >= LANE.PEAK)
+            if v >= LANE.PEAK then
+                cell.beam:ClearAllPoints()
+                cell.beam:SetPoint("TOPLEFT", band, "BOTTOMLEFT", x1, 0)
+                cell.beam:SetSize(x2 - x1, math.max(beamH, 1))
+                cell.beam:SetColorTexture(r, g, b, 0.10)
+            end
+        end
+    end
+    for j = count + 1, #band.cells do
+        local cell = band.cells[j]
+        cell.bar:Hide(); cell.cap:Hide(); cell.beam:Hide()
+    end
+    return hits
+end
+
+-- Colonne eclairee sous la souris ; `hit` nil = aucune.
+function LANE.HoverDamage(band, hit)
+    if not band then return end
+    if not (hit and hit.damage) then band.hover:Hide() return end
+    band.hover:ClearAllPoints()
+    band.hover:SetPoint("TOPLEFT", LANE.LABEL + hit.x1, -4)
+    band.hover:SetSize(math.max(hit.x2 - hit.x1, 1), LANE.BAND - 9)
+    band.hover:Show()
+end
+
+function LANE.DamageTip(hit)
+    GameTooltip:SetText(L["Raid damage taken"], 1, 1, 1)
+    GameTooltip:AddLine(FormatTime(hit.from) .. " - " .. FormatTime(hit.to),
+        P.accent[1], P.accent[2], P.accent[3])
+    if hit.v > 0 then
+        local r, g, b = LANE.DamageColor(hit.v)
+        GameTooltip:AddLine(L["About %d%% of the fight's peak"]:format(
+            math.floor(hit.v / 9 * 100 + 0.5)), r, g, b)
+    end
+    GameTooltip:AddLine(L["Taller and redder = more damage taken by the raid, averaged over the Warcraft Logs kills of the Raid CD plan."],
+        nil, nil, nil, true)
 end
 
 --[[ Fenêtre principale -------------------------------------------------------]]
@@ -1741,16 +1882,6 @@ local function CreateMainWindow()
 
     f.season = Dropdown(f.controls, f, 150, false)
     f.season:SetPoint("LEFT", f.source, "RIGHT", 8, 0)
-
-    -- Import d'une note NSRT collee par le joueur : voir Core/Import.lua.
-    f.importNote = Button(f.controls, L["Import note"], 130, CTRL_SIZE, false)
-    f.importNote:SetPoint("LEFT", f.season, "RIGHT", 8, 0)
-    Tooltip(f.importNote, "Paste an NSRT raid note. It is stored only on your computer.")
-    f.importNote:SetScript("OnClick", function()
-        local entry = f.selectedEntry
-        local diff = entry and ((entry.note and entry.note.difficulty) or entry.difficulty)
-        EP.OpenImportWindow(f.selectedBoss, diff)
-    end)
 
     f.dataDate = Typeset(f.controls:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall"), "hint")
     f.dataDate:SetPoint("RIGHT", -PAD, 0)
@@ -2152,29 +2283,6 @@ local function CreateMainWindow()
         f:Refresh()
     end)
 
-    -- Suppression d'une note importee (SavedVariables du joueur). Occupe la
-    -- place du bouton de tag, masque sur les notes completes.
-    f.deleteNote = Button(f.actionBar, L["Delete this note"], 150, CTRL_SIZE, false, MEDIA .. "UI\\trash")
-    f.deleteNote:SetDanger()
-    f.deleteNote:SetPoint("RIGHT", f.resetMods, "LEFT", -14, 0)
-    f.deleteNote:Hide()
-    Tooltip(f.deleteNote, "Delete this imported note from AutoReminders. Notes already sent to NSRT are not touched.")
-    StaticPopupDialogs["NSRTAUTOREMINDERS_DELETE_IMPORTED"] = {
-        text = L["Delete the imported note \"%s\"?"],
-        button1 = L["Remove"],
-        button2 = L["Cancel"],
-        OnAccept = function(_, data)
-            if data then EP.DeleteImportedNote(data.encID, data.note) end
-        end,
-        timeout = 0, whileDead = true, hideOnEscape = true, preferredIndex = 3,
-    }
-    f.deleteNote:SetScript("OnClick", function()
-        local entry = f.selectedEntry
-        if not (entry and EP.IsImportedEntry(entry)) then return end
-        StaticPopup_Show("NSRTAUTOREMINDERS_DELETE_IMPORTED", entry.note.name or "?", nil,
-            { encID = f.selectedBoss, note = entry.note })
-    end)
-
     f.status = Typeset(f.actionBar:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall"), "text")
     f.status:SetPoint("LEFT", f.removeNotes, "RIGHT", 16, 0)
     f.status:SetPoint("RIGHT", f.tagMode, "LEFT", -16, 0)
@@ -2278,15 +2386,14 @@ local function CreateMainWindow()
     function f:RefreshSource()
         local activeId = ActiveSourceId()
         local def = activeId and EP.Sources[activeId]
-        self.source.text:SetText((def and def.label) or activeId or L["Select source"])
+        self.source.text:SetText(EP.GetSourceLabel(activeId) or activeId or L["Select source"])
         if self.source.AutoSize then self.source:AutoSize() end
         TintTex(self.source.icon,
             (def and def.color) or (activeId and SOURCE_COLORS[activeId]) or P.source)
         local items = {}
         for _, id in ipairs(EP.SourceOrder or {}) do
-            local d = EP.Sources[id]
             table.insert(items, {
-                text = (d and d.label) or id,
+                text = EP.GetSourceLabel(id) or id,
                 -- Meme pastille de couleur que sur le bouton ferme (voir
                 -- f.source.icon) plutot que le logo de la source : a 14 px
                 -- un logo n'est pas lisible, et la couleur est deja le
@@ -2375,8 +2482,6 @@ local function CreateMainWindow()
         self.removeNotes:SetText(L["Remove imported notes"])
         self.tagMode:SetText(EP.GetTagMode() == "name" and L["Tag: character name"]
             or L["Tag: specialization"])
-        self.importNote:SetText(L["Import note"])
-        self.deleteNote:SetText(L["Delete this note"])
         Tooltip(self.removeNotes, "Remove only notes created by AutoReminders from NSRT — both Personal Notes and Shared Notes.")
     end
 
@@ -2652,10 +2757,8 @@ local function CreateMainWindow()
             self.details.trackEnd:SetText("")
             self.details.track:Hide()
             self.details.hint:SetText(not encID and L["Select a boss"]
-                or (fullRaid and L["No note for this boss yet: click \"Import note\" to paste one."])
                 or L["Select a timeline"])
             self.details.hint:Show()
-            self.deleteNote:Hide()
             for _, line in ipairs(self.details.lines) do line:Hide() end
             if self.details.listHead then self.details.listHead:Hide() end
             if self.details.selBar then self.details.selBar:Hide() end
@@ -2798,7 +2901,7 @@ local function CreateMainWindow()
         local bossRows = 0
         local lanes, laneView = {}, false
         -- Frise du boss : mesuree sur les top logs (Data/BossTimelines.lua),
-        -- pour toutes les sources, notes importees comprises.
+        -- pour toutes les sources.
         local timeline = EP.GetBossTimeline and EP.GetBossTimeline(encID, difficulty)
         if timeline and EP.ShowBossTimeline() then
             -- Borne : on ne montre pas des capacites au-dela de ce que dure
@@ -2887,7 +2990,6 @@ local function CreateMainWindow()
         ReText(self.details.title, encID and EP.GetEncounterDisplayName(encID) or titleText)
         self.resetMods:Show()
         self.tagMode:SetShown(not fullRaid)
-        self.deleteNote:SetShown(EP.IsImportedEntry and EP.IsImportedEntry(entry) or false)
         -- Visible sur les deux sources depuis que BuildNoteString ecrit
         -- lui aussi les lignes ajoutees.
         self.addLineButton:SetShown(true)
@@ -3090,7 +3192,7 @@ local function CreateMainWindow()
                 else bossCount = bossCount + 1 end
             end
             -- Degats subis par le raid au fil du combat (Data/RaidCD, mesures
-            -- sur les kills Warcraft Logs) : une bande sous la regle, pour
+            -- sur les kills Warcraft Logs) : des barres sous la regle, pour
             -- toutes les sources des qu'un profil existe pour ce boss et
             -- cette difficulte.
             local damage = EP.GetDamageProfile and EP.GetDamageProfile(encID, difficulty)
@@ -3191,70 +3293,19 @@ local function CreateMainWindow()
             ly = ly + LANE.RULER
 
             -- ----- DEGATS SUBIS PAR LE RAID -----
-            -- Une case par tranche de `damage.step` secondes, d'autant plus
-            -- opaque que le raid prend de degats (0 a 9, 9 = le pic du
-            -- combat). Rognee aux bords de la fenetre visible, comme les
-            -- barres de recharge.
-            local band = self.details.damageBand
+            -- Barres et pics : voir LANE.DrawDamage.
+            local band, damageHits = self.details.damageBand, nil
             if damage then
                 if not band then
-                    band = CreateFrame("Frame", nil, self.details.timeContent)
-                    band:SetHeight(LANE.BAND)
-                    band.bg = band:CreateTexture(nil, "BACKGROUND")
-                    band.label = Typeset(band:CreateFontString(
-                        nil, "OVERLAY", "GameFontHighlightSmall"), "time")
-                    band.label:SetPoint("LEFT", 10, 0)
-                    band.cells = {}
-                    if band.EnableMouseMotion then
-                        band:EnableMouseMotion(true)
-                    else
-                        band:EnableMouse(true)
-                    end
-                    band:SetScript("OnEnter", function(fr)
-                        GameTooltip:SetOwner(fr, "ANCHOR_NONE")
-                        GameTooltip:SetPoint("BOTTOMLEFT", fr, "TOPLEFT", 8, 2)
-                        GameTooltip:SetText(L["Raid damage taken"], 1, 1, 1)
-                        GameTooltip:AddLine(L["Darker = more damage taken by the raid at that moment, averaged over the Warcraft Logs kills of the Raid CD plan."],
-                            nil, nil, nil, true)
-                        GameTooltip:Show()
-                    end)
-                    band:SetScript("OnLeave", function(fr)
-                        if GameTooltip:IsOwned(fr) then GameTooltip:Hide() end
-                    end)
+                    band = LANE.CreateDamageBand(self.details.timeContent)
                     self.details.damageBand = band
                 end
                 band:Show(); band:ClearAllPoints()
                 band:SetPoint("TOPLEFT", 0, -ly)
                 band:SetPoint("RIGHT", 0, 0)
                 band:SetFrameLevel(contentLevel + 2)
-                ReText(band.label, L["RAID DAMAGE"])
-                Tint(band.label, P.textFaint)
-                band.bg:ClearAllPoints()
-                band.bg:SetPoint("TOPLEFT", LANE.LABEL, 0)
-                band.bg:SetPoint("BOTTOMLEFT", LANE.LABEL, 0)
-                band.bg:SetWidth(trackW)
-                band.bg:SetColorTexture(P.panel[1], P.panel[2], P.panel[3], 1)
-                local cellCount = 0
-                for i, v in ipairs(damage.values) do
-                    local from, to = (i - 1) * damage.step, i * damage.step
-                    local x1 = math.max(X(from), LANE.LABEL)
-                    local x2 = math.min(X(to), LANE.LABEL + trackW)
-                    if v > 0 and x2 > x1 then
-                        cellCount = cellCount + 1
-                        local cell = band.cells[cellCount]
-                        if not cell then
-                            cell = band:CreateTexture(nil, "ARTWORK")
-                            band.cells[cellCount] = cell
-                        end
-                        cell:Show(); cell:ClearAllPoints()
-                        cell:SetPoint("TOPLEFT", band, "TOPLEFT", x1, 0)
-                        cell:SetPoint("BOTTOMLEFT", band, "BOTTOMLEFT", x1, 0)
-                        cell:SetWidth(math.max(x2 - x1, 1))
-                        cell:SetColorTexture(P.damage[1], P.damage[2], P.damage[3],
-                            0.08 + 0.82 * v / 9)
-                    end
-                end
-                for j = cellCount + 1, #band.cells do band.cells[j]:Hide() end
+                damageHits = LANE.DrawDamage(band, damage, X, trackW, ly,
+                    blockH - LANE.BAND)
                 ly = ly + LANE.BAND + LANE.GAP
             elseif band then
                 band:Hide()
@@ -3486,6 +3537,7 @@ local function CreateMainWindow()
                 panner:SetScript("OnHide", StopDrag)
                 panner:SetScript("OnLeave", function(fr)
                     fr.tip = nil
+                    LANE.HoverDamage(fr.owner and fr.owner.details.damageBand, nil)
                     if GameTooltip:IsOwned(fr) then GameTooltip:Hide() end
                 end)
                 panner:SetScript("OnUpdate", function(fr)
@@ -3505,9 +3557,25 @@ local function CreateMainWindow()
                                 if d <= bestD then best, bestD = h, d end
                             end
                         end
+                        for _, h in ipairs(not best and fr.damageHits or {}) do
+                            local top = h.y - (fr.panTop or 0)
+                            if mx >= h.x1 and mx < h.x2
+                                and my >= top and my <= top + LANE.BAND then
+                                best = h
+                                break
+                            end
+                        end
                         if best ~= fr.tip then
                             fr.tip = best
-                            if best then
+                            LANE.HoverDamage(fr.owner.details.damageBand, best)
+                            if best and best.damage then
+                                GameTooltip:SetOwner(fr, "ANCHOR_NONE")
+                                GameTooltip:SetPoint("BOTTOM", fr, "TOPLEFT",
+                                    (best.x1 + best.x2) / 2,
+                                    -(best.y - (fr.panTop or 0)) + 2)
+                                LANE.DamageTip(best)
+                                GameTooltip:Show()
+                            elseif best then
                                 GameTooltip:SetOwner(fr, "ANCHOR_NONE")
                                 GameTooltip:SetPoint("BOTTOM", fr, "TOPLEFT",
                                     best.x, -(best.y - (fr.panTop or 0)) + 2)
@@ -3537,6 +3605,7 @@ local function CreateMainWindow()
                     end
                     if fr.tip then
                         fr.tip = nil
+                        LANE.HoverDamage(fr.owner.details.damageBand, nil)
                         if GameTooltip:IsOwned(fr) then GameTooltip:Hide() end
                     end
                     local cx = GetCursorPosition()
@@ -3557,6 +3626,7 @@ local function CreateMainWindow()
             panner.pxPerSec = pxPerSec
             panner.maxOffset = maxOffset
             panner.hits = hits
+            panner.damageHits = damageHits
             panner.panTop = ly - blockH
             -- La vue a change (zoom, defilement) : l'infobulle sera recalculee.
             panner.tip = nil
@@ -4556,24 +4626,6 @@ end
 
 function EP.RefreshUI()
     if UI and UI:IsShown() then UI:Refresh() end
-end
-
--- Apres un import : ouvre la fenetre sur le boss et la note importes.
-function EP.FocusEncounter(encID, entryIndex)
-    for _, raid in ipairs(EP.GetRaid()) do
-        for _, enc in ipairs(raid.encounters or {}) do
-            if enc == encID then
-                local s = SEL()
-                s.season, s.raidName, s.encID, s.entryIndex =
-                    raid.season, raid.name, encID, entryIndex
-                local ui = DB()
-                ui.treeOpen = ui.treeOpen or {}
-                ui.treeOpen[raid.name] = true
-            end
-        end
-    end
-    EP.ShowMainWindow()
-    EP.RefreshUI()
 end
 
 function EP.RefreshStates()

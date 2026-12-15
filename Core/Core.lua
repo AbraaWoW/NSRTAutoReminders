@@ -6,9 +6,8 @@ local L = setmetatable({}, { __index = function(_, k) return (EP.L or {})[k] or 
 
   Ce que fait l'addon : il expose les plans de cooldowns mesures sur
   Warcraft Logs (via WoW Timeline) pour le boss et la specialisation
-  courants, ainsi que les notes de raid que le joueur importe lui-meme
-  (Core/Import.lua), et ecrit celle qu'il choisit dans Northern Sky Raid
-  Tools.
+  courants, ainsi que les plans Raid CD (Core/RaidCD.lua), et ecrit celui
+  que le joueur choisit dans Northern Sky Raid Tools.
 
   IMPORTANT — l'import est MANUEL. Rien n'est injecté tout seul :
   une note n'est écrite que sur action explicite du joueur (bouton
@@ -280,7 +279,7 @@ end
 -- Arborescence raid -> boss, construite sur TOUTES les sources enregistrees
 -- et non sur la seule source active.
 --
--- C'est volontaire : le menu doit etre identique sous les notes importees et sous
+-- C'est volontaire : le menu doit etre identique sous Raid CD et sous
 -- WoW Timeline. Seules les DONNEES dependent de la source (nombre de notes, etat
 -- d'import, disponibilite pour la spe) ; un boss qu'elle ne couvre pas
 -- reste visible, grise, avec son libelle "aucune timeline". Avant, chaque
@@ -416,7 +415,7 @@ end
 --[[ Base de sorts connus -------------------------------------------------
   Pour le remplacement de sort (voir plus bas) : plutôt qu'une liste codée
   en dur à maintenir, on scanne une fois tous les sorts qui apparaissent
-  réellement dans les données chargées (WoW Timeline + notes importees, toutes sources,
+  réellement dans les données chargées (WoW Timeline + Raid CD, toutes sources,
   pas seulement celle active) et on résout nom/icône via l'API native.
   Ça donne naturellement une liste pertinente (des cooldowns de raid, pas
   n'importe quel sort du jeu) sans entretien manuel.
@@ -786,18 +785,10 @@ local function ActorKey(specID, actorIndex)
     return specID .. "#" .. (actorIndex or 1)
 end
 
--- Noms par defaut d'une note importee (voir Core/Import.lua) : une ligne
--- d'export deja marquee par un pseudo (tag:Abraa) garde ce pseudo comme cible
--- sans que le RL ait a le ressaisir. Renseigne par EP.GetFullNoteModKey.
-local actorDefaults = {}
-
 function EP.GetActorName(key, specID, actorIndex)
     local entry = key and GetModEntry(key, false)
     local map = entry and entry.actorNames
-    local name = map and map[ActorKey(specID, actorIndex)]
-    if name then return name end
-    local defaults = key and actorDefaults[key]
-    return defaults and defaults[ActorKey(specID, actorIndex)] or nil
+    return map and map[ActorKey(specID, actorIndex)] or nil
 end
 
 function EP.SetActorName(key, specID, actorIndex, name)
@@ -964,7 +955,7 @@ end
 
 -- Vrai quand la (les) source(s) actives sont toutes en modèle "note
 -- complète" (notes complètes) — la sélection étant exclusive, ça revient en
--- pratique à savoir si les notes importées ou WoW Timeline sont actives.
+-- pratique à savoir si Raid CD ou WoW Timeline est active.
 function EP.IsFullRaidActive()
     local defs = EnabledDefs()
     if #defs == 0 then return false end
@@ -1668,13 +1659,8 @@ local function BuildFullNoteString(encID, note, modKey)
     }
 
     -- `time` est ABSOLU ; la phase est deduite ici, jamais choisie a la main.
-    -- `exactPh`/`exactRel` : phase et temps d'origine d'une note importee,
-    -- tant que le joueur n'a pas deplace le rappel. Les reprendre tels quels
-    -- garantit que la note partagee est celle que l'auteur a exportee, meme
-    -- quand nos bornes de phase different des siennes.
-    local function EmitLine(time, bossSpell, target, spellID, exactPh, exactRel)
+    local function EmitLine(time, bossSpell, target, spellID)
         local ph, rel = EP.SplitPhase(time, bounds)
-        if exactPh and exactRel then ph, rel = exactPh, exactRel end
         local parts = { ("time:%d"):format(rel), "ph:" .. FormatPhase(ph) }
         if bossSpell then
             parts[#parts + 1] = ("bossSpell:%d"):format(bossSpell)
@@ -1712,13 +1698,10 @@ local function BuildFullNoteString(encID, note, modKey)
             local lineKey = EP.LineKey(specID, idx, actorIdx)
             if not (deletedLines and deletedLines[lineKey]) then
                 local targetTime = (timeMap and timeMap[lineKey])
-                local moved = targetTime ~= nil
                 if targetTime == nil then targetTime = r.time end
                 local target = (specMap and specMap[lineKey]) or actorTarget
                 local targetSpellID = (spellMap and spellMap[lineKey]) or r.spellid
-                EmitLine(targetTime, r.bossSpell, target, targetSpellID,
-                    not moved and r.rel ~= nil and r.ph or nil,
-                    not moved and r.rel or nil)
+                EmitLine(targetTime, r.bossSpell, target, targetSpellID)
             end
           end
         end
@@ -1759,9 +1742,6 @@ end
 
 function EP.GetFullNoteModKey(encID, entry)
     local key = "full|" .. SharedNoteKey(encID, entry)
-    if entry.note and entry.note.actorNames then
-        actorDefaults[key] = entry.note.actorNames
-    end
     if entry.note and entry.note.originLines and EP.IsRaidCDModKey(key) then
         EP.SeedCustomLines(key, entry.note.originLines)
     end
@@ -1924,11 +1904,11 @@ f:SetScript("OnEvent", function(_, event, unit)
             -- L'archive de l'addon n'en livre plus (ils appartiennent a ton
             -- dossier et sont regeneres par le script) : sans ce message, la
             -- fenetre s'ouvrait vide sans rien expliquer.
-            -- La source « notes importees » est toujours enregistree : elle ne
-            -- compte pas comme donnees livrees.
+            -- La source Raid CD est toujours enregistree, meme sans donnees :
+            -- elle ne compte pas.
             local generated = 0
             for _, id in ipairs(EP.SourceOrder or {}) do
-                if id ~= "imported" then generated = generated + 1 end
+                if id ~= "raidcd" then generated = generated + 1 end
             end
             if generated == 0 then
                 Warn(L["No data loaded. Run NSRTAutoReminders-build.py to generate it."])
@@ -1980,7 +1960,7 @@ function EP.PrintDiagnostic()
             end
         end
         Say(L["%s: data of %s, %d boss(es), %d note(s)"]:format(
-            def.label or id, tostring(def.GeneratedAt or "?"), Count(tbl), notes))
+            EP.GetSourceLabel(id) or id, tostring(def.GeneratedAt or "?"), Count(tbl), notes))
     end
     Say(L["Phase table: %d boss(es); boss timelines: %d"]:format(
         Count(EP.PhaseTable), Count(EP.BossTimeline)))
@@ -2005,8 +1985,6 @@ SlashCmdList["NSRTAUTOREMINDERS"] = function(msg)
         Say(("|cFFFFFFFFv%s|r"):format(EP.GetVersion()))
     elseif cmd == "check" then
         EP.PrintDiagnostic()
-    elseif cmd == "import" then
-        if EP.OpenImportWindow then EP.OpenImportWindow() end
     elseif cmd == "news" then
         if EP.ShowRemovalNotice then EP.ShowRemovalNotice(true) end
     elseif cmd == "diff" then

@@ -1,7 +1,7 @@
 ## Interface: 120100
 ## Title: NSRT AutoReminders
-## Notes: Cooldown timelines from top Warcraft Logs (WoW Timeline) straight into Northern Sky Raid Tools, per spec. Import your own NSRT raid notes to edit and share them to the group.
-## Notes-frFR: Timelines de cooldowns tirées des meilleurs logs Warcraft Logs (WoW Timeline) directement dans Northern Sky Raid Tools, par spécialisation. Importez vos propres notes de raid NSRT pour les modifier et les partager au groupe.
+## Notes: Cooldown timelines from top Warcraft Logs (WoW Timeline) straight into Northern Sky Raid Tools, per spec. Raid cooldown plans per boss to edit and share to the group.
+## Notes-frFR: Timelines de cooldowns tirées des meilleurs logs Warcraft Logs (WoW Timeline) directement dans Northern Sky Raid Tools, par spécialisation. Plans de CD de raid par boss à modifier et à partager au groupe.
 ## Author: Abraa
 ## Version: 15.0.3
 ## Dependencies: NorthernSkyRaidTools
@@ -59,7 +59,7 @@ Data\Phases.lua
 Data\BossTimelines.lua
 Data\Spells.lua
 Core\Core.lua
-Core\Import.lua
+Core\News.lua
 Core\RaidCD.lua
 Core\UI.lua
 Core\Integration.lua

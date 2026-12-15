@@ -144,12 +144,14 @@ end
 -- Raid CD
 do
     local L = EP.Locales["zhTW"]
+    L["Personal CD"] = "個人技能"
     L["Raid CD"] = "團隊減傷"
     L["Raid CD plan"] = "團隊減傷方案"
     L["Click to set an exact time (in seconds) for this cooldown — saved in your Raid CD plan."] = "點擊為此技能設定精確時間（秒）——儲存在你的團隊減傷方案中。"
     L["Remove this cooldown from your Raid CD plan — saved."] = "從你的團隊減傷方案中移除此技能——已儲存。"
     L["Click to pick another raid cooldown — any class, the chosen player's class first. Saved in your Raid CD plan."] = "點擊選擇另一個團隊技能——所有職業，所選玩家的職業優先。儲存在你的團隊減傷方案中。"
     L["Choose who casts this cooldown: pick a raid member, or type any name. Saved in your Raid CD plan."] = "選擇由誰施放此技能：選擇團隊成員，或輸入任意名字。儲存在你的團隊減傷方案中。"
+    L["The built-in full raid notes have been removed. To use your own notes, import them directly in NSRT. Details: /ar news"] = "內建的完整團隊筆記已被移除。如需使用自己的筆記，請直接在 NSRT 中匯入。詳情：/ar news"
 end
 
 -- Raid CD : frise et degats du raid
@@ -160,5 +162,8 @@ do
     L["No player assigned yet"] = "尚未分配玩家"
     L["RAID DAMAGE"] = "團隊承傷"
     L["Raid damage taken"] = "團隊承受的傷害"
-    L["Darker = more damage taken by the raid at that moment, averaged over the Warcraft Logs kills of the Raid CD plan."] = "顏色越深 = 團隊在該時刻承受的傷害越多，取團隊減傷方案所用 Warcraft Logs 擊殺紀錄的平均值。"
+    L["Low"] = "低"
+    L["High"] = "高"
+    L["About %d%% of the fight's peak"] = "約為本場戰鬥峰值的 %d%%"
+    L["Taller and redder = more damage taken by the raid, averaged over the Warcraft Logs kills of the Raid CD plan."] = "長條越高、越紅 = 團隊承受的傷害越多，取團隊減傷方案所用 Warcraft Logs 擊殺紀錄的平均值。"
 end

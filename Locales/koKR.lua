@@ -144,12 +144,14 @@ end
 -- Raid CD
 do
     local L = EP.Locales["koKR"]
+    L["Personal CD"] = "개인 쿨기"
     L["Raid CD"] = "공격대 생존기"
     L["Raid CD plan"] = "공격대 생존기 계획"
     L["Click to set an exact time (in seconds) for this cooldown — saved in your Raid CD plan."] = "클릭하여 이 생존기의 정확한 시간(초)을 설정합니다 — 공격대 생존기 계획에 저장됩니다."
     L["Remove this cooldown from your Raid CD plan — saved."] = "공격대 생존기 계획에서 이 생존기를 제거합니다 — 저장됩니다."
     L["Click to pick another raid cooldown — any class, the chosen player's class first. Saved in your Raid CD plan."] = "클릭하여 다른 공격대 생존기를 선택합니다 — 모든 직업, 선택한 플레이어의 직업이 먼저 표시됩니다. 공격대 생존기 계획에 저장됩니다."
     L["Choose who casts this cooldown: pick a raid member, or type any name. Saved in your Raid CD plan."] = "이 생존기를 사용할 사람을 선택하세요: 공격대원을 고르거나 아무 이름이나 입력하세요. 공격대 생존기 계획에 저장됩니다."
+    L["The built-in full raid notes have been removed. To use your own notes, import them directly in NSRT. Details: /ar news"] = "내장된 전체 공격대 메모가 제거되었습니다. 자신의 메모를 사용하려면 NSRT에서 직접 가져오세요. 자세히: /ar news"
 end
 
 -- Raid CD : frise et degats du raid
@@ -160,5 +162,8 @@ do
     L["No player assigned yet"] = "아직 배정된 플레이어가 없습니다"
     L["RAID DAMAGE"] = "공격대 피해"
     L["Raid damage taken"] = "공격대가 받은 피해"
-    L["Darker = more damage taken by the raid at that moment, averaged over the Warcraft Logs kills of the Raid CD plan."] = "진할수록 그 순간 공격대가 더 많은 피해를 받습니다. 공격대 생존기 계획의 Warcraft Logs 처치 기록 평균입니다."
+    L["Low"] = "낮음"
+    L["High"] = "높음"
+    L["About %d%% of the fight's peak"] = "전투 최고치의 약 %d%%"
+    L["Taller and redder = more damage taken by the raid, averaged over the Warcraft Logs kills of the Raid CD plan."] = "막대가 높고 붉을수록 공격대가 더 많은 피해를 받습니다. 공격대 생존기 계획의 Warcraft Logs 처치 기록 평균입니다."
 end

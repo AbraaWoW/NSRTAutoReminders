@@ -144,12 +144,14 @@ end
 -- Raid CD
 do
     local L = EP.Locales["itIT"]
+    L["Personal CD"] = "CD personali"
     L["Raid CD"] = "CD dell'incursione"
     L["Raid CD plan"] = "Piano CD dell'incursione"
     L["Click to set an exact time (in seconds) for this cooldown — saved in your Raid CD plan."] = "Clicca per impostare un tempo esatto (in secondi) per questo CD — salvato nel tuo piano CD dell'incursione."
     L["Remove this cooldown from your Raid CD plan — saved."] = "Rimuovi questo CD dal tuo piano CD dell'incursione — salvato."
     L["Click to pick another raid cooldown — any class, the chosen player's class first. Saved in your Raid CD plan."] = "Clicca per scegliere un altro CD dell'incursione — qualsiasi classe, prima quelli della classe del giocatore scelto. Salvato nel tuo piano CD dell'incursione."
     L["Choose who casts this cooldown: pick a raid member, or type any name. Saved in your Raid CD plan."] = "Scegli chi lancia questo CD: un membro dell'incursione, oppure scrivi un nome qualsiasi. Salvato nel tuo piano CD dell'incursione."
+    L["The built-in full raid notes have been removed. To use your own notes, import them directly in NSRT. Details: /ar news"] = "Le note d'incursione complete integrate sono state rimosse. Per usare le tue note, importale direttamente in NSRT. Dettagli: /ar news"
 end
 
 -- Raid CD : frise et degats du raid
@@ -160,5 +162,8 @@ do
     L["No player assigned yet"] = "Nessun giocatore assegnato per ora"
     L["RAID DAMAGE"] = "DANNI ALL'INCURSIONE"
     L["Raid damage taken"] = "Danni subiti dall'incursione"
-    L["Darker = more damage taken by the raid at that moment, averaged over the Warcraft Logs kills of the Raid CD plan."] = "Più scuro = più danni subiti dall'incursione in quel momento, media sulle uccisioni Warcraft Logs del piano CD dell'incursione."
+    L["Low"] = "Basso"
+    L["High"] = "Alto"
+    L["About %d%% of the fight's peak"] = "Circa il %d%% del picco del combattimento"
+    L["Taller and redder = more damage taken by the raid, averaged over the Warcraft Logs kills of the Raid CD plan."] = "Più alta e più rossa = più danni subiti dall'incursione, media sulle uccisioni Warcraft Logs del piano CD dell'incursione."
 end

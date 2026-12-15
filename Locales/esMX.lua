@@ -144,12 +144,14 @@ end
 -- Raid CD
 do
     local L = EP.Locales["esMX"]
+    L["Personal CD"] = "CD personales"
     L["Raid CD"] = "CD de banda"
     L["Raid CD plan"] = "Plan de CD de banda"
     L["Click to set an exact time (in seconds) for this cooldown — saved in your Raid CD plan."] = "Haz clic para fijar un tiempo exacto (en segundos) para este CD — se guarda en tu plan de CD de banda."
     L["Remove this cooldown from your Raid CD plan — saved."] = "Quita este CD de tu plan de CD de banda — se guarda."
     L["Click to pick another raid cooldown — any class, the chosen player's class first. Saved in your Raid CD plan."] = "Haz clic para elegir otro CD de banda — de cualquier clase, primero los de la clase del jugador elegido. Se guarda en tu plan de CD de banda."
     L["Choose who casts this cooldown: pick a raid member, or type any name. Saved in your Raid CD plan."] = "Elige quién lanza este CD: un miembro de la banda, o escribe cualquier nombre. Se guarda en tu plan de CD de banda."
+    L["The built-in full raid notes have been removed. To use your own notes, import them directly in NSRT. Details: /ar news"] = "Se eliminaron las notas de banda completas integradas. Para usar tus propias notas, impórtalas directamente en NSRT. Detalles: /ar news"
 end
 
 -- Raid CD : frise et degats du raid
@@ -160,5 +162,8 @@ do
     L["No player assigned yet"] = "Aún no hay jugador asignado"
     L["RAID DAMAGE"] = "DAÑO A LA BANDA"
     L["Raid damage taken"] = "Daño recibido por la banda"
-    L["Darker = more damage taken by the raid at that moment, averaged over the Warcraft Logs kills of the Raid CD plan."] = "Más oscuro = más daño recibido por la banda en ese momento, promedio de los kills de Warcraft Logs del plan de CD de banda."
+    L["Low"] = "Bajo"
+    L["High"] = "Alto"
+    L["About %d%% of the fight's peak"] = "Alrededor del %d%% del pico del combate"
+    L["Taller and redder = more damage taken by the raid, averaged over the Warcraft Logs kills of the Raid CD plan."] = "Más alta y más roja = más daño recibido por la banda, promedio de los kills de Warcraft Logs del plan de CD de banda."
 end

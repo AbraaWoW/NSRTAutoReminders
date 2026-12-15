@@ -1,7 +1,7 @@
 local ADDON_NAME, EP = ...
 EP.RegisterSource({
     id = "wowtimeline",
-    label = "WoW Timeline (Top Logs)",
+    label = "Personal CD",
     GeneratedAt = "2026-12-14",
     CurrentSeason = 2,
     Raid = EP.WowTimelineRaid,

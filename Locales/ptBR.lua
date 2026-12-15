@@ -144,12 +144,14 @@ end
 -- Raid CD
 do
     local L = EP.Locales["ptBR"]
+    L["Personal CD"] = "CDs pessoais"
     L["Raid CD"] = "CDs de raide"
     L["Raid CD plan"] = "Plano de CDs de raide"
     L["Click to set an exact time (in seconds) for this cooldown — saved in your Raid CD plan."] = "Clique para definir um tempo exato (em segundos) para este CD — salvo no seu plano de CDs de raide."
     L["Remove this cooldown from your Raid CD plan — saved."] = "Remove este CD do seu plano de CDs de raide — salvo."
     L["Click to pick another raid cooldown — any class, the chosen player's class first. Saved in your Raid CD plan."] = "Clique para escolher outro CD de raide — qualquer classe, primeiro os da classe do jogador escolhido. Salvo no seu plano de CDs de raide."
     L["Choose who casts this cooldown: pick a raid member, or type any name. Saved in your Raid CD plan."] = "Escolha quem usa este CD: um membro da raide, ou digite qualquer nome. Salvo no seu plano de CDs de raide."
+    L["The built-in full raid notes have been removed. To use your own notes, import them directly in NSRT. Details: /ar news"] = "As notas de raide completas integradas foram removidas. Para usar suas próprias notas, importe-as diretamente no NSRT. Detalhes: /ar news"
 end
 
 -- Raid CD : frise et degats du raid
@@ -160,5 +162,8 @@ do
     L["No player assigned yet"] = "Nenhum jogador atribuído ainda"
     L["RAID DAMAGE"] = "DANO NA RAIDE"
     L["Raid damage taken"] = "Dano sofrido pela raide"
-    L["Darker = more damage taken by the raid at that moment, averaged over the Warcraft Logs kills of the Raid CD plan."] = "Mais escuro = mais dano sofrido pela raide naquele momento, média das mortes do Warcraft Logs do plano de CDs de raide."
+    L["Low"] = "Baixo"
+    L["High"] = "Alto"
+    L["About %d%% of the fight's peak"] = "Cerca de %d%% do pico da luta"
+    L["Taller and redder = more damage taken by the raid, averaged over the Warcraft Logs kills of the Raid CD plan."] = "Mais alta e mais vermelha = mais dano sofrido pela raide, média das mortes do Warcraft Logs do plano de CDs de raide."
 end

@@ -16,7 +16,7 @@ local ADDON_NAME, EP = ...
   1. Spé-filtrée (WoW Timeline) : `Plans` contient une variante par spé du joueur.
      EP.RegisterSource({
          id = "wowtimeline",
-         label = "WoW Timeline (Top Logs)",
+         label = "Personal CD",
          GeneratedAt = "2026-07-23",
          CurrentSeason = 1,
          Raid = { { name, season, current, encounters = {...} }, ... },
@@ -24,13 +24,13 @@ local ADDON_NAME, EP = ...
          Plans = { [encID] = { [difficulty] = { [specID] = { variantes } } } },
      })
 
-  2. Note complète (notes importées, Core/Import.lua) : `fullRaid = true`,
+  2. Note complète (Raid CD, Core/RaidCD.lua) : `fullRaid = true`,
      `FullNotes` contient des notes couvrant tout le raid (toutes les spés
      d'un coup) — pas de filtrage par spé du joueur, elles se partagent
      au groupe entier plutôt que de se charger en note personnelle.
      EP.RegisterSource({
-         id = "imported",
-         label = "Imported notes",
+         id = "raidcd",
+         label = "Raid CD",
          GeneratedAt = "2026-07-23",
          CurrentSeason = 1,
          Raid = { { name, season, current, encounters = {...} }, ... },
@@ -96,6 +96,14 @@ function EP.ForEachVariantSpell(variant, fn)
             if id then fn(id) end
         end
     end
+end
+
+-- Nom affiche d'une source, dans la langue choisie. Les fichiers de donnees
+-- portent le nom anglais, qui sert de cle de traduction.
+function EP.GetSourceLabel(id)
+    local def = id and EP.Sources[id]
+    local label = def and def.label
+    return label and ((EP.L or {})[label] or label) or nil
 end
 
 function EP.RegisterSource(def)

@@ -145,33 +145,15 @@ do
     -- Poignee entre la timeline et la liste.
     L["Drag to resize the timeline and the list — double-click to reset."] = "Glisser pour agrandir la timeline ou la liste — double-clic pour revenir au partage d'origine."
     -- Raid CD.
+    L["Personal CD"] = "Personal CD"
     L["Raid CD"] = "Raid CD"
     L["Raid CD plan"] = "Plan Raid CD"
     L["Click to set an exact time (in seconds) for this cooldown — saved in your Raid CD plan."] = "Clique pour définir un temps exact (en secondes) pour ce CD — sauvegardé dans ton plan Raid CD."
     L["Remove this cooldown from your Raid CD plan — saved."] = "Retire ce CD de ton plan Raid CD — sauvegardé."
     L["Click to pick another raid cooldown — any class, the chosen player's class first. Saved in your Raid CD plan."] = "Clique pour choisir un autre CD de raid — toutes classes, celle du joueur choisi en premier. Sauvegardé dans ton plan Raid CD."
     L["Choose who casts this cooldown: pick a raid member, or type any name. Saved in your Raid CD plan."] = "Choisis qui lance ce CD : un joueur du raid, ou tape n'importe quel pseudo. Sauvegardé dans ton plan Raid CD."
-    -- Notes importees (14.0.0).
-    L["Imported notes"] = "Notes importées"
-    L["Import note"] = "Importer une note"
-    L["Import a raid note"] = "Importer une note de raid"
-    L["Import"] = "Importer"
-    L["Name (optional):"] = "Nom (facultatif) :"
-    L["Delete this note"] = "Supprimer cette note"
-    L["Delete the imported note \"%s\"?"] = "Supprimer la note importée « %s » ?"
-    L["\"%s\" deleted."] = "« %s » supprimée."
-    L["\"%s\" imported: %d reminder(s)."] = "« %s » importée : %d rappel(s)."
-    L["%d text-only line(s) ignored."] = "%d ligne(s) de texte seul ignorée(s)."
-    L["Paste a note first."] = "Colle d'abord une note."
-    L["No EncounterID line found and no boss selected: select a boss in the main window first."] = "Aucune ligne EncounterID et aucun boss sélectionné : choisis d'abord un boss dans la fenêtre principale."
-    L["No spell reminder found in this text (lines with time: and spellid:)."] = "Aucun rappel de sort dans ce texte (lignes avec time: et spellid:)."
-    L["If the text has no EncounterID line, it will be attached to: %s"] = "Si le texte n'a pas de ligne EncounterID, il sera rattaché à : %s"
-    L["The text must start with its EncounterID line (NSRT export header)."] = "Le texte doit commencer par sa ligne EncounterID (en-tête d'export NSRT)."
-    L["No note for this boss yet: click \"Import note\" to paste one."] = "Aucune note pour ce boss : clique sur « Importer une note » pour en coller une."
-    L["Paste an NSRT note below (the same text NSRT accepts in Shared Notes -> Import). The note is stored only on your computer."] = "Colle une note NSRT ci-dessous (le même texte que NSRT accepte dans Shared Notes -> Import). La note est enregistrée uniquement sur ton ordinateur."
-    L["Paste an NSRT raid note. It is stored only on your computer."] = "Colle une note de raid NSRT. Elle est enregistrée uniquement sur ton ordinateur."
-    L["Delete this imported note from AutoReminders. Notes already sent to NSRT are not touched."] = "Supprime cette note importée d'AutoReminders. Les notes déjà envoyées à NSRT ne sont pas touchées."
-    L["The built-in full raid notes have been removed. Use \"Import note\" to paste your own notes. Details: /ar news"] = "Les notes de raid complètes intégrées ont été retirées. Utilise « Importer une note » pour coller tes propres notes. Détails : /ar news"
+    -- News de la 14.0.0 (/ar news).
+    L["The built-in full raid notes have been removed. To use your own notes, import them directly in NSRT. Details: /ar news"] = "Les notes de raid complètes intégrées ont été retirées. Pour utiliser tes propres notes, importe-les directement dans NSRT. Détails : /ar news"
     L["AutoReminders 14.0: the built-in full raid notes have been removed from the addon following this message:"] = "AutoReminders 14.0 : les notes de raid complètes intégrées ont été retirées de l'addon suite à ce message :"
 end
 
@@ -183,5 +165,8 @@ do
     L["No player assigned yet"] = "Aucun joueur assigné pour l'instant"
     L["RAID DAMAGE"] = "DÉGÂTS DU RAID"
     L["Raid damage taken"] = "Dégâts subis par le raid"
-    L["Darker = more damage taken by the raid at that moment, averaged over the Warcraft Logs kills of the Raid CD plan."] = "Plus c'est foncé, plus le raid prend de dégâts à ce moment-là, en moyenne sur les kills Warcraft Logs du plan Raid CD."
+    L["Low"] = "Faible"
+    L["High"] = "Fort"
+    L["About %d%% of the fight's peak"] = "Environ %d%% du pic du combat"
+    L["Taller and redder = more damage taken by the raid, averaged over the Warcraft Logs kills of the Raid CD plan."] = "Plus la barre est haute et rouge, plus le raid prend de dégâts, en moyenne sur les kills Warcraft Logs du plan Raid CD."
 end

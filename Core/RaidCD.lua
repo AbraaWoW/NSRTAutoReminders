@@ -8,8 +8,8 @@ local L = setmetatable({}, { __index = function(_, k) return (EP.L or {})[k] or 
   Mythique), commun a tout le raid : chaque ligne est un CD donne a UN
   joueur (choisi dans le raid ou tape a la main), a un temps precis.
 
-  Modele "note complete" (fullRaid) : meme editeur, meme envoi dans les
-  Shared Notes de NSRT que les notes importees. Deux differences :
+  Modele "note complete" (fullRaid), envoye dans les Shared Notes de NSRT.
+  Deux particularites :
     - les modifications sont SAUVEGARDEES (NSRTAutoRemindersDB.raidCDMods,
       voir ModStore dans Core.lua), avec un bouton pour revenir a l'origine ;
     - le menu de sort liste les CD raid de TOUTES les classes
@@ -27,7 +27,8 @@ local L = setmetatable({}, { __index = function(_, k) return (EP.L or {})[k] or 
 local SOURCE_ID = "raidcd"
 local PLAN_NAME = "Raid CD"
 local PLAN_AUTHOR = "AutoReminders"
-local DIFFICULTIES = { "Heroic", "Mythic" }
+-- Ordre d'affichage : Mythique d'abord, comme Personal CD (DIFF_ORDER).
+local DIFFICULTIES = { "Mythic", "Heroic" }
 
 -- Plan d'origine d'un boss pour une difficulte (Data/RaidCD/<boss>.lua).
 local function OriginPlan(encID, difficulty)

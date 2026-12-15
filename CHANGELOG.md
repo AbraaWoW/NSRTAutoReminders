@@ -1,5 +1,36 @@
 # Changelog
 
+## v15.0.4
+
+### Changed
+- The **WoW Timeline (Top Logs)** source is now called **Personal CD**, next to **Raid CD**.
+  Only the name changes: same data, and your settings are kept.
+- **Raid CD**: the Mythic plan now comes first, before Heroic.
+- **Raid damage**: a bar chart replaces the thin red strip. Bar height and color (yellow,
+  orange, red) show how hard the raid is hit, the biggest peaks are carried down through
+  the cooldown lanes, and hovering a bar shows its time and strength.
+
+### Removed
+- The **Imported notes** source, its **Import note** and **Delete this note** buttons, and
+  `/ar import`: NSRT already imports raid notes directly. Notes already sent to NSRT are
+  not touched.
+
+### Français
+
+#### Modifications
+- La source **WoW Timeline (Top Logs)** s'appelle maintenant **Personal CD**, à côté de
+  **Raid CD**. Seul le nom change : mêmes données, et vos réglages sont conservés.
+- **Raid CD** : le plan Mythique passe en premier, avant l'Héroïque.
+- **Dégâts du raid** : des barres remplacent la fine bande rouge. Leur hauteur et leur
+  couleur (jaune, orange, rouge) montrent la force des dégâts, les plus gros pics se
+  prolongent à travers les pistes de CD, et le survol d'une barre donne son moment et
+  sa force.
+
+#### Retraits
+- La source **Notes importées**, ses boutons **Importer une note** et **Supprimer cette
+  note**, et `/ar import` : NSRT importe déjà les notes de raid directement. Les notes
+  déjà envoyées à NSRT ne sont pas touchées.
+
 ## v15.0.3 (2026-12-14)
 
 - Data update (WoW Timeline) - 2026-12-14 23:21 UTC

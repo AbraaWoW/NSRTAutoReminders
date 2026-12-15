@@ -144,12 +144,14 @@ end
 -- Raid CD
 do
     local L = EP.Locales["deDE"]
+    L["Personal CD"] = "Persönliche CDs"
     L["Raid CD"] = "Raid-CDs"
     L["Raid CD plan"] = "Raid-CD-Plan"
     L["Click to set an exact time (in seconds) for this cooldown — saved in your Raid CD plan."] = "Klicken, um eine genaue Zeit (in Sekunden) für diesen Cooldown festzulegen — wird in deinem Raid-CD-Plan gespeichert."
     L["Remove this cooldown from your Raid CD plan — saved."] = "Diesen Cooldown aus deinem Raid-CD-Plan entfernen — gespeichert."
     L["Click to pick another raid cooldown — any class, the chosen player's class first. Saved in your Raid CD plan."] = "Klicken, um einen anderen Raid-Cooldown zu wählen — alle Klassen, die Klasse des gewählten Spielers zuerst. Wird in deinem Raid-CD-Plan gespeichert."
     L["Choose who casts this cooldown: pick a raid member, or type any name. Saved in your Raid CD plan."] = "Wähle, wer diesen Cooldown wirkt: ein Raidmitglied, oder gib einen beliebigen Namen ein. Wird in deinem Raid-CD-Plan gespeichert."
+    L["The built-in full raid notes have been removed. To use your own notes, import them directly in NSRT. Details: /ar news"] = "Die integrierten vollständigen Raidnotizen wurden entfernt. Importiere deine eigenen Notizen direkt in NSRT. Details: /ar news"
 end
 
 -- Raid CD : frise et degats du raid
@@ -160,5 +162,8 @@ do
     L["No player assigned yet"] = "Noch kein Spieler zugewiesen"
     L["RAID DAMAGE"] = "RAIDSCHADEN"
     L["Raid damage taken"] = "Vom Raid erlittener Schaden"
-    L["Darker = more damage taken by the raid at that moment, averaged over the Warcraft Logs kills of the Raid CD plan."] = "Dunkler = mehr Schaden, den der Raid in diesem Moment erleidet, gemittelt über die Warcraft-Logs-Kills des Raid-CD-Plans."
+    L["Low"] = "Niedrig"
+    L["High"] = "Hoch"
+    L["About %d%% of the fight's peak"] = "Etwa %d%% der Schadensspitze des Kampfes"
+    L["Taller and redder = more damage taken by the raid, averaged over the Warcraft Logs kills of the Raid CD plan."] = "Höher und röter = mehr Schaden, den der Raid erleidet, gemittelt über die Warcraft-Logs-Kills des Raid-CD-Plans."
 end

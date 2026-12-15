@@ -20,7 +20,7 @@ d'un MEME kill, que l'export par spe de WoW Timeline ne donne pas. Voir
 write_raidcd_files.
 
 Les notes de raid completes ne sont plus generees (14.0.0) : les joueurs
-importent eux-memes leurs notes dans l'addon (voir Core/Import.lua).
+importent eux-memes leurs notes directement dans NSRT.
 
 Ce que le script va encore chercher chez NSRT, et pourquoi ce n'est PAS une
 source de timeline :
@@ -2299,7 +2299,7 @@ def write_toplogs_boss_files(output_hint, plans, raids_order, current_season,
     register = f"""local ADDON_NAME, EP = ...
 EP.RegisterSource({{
     id = "wowtimeline",
-    label = "WoW Timeline (Top Logs)",
+    label = "Personal CD",
     GeneratedAt = "{datetime.date.today().isoformat()}",
     CurrentSeason = {current_season},
     Raid = EP.WowTimelineRaid,
@@ -3238,6 +3238,7 @@ def raidcd_fetch_damage(token, code, fid, start, end):
     for s in series:
         p_start = s.get("pointStart")
         p_step = s.get("pointInterval")
+        points = []
         for idx, point in enumerate(s.get("data") or []):
             if isinstance(point, (list, tuple)) and len(point) >= 2:
                 ts, value = point[0], point[1]
@@ -3247,10 +3248,26 @@ def raidcd_fetch_damage(token, code, fid, start, end):
                 continue
             if not isinstance(ts, (int, float)) or not isinstance(value, (int, float)):
                 continue
-            sec = int((ts - start) / 1000)
-            if 0 <= sec < seconds and value > 0:
-                acc[sec] += value
-                found = True
+            points.append(((ts - start) / 1000, value))
+        # Un point vaut pour tout l'intervalle jusqu'au suivant. Warcraft Logs
+        # en espace plus ou moins selon la duree du combat : ranges dans leur
+        # seule seconde, ils laissaient des tranches entieres a zero alors que
+        # le raid prenait des degats.
+        points.sort()
+        for idx, (at, value) in enumerate(points):
+            if idx + 1 < len(points):
+                until = points[idx + 1][0]
+            elif isinstance(p_step, (int, float)) and p_step > 0:
+                until = at + p_step / 1000
+            else:
+                until = at + (at - points[idx - 1][0] if idx else 1)
+            if value <= 0:
+                continue
+            for sec in range(max(0, int(at)), min(seconds, math.ceil(until))):
+                overlap = min(until, sec + 1) - max(at, sec)
+                if overlap > 0:
+                    acc[sec] += value * overlap
+                    found = True
     return acc if found else None
 
 
@@ -3294,7 +3311,11 @@ def raidcd_damage_profile(kills):
         covering = [pk for pk in per_kill if max(pk) >= b]
         avg.append(sum(pk.get(b, 0.0) for pk in covering) / len(covering))
     top = max(avg) or 1.0
-    return RAIDCD_DAMAGE_STEP, "".join(str(min(9, round(9 * v / top))) for v in avg)
+    packed = "".join(str(min(9, round(9 * v / top))) for v in avg)
+    if packed.count("0") > len(packed) / 2:
+        print("[WARN] Raid CD : plus de la moitié des tranches de dégâts sont à 0, "
+              "courbe Warcraft Logs sans doute mal lue.")
+    return RAIDCD_DAMAGE_STEP, packed
 
 
 def raidcd_rankings_page(token, enc, diff_id, page):

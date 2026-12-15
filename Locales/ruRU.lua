@@ -144,12 +144,14 @@ end
 -- Raid CD
 do
     local L = EP.Locales["ruRU"]
+    L["Personal CD"] = "Личные КД"
     L["Raid CD"] = "Рейдовые КД"
     L["Raid CD plan"] = "План рейдовых КД"
     L["Click to set an exact time (in seconds) for this cooldown — saved in your Raid CD plan."] = "Нажмите, чтобы задать точное время (в секундах) для этого КД — сохраняется в вашем плане рейдовых КД."
     L["Remove this cooldown from your Raid CD plan — saved."] = "Убрать этот КД из вашего плана рейдовых КД — сохраняется."
     L["Click to pick another raid cooldown — any class, the chosen player's class first. Saved in your Raid CD plan."] = "Нажмите, чтобы выбрать другой рейдовый КД — любого класса, сначала КД класса выбранного игрока. Сохраняется в вашем плане рейдовых КД."
     L["Choose who casts this cooldown: pick a raid member, or type any name. Saved in your Raid CD plan."] = "Выберите, кто применяет этот КД: участник рейда или любое введённое имя. Сохраняется в вашем плане рейдовых КД."
+    L["The built-in full raid notes have been removed. To use your own notes, import them directly in NSRT. Details: /ar news"] = "Встроенные полные рейдовые заметки удалены. Чтобы использовать свои заметки, импортируйте их прямо в NSRT. Подробности: /ar news"
 end
 
 -- Raid CD : frise et degats du raid
@@ -160,5 +162,8 @@ do
     L["No player assigned yet"] = "Игрок ещё не назначен"
     L["RAID DAMAGE"] = "УРОН ПО РЕЙДУ"
     L["Raid damage taken"] = "Урон, полученный рейдом"
-    L["Darker = more damage taken by the raid at that moment, averaged over the Warcraft Logs kills of the Raid CD plan."] = "Темнее = больше урона получает рейд в этот момент, в среднем по убийствам Warcraft Logs из плана рейдовых КД."
+    L["Low"] = "Низкий"
+    L["High"] = "Высокий"
+    L["About %d%% of the fight's peak"] = "Около %d%% от пика за бой"
+    L["Taller and redder = more damage taken by the raid, averaged over the Warcraft Logs kills of the Raid CD plan."] = "Чем выше и краснее столбец, тем больше урона получает рейд, в среднем по убийствам Warcraft Logs из плана рейдовых КД."
 end
