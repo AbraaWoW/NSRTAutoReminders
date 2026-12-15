@@ -33,6 +33,7 @@
 
 ## v15.0.3 (2026-12-14)
 
+- Data update (WoW Timeline) - 2026-12-14 23:29 UTC
 - Data update (WoW Timeline) - 2026-12-14 23:21 UTC
 
 ## v15.0.2 (2026-12-14)
