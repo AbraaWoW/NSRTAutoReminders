@@ -13,7 +13,7 @@ EP.RaidCDPlans[3420] = { -- Sszorak
         method = "top1",
         selection = "median",
         damageStep = 5,
-        damage = "008040043005030050030500309",
+        damage = "9999999965555555555555555552",
         kills = { "7GW8cLvNwFRgVnHr#20" },
         lines = {
             { t = 6, spell = 391528, w = 1, n = 1 },
@@ -30,7 +30,7 @@ EP.RaidCDPlans[3420] = { -- Sszorak
         method = "compare",
         selection = "fastest",
         damageStep = 5,
-        damage = "005003000336300030340009",
+        damage = "88999999999999999997766551",
         kills = { "M7L6bKhryxBc42Yw#27", "maX38LnWgwcDBRFh#5", "JtNBbZr7a6j9nfQv#26" },
         lines = {
             { t = 1, spell = 31884, w = 1, n = 3 },

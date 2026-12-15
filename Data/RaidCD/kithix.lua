@@ -13,7 +13,7 @@ EP.RaidCDPlans[3513] = { -- Kith'ix
         method = "top1",
         selection = "median",
         damageStep = 5,
-        damage = "000006030000003030003040009",
+        damage = "999999999999999999999999899996",
         kills = { "36c8f1pHZmBwCbDY#15" },
         lines = {
             { t = 1, spell = 31884, w = 1, n = 1 },
@@ -40,7 +40,7 @@ EP.RaidCDPlans[3513] = { -- Kith'ix
         method = "compare",
         selection = "fastest",
         damageStep = 5,
-        damage = "403200203200300303600300330300300630300300500200202209",
+        damage = "677777777888899999999999999999999999999999965588887752",
         kills = { "maX38LnWgwcDBRFh#9", "yABcgtXjV48kFrW2#17", "ncKLAkryjxBVCMJQ#35" },
         lines = {
             { t = 1, spell = 31884, w = 1, n = 3 },

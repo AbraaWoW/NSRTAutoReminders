@@ -13,7 +13,7 @@ EP.RaidCDPlans[3421] = { -- The Twin Fangs
         method = "compare",
         selection = "median",
         damageStep = 5,
-        damage = "0040300000340004000404000040400400000800069",
+        damage = "7788888888888888999999999999999999999999998882",
         kills = { "JwhKz6jyATZrf14V#27", "Rvbxj4wn1WKcm82p#51", "A8prtkPC7LTQB49b#36" },
         lines = {
             { t = 2, spell = 31884, w = 1, n = 3 },
@@ -37,7 +37,7 @@ EP.RaidCDPlans[3421] = { -- The Twin Fangs
         method = "compare",
         selection = "fastest",
         damageStep = 5,
-        damage = "3000000030300030030000300300003000330000000303050009",
+        damage = "888888889999999999999999999999999999999999999999999582",
         kills = { "M7L6bKhryxBc42Yw#59", "maX38LnWgwcDBRFh#8", "AxzB8kYyN2mXhG6Q#31" },
         lines = {
             { t = 2, spell = 31884, w = 1, n = 3 },

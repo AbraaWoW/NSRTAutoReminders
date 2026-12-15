@@ -2,6 +2,7 @@
 
 ## v15.0.4
 
+- Data update (WoW Timeline) - 2026-12-15 08:51 UTC
 ### Changed
 - The **WoW Timeline (Top Logs)** source is now called **Personal CD**, next to **Raid CD**.
   Only the name changes: same data, and your settings are kept.
