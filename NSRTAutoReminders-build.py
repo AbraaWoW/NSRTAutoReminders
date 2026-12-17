@@ -3102,7 +3102,11 @@ _RAIDCD_SPELLS = None
 
 
 def raidcd_spell_ids(hint_dir):
-    """{spellID: classe} lus dans Core/RaidCD.lua (une seule liste a tenir)."""
+    """{spellID: classe} lus dans Core/RaidCD.lua (une seule liste a tenir).
+
+    Seuls les groupes places automatiquement (heal, raid, external) : un sort
+    du groupe "other" (Avenging Wrath, Tip the Scales...) ne s'ajoute qu'a la
+    main dans le jeu, il n'a donc rien a faire dans le plan d'origine."""
     global _RAIDCD_SPELLS
     if _RAIDCD_SPELLS is not None:
         return _RAIDCD_SPELLS
@@ -3115,9 +3119,11 @@ def raidcd_spell_ids(hint_dir):
         print(f"[WARN] Raid CD : {path} introuvable — aucun CD de raid relevé.")
         return _RAIDCD_SPELLS
     block = re.search(r"EP\.RaidCDSpells\s*=\s*\{(.*?)\n\}", text, flags=re.S)
-    for sid, cls in re.findall(r'id\s*=\s*(\d+)\s*,\s*class\s*=\s*"([A-Z]+)"',
-                               block.group(1) if block else ""):
-        _RAIDCD_SPELLS[int(sid)] = cls
+    for sid, cls, group in re.findall(
+            r'id\s*=\s*(\d+)\s*,\s*class\s*=\s*"([A-Z]+)"(?:\s*,\s*group\s*=\s*"(\w+)")?',
+            block.group(1) if block else ""):
+        if group != "other":
+            _RAIDCD_SPELLS[int(sid)] = cls
     if not _RAIDCD_SPELLS:
         print("[WARN] Raid CD : EP.RaidCDSpells vide ou illisible dans Core/RaidCD.lua.")
     return _RAIDCD_SPELLS

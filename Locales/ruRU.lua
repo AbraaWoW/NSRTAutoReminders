@@ -166,4 +166,13 @@ do
     L["High"] = "Высокий"
     L["About %d%% of the fight's peak"] = "Около %d%% от пика за бой"
     L["Taller and redder = more damage taken by the raid, averaged over the Warcraft Logs kills of the Raid CD plan."] = "Чем выше и краснее столбец, тем больше урона получает рейд, в среднем по убийствам Warcraft Logs из плана рейдовых КД."
+    L["Danger moment %d/%d"] = "Опасный момент %d/%d"
+    L["Very heavy damage"] = "Очень сильный урон"
+    L["Heavy damage"] = "Сильный урон"
+    L["Moderate damage"] = "Умеренный урон"
+    L["Caused by: %s"] = "Причина: %s"
+    L["Raid cooldowns: %d placed, %d recommended"] = "Рейдовые КД: поставлено %d, рекомендуется %d"
+    L["Add a healing or damage reduction raid cooldown just before this moment."] = "Поставьте рейдовый КД исцеления или снижения урона прямо перед этим моментом."
+    L["%d/%d without CD"] = "%d/%d без КД"
+    L["%d moments covered"] = "Покрыто моментов: %d"
 end

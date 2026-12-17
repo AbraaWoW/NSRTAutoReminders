@@ -166,4 +166,13 @@ do
     L["High"] = "Alto"
     L["About %d%% of the fight's peak"] = "Alrededor del %d%% del pico del combate"
     L["Taller and redder = more damage taken by the raid, averaged over the Warcraft Logs kills of the Raid CD plan."] = "Más alta y más roja = más daño recibido por la banda, promedio de los kills de Warcraft Logs del plan de CD de banda."
+    L["Danger moment %d/%d"] = "Momento peligroso %d/%d"
+    L["Very heavy damage"] = "Daño muy alto"
+    L["Heavy damage"] = "Daño alto"
+    L["Moderate damage"] = "Daño moderado"
+    L["Caused by: %s"] = "Causado por: %s"
+    L["Raid cooldowns: %d placed, %d recommended"] = "CD de banda: %d colocados, %d recomendados"
+    L["Add a healing or damage reduction raid cooldown just before this moment."] = "Añade un CD de banda de sanación o de reducción de daño justo antes de este momento."
+    L["%d/%d without CD"] = "%d/%d sin CD"
+    L["%d moments covered"] = "%d momentos cubiertos"
 end

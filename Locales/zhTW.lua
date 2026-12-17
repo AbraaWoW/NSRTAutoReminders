@@ -166,4 +166,13 @@ do
     L["High"] = "高"
     L["About %d%% of the fight's peak"] = "約為本場戰鬥峰值的 %d%%"
     L["Taller and redder = more damage taken by the raid, averaged over the Warcraft Logs kills of the Raid CD plan."] = "長條越高、越紅 = 團隊承受的傷害越多，取團隊減傷方案所用 Warcraft Logs 擊殺紀錄的平均值。"
+    L["Danger moment %d/%d"] = "危險時刻 %d/%d"
+    L["Very heavy damage"] = "傷害極高"
+    L["Heavy damage"] = "傷害較高"
+    L["Moderate damage"] = "傷害中等"
+    L["Caused by: %s"] = "來源：%s"
+    L["Raid cooldowns: %d placed, %d recommended"] = "團隊減傷：已安排 %d 個，建議 %d 個"
+    L["Add a healing or damage reduction raid cooldown just before this moment."] = "請在此時刻之前安排一個治療或減傷團隊技能。"
+    L["%d/%d without CD"] = "%d/%d 無技能覆蓋"
+    L["%d moments covered"] = "%d 個時刻已覆蓋"
 end

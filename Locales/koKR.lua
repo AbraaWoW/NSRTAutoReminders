@@ -166,4 +166,13 @@ do
     L["High"] = "높음"
     L["About %d%% of the fight's peak"] = "전투 최고치의 약 %d%%"
     L["Taller and redder = more damage taken by the raid, averaged over the Warcraft Logs kills of the Raid CD plan."] = "막대가 높고 붉을수록 공격대가 더 많은 피해를 받습니다. 공격대 생존기 계획의 Warcraft Logs 처치 기록 평균입니다."
+    L["Danger moment %d/%d"] = "위험 구간 %d/%d"
+    L["Very heavy damage"] = "매우 강한 피해"
+    L["Heavy damage"] = "강한 피해"
+    L["Moderate damage"] = "보통 피해"
+    L["Caused by: %s"] = "원인: %s"
+    L["Raid cooldowns: %d placed, %d recommended"] = "공격대 생존기: %d개 배치, %d개 권장"
+    L["Add a healing or damage reduction raid cooldown just before this moment."] = "이 구간 직전에 치유 또는 피해 감소 공격대 생존기를 추가하세요."
+    L["%d/%d without CD"] = "%d/%d 생존기 없음"
+    L["%d moments covered"] = "%d개 구간 대비됨"
 end

@@ -1593,6 +1593,71 @@ function LANE.DrawDamage(band, damage, X, trackW, top, beamH)
     return hits
 end
 
+--[[ Moments dangereux (Raid CD seulement) ----------------------------------
+  Sur la carte des degats : un fond teinte sur toute la duree de chaque
+  moment (EP.GetDangerMoments) et un trait en bas, de la couleur de sa
+  couverture par les CD heal/raid du plan : vert = assez de CD, orange =
+  pas assez, rouge = aucun. Les zones survolables de la carte recoivent le
+  moment qu'elles touchent, pour l'infobulle (LANE.DamageTip).
+  Personal CD et les autres sources n'appellent jamais cette fonction.
+------------------------------------------------------------------------]]
+
+function LANE.CoverColor(cover, need)
+    if cover >= need then return P.success end
+    if cover > 0 then return P.warning end
+    return P.damageHigh
+end
+
+-- Renvoie le nombre de moments sans aucun CD.
+function LANE.DrawMoments(band, moments, casts, X, trackW, hits)
+    band.moments = band.moments or {}
+    local shown, uncovered = 0, 0
+    for _, m in ipairs(moments or {}) do
+        m.cover = EP.CountMomentCover(m, casts)
+        if m.cover == 0 then uncovered = uncovered + 1 end
+        local x1 = math.max(X(m.from), LANE.LABEL)
+        local x2 = math.min(X(m.to), LANE.LABEL + trackW)
+        if x2 > x1 then
+            shown = shown + 1
+            local mk = band.moments[shown]
+            if not mk then
+                mk = { fill = band:CreateTexture(nil, "BORDER"),
+                       strip = band:CreateTexture(nil, "OVERLAY") }
+                band.moments[shown] = mk
+            end
+            local c = LANE.CoverColor(m.cover, m.need)
+            mk.fill:Show(); mk.fill:ClearAllPoints()
+            mk.fill:SetPoint("TOPLEFT", x1, -3)
+            mk.fill:SetSize(x2 - x1, LANE.BAND - 6)
+            mk.fill:SetColorTexture(c[1], c[2], c[3], 0.10)
+            mk.strip:Show(); mk.strip:ClearAllPoints()
+            mk.strip:SetPoint("BOTTOMLEFT", x1, 1)
+            mk.strip:SetSize(x2 - x1, 3)
+            mk.strip:SetColorTexture(c[1], c[2], c[3], 1)
+        end
+    end
+    for j = shown + 1, #band.moments do
+        band.moments[j].fill:Hide()
+        band.moments[j].strip:Hide()
+    end
+    for _, h in ipairs(hits or {}) do
+        h.moment = nil
+        for _, m in ipairs(moments or {}) do
+            if h.from < m.to and h.to > m.from then h.moment = m; break end
+        end
+        h.momentCount = #(moments or {})
+    end
+    return uncovered
+end
+
+function LANE.HideMoments(band)
+    for _, mk in ipairs(band and band.moments or {}) do
+        mk.fill:Hide()
+        mk.strip:Hide()
+    end
+    if band and band.summary then band.summary:Hide() end
+end
+
 -- Colonne eclairee sous la souris ; `hit` nil = aucune.
 function LANE.HoverDamage(band, hit)
     if not band then return end
@@ -1611,6 +1676,29 @@ function LANE.DamageTip(hit)
         local r, g, b = LANE.DamageColor(hit.v)
         GameTooltip:AddLine(L["About %d%% of the fight's peak"]:format(
             math.floor(hit.v / 9 * 100 + 0.5)), r, g, b)
+    end
+    local m = hit.moment
+    if m then
+        GameTooltip:AddLine(" ")
+        GameTooltip:AddLine(L["Danger moment %d/%d"]:format(m.index, hit.momentCount or m.index),
+            1, 1, 1)
+        GameTooltip:AddLine(FormatTime(m.from) .. " - " .. FormatTime(m.to),
+            P.accent[1], P.accent[2], P.accent[3])
+        local r, g, b = LANE.DamageColor(m.peak)
+        GameTooltip:AddLine((m.level == 3 and L["Very heavy damage"])
+            or (m.level == 2 and L["Heavy damage"]) or L["Moderate damage"], r, g, b)
+        local bossName = m.bossSpell and C_Spell.GetSpellName(m.bossSpell)
+        if bossName then
+            GameTooltip:AddLine(L["Caused by: %s"]:format(bossName), 1, 1, 1)
+        end
+        local c = LANE.CoverColor(m.cover or 0, m.need)
+        GameTooltip:AddLine(L["Raid cooldowns: %d placed, %d recommended"]:format(
+            m.cover or 0, m.need), c[1], c[2], c[3])
+        if (m.cover or 0) < m.need then
+            GameTooltip:AddLine(L["Add a healing or damage reduction raid cooldown just before this moment."],
+                nil, nil, nil, true)
+        end
+        return
     end
     GameTooltip:AddLine(L["Taller and redder = more damage taken by the raid, averaged over the Warcraft Logs kills of the Raid CD plan."],
         nil, nil, nil, true)
@@ -3306,6 +3394,30 @@ local function CreateMainWindow()
                 band:SetFrameLevel(contentLevel + 2)
                 damageHits = LANE.DrawDamage(band, damage, X, trackW, ly,
                     blockH - LANE.BAND)
+                -- Raid CD seulement : moments dangereux et leur couverture
+                -- par les CD du plan (modifs comprises). Personal CD et les
+                -- autres sources gardent la carte telle quelle.
+                local moments = raidCD and EP.GetDangerMoments
+                    and EP.GetDangerMoments(encID, difficulty)
+                if moments and moments[1] then
+                    local uncovered = LANE.DrawMoments(band, moments, reminders,
+                        X, trackW, damageHits)
+                    if not band.summary then
+                        band.summary = Typeset(band:CreateFontString(
+                            nil, "OVERLAY", "GameFontDisableSmall"), "hint")
+                        band.summary:SetPoint("LEFT", band.label, "RIGHT", 8, 0)
+                    end
+                    band.summary:Show()
+                    if uncovered > 0 then
+                        ReText(band.summary, L["%d/%d without CD"]:format(uncovered, #moments))
+                        Tint(band.summary, P.damageHigh)
+                    else
+                        ReText(band.summary, L["%d moments covered"]:format(#moments))
+                        Tint(band.summary, P.success)
+                    end
+                else
+                    LANE.HideMoments(band)
+                end
                 ly = ly + LANE.BAND + LANE.GAP
             elseif band then
                 band:Hide()
