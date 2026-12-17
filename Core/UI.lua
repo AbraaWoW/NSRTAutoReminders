@@ -1704,6 +1704,412 @@ function LANE.DamageTip(hit)
         nil, nil, nil, true)
 end
 
+--[[ Fenetre « Moments dangereux » (Raid CD) --------------------------------
+  La liste ECRITE des moments dangereux du plan affiche : quand, quelle
+  force, quelle capacite du boss, quels CD les couvrent (et par qui). Un
+  moment pas assez couvert porte un bouton « Ajouter un CD »
+  (EP.AddRaidCDToMoment). En bas, l'option du rappel « defensif perso »
+  pour tout le raid. Fenetre a part, deplacable : elle reste ouverte a cote
+  de la frise pendant qu'on modifie le plan, et suit la selection
+  (LANE.SyncMomentsWindow, appele a chaque Refresh).
+------------------------------------------------------------------------]]
+
+LANE.MOMENT_ROW = 28
+
+local function MomentsPrint(text)
+    print("|cFF33CCFFAutoReminders|r: " .. text)
+end
+
+function LANE.CreateMomentsWindow()
+    local w = CreateFrame("Frame", "NSRTAutoRemindersMoments", UIParent, "BackdropTemplate")
+    w:SetSize(700, 380)
+    w:SetPoint("CENTER", 0, 0)
+    w:SetFrameStrata("DIALOG")
+    w:SetToplevel(true)
+    w:SetClampedToScreen(true)
+    w:SetMovable(true)
+    w:EnableMouse(true)
+    w:RegisterForDrag("LeftButton")
+    w:SetScript("OnDragStart", w.StartMoving)
+    w:SetScript("OnDragStop", w.StopMovingOrSizing)
+    RoundedBox(w, "BACKGROUND", P.panel, P.border, CARD_R)
+    tinsert(UISpecialFrames, "NSRTAutoRemindersMoments")
+
+    w.title = Typeset(w:CreateFontString(nil, "OVERLAY", "GameFontNormalLarge"), "section")
+    w.title:SetPoint("TOPLEFT", 14, -12)
+    Tint(w.title, P.text)
+    w.sub = Typeset(w:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall"), "hint")
+    w.sub:SetPoint("TOPLEFT", w.title, "BOTTOMLEFT", 0, -4)
+    w.sub:SetPoint("RIGHT", -40, 0)
+    w.sub:SetJustifyH("LEFT")
+    Tint(w.sub, P.textFaint)
+
+    w.close = CreateFrame("Button", nil, w, "UIPanelCloseButton")
+    w.close:SetPoint("TOPRIGHT", -4, -4)
+
+    w.scroll = CreateFrame("ScrollFrame", nil, w, "UIPanelScrollFrameTemplate")
+    w.scroll:SetPoint("TOPLEFT", 10, -54)
+    w.scroll:SetPoint("BOTTOMRIGHT", -30, 44)
+    w.content = CreateFrame("Frame", nil, w.scroll)
+    w.content:SetSize(1, 1)
+    w.scroll:SetScrollChild(w.content)
+    w.rows = {}
+
+    w.empty = Typeset(w:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall"), "hint")
+    w.empty:SetPoint("CENTER", w.scroll, "CENTER", 0, 0)
+    Tint(w.empty, P.textFaint)
+
+    -- Option : rappel « defensif perso » pour tout le raid.
+    w.defCheck = CheckBox(w, 16)
+    w.defCheck:SetPoint("BOTTOMLEFT", 14, 16)
+    -- Recharges par joueur (talents) : fenetre a part, LANE.ToggleCooldownsWindow.
+    w.cdButton = Button(w, L["Cooldowns"], 130, 24, false, MEDIA .. "UI\\clock")
+    w.cdButton:SetPoint("BOTTOMRIGHT", -14, 12)
+    w.cdButton:SetScript("OnClick", function()
+        if w.owner then LANE.ToggleCooldownsWindow(w.owner) end
+    end)
+    Tooltip(w.cdButton, "Cooldown of each player's raid cooldowns, talents included: from Details! when the player has it, or typed by hand.")
+    w.defLabel = Typeset(w:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall"), "hint")
+    w.defLabel:SetPoint("LEFT", w.defCheck, "RIGHT", 8, 0)
+    w.defLabel:SetPoint("RIGHT", w.cdButton, "LEFT", -10, 0)
+    w.defLabel:SetJustifyH("LEFT")
+    Tint(w.defLabel, P.textDim)
+    w.defCheck:SetScript("OnClick", function()
+        local sel = w.sel
+        if not sel then return end
+        EP.SetRaidCDOption(sel.modKey, "personalDefensives",
+            (not EP.GetRaidCDOption(sel.modKey, "personalDefensives")) or nil)
+        if w.owner then w.owner:Refresh() end
+    end)
+    Tooltip(w.defCheck, "On every very heavy moment, NSRT shows a text reminder to the whole raid. This uses NSRT's tag:everyone and text: fields: try it on a pull before relying on it.")
+    return w
+end
+
+local function MomentRow(w, i)
+    local row = w.rows[i]
+    if row then return row end
+    row = CreateFrame("Frame", nil, w.content)
+    row:SetHeight(LANE.MOMENT_ROW)
+    row.bg = row:CreateTexture(nil, "BACKGROUND")
+    row.bg:SetAllPoints()
+    row.strip = row:CreateTexture(nil, "BORDER")
+    row.strip:SetPoint("TOPLEFT", 0, -2)
+    row.strip:SetPoint("BOTTOMLEFT", 0, 2)
+    row.strip:SetWidth(3)
+    local function Cell(x, width, role)
+        local fs = Typeset(row:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall"), role or "text")
+        fs:SetPoint("LEFT", x, 0)
+        if width then fs:SetWidth(width) end
+        fs:SetJustifyH("LEFT")
+        if fs.SetWordWrap then fs:SetWordWrap(false) end
+        return fs
+    end
+    row.time = Cell(10, 90, "time")
+    row.level = Cell(104, 110)
+    row.boss = Cell(218, 140)
+    row.cds = Cell(362, nil)
+    row.add = Button(row, L["Add a CD"], 100, 22, false, MEDIA .. "UI\\plus")
+    row.add:SetPoint("RIGHT", -4, 0)
+    row.cds:SetPoint("RIGHT", row.add, "LEFT", -8, 0)
+    w.rows[i] = row
+    return row
+end
+
+function LANE.UpdateMomentsWindow(w)
+    local sel = w.sel
+    ReText(w.title, L["Danger moments"])
+    local moments = sel and EP.GetDangerMoments(sel.encID, sel.difficulty)
+    ReText(w.sub, sel and (EP.GetEncounterDisplayName(sel.encID) .. " — "
+        .. L[sel.difficulty] .. " — " .. L["the moments where the raid takes heavy damage, and the raid cooldowns placed on them."]) or "")
+    local width = math.max((w.scroll:GetWidth() or 0), 200)
+    w.content:SetWidth(width)
+    local shown = 0
+    for i, m in ipairs(moments or {}) do
+        shown = i
+        local row = MomentRow(w, i)
+        row:Show(); row:ClearAllPoints()
+        row:SetPoint("TOPLEFT", 0, -(i - 1) * (LANE.MOMENT_ROW + 2))
+        row:SetPoint("RIGHT", w.content, "RIGHT", 0, 0)
+        local lines = EP.GetMomentLines(sel.modKey, m)
+        local cover = #lines
+        local c = LANE.CoverColor(cover, m.need)
+        row.bg:SetColorTexture(c[1], c[2], c[3], 0.07)
+        row.strip:SetColorTexture(c[1], c[2], c[3], 1)
+        row.time:SetText(FormatTime(m.from) .. "-" .. FormatTime(m.to))
+        Tint(row.time, P.accent)
+        local r, g, b = LANE.DamageColor(m.peak)
+        ReText(row.level, (m.level == 3 and L["Very heavy damage"])
+            or (m.level == 2 and L["Heavy damage"]) or L["Moderate damage"])
+        row.level:SetTextColor(r, g, b)
+        ReText(row.boss, m.bossSpell and C_Spell.GetSpellName(m.bossSpell) or "—")
+        Tint(row.boss, P.bossLine or P.textDim)
+        local parts = {}
+        for _, line in ipairs(lines) do
+            local who = (type(line.target) == "string" and line.target ~= "")
+                and line.target or ColorText(L["Name needed"], P.warning)
+            parts[#parts + 1] = (C_Spell.GetSpellName(line.spellid) or tostring(line.spellid))
+                .. " (" .. who .. ")"
+        end
+        if parts[1] then
+            ReText(row.cds, ("%d/%d  "):format(cover, m.need) .. table.concat(parts, ", "))
+            Tint(row.cds, P.text)
+        else
+            ReText(row.cds, L["No cooldown"])
+            Tint(row.cds, P.damageHigh)
+        end
+        row.add:SetText(L["Add a CD"])
+        row.add:SetShown(cover < m.need)
+        local index = m.index
+        row.add:SetScript("OnClick", function()
+            local cur = w.sel
+            if not cur then return end
+            local _, assigned = EP.AddRaidCDToMoment(cur.modKey, cur.encID, cur.difficulty, index)
+            if not assigned then
+                MomentsPrint(L["No free raid cooldown in your group for this moment: an empty line was added, pick the spell and the player."])
+            end
+            if w.owner then w.owner:Refresh() end
+        end)
+        Tooltip(row.add, "Adds the best free healing or damage reduction raid cooldown of your group, just before this moment. Saved in your Raid CD plan.")
+    end
+    for j = shown + 1, #w.rows do w.rows[j]:Hide() end
+    w.content:SetHeight(math.max(shown * (LANE.MOMENT_ROW + 2), 1))
+    w.empty:SetShown(shown == 0)
+    ReText(w.empty, L["No raid damage data for this boss and difficulty."])
+
+    local on = sel and EP.GetRaidCDOption(sel.modKey, "personalDefensives") and true or false
+    w.defCheck:SetChecked(on)
+    ReText(w.defLabel, L["Remind the whole raid to use a personal defensive on very heavy moments"])
+    w.cdButton:SetText(L["Cooldowns"])
+end
+
+--[[ Fenetre « Temps de recharge » (Raid CD) ---------------------------------
+  Une ligne par couple (joueur, sort) : la recharge utilisee par la
+  verification et le remplissage, sa provenance, et un champ pour la saisir
+  a la main (EP.SetRaidCDCooldownOverride). Vide + Entree = retour a la
+  valeur automatique. Voir EP.GetRaidCDCooldown pour l'ordre de priorite.
+------------------------------------------------------------------------]]
+
+LANE.CD_ROW = 26
+
+-- Libelle et couleur de la provenance d'une recharge (EP.GetRaidCDCooldown).
+function LANE.CDSourceLabel(source)
+    if source == "manual" then return L["typed by hand"], P.accent end
+    if source == "openraid" then return "Details!", P.success end
+    if source == "default" then return L["default"], P.textFaint end
+    return L["unknown"], P.warning
+end
+
+function LANE.CreateCooldownsWindow()
+    local w = CreateFrame("Frame", "NSRTAutoRemindersCooldowns", UIParent, "BackdropTemplate")
+    w:SetSize(560, 420)
+    w:SetPoint("CENTER", 0, 0)
+    w:SetFrameStrata("DIALOG")
+    w:SetToplevel(true)
+    w:SetClampedToScreen(true)
+    w:SetMovable(true)
+    w:EnableMouse(true)
+    w:RegisterForDrag("LeftButton")
+    w:SetScript("OnDragStart", w.StartMoving)
+    w:SetScript("OnDragStop", w.StopMovingOrSizing)
+    RoundedBox(w, "BACKGROUND", P.panel, P.border, CARD_R)
+    tinsert(UISpecialFrames, "NSRTAutoRemindersCooldowns")
+
+    w.title = Typeset(w:CreateFontString(nil, "OVERLAY", "GameFontNormalLarge"), "section")
+    w.title:SetPoint("TOPLEFT", 14, -12)
+    Tint(w.title, P.text)
+    w.sub = Typeset(w:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall"), "hint")
+    w.sub:SetPoint("TOPLEFT", w.title, "BOTTOMLEFT", 0, -4)
+    w.sub:SetPoint("RIGHT", -40, 0)
+    w.sub:SetJustifyH("LEFT")
+    Tint(w.sub, P.textFaint)
+    w.close = CreateFrame("Button", nil, w, "UIPanelCloseButton")
+    w.close:SetPoint("TOPRIGHT", -4, -4)
+
+    w.scroll = CreateFrame("ScrollFrame", nil, w, "UIPanelScrollFrameTemplate")
+    w.scroll:SetPoint("TOPLEFT", 10, -70)
+    w.scroll:SetPoint("BOTTOMRIGHT", -30, 12)
+    w.content = CreateFrame("Frame", nil, w.scroll)
+    w.content:SetSize(1, 1)
+    w.scroll:SetScrollChild(w.content)
+    w.rows = {}
+    w.empty = Typeset(w:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall"), "hint")
+    w.empty:SetPoint("CENTER", w.scroll, "CENTER", 0, 0)
+    Tint(w.empty, P.textFaint)
+    return w
+end
+
+local function CooldownRow(w, i)
+    local row = w.rows[i]
+    if row then return row end
+    row = CreateFrame("Frame", nil, w.content)
+    row:SetHeight(LANE.CD_ROW)
+    row.name = Typeset(row:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall"), "text")
+    row.name:SetPoint("LEFT", 6, 0)
+    row.name:SetWidth(120)
+    row.name:SetJustifyH("LEFT")
+    row.icon = row:CreateTexture(nil, "ARTWORK")
+    row.icon:SetSize(16, 16)
+    row.icon:SetPoint("LEFT", 130, 0)
+    row.icon:SetTexCoord(0.08, 0.92, 0.08, 0.92)
+    row.spell = Typeset(row:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall"), "text")
+    row.spell:SetPoint("LEFT", row.icon, "RIGHT", 6, 0)
+    row.spell:SetWidth(170)
+    row.spell:SetJustifyH("LEFT")
+    if row.spell.SetWordWrap then row.spell:SetWordWrap(false) end
+    row.source = Typeset(row:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall"), "hint")
+    row.source:SetPoint("LEFT", 330, 0)
+    row.source:SetWidth(90)
+    row.source:SetJustifyH("LEFT")
+    row.box = CreateFrame("EditBox", nil, row, "InputBoxTemplate")
+    row.box:SetSize(52, 20)
+    row.box:SetPoint("LEFT", 426, 0)
+    row.box:SetAutoFocus(false)
+    row.box:SetNumeric(true)
+    row.box:SetMaxLetters(3)
+    row.box:SetFontObject("GameFontHighlightSmall")
+    StyleSearchBox(row.box)
+    row.unit = Typeset(row:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall"), "hint")
+    row.unit:SetPoint("LEFT", row.box, "RIGHT", 4, 0)
+    row.unit:SetText("s")
+    Tint(row.unit, P.textFaint)
+    local function Apply(box)
+        local entry = row.entry
+        if not entry then return end
+        local text = box:GetText()
+        -- Champ vide, ou la valeur automatique retapee : pas de valeur a la
+        -- main, l'automatique reprend la main.
+        local v = tonumber(text)
+        local auto = (entry.source ~= "manual") and entry.cd or nil
+        if not v or (auto and v == auto) then v = nil end
+        EP.SetRaidCDCooldownOverride(entry.name, entry.spellID, v)
+        box:ClearFocus()
+        if w.owner then w.owner:Refresh() end
+        LANE.UpdateCooldownsWindow(w)
+    end
+    row.box:SetScript("OnEnterPressed", Apply)
+    row.box:SetScript("OnEscapePressed", function(box)
+        box:ClearFocus()
+        LANE.UpdateCooldownsWindow(w)
+    end)
+    w.rows[i] = row
+    return row
+end
+
+function LANE.UpdateCooldownsWindow(w)
+    ReText(w.title, L["Cooldowns"])
+    ReText(w.sub, L["Cooldown used for each player's raid cooldowns. Talents change it: Details! sends the real value when the player has it installed, otherwise type it by hand (empty + Enter = automatic value). Saved for the whole season."])
+    local sel = w.owner and w.owner.raidCDSel
+    local entries = EP.GetRaidCDCooldownEntries(sel and sel.modKey)
+    w.content:SetWidth(math.max(w.scroll:GetWidth() or 0, 200))
+    for i, e in ipairs(entries) do
+        local row = CooldownRow(w, i)
+        row.entry = e
+        row:Show(); row:ClearAllPoints()
+        row:SetPoint("TOPLEFT", 0, -(i - 1) * (LANE.CD_ROW + 2))
+        row:SetPoint("RIGHT", w.content, "RIGHT", 0, 0)
+        -- Le nom n'est repete que sur la premiere ligne d'un joueur.
+        local prev = entries[i - 1]
+        local same = prev and prev.name:lower() == e.name:lower()
+        ReText(row.name, same and "" or e.name)
+        Tint(row.name, P.text)
+        row.icon:SetTexture(C_Spell.GetSpellTexture(e.spellID) or 134400)
+        ReText(row.spell, C_Spell.GetSpellName(e.spellID) or tostring(e.spellID))
+        Tint(row.spell, P.textDim)
+        local label, color = LANE.CDSourceLabel(e.source)
+        ReText(row.source, label)
+        Tint(row.source, color)
+        if not row.box:HasFocus() then
+            row.box:SetText(e.cd and tostring(e.cd) or "")
+        end
+    end
+    for j = #entries + 1, #w.rows do w.rows[j]:Hide(); w.rows[j].entry = nil end
+    w.content:SetHeight(math.max(#entries * (LANE.CD_ROW + 2), 1))
+    w.empty:SetShown(#entries == 0)
+    ReText(w.empty, L["No raid cooldown in your group or in this plan yet."])
+end
+
+function LANE.ToggleCooldownsWindow(owner)
+    local w = LANE.cooldownsWindow
+    if w and w:IsShown() then w:Hide() return end
+    if not w then
+        w = LANE.CreateCooldownsWindow()
+        LANE.cooldownsWindow = w
+        local moments = LANE.momentsWindow
+        if moments then
+            w:ClearAllPoints()
+            w:SetPoint("TOPLEFT", moments, "BOTTOMLEFT", 0, -8)
+        end
+    end
+    w.owner = owner
+    w:SetFrameLevel(owner:GetFrameLevel() + 45)
+    w:Show()
+    LANE.UpdateCooldownsWindow(w)
+end
+
+-- Ouvre (ou ferme) la fenetre pour la selection Raid CD de `owner`.
+function LANE.ToggleMomentsWindow(owner)
+    local w = LANE.momentsWindow
+    if w and w:IsShown() then w:Hide() return end
+    if not w then
+        w = LANE.CreateMomentsWindow()
+        LANE.momentsWindow = w
+        -- A droite de la fenetre principale la premiere fois.
+        w:ClearAllPoints()
+        w:SetPoint("TOPLEFT", owner, "TOPRIGHT", 8, 0)
+    end
+    w.owner = owner
+    w.sel = owner.raidCDSel
+    w:SetFrameLevel(owner:GetFrameLevel() + 40)
+    w:Show()
+    LANE.UpdateMomentsWindow(w)
+end
+
+-- Appele a chaque Refresh : suit la selection, se ferme hors Raid CD.
+function LANE.SyncMomentsWindow(owner)
+    -- La fenetre des recharges suit aussi : un joueur qui rejoint le groupe
+    -- ou une ligne nommee ajoutent des couples (joueur, sort).
+    local cdw = LANE.cooldownsWindow
+    if cdw and cdw:IsShown() then
+        if owner.raidCDSel then LANE.UpdateCooldownsWindow(cdw) else cdw:Hide() end
+    end
+    local w = LANE.momentsWindow
+    if not (w and w:IsShown()) then return end
+    if not owner.raidCDSel then w:Hide() return end
+    w.owner = owner
+    w.sel = owner.raidCDSel
+    LANE.UpdateMomentsWindow(w)
+end
+
+-- Bouton « Remplir avec mon raid » : demande confirmation, puis remplit.
+function LANE.FillFromRoster(owner)
+    local sel = owner.raidCDSel
+    if not sel then return end
+    if InCombatLockdown() then
+        MomentsPrint(L["Not available during combat."])
+        return
+    end
+    local result, reason, unknown = EP.FillRaidCDFromRoster(sel.modKey, sel.encID, sel.difficulty)
+    if not result then
+        if reason == "nomoments" then
+            MomentsPrint(L["No raid damage data for this boss and difficulty."])
+        else
+            MomentsPrint(L["No healing or damage reduction raid cooldown found in your group."])
+        end
+    else
+        MomentsPrint(L["%d raid cooldowns placed on %d danger moments, from %d players."]:format(
+            result.placed, result.moments, result.members))
+        if result.short > 0 then
+            MomentsPrint(L["%d moments still lack cooldowns: add them by hand."]:format(result.short))
+        end
+        unknown = result.unknown
+    end
+    if unknown and unknown[1] then
+        MomentsPrint(L["Unknown spec (healer priest, Discipline or Holy?): %s. Inspect them, or place their cooldowns by hand."]:format(
+            table.concat(unknown, ", ")))
+    end
+    owner:Refresh()
+end
+
 --[[ Fenêtre principale -------------------------------------------------------]]
 
 local function CreateMainWindow()
@@ -2197,6 +2603,31 @@ local function CreateMainWindow()
         local raidCD = EP.IsRaidCDModKey and EP.IsRaidCDModKey(modKey)
         EP.AddCustomLine(modKey, (not raidCD) and EP.GetCurrentSpecID() or nil)
         f:Refresh()
+    end)
+
+    -- Raid CD seulement : remplir selon la compo, et la liste des moments
+    -- dangereux (voir LANE.FillFromRoster et LANE.ToggleMomentsWindow).
+    f.fillRoster = Button(f.details.toolbar, L["Fill with my raid"], 170, CTRL_SIZE, false, MEDIA .. "UI\\sword")
+    f.fillRoster:SetPoint("LEFT", f.addLineButton, "RIGHT", 8, 0)
+    f.fillRoster:Hide()
+    Tooltip(f.fillRoster, "Reads your group and places its healing and damage reduction raid cooldowns on the danger moments, biggest moments first, respecting cooldowns. External and other cooldowns are kept.")
+    StaticPopupDialogs["NSRTAUTOREMINDERS_FILL_RAIDCD"] = {
+        text = L["Fill this plan with your group's raid cooldowns?\n\nThe healing and damage reduction raid cooldowns of the plan are replaced. External and other cooldowns are kept. \"Reset all\" brings back the original plan."],
+        button1 = L["Apply"],
+        button2 = L["Cancel"],
+        OnAccept = function() LANE.FillFromRoster(f) end,
+        timeout = 0, whileDead = true, hideOnEscape = true, preferredIndex = 3,
+    }
+    f.fillRoster:SetScript("OnClick", function()
+        if f.raidCDSel then StaticPopup_Show("NSRTAUTOREMINDERS_FILL_RAIDCD") end
+    end)
+
+    f.momentsButton = Button(f.details.toolbar, L["Danger moments"], 170, CTRL_SIZE, false, MEDIA .. "UI\\warning")
+    f.momentsButton:SetPoint("LEFT", f.fillRoster, "RIGHT", 8, 0)
+    f.momentsButton:Hide()
+    Tooltip(f.momentsButton, "The written list of the moments where the raid takes heavy damage, with the raid cooldowns placed on each one.")
+    f.momentsButton:SetScript("OnClick", function()
+        if f.raidCDSel then LANE.ToggleMomentsWindow(f) end
     end)
 
     f.details.track = CreateFrame("Frame", nil, f.details, "BackdropTemplate")
@@ -2857,6 +3288,10 @@ local function CreateMainWindow()
             self.resetMods:Hide()
             self.tagMode:Hide()
             self.addLineButton:Hide()
+            self.fillRoster:Hide()
+            self.momentsButton:Hide()
+            self.raidCDSel = nil
+            LANE.SyncMomentsWindow(self)
             self.details.toolbar:Reflow()
             return
         end
@@ -2874,6 +3309,12 @@ local function CreateMainWindow()
         local modKey = EP.GetModKeyForSelection(encID, entry)
         -- Plan Raid CD : modifications sauvegardees, CD de toutes les classes.
         local raidCD = EP.IsRaidCDModKey and EP.IsRaidCDModKey(modKey) or false
+        -- Raid CD : lignes lancees alors que le sort est encore en recharge
+        -- (EP.GetRaidCDConflicts), pour la liste et les marques de la frise.
+        -- Rangees sur self.details, pas dans un local : cette fonction frole
+        -- la limite de variables locales de Lua 5.1.
+        self.details.cdConflicts = raidCD and EP.GetRaidCDConflicts
+            and EP.GetRaidCDConflicts(modKey) or nil
         local reminders, difficulty, titleText, authorText
         -- Duree REELLE du combat : la piste va jusqu'a la fin du pull, pas
         -- jusqu'au dernier rappel. `bounds` ne sert qu'a recoller les donnees
@@ -3055,13 +3496,15 @@ local function CreateMainWindow()
                     local group = byID[sid]
                     if not group then
                         group = { label = C_Spell.GetSpellName(sid) or tostring(sid),
-                                  spellid = sid, times = {}, who = {}, mine = true }
+                                  spellid = sid, times = {}, who = {}, clash = {}, mine = true }
                         byID[sid] = group
                         table.insert(mine, group)
                     end
                     table.insert(group.times, r.time or 0)
                     group.who[#group.times] = (type(r.target) == "string"
                         and r.target ~= "") and r.target or false
+                    group.clash[#group.times] = self.details.cdConflicts
+                        and r.lineKey and self.details.cdConflicts[r.lineKey] or false
                 end
             end
             local function ByFirst(a, b)
@@ -3100,6 +3543,15 @@ local function CreateMainWindow()
             self.details.toolbar.addLine = self.addLineButton
         end
         self.details.toolbar:Reflow()
+        -- Raid CD : selection courante pour les boutons « Remplir avec mon
+        -- raid » / « Moments dangereux » et la fenetre des moments.
+        self.raidCDSel = raidCD and { modKey = modKey, encID = encID,
+            difficulty = difficulty } or nil
+        self.fillRoster:SetText(L["Fill with my raid"])
+        self.momentsButton:SetText(L["Danger moments"])
+        self.fillRoster:SetShown(raidCD and true or false)
+        self.momentsButton:SetShown(raidCD and true or false)
+        LANE.SyncMomentsWindow(self)
 
         local lo, hi = TimeBounds(reminders)
         -- Les pistes peuvent aller plus loin que le dernier rappel : sans ca,
@@ -3588,7 +4040,8 @@ local function CreateMainWindow()
                             mark.icon:SetTexture(texture)
                             table.insert(hits, { x = x - LANE.LABEL, y = laneTop,
                                 id = group.spellid, t = t,
-                                raidCD = raidCD, who = who })
+                                raidCD = raidCD, who = who,
+                                clash = group.clash and group.clash[ti] or nil })
                         else
                             mark.icon:Hide()
                         end
@@ -3604,7 +4057,11 @@ local function CreateMainWindow()
                                 -- sur la regle : c'est l'info qui manque sur
                                 -- la frise. Personne : signale en orange.
                                 mark.at:SetText(who or L["Name needed"])
-                                Tint(mark.at, who and P.textDim or P.warning)
+                                -- Encore en recharge : orange aussi, comme
+                                -- un nom manquant — le joueur ne pourra pas
+                                -- le lancer a ce moment-la.
+                                local clash = group.clash and group.clash[ti]
+                                Tint(mark.at, (who and not clash) and P.textDim or P.warning)
                             else
                                 mark.at:SetText(FormatTime(t))
                                 Tint(mark.at, P.textDim)
@@ -3706,6 +4163,16 @@ local function CreateMainWindow()
                                     else
                                         GameTooltip:AddLine(L["No player assigned yet"],
                                             P.warning[1], P.warning[2], P.warning[3])
+                                    end
+                                    if best.clash then
+                                        GameTooltip:AddLine(L["On cooldown until %s"]:format(
+                                            FormatTime(best.clash.readyAt)),
+                                            P.warning[1], P.warning[2], P.warning[3])
+                                        if best.clash.cd then
+                                            GameTooltip:AddLine(L["Cooldown used: %d s (%s)"]:format(
+                                                best.clash.cd, (LANE.CDSourceLabel(best.clash.source))),
+                                                P.textDim[1], P.textDim[2], P.textDim[3])
+                                        end
                                     end
                                 end
                                 GameTooltip:Show()
@@ -4351,6 +4818,14 @@ local function CreateMainWindow()
                 Tint(line.text, P.text)
                 local touched = displaySpellID ~= reminder.spellid or not displaySpellID
                 Tint(line.time, touched and P.accent or P.textDim)
+                -- Raid CD : sort encore en recharge a ce moment-la.
+                local clash = lineKey and self.details.cdConflicts
+                    and self.details.cdConflicts[lineKey]
+                if clash then
+                    ReText(line.text, displayName .. "  |TInterface\\DialogFrame\\UI-Dialog-Icon-AlertNew:0|t "
+                        .. L["On cooldown until %s"]:format(FormatTime(clash.readyAt)))
+                    Tint(line.text, P.warning)
+                end
             end
 
             -- Les capacites du boss sont dans les pistes, pas dans la liste :

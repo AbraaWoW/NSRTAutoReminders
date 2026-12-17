@@ -3,7 +3,39 @@
 ## v15.0.4
 
 - Data update (WoW Timeline) - 2026-12-15 08:51 UTC
+### Added
+- **Raid CD — danger moments**: the raid damage chart now highlights the moments where the
+  raid takes heavy damage. Each one is tinted green (enough raid cooldowns), orange (not
+  enough) or red (none), and hovering it shows when it happens, how strong it is, the boss
+  ability behind it and how many cooldowns are placed versus recommended.
+- **Raid CD — Danger moments window**: the same moments as a written list, with the
+  cooldowns (and players) placed on each one, and an **Add a CD** button on every moment
+  that lacks cooldowns.
+- **Raid CD — Fill with my raid**: reads your group and places its healing and damage
+  reduction raid cooldowns on the danger moments, biggest moments first, respecting
+  cooldowns. External and other cooldowns are kept; **Reset all** brings back the
+  original plan. A healer priest whose spec is unknown (not inspected) is reported so you
+  can place their cooldowns by hand.
+- **Raid CD — cooldown check**: a cooldown planned while it is still on cooldown for that
+  player is shown in orange, with the time it comes back.
+- **Raid CD — cooldowns per player, talents included**: when a player has **Details!**,
+  the real cooldown they send (talents included) is used. Otherwise, type it by hand in
+  the new **Cooldowns** window (from the Danger moments window), once per player and
+  spell for the whole season. The cooldown check and **Fill with my raid** both use it.
+- **Raid CD — personal defensive reminder** (optional, off by default): on very heavy
+  moments, NSRT shows a text reminder to the whole raid. Test it on a pull first.
+- **Raid CD — new cooldowns**: Healing Tide Totem, Power Word: Barrier, Incarnation: Tree of
+  Life, Revival, Invoke Yu'lon, Invoke Chi-Ji (Mistweaver monks are now covered), and the
+  external cooldowns Pain Suppression, Ironbark, Life Cocoon, Blessing of Protection,
+  Blessing of Spellwarding, Spatial Paradox, Innervate and Power Infusion.
+
 ### Changed
+- **Raid CD**: cooldowns are sorted into four groups: healer raid cooldowns, raid damage
+  reduction, externals, and others. The spell menu lists them in that order. The "others"
+  (Avenging Wrath, Tip the Scales, Stasis, Time Spiral, Blessing of Freedom, Stampeding
+  Roar, Wind Rush Totem) are no longer placed in the suggested plan, but you can still add
+  them by hand.
+- Personal CD does not change.
 - The **WoW Timeline (Top Logs)** source is now called **Personal CD**, next to **Raid CD**.
   Only the name changes: same data, and your settings are kept.
 - **Raid CD**: the Mythic plan now comes first, before Heroic.
@@ -18,7 +50,40 @@
 
 ### Français
 
+#### Ajouts
+- **Raid CD — moments dangereux** : la carte des dégâts du raid met en évidence les moments
+  où le raid prend de gros dégâts. Chacun est teinté en vert (assez de CD de raid), orange
+  (pas assez) ou rouge (aucun), et son survol indique quand il arrive, sa force, la
+  capacité du boss qui le cause et le nombre de CD placés par rapport au nombre conseillé.
+- **Raid CD — fenêtre Moments dangereux** : les mêmes moments sous forme de liste écrite,
+  avec les CD (et les joueurs) placés sur chacun, et un bouton **Ajouter un CD** sur chaque
+  moment qui en manque.
+- **Raid CD — Remplir avec mon raid** : lit votre groupe et place ses CD de raid de soin et
+  de réduction de dégâts sur les moments dangereux, les plus forts d'abord, en respectant
+  les temps de recharge. Les CD externes et les autres sont conservés ; **Tout
+  réinitialiser** rend le plan d'origine. Un prêtre heal dont la spé est inconnue (non
+  inspecté) est signalé, pour placer ses CD à la main.
+- **Raid CD — vérification des recharges** : un CD prévu alors qu'il est encore en
+  recharge pour ce joueur s'affiche en orange, avec l'heure à laquelle il revient.
+- **Raid CD — recharges par joueur, talents compris** : quand un joueur a **Details!**, la
+  vraie recharge qu'il envoie (talents compris) est utilisée. Sinon, saisissez-la à la main
+  dans la nouvelle fenêtre **Temps de recharge** (depuis la fenêtre Moments dangereux),
+  une fois par joueur et par sort pour toute la saison. La vérification des recharges et
+  **Remplir avec mon raid** l'utilisent.
+- **Raid CD — rappel défensif perso** (option, désactivée par défaut) : sur les moments
+  très forts, NSRT affiche un rappel texte à tout le raid. À tester sur un pull d'abord.
+- **Raid CD — nouveaux CD** : Healing Tide Totem, Power Word: Barrier, Incarnation: Tree of
+  Life, Revival, Invoke Yu'lon, Invoke Chi-Ji (les moines Tisse-brume sont enfin couverts),
+  et les CD externes Pain Suppression, Ironbark, Life Cocoon, Blessing of Protection,
+  Blessing of Spellwarding, Spatial Paradox, Innervate et Power Infusion.
+
 #### Modifications
+- **Raid CD** : les CD sont rangés en quatre groupes : CD de raid des healers, réduction de
+  dégâts de raid, externes et autres. Le menu de sorts suit cet ordre. Les « autres »
+  (Avenging Wrath, Tip the Scales, Stasis, Time Spiral, Blessing of Freedom, Stampeding
+  Roar, Wind Rush Totem) ne sont plus placés dans le plan proposé, mais restent ajoutables
+  à la main.
+- Personal CD ne change pas.
 - La source **WoW Timeline (Top Logs)** s'appelle maintenant **Personal CD**, à côté de
   **Raid CD**. Seul le nom change : mêmes données, et vos réglages sont conservés.
 - **Raid CD** : le plan Mythique passe en premier, avant l'Héroïque.

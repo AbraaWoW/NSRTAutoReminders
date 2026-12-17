@@ -915,6 +915,22 @@ function EP.ResetModifiers(key)
     GetModifiers(key)[key] = nil
 end
 
+-- Reglages d'un plan Raid CD (ex. rappel « defensif perso »), sauvegardes
+-- a part des modificateurs : « Tout reinitialiser » rend le plan d'origine
+-- sans eteindre une option que le raid lead a choisie.
+function EP.GetRaidCDOption(key, name)
+    local all = key and DB().raidCDOptions
+    return all and all[key] and all[key][name] or nil
+end
+
+function EP.SetRaidCDOption(key, name, value)
+    if not key then return end
+    local db = DB()
+    db.raidCDOptions = db.raidCDOptions or {}
+    db.raidCDOptions[key] = db.raidCDOptions[key] or {}
+    db.raidCDOptions[key][name] = value
+end
+
 -- Premiere ouverture d'un plan Raid CD : ses CD d'origine deviennent des
 -- lignes ajoutees (temps, sort et joueur portes par la ligne elle-meme),
 -- donc modifiables une par une et sauvegardees. Ne fait rien si le plan a
@@ -1713,6 +1729,25 @@ local function BuildFullNoteString(encID, note, modKey)
     for _, custom in ipairs(EP.GetCustomLines(modKey)) do
         if custom.spellid and custom.target and not (deletedLines and deletedLines[custom.lineKey]) then
             EmitLine(custom.time, nil, custom.target, custom.spellid)
+        end
+    end
+
+    -- Raid CD, option « defensif perso » : sur chaque moment de degats TRES
+    -- fort, un rappel texte pour TOUT le raid (tag:everyone), sans sort.
+    -- Format NSRT (tag:everyone, text:) non verifie dans le code de NSRT :
+    -- l'option est donc eteinte par defaut. Le texte ne doit contenir ni
+    -- « ; » ni retour a la ligne, qui casseraient la ligne de note.
+    if EP.IsRaidCDModKey(modKey) and EP.GetRaidCDOption(modKey, "personalDefensives")
+        and EP.GetDangerMoments then
+        local text = tostring(L["Personal defensive!"]):gsub("[;\r\n]", " ")
+        for _, m in ipairs(EP.GetDangerMoments(encID, note.difficulty) or {}) do
+            if m.level == 3 then
+                local ph, rel = EP.SplitPhase(m.from, bounds)
+                lines[#lines + 1] = table.concat({
+                    ("time:%d"):format(rel), "ph:" .. FormatPhase(ph),
+                    "tag:everyone", "text:" .. text,
+                }, ";") .. ";"
+            end
         end
     end
 

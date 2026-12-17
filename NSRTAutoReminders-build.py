@@ -3209,6 +3209,34 @@ query RaidCDDamage($code: String!, $fid: Int!) {
 """
 
 RAIDCD_DAMAGE_STEP = 5   # secondes par case de la bande des degats
+_RAIDCD_GRAPH_LOGGED = False
+
+
+def raidcd_log_graph_shape(code, fid, graph, body, series, totals, start, end):
+    """Diagnostic, UNE fois par run : la forme de la reponse `graph` de WCL.
+
+    Les courbes Heroique sortent a plus de moitie a zero (avertissement de
+    raidcd_damage_profile) : soit le raid ne prend rien, soit la reponse est
+    mal lue (pointStart en temps de report ou de combat, intervalle, serie
+    « Total » absente...). Ces lignes disent laquelle, sans rien changer
+    au calcul."""
+    global _RAIDCD_GRAPH_LOGGED
+    if _RAIDCD_GRAPH_LOGGED:
+        return
+    _RAIDCD_GRAPH_LOGGED = True
+    print(f"[DIAG] Raid CD graph {code}#{fid} : clés {sorted(graph)[:8]}, "
+          f"corps {sorted(body)[:8]}, {len(series)} série(s), "
+          f"Total={'oui' if totals else 'non'}, combat {start}..{end} ms "
+          f"({(end - start) / 1000:.0f} s)")
+    for s in series[:4]:
+        data = s.get("data") or []
+        first = data[0] if data else None
+        nonzero = sum(1 for p in data
+                      if (p[1] if isinstance(p, (list, tuple)) and len(p) >= 2 else p)
+                      not in (0, None))
+        print(f"[DIAG]   série « {s.get('name')} » : pointStart={s.get('pointStart')}, "
+              f"pointInterval={s.get('pointInterval')}, {len(data)} points "
+              f"({nonzero} non nuls), 1er point={first!r}")
 
 
 def raidcd_fetch_damage(token, code, fid, start, end):
@@ -3237,6 +3265,7 @@ def raidcd_fetch_damage(token, code, fid, start, end):
     body = graph.get("data") if isinstance(graph.get("data"), dict) else graph
     series = [s for s in (body.get("series") or []) if isinstance(s, dict)]
     totals = [s for s in series if str(s.get("name", "")).lower() == "total"]
+    raidcd_log_graph_shape(code, fid, graph, body, series, totals, start, end)
     series = totals[:1] or series
     seconds = max(1, int((end - start) / 1000) + 1)
     acc = [0.0] * seconds

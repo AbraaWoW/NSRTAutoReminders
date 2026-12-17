@@ -159,23 +159,25 @@ end
 
 EP.RaidCDSpells = {
     -- heal : CD de raid des healers, par spe
-    { id = 98008,  class = "SHAMAN",      group = "heal" },     -- Spirit Link Totem
-    { id = 108280, class = "SHAMAN",      group = "heal" },     -- Healing Tide Totem
-    { id = 114052, class = "SHAMAN",      group = "heal" },     -- Ascendance (Restauration)
-    { id = 31821,  class = "PALADIN",     group = "heal" },     -- Aura Mastery
-    { id = 62618,  class = "PRIEST",      group = "heal" },     -- Power Word: Barrier
-    { id = 421453, class = "PRIEST",      group = "heal" },     -- Ultimate Penitence
-    { id = 472433, class = "PRIEST",      group = "heal" },     -- Evangelism
-    { id = 64843,  class = "PRIEST",      group = "heal" },     -- Divine Hymn
-    { id = 200183, class = "PRIEST",      group = "heal" },     -- Apotheosis
-    { id = 740,    class = "DRUID",       group = "heal" },     -- Tranquility
-    { id = 33891,  class = "DRUID",       group = "heal" },     -- Incarnation: Tree of Life
-    { id = 391528, class = "DRUID",       group = "heal" },     -- Convoke the Spirits
-    { id = 115310, class = "MONK",        group = "heal" },     -- Revival
-    { id = 322118, class = "MONK",        group = "heal" },     -- Invoke Yu'lon, the Jade Serpent
-    { id = 325197, class = "MONK",        group = "heal" },     -- Invoke Chi-Ji, the Red Crane
-    { id = 374227, class = "EVOKER",      group = "heal" },     -- Zephyr
-    { id = 363534, class = "EVOKER",      group = "heal" },     -- Rewind
+    -- `spec` : la spe qui a ce sort (SpecID). Sert au remplissage selon la
+    -- compo (EP.FillRaidCDFromRoster) ; sans `spec`, toute la classe l'a.
+    { id = 98008,  class = "SHAMAN",      group = "heal", spec = 264 },  -- Spirit Link Totem
+    { id = 108280, class = "SHAMAN",      group = "heal", spec = 264 },  -- Healing Tide Totem
+    { id = 114052, class = "SHAMAN",      group = "heal", spec = 264 },  -- Ascendance (Restauration)
+    { id = 31821,  class = "PALADIN",     group = "heal", spec = 65 },   -- Aura Mastery
+    { id = 62618,  class = "PRIEST",      group = "heal", spec = 256 },  -- Power Word: Barrier
+    { id = 421453, class = "PRIEST",      group = "heal", spec = 256 },  -- Ultimate Penitence
+    { id = 472433, class = "PRIEST",      group = "heal", spec = 256 },  -- Evangelism
+    { id = 64843,  class = "PRIEST",      group = "heal", spec = 257 },  -- Divine Hymn
+    { id = 200183, class = "PRIEST",      group = "heal", spec = 257 },  -- Apotheosis
+    { id = 740,    class = "DRUID",       group = "heal", spec = 105 },  -- Tranquility
+    { id = 33891,  class = "DRUID",       group = "heal", spec = 105 },  -- Incarnation: Tree of Life
+    { id = 391528, class = "DRUID",       group = "heal", spec = 105 },  -- Convoke the Spirits
+    { id = 115310, class = "MONK",        group = "heal", spec = 270 },  -- Revival
+    { id = 322118, class = "MONK",        group = "heal", spec = 270 },  -- Invoke Yu'lon, the Jade Serpent
+    { id = 325197, class = "MONK",        group = "heal", spec = 270 },  -- Invoke Chi-Ji, the Red Crane
+    { id = 374227, class = "EVOKER",      group = "heal", spec = 1468 }, -- Zephyr
+    { id = 363534, class = "EVOKER",      group = "heal", spec = 1468 }, -- Rewind
     -- raid : reduction de degats de raid, hors healers
     { id = 97462,  class = "WARRIOR",     group = "raid" },     -- Rallying Cry
     { id = 51052,  class = "DEATHKNIGHT", group = "raid" },     -- Anti-Magic Zone
@@ -380,4 +382,394 @@ function EP.GetRaidMemberClass(name)
         end
     end
     return nil
+end
+
+--[[ Temps de recharge -----------------------------------------------------
+  Une ligne est IMPOSSIBLE quand le meme joueur a deja lance le meme sort
+  moins de `cd` secondes plus tot (EP.SpellTable, Data/Spells.lua). On ne
+  juge que les lignes qui ont un joueur ET un sort : sans joueur, on ne sait
+  pas qui le lance. Un sort sans recharge connue n'est jamais signale.
+------------------------------------------------------------------------]]
+
+-- Pseudo sans royaume, en minuscules : "Abra-Hyjal" et "abra" = meme joueur.
+local function ShortName(name)
+    if type(name) ~= "string" or name == "" then return nil end
+    return (name:match("^[^-]+") or name):lower()
+end
+
+local function SpellCD(spellID)
+    local info = EP.SpellTable and EP.SpellTable[spellID]
+    return info and tonumber(info.cd) or nil
+end
+
+--[[ Recharge d'un sort POUR UN JOUEUR ---------------------------------------
+  Les talents changent la recharge (Tranquility a 150 s par defaut, moins
+  avec certains talents). Ordre de priorite :
+    1. "manual"   : valeur saisie a la main par le raid lead, par joueur et
+                    par sort, pour toute la saison (NSRTAutoRemindersDB.
+                    raidCDCooldowns[pseudo][spellID]) ;
+    2. "openraid" : la vraie recharge, talents compris, que le joueur envoie
+                    au groupe via LibOpenRaid (incluse dans Details!). Seuls
+                    les joueurs qui ont Details! (ou un addon qui embarque la
+                    bibliotheque) l'envoient. Format lu : cooldownInfo[4] =
+                    duree de la recharge, a verifier en jeu ;
+    3. "default"  : Data/Spells.lua, la meme pour tout le monde.
+  Les reductions DYNAMIQUES (ex. « chaque Rising Sun Kick reduit Revival »)
+  ne se prevoient pas : la valeur a la main est faite pour elles.
+------------------------------------------------------------------------]]
+
+local MAX_CD = 900   -- au-dela, une valeur recue ou saisie est jugee fausse
+
+local function CDStore(create)
+    if create then
+        NSRTAutoRemindersDB = NSRTAutoRemindersDB or {}
+        NSRTAutoRemindersDB.raidCDCooldowns = NSRTAutoRemindersDB.raidCDCooldowns or {}
+    end
+    return NSRTAutoRemindersDB and NSRTAutoRemindersDB.raidCDCooldowns
+end
+
+function EP.GetRaidCDCooldownOverride(name, spellID)
+    local who = ShortName(name)
+    local store = who and CDStore(false)
+    return store and store[who] and tonumber(store[who][spellID]) or nil
+end
+
+-- `seconds` nil (ou invalide) : retire la valeur a la main.
+function EP.SetRaidCDCooldownOverride(name, spellID, seconds)
+    local who = ShortName(name)
+    if not (who and spellID) then return end
+    seconds = tonumber(seconds)
+    if seconds then seconds = math.floor(seconds + 0.5) end
+    local store = CDStore(true)
+    if seconds and seconds > 0 and seconds <= MAX_CD then
+        store[who] = store[who] or {}
+        store[who][spellID] = seconds
+    elseif store[who] then
+        store[who][spellID] = nil
+        if not next(store[who]) then store[who] = nil end
+    end
+end
+
+-- Unite du groupe portant ce pseudo (memorise 2 s : la verification des
+-- recharges interroge chaque ligne du plan a chaque rafraichissement).
+local unitByName, unitByNameAt = {}, -10
+local function UnitForName(name)
+    local who = ShortName(name)
+    if not who then return nil end
+    local now = GetTime and GetTime() or 0
+    if now - unitByNameAt > 2 then
+        unitByName, unitByNameAt = {}, now
+        local units = { "player" }
+        local prefix = (IsInRaid and IsInRaid()) and "raid" or "party"
+        for i = 1, (GetNumGroupMembers and GetNumGroupMembers() or 0) do
+            units[#units + 1] = prefix .. i
+        end
+        for _, unit in ipairs(units) do
+            local unitName = UnitExists(unit) and UnitName(unit)
+            if unitName then unitByName[unitName:lower()] = unit end
+        end
+    end
+    return unitByName[who]
+end
+
+local function OpenRaidCD(name, spellID)
+    local lib = LibStub and LibStub.GetLibrary and LibStub:GetLibrary("LibOpenRaid-1.0", true)
+    if not (lib and lib.GetUnitCooldowns) then return nil end
+    local unit = UnitForName(name)
+    if not unit then return nil end
+    local ok, cds = pcall(lib.GetUnitCooldowns, unit)
+    local info = ok and type(cds) == "table" and cds[spellID]
+    local d = type(info) == "table" and tonumber(info[4]) or nil
+    if d and d > 0 and d <= MAX_CD then return math.floor(d + 0.5) end
+    return nil
+end
+
+-- Recharge (secondes) et sa provenance ("manual", "openraid", "default"),
+-- ou nil si aucune n'est connue.
+function EP.GetRaidCDCooldown(name, spellID)
+    local v = EP.GetRaidCDCooldownOverride(name, spellID)
+    if v then return v, "manual" end
+    v = name and OpenRaidCD(name, spellID)
+    if v then return v, "openraid" end
+    v = SpellCD(spellID)
+    if v then return v, "default" end
+    return nil
+end
+
+local function LiveLines(modKey)
+    local deleted = EP.GetDeletedLines(modKey) or {}
+    local out = {}
+    for _, line in ipairs(EP.GetCustomLines(modKey)) do
+        if not deleted[line.lineKey] and tonumber(line.time) then
+            out[#out + 1] = line
+        end
+    end
+    return out
+end
+
+-- { [lineKey] = { readyAt = secondes, spellid = id } } : lignes lancees
+-- alors que le sort est encore en recharge. Une ligne impossible ne compte
+-- pas comme lancer : la suivante se juge par rapport au dernier lancer
+-- possible.
+function EP.GetRaidCDConflicts(modKey)
+    local byCaster = {}
+    for _, line in ipairs(LiveLines(modKey)) do
+        local who = ShortName(line.target)
+        if who and line.spellid then
+            local k = who .. "|" .. line.spellid
+            byCaster[k] = byCaster[k] or {}
+            table.insert(byCaster[k], line)
+        end
+    end
+    local out = {}
+    for _, lines in pairs(byCaster) do
+        table.sort(lines, function(a, b) return a.time < b.time end)
+        -- Recharge de CE joueur (talents compris si on la connait).
+        local cd, source = EP.GetRaidCDCooldown(lines[1].target, lines[1].spellid)
+        if cd then
+            local lastOk
+            for _, line in ipairs(lines) do
+                if lastOk and line.time - lastOk.time < cd then
+                    out[line.lineKey] = { readyAt = lastOk.time + cd, spellid = line.spellid,
+                                          cd = cd, source = source }
+                else
+                    lastOk = line
+                end
+            end
+        end
+    end
+    return out
+end
+
+--[[ Remplissage selon la compo du raid --------------------------------------
+  Lit le raid (ou le groupe), deduit les CD heal et raid de chacun et les
+  repartit sur les moments dangereux, les plus forts d'abord, en respectant
+  les recharges. Spe : la sienne pour le joueur, celle de l'inspection pour
+  les autres (GetInspectSpecialization, 0 si personne ne l'a inspecte) ; a
+  defaut, un healer d'une classe a UNE seule spe heal la prend d'office. Un
+  pretre healer non inspecte reste inconnu (Discipline ou Sacre) : il est
+  signale, et le raid lead le place a la main.
+------------------------------------------------------------------------]]
+
+local HEALER_SPEC = { SHAMAN = 264, PALADIN = 65, DRUID = 105, MONK = 270, EVOKER = 1468 }
+local CAST_LEAD = 2   -- secondes : le CD part juste avant le debut du moment
+
+local function RosterMembers()
+    local units = {}
+    if IsInRaid and IsInRaid() then
+        for i = 1, GetNumGroupMembers() do units[#units + 1] = "raid" .. i end
+    else
+        units[1] = "player"
+        for i = 1, (GetNumSubgroupMembers and GetNumSubgroupMembers() or 0) do
+            units[#units + 1] = "party" .. i
+        end
+    end
+    local members, unknown = {}, {}
+    for _, unit in ipairs(units) do
+        if UnitExists(unit) then
+            local name = GetUnitName(unit, true)
+            local _, class = UnitClass(unit)
+            if name and class then
+                local spec
+                if UnitIsUnit(unit, "player") then
+                    local idx = GetSpecialization and GetSpecialization()
+                    spec = idx and GetSpecializationInfo(idx) or nil
+                elseif GetInspectSpecialization then
+                    spec = GetInspectSpecialization(unit)
+                end
+                if not spec or spec == 0 then
+                    spec = nil
+                    if UnitGroupRolesAssigned(unit) == "HEALER" then
+                        spec = HEALER_SPEC[class]
+                        if not spec then unknown[#unknown + 1] = name end
+                    end
+                end
+                members[#members + 1] = { name = name, class = class, spec = spec }
+            end
+        end
+    end
+    return members, unknown
+end
+
+-- Couples (joueur, sort heal/raid) disponibles dans la compo.
+local function BuildPool(members)
+    local pool = {}
+    for _, m in ipairs(members) do
+        for _, s in ipairs(EP.RaidCDSpells) do
+            if COVER_GROUPS[s.group] and s.class == m.class
+                and (not s.spec or s.spec == m.spec) then
+                pool[#pool + 1] = {
+                    name = m.name, who = ShortName(m.name), spell = s.id,
+                    cd = EP.GetRaidCDCooldown(m.name, s.id) or 180,
+                    key = ShortName(m.name) .. "|" .. s.id,
+                }
+            end
+        end
+    end
+    return pool
+end
+
+-- Lancers deja prevus par les lignes du plan qui ont un joueur et un sort.
+local function CurrentUses(modKey)
+    local uses, load = {}, {}
+    for _, line in ipairs(LiveLines(modKey)) do
+        local who = ShortName(line.target)
+        if who and line.spellid then
+            local k = who .. "|" .. line.spellid
+            uses[k] = uses[k] or {}
+            table.insert(uses[k], line.time)
+            load[who] = (load[who] or 0) + 1
+        end
+    end
+    return uses, load
+end
+
+local function IsFree(uses, c, t)
+    for _, u in ipairs(uses[c.key] or {}) do
+        if math.abs(u - t) < c.cd then return false end
+    end
+    return true
+end
+
+-- Meilleur candidat libre a l'instant `t`. Moment tres fort : le plus gros
+-- CD (longue recharge) ; sinon le plus petit, pour garder les gros. A
+-- egalite, le joueur le moins charge, pour repartir le travail.
+local function PickCandidate(pool, uses, load, t, level, taken)
+    local best
+    for _, c in ipairs(pool) do
+        if not taken[c.who] and IsFree(uses, c, t) then
+            if not best then
+                best = c
+            elseif c.cd ~= best.cd then
+                if (level == 3) == (c.cd > best.cd) then best = c end
+            else
+                local lc, lb = load[c.who] or 0, load[best.who] or 0
+                if lc < lb or (lc == lb and c.key < best.key) then best = c end
+            end
+        end
+    end
+    return best
+end
+
+local function Assign(modKey, c, t, uses, load, taken)
+    uses[c.key] = uses[c.key] or {}
+    table.insert(uses[c.key], t)
+    load[c.who] = (load[c.who] or 0) + 1
+    taken[c.who] = true
+    local line = EP.AddCustomLine(modKey, c.name, t)
+    line.spellid = c.spell
+    return line
+end
+
+-- Remplace les CD heal/raid du plan par une repartition selon la compo.
+-- Les externes et les autres CD ne bougent pas. Renvoie un resume, ou nil
+-- et une raison ("nomoments" : pas de courbe ; "nopool" : aucun CD heal ou
+-- raid dans le groupe).
+function EP.FillRaidCDFromRoster(modKey, encID, difficulty)
+    local moments = EP.GetDangerMoments(encID, difficulty)
+    if not (moments and moments[1]) then return nil, "nomoments" end
+    local members, unknown = RosterMembers()
+    local pool = BuildPool(members)
+    if not pool[1] then return nil, "nopool", unknown end
+
+    local remove = {}
+    for _, line in ipairs(EP.GetCustomLines(modKey)) do
+        if line.spellid and EP.IsRaidCDCoverSpell(line.spellid) then
+            remove[#remove + 1] = line.lineKey
+        end
+    end
+    for _, k in ipairs(remove) do EP.RemoveCustomLine(modKey, k) end
+
+    local uses, load = CurrentUses(modKey)
+    local ordered = {}
+    for _, m in ipairs(moments) do ordered[#ordered + 1] = m end
+    table.sort(ordered, function(a, b)
+        if a.level ~= b.level then return a.level > b.level end
+        if a.peak ~= b.peak then return a.peak > b.peak end
+        return a.from < b.from
+    end)
+    local placed, short = 0, 0
+    for _, m in ipairs(ordered) do
+        local t = math.max(0, m.from - CAST_LEAD)
+        local taken = {}
+        for _ = 1, m.need do
+            local c = PickCandidate(pool, uses, load, t, m.level, taken)
+            if not c then short = short + 1; break end
+            Assign(modKey, c, t, uses, load, taken)
+            placed = placed + 1
+        end
+    end
+    return { placed = placed, short = short, moments = #moments,
+             members = #members, unknown = unknown }
+end
+
+-- Ajoute UN CD sur un moment (bouton de la liste des moments). Prend le
+-- meilleur CD libre de la compo ; s'il n'y en a aucun, ajoute une ligne
+-- vide a ce moment, que le raid lead complete. Renvoie la ligne et true si
+-- un joueur a pu etre choisi.
+function EP.AddRaidCDToMoment(modKey, encID, difficulty, index)
+    local moments = EP.GetDangerMoments(encID, difficulty)
+    local m = moments and moments[index]
+    if not m then return nil end
+    local t = math.max(0, m.from - CAST_LEAD)
+    local uses, load = CurrentUses(modKey)
+    -- Un joueur qui couvre deja ce moment n'est pas repris.
+    local taken = {}
+    for _, line in ipairs(EP.GetMomentLines(modKey, m)) do
+        local who = ShortName(line.target)
+        if who then taken[who] = true end
+    end
+    local c = PickCandidate(BuildPool((RosterMembers())), uses, load, t, m.level, taken)
+    if c then return Assign(modKey, c, t, uses, load, taken), true end
+    return EP.AddCustomLine(modKey, nil, t), false
+end
+
+-- Lignes heal/raid du plan qui couvrent un moment (meme fenetre que
+-- EP.CountMomentCover).
+function EP.GetMomentLines(modKey, moment)
+    local out = {}
+    for _, line in ipairs(LiveLines(modKey)) do
+        if line.spellid and EP.IsRaidCDCoverSpell(line.spellid)
+            and line.time >= moment.from - COVER_LEAD and line.time <= moment.to then
+            out[#out + 1] = line
+        end
+    end
+    table.sort(out, function(a, b) return a.time < b.time end)
+    return out
+end
+
+-- Lignes de la fenetre des recharges : chaque couple (joueur, sort) a
+-- regler. Ceux de la compo actuelle (sorts heal, raid et externes de sa
+-- classe et de sa spe), plus ceux du plan (un joueur tape a la main, absent
+-- du groupe, reste reglable). Tri par joueur puis par nom de sort.
+-- Chaque entree : { name, spellID, cd, source, default }.
+function EP.GetRaidCDCooldownEntries(modKey)
+    local seen, out = {}, {}
+    local function Add(name, spellID)
+        local who = ShortName(name)
+        if not (who and spellID) or seen[who .. "|" .. spellID] then return end
+        seen[who .. "|" .. spellID] = true
+        local cd, source = EP.GetRaidCDCooldown(name, spellID)
+        out[#out + 1] = { name = name, spellID = spellID, cd = cd, source = source,
+                          default = SpellCD(spellID) }
+    end
+    for _, m in ipairs((RosterMembers())) do
+        for _, s in ipairs(EP.RaidCDSpells) do
+            if s.group ~= "other" and s.class == m.class
+                and (not s.spec or s.spec == m.spec) then
+                Add(m.name, s.id)
+            end
+        end
+    end
+    for _, line in ipairs(modKey and LiveLines(modKey) or {}) do
+        if type(line.target) == "string" and line.target ~= "" then
+            Add(line.target, line.spellid)
+        end
+    end
+    table.sort(out, function(a, b)
+        local na, nb = ShortName(a.name), ShortName(b.name)
+        if na ~= nb then return na < nb end
+        return (C_Spell.GetSpellName(a.spellID) or "") < (C_Spell.GetSpellName(b.spellID) or "")
+    end)
+    return out
 end
