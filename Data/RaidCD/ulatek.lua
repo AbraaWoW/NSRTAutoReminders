@@ -13,7 +13,7 @@ EP.RaidCDPlans[3492] = { -- Ula'tek
         method = "compare",
         selection = "median",
         damageStep = 5,
-        damage = "00020003003000000700000003040000440040040000009000000040400004000400304000058",
+        damage = "44455555555555555666666666666664777777777777777777777777779777666666766666665555563",
         kills = { "nBzvTAV8RjkhPfWm#2", "qgXydYMhp31P9TtB#2", "7FgRY8KczA14Dpwb#14" },
         lines = {
             { t = 2, spell = 31884, w = 1, n = 2 },
@@ -42,7 +42,7 @@ EP.RaidCDPlans[3492] = { -- Ula'tek
         method = "compare",
         selection = "fastest",
         damageStep = 5,
-        damage = "0500030000303040000400090000500550505000050055000050005500500005005550007000660006000500540000000009",
+        damage = "5566666666667777777777788888888888988888899999999999999999999999999988888898888888888777776667775776665",
         kills = { "bFQJRDYrLhk4Vpxy#3", "LPW3jycxvfVAprTD#37", "cV1XLQ8fGJpkqbtn#47" },
         lines = {
             { t = 2, spell = 370553, w = 1, n = 3 },

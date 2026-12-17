@@ -2,23 +2,8 @@
 
 ## v15.0.4
 
-### Added
-- **Raid CD — danger moments**: the raid damage chart now highlights the moments where the
-  raid takes heavy damage. Each one is tinted green (enough raid cooldowns), orange (not
-  enough) or red (none), and hovering it shows when it happens, how strong it is, the boss
-  ability behind it and how many cooldowns are placed versus recommended. Raid CD only:
-  Personal CD does not change.
-- **Raid CD — new cooldowns**: Healing Tide Totem, Power Word: Barrier, Incarnation: Tree of
-  Life, Revival, Invoke Yu'lon, Invoke Chi-Ji (Mistweaver monks are now covered), and the
-  external cooldowns Pain Suppression, Ironbark, Life Cocoon, Blessing of Protection,
-  Blessing of Spellwarding, Spatial Paradox, Innervate and Power Infusion.
-
+- Data update (WoW Timeline) - 2026-12-15 08:51 UTC
 ### Changed
-- **Raid CD**: cooldowns are sorted into four groups: healer raid cooldowns, raid damage
-  reduction, externals, and others. The spell menu lists them in that order. The "others"
-  (Avenging Wrath, Tip the Scales, Stasis, Time Spiral, Blessing of Freedom, Stampeding
-  Roar, Wind Rush Totem) are no longer placed in the suggested plan, but you can still add
-  them by hand.
 - The **WoW Timeline (Top Logs)** source is now called **Personal CD**, next to **Raid CD**.
   Only the name changes: same data, and your settings are kept.
 - **Raid CD**: the Mythic plan now comes first, before Heroic.
@@ -33,23 +18,7 @@
 
 ### Français
 
-#### Ajouts
-- **Raid CD — moments dangereux** : la carte des dégâts du raid met en évidence les moments
-  où le raid prend de gros dégâts. Chacun est teinté en vert (assez de CD de raid), orange
-  (pas assez) ou rouge (aucun), et son survol indique quand il arrive, sa force, la
-  capacité du boss qui le cause et le nombre de CD placés par rapport au nombre conseillé.
-  Raid CD seulement : Personal CD ne change pas.
-- **Raid CD — nouveaux CD** : Healing Tide Totem, Power Word: Barrier, Incarnation: Tree of
-  Life, Revival, Invoke Yu'lon, Invoke Chi-Ji (les moines Tisse-brume sont enfin couverts),
-  et les CD externes Pain Suppression, Ironbark, Life Cocoon, Blessing of Protection,
-  Blessing of Spellwarding, Spatial Paradox, Innervate et Power Infusion.
-
 #### Modifications
-- **Raid CD** : les CD sont rangés en quatre groupes : CD de raid des healers, réduction de
-  dégâts de raid, externes et autres. Le menu de sorts suit cet ordre. Les « autres »
-  (Avenging Wrath, Tip the Scales, Stasis, Time Spiral, Blessing of Freedom, Stampeding
-  Roar, Wind Rush Totem) ne sont plus placés dans le plan proposé, mais restent ajoutables
-  à la main.
 - La source **WoW Timeline (Top Logs)** s'appelle maintenant **Personal CD**, à côté de
   **Raid CD**. Seul le nom change : mêmes données, et vos réglages sont conservés.
 - **Raid CD** : le plan Mythique passe en premier, avant l'Héroïque.

@@ -13,7 +13,7 @@ EP.RaidCDPlans[3429] = { -- The Coiled Altar
         method = "compare",
         selection = "median",
         damageStep = 5,
-        damage = "0220030703003000480400440009440044000704505050049006",
+        damage = "55555666666655578777777888879888888887777776666664441",
         kills = { "Yg4xKhHW98dAD63q#34", "RvNg8Mn17zkbC4qd#22", "J72P1H4xMXQK9dVD#11" },
         lines = {
             { t = 1, spell = 31884, w = 1, n = 2 },
@@ -34,7 +34,7 @@ EP.RaidCDPlans[3429] = { -- The Coiled Altar
         method = "compare",
         selection = "fastest",
         damageStep = 5,
-        damage = "007000003000003000540000040050040500500000500000090000400000300057900008000007",
+        damage = "666666667777777777777769878888888888888888888857888888877777777777777777665665",
         kills = { "LPW3jycxvfVAprTD#30", "maX38LnWgwcDBRFh#2", "6aWKG3TMm4f1gD9X#23" },
         lines = {
             { t = 1, spell = 374968, w = 1, n = 2 },
