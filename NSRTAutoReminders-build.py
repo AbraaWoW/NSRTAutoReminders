@@ -14,10 +14,11 @@ UNE SEULE SOURCE DE DONNEES :
   déroulement des capacités du boss (`fight.boss.casts`) viennent tous de là,
   mesurés sur des pulls réels.
 
-Exception : les plans Raid CD (Data/RaidCD/<boss>.lua) viennent directement
-de l'API Warcraft Logs (identifiants du .env) : il faut tous les CD de raid
-d'un MEME kill, que l'export par spe de WoW Timeline ne donne pas. Voir
-write_raidcd_files.
+Les plans Raid CD (Data/RaidCD/<boss>.lua), les courbes Personal CD
+(Data/PersonalCD/<boss>.lua) et la liste des saisons et raids viennent aussi
+de WoW Timeline (routes /api/v1/export/<boss>/<diff>/raidcd et /curves,
+/api/v1/seasons). Depuis la 7.0.0, le script ne contacte plus JAMAIS
+Warcraft Logs directement : c'est le service qui le lit pour nous.
 
 Les notes de raid completes ne sont plus generees (14.0.0) : les joueurs
 importent eux-memes leurs notes directement dans NSRT.
@@ -37,9 +38,11 @@ sur UN pull de référence, que la médiane des top logs remplace avantageusemen
 
 Dépendance : requests  (pip install requests)
 
-Warcraft Logs API v2 (optionnel, fichier .env local) :
-    WCL_CLIENT_ID=...
-    WCL_CLIENT_SECRET=...
+Fichier .env local (optionnel) :
+    WOWTIMELINE_API=...   autre adresse du service (defaut : le site public)
+    WOWTIMELINE_CA=...    certificat racine de Caddy pour son HTTPS
+Les routes /api/v1/export/* sont reservees aux IP de la liste blanche du
+service (RATE_LIMIT_ALLOW) : sans elles, ni Raid CD ni Personal CD.
 """
 
 import argparse
@@ -66,7 +69,7 @@ except ImportError:
 
 import builtins
 
-SCRIPT_VERSION = "6.0.0"
+SCRIPT_VERSION = "7.0.0"
 
 
 def console_text(value):
@@ -162,30 +165,16 @@ ENCOUNTER_SEASONS = {
 
 CURRENT_SEASON = 2
 
-# L'API Warcraft Logs v2 sert à confirmer/valider la saison courante — sans
-# état persistant : une nouvelle zone/raid doit être ajoutée à la main dans
-# SEASONS et RAID_NAMES ci-dessus (voir sync_seasons_from_wcl et le
-# cross-check avec NSRT plus bas, qui signalent clairement quand
-# quelque chose d'inconnu apparaît).
-WCL_TOKEN_URL = "https://www.warcraftlogs.com/oauth/token"
-WCL_API_URL = "https://www.warcraftlogs.com/api/v2/client"
-
-# Warcraft Logs limite l'API v2 à la fois en fréquence et en points par heure.
-# Toutes les requêtes WCL passent par wcl_post() afin qu'un HTTP 429 suspende
-# réellement l'ensemble du pipeline au lieu de provoquer une rafale d'échecs.
-WCL_MIN_REQUEST_INTERVAL = 1.10
-WCL_MAX_RATE_RETRIES = 8
-WCL_LAST_REQUEST_AT = 0.0
-WCL_BLOCKED_UNTIL = 0.0
-WCL_RATE_PAUSE_REASON = None
-WCL_LAST_POINTS_SPENT = None
-WCL_LAST_POINTS_RESET_IN = None
-WCL_MAX_OBSERVED_QUERY_COST = 0.0
-WCL_RATE_LIMIT_QUERY_ENABLED = True
-
-
-class WCLRateLimitExhausted(RuntimeError):
-    """Le quota WCL n'est toujours pas revenu après toutes les attentes."""
+# La saison courante et ses raids sont confirmés par WoW Timeline
+# (/api/v1/seasons), sans état persistant : une nouvelle zone/raid doit être
+# ajoutée à la main dans SEASONS et RAID_NAMES ci-dessus (voir
+# sync_seasons_from_site et le cross-check avec NSRT plus bas, qui signalent
+# clairement quand quelque chose d'inconnu apparaît).
+#
+# Depuis la 7.0.0, le script ne contacte JAMAIS Warcraft Logs directement :
+# tout passe par WoW Timeline, qui lit Warcraft Logs pour nous (un seul accès,
+# un seul quota, et des rapports lus tant qu'ils sont encore publics). Aucun
+# identifiant Warcraft Logs n'est plus nécessaire dans le .env.
 
 
 class SourceBuildAborted(RuntimeError):
@@ -200,231 +189,6 @@ class SourceBuildAborted(RuntimeError):
     main() attrape cette exception source par source pour que le nettoyage
     du .toc ait toujours lieu, même quand une des deux sources échoue.
     """
-
-
-def configure_wcl_rate_limit(args):
-    """Applique les réglages CLI au régulateur global WCL."""
-    global WCL_MIN_REQUEST_INTERVAL, WCL_MAX_RATE_RETRIES
-    WCL_MIN_REQUEST_INTERVAL = max(0.0, float(args.wcl_delay))
-    WCL_MAX_RATE_RETRIES = max(1, int(args.wcl_max_retries))
-
-
-def _wcl_wait(seconds, reason):
-    """Attend sans produire une ligne par seconde dans le terminal."""
-    seconds = max(0.0, float(seconds))
-    if seconds <= 0:
-        return
-    shown = max(1, int(round(seconds)))
-    print(f"[PAUSE] {reason} Reprise automatique dans {shown} s.")
-    time.sleep(seconds)
-
-
-def _wcl_retry_after(response, attempt):
-    """Lit Retry-After/RateLimit-Reset, puis applique un repli progressif."""
-    now = time.time()
-    headers = getattr(response, "headers", {}) or {}
-    raw = headers.get("Retry-After")
-    if raw:
-        try:
-            return max(1.0, float(raw))
-        except (TypeError, ValueError):
-            try:
-                retry_date = email.utils.parsedate_to_datetime(raw)
-                if retry_date.tzinfo is None:
-                    retry_date = retry_date.replace(datetime.timezone.utc)
-                return max(1.0, retry_date.timestamp() - now)
-            except (TypeError, ValueError, OverflowError):
-                pass
-
-    for header_name in (
-            "X-RateLimit-Reset", "RateLimit-Reset", "X-Rate-Limit-Reset"):
-        raw_reset = headers.get(header_name)
-        if not raw_reset:
-            continue
-        try:
-            reset = float(raw_reset)
-        except (TypeError, ValueError):
-            continue
-        # Selon le serveur, la valeur peut être un délai ou un timestamp Unix.
-        return max(1.0, reset - now if reset > now else reset)
-
-    # Si la dernière réponse GraphQL valide annonçait encore la durée de la
-    # fenêtre courante, elle est plus précise qu'un backoff arbitraire. C'est
-    # notamment utile lorsque WCL renvoie 429 sans en-tête Retry-After.
-    if WCL_LAST_POINTS_RESET_IN is not None:
-        try:
-            known_reset = float(WCL_LAST_POINTS_RESET_IN)
-        except (TypeError, ValueError):
-            known_reset = 0.0
-        if known_reset > 0:
-            return known_reset + 2.0
-
-    # WCL ne fournit pas toujours Retry-After. Une minute évite alors de
-    # retenter immédiatement; le plafond empêche une attente exponentielle
-    # déraisonnable entre deux messages.
-    return min(60.0 * (2 ** attempt), 900.0)
-
-
-def _wcl_query_with_rate_limit(query):
-    """Ajoute rateLimitData à une opération GraphQL sans modifier ses données."""
-    if not WCL_RATE_LIMIT_QUERY_ENABLED or "rateLimitData" in query:
-        return query
-    brace = query.find("{")
-    if brace < 0:
-        return query
-    # Noms exacts exposes par RateLimitData dans l'API Warcraft Logs v2.
-    # Les libelles plus courts visibles sur la page de gestion des clients
-    # ("Rate Limit" / "Points Spent") ne sont pas les noms du schema GraphQL.
-    field = (
-        "\n      rateLimitData {"
-        " limitPerHour pointsSpentThisHour pointsResetIn }\n"
-    )
-    return query[:brace + 1] + field + query[brace + 1:]
-
-
-def _wcl_has_rate_limit_schema_error(payload):
-    """Détecte uniquement une incompatibilité de champs RateLimitData."""
-    if not isinstance(payload, dict):
-        return False
-    errors = payload.get("errors")
-    if not isinstance(errors, list):
-        return False
-    messages = " ".join(
-        str(error.get("message", error)) if isinstance(error, dict)
-        else str(error)
-        for error in errors
-    ).lower()
-    return (
-        "ratelimitdata" in messages
-        and "cannot query field" in messages
-    )
-
-
-def _wcl_record_rate_limit(payload):
-    """Programme une pause avant épuisement du budget de points WCL."""
-    global WCL_BLOCKED_UNTIL, WCL_RATE_PAUSE_REASON
-    global WCL_LAST_POINTS_SPENT, WCL_LAST_POINTS_RESET_IN
-    global WCL_MAX_OBSERVED_QUERY_COST
-    data = payload.get("data") if isinstance(payload, dict) else None
-    rate = data.get("rateLimitData") if isinstance(data, dict) else None
-    if not isinstance(rate, dict):
-        return
-    try:
-        limit = float(rate.get("limitPerHour"))
-        spent = float(rate.get("pointsSpentThisHour"))
-        reset_in = max(0.0, float(rate.get("pointsResetIn")))
-    except (TypeError, ValueError):
-        return
-    # Mesurer le coût réel entre deux réponses du même créneau. Le compteur
-    # pointsSpent repart à zéro à chaque fenêtre; une diminution signale donc
-    # un nouveau créneau et ne doit pas être interprétée comme un coût négatif.
-    if (
-            WCL_LAST_POINTS_SPENT is not None
-            and WCL_LAST_POINTS_RESET_IN is not None
-            and spent >= WCL_LAST_POINTS_SPENT
-            and reset_in <= WCL_LAST_POINTS_RESET_IN + 5.0):
-        observed_cost = spent - WCL_LAST_POINTS_SPENT
-        if observed_cost > 0:
-            WCL_MAX_OBSERVED_QUERY_COST = max(
-                WCL_MAX_OBSERVED_QUERY_COST, observed_cost)
-    elif WCL_LAST_POINTS_SPENT is not None and spent < WCL_LAST_POINTS_SPENT:
-        WCL_MAX_OBSERVED_QUERY_COST = 0.0
-
-    WCL_LAST_POINTS_SPENT = spent
-    WCL_LAST_POINTS_RESET_IN = reset_in
-
-    # Une page d'événements peut coûter bien davantage qu'une requête simple.
-    # La marge fixe de 2 % utilisée auparavant permettait encore à une grosse
-    # page de faire dépasser 3 600 points entre deux contrôles. Garder au moins
-    # 200 points ou 5 % du quota, puis adapter cette marge au plus gros coût
-    # réellement observé dans le créneau.
-    reserve = max(
-        200.0,
-        limit * 0.05,
-        WCL_MAX_OBSERVED_QUERY_COST * 1.50,
-    )
-    if limit > 0 and spent >= limit - reserve and reset_in > 0:
-        WCL_BLOCKED_UNTIL = max(
-            WCL_BLOCKED_UNTIL, time.monotonic() + reset_in + 2.0)
-        WCL_RATE_PAUSE_REASON = (
-            f"Quota Warcraft Logs presque épuisé "
-            f"({spent:.2f}/{limit:.0f} points, "
-            f"marge {reserve:.0f})."
-        )
-
-
-def wcl_post(url, *, json_body=None, data=None, auth=None, headers=None,
-             timeout=45):
-    """POST WCL régulé, avec reprise automatique et respect de Retry-After."""
-    global WCL_LAST_REQUEST_AT, WCL_BLOCKED_UNTIL, WCL_RATE_PAUSE_REASON
-    global WCL_RATE_LIMIT_QUERY_ENABLED
-
-    original_body = json_body
-
-    for attempt in range(WCL_MAX_RATE_RETRIES + 1):
-        body = original_body
-        if url == WCL_API_URL and isinstance(original_body, dict):
-            body = dict(original_body)
-            if isinstance(body.get("query"), str):
-                body["query"] = _wcl_query_with_rate_limit(body["query"])
-
-        now = time.monotonic()
-        if WCL_BLOCKED_UNTIL > now:
-            reason = WCL_RATE_PAUSE_REASON or "Quota Warcraft Logs en attente."
-            wait_for = WCL_BLOCKED_UNTIL - now
-            WCL_BLOCKED_UNTIL = 0.0
-            WCL_RATE_PAUSE_REASON = None
-            _wcl_wait(wait_for, reason)
-
-        gap = time.monotonic() - WCL_LAST_REQUEST_AT
-        if gap < WCL_MIN_REQUEST_INTERVAL:
-            time.sleep(WCL_MIN_REQUEST_INTERVAL - gap)
-
-        try:
-            response = requests.post(
-                url, json=body, data=data, auth=auth, headers=headers,
-                timeout=timeout)
-        except requests.RequestException:
-            WCL_LAST_REQUEST_AT = time.monotonic()
-            raise
-        WCL_LAST_REQUEST_AT = time.monotonic()
-
-        if response.status_code != 429:
-            if response.status_code == 200 and url == WCL_API_URL:
-                try:
-                    payload = response.json()
-                except ValueError:
-                    return response
-                if (
-                        WCL_RATE_LIMIT_QUERY_ENABLED
-                        and _wcl_has_rate_limit_schema_error(payload)):
-                    # Une évolution future du schéma de quota ne doit jamais
-                    # rendre les données métier (zones, classements, casts)
-                    # indisponibles. Désactiver seulement la surveillance
-                    # proactive et rejouer exactement la même requête.
-                    WCL_RATE_LIMIT_QUERY_ENABLED = False
-                    print(
-                        "[INFO] Champs de quota WCL incompatibles : "
-                        "surveillance proactive désactivée pour cette "
-                        "exécution; la gestion HTTP 429 reste active."
-                    )
-                    continue
-                _wcl_record_rate_limit(payload)
-            return response
-
-        if attempt >= WCL_MAX_RATE_RETRIES:
-            raise WCLRateLimitExhausted(
-                "Warcraft Logs maintient le blocage HTTP 429 après "
-                f"{WCL_MAX_RATE_RETRIES} reprise(s). Les caches déjà créés "
-                "sont conservés; relance la même commande plus tard.")
-
-        wait_for = _wcl_retry_after(response, attempt)
-        _wcl_wait(
-            wait_for,
-            f"Limite Warcraft Logs atteinte (HTTP 429, "
-            f"tentative {attempt + 1}/{WCL_MAX_RATE_RETRIES}).")
-
-    raise WCLRateLimitExhausted("Limite Warcraft Logs persistante.")
 
 
 # (classe, spé) slugs du site -> specID Blizzard
@@ -1412,88 +1176,12 @@ def known_season_for_raid(raid_name):
     return max(matches) if matches else None
 
 
-def wcl_access_token(client_id, client_secret):
-    try:
-        response = wcl_post(
-            WCL_TOKEN_URL,
-            auth=(client_id, client_secret),
-            data={"grant_type": "client_credentials"},
-            headers=UA,
-            timeout=30,
-        )
-    except requests.RequestException as exc:
-        raise RuntimeError(f"Connexion OAuth Warcraft Logs impossible : {exc}") from exc
-    if response.status_code != 200:
-        raise RuntimeError(
-            f"OAuth Warcraft Logs refusé (HTTP {response.status_code}). "
-            "Vérifie WCL_CLIENT_ID et WCL_CLIENT_SECRET.")
-    try:
-        token = response.json().get("access_token")
-    except ValueError as exc:
-        raise RuntimeError("Réponse OAuth Warcraft Logs invalide.") from exc
-    if not token:
-        raise RuntimeError("Warcraft Logs n'a retourné aucun access_token.")
-    return token
-
-
-def wcl_zones(client_id, client_secret):
-    query = """
-    query NSRTAutoRemindersZones {
-      worldData {
-        zones {
-          id
-          name
-          frozen
-          expansion {
-            id
-            name
-          }
-          difficulties {
-            id
-            name
-          }
-          encounters {
-            id
-            name
-          }
-        }
-      }
-    }
-    """
-    token = wcl_access_token(client_id, client_secret)
-    try:
-        response = wcl_post(
-            WCL_API_URL,
-            json_body={"query": query},
-            headers={
-                **UA,
-                "Authorization": f"Bearer {token}",
-                "Content-Type": "application/json",
-            },
-            timeout=45,
-        )
-    except requests.RequestException as exc:
-        raise RuntimeError(f"Requête Warcraft Logs impossible : {exc}") from exc
-    if response.status_code != 200:
-        raise RuntimeError(
-            f"API Warcraft Logs en erreur (HTTP {response.status_code}).")
-    try:
-        payload = response.json()
-    except ValueError as exc:
-        raise RuntimeError("Réponse GraphQL Warcraft Logs invalide.") from exc
-    if payload.get("errors"):
-        messages = "; ".join(
-            str(error.get("message", error)) for error in payload["errors"])
-        raise RuntimeError(f"Warcraft Logs GraphQL : {messages}")
-    zones = (((payload.get("data") or {}).get("worldData") or {}).get("zones"))
-    if not isinstance(zones, list):
-        raise RuntimeError("Warcraft Logs n'a retourné aucune liste de zones.")
-    return zones
-
-
-# Rencontres telles que Warcraft Logs les publie, remplies a l'execution par
-# sync_seasons_from_wcl. Source d'identite du script : id, nom, zone.
-WCL_ENCOUNTERS = {}
+# Rencontres telles que WoW Timeline les sert (/api/v1/seasons), remplies a
+# l'execution par sync_seasons_from_site. Source d'identite du script : id,
+# nom, raid, saison. SITE_CURRENT_ENCOUNTER_IDS : boss de la saison courante
+# du service (verification croisee avec NSRT).
+SITE_ENCOUNTERS = {}
+SITE_CURRENT_ENCOUNTER_IDS = set()
 
 # Raid d'une rencontre. Warcraft Logs ne publie pas ce decoupage : sa "zone"
 # est un conteneur de classements, et la 53 contient les trois raids de la
@@ -1514,142 +1202,93 @@ RAID_BY_ENCOUNTER = {
 }
 
 
-def sync_seasons_from_wcl(args):
-    """Détecte les raids WCL pertinents et renvoie la saison courante.
+def sync_seasons_from_site(args):
+    """Saisons et raids selon WoW Timeline ; renvoie la saison courante.
 
-    Sans état persistant (plus de wcl_seasons.json) : chaque zone est
-    résolue via SEASONS/RAID_NAMES uniquement, à chaque lancement. Une zone
-    non reconnue n'est plus devinée/confirmée interactivement — elle est
-    juste signalée, à ajouter à la main dans les tables (cohérent avec le
-    reste de la vérification croisée : on préfère un script déterministe
-    et prévisible plutôt qu'un état caché qui peut se perdre ou désynchro-
-    niser d'un poste de travail à l'autre).
+    /api/v1/seasons donne les saisons du service (son config.yaml), la
+    courante marquee `current`, chacune avec ses raids et leurs boss. Le
+    NUMERO de saison vient toujours de SEASONS/RAID_NAMES, par nom de raid.
+
+    Sans etat persistant : une zone non reconnue n'est pas devinee, elle est
+    juste signalee, a ajouter a la main dans les tables (on prefere un script
+    deterministe a un etat cache qui peut se perdre d'un poste a l'autre).
+
+    /api/v1/new-raids liste les raids que le service a reperes chez Warcraft
+    Logs sans encore les suivre : a ajouter a une saison de son config.yaml.
     """
     fallback = CURRENT_SEASON
-    if args.no_wcl:
+    if args.no_seasons_check:
+        return args.current_season or fallback
+    if not WOWTIMELINE_API:
+        print("[INFO] WoW Timeline injoignable : saisons locales utilisées.")
         return args.current_season or fallback
 
-    load_dotenv(args.env_file)
-    client_id = os.environ.get("WCL_CLIENT_ID", "").strip()
-    client_secret = os.environ.get("WCL_CLIENT_SECRET", "").strip()
-    if not client_id or not client_secret:
-        print("[INFO] Warcraft Logs non configuré : détection automatique ignorée.")
-        print(f"       Ajoute WCL_CLIENT_ID et WCL_CLIENT_SECRET dans {args.env_file}.")
+    print("\n=== Raids et saisons (WoW Timeline) ===")
+    seasons, ok = api_fetch(f"{WOWTIMELINE_API}/v1/seasons", args.cache_hours)
+    if not ok or not isinstance(seasons, list) or not seasons:
+        print("[WARN] WoW Timeline : liste des saisons illisible — saisons "
+              "locales utilisées.")
         return args.current_season or fallback
 
-    print("\n=== Détection des raids et saisons (Warcraft Logs API v2) ===")
-    try:
-        zones = wcl_zones(client_id, client_secret)
-    except RuntimeError as exc:
-        print(f"[WARN] {exc}")
-        print("       Les saisons locales restent utilisables.")
-        return args.current_season or fallback
-
-    # IDENTIFICATION : Warcraft Logs fait foi pour ce qui EXISTE.
-    #
-    # Avant, on intersectait ses rencontres avec la table BOSSES ecrite a la
-    # main (`encounter_ids & known_encounters`) : un boss que Warcraft Logs
-    # connaissait et que la table ignorait etait silencieusement ecarte.
-    # C'est ce verrou qui a rendu Kith'ix invisible jusqu'a ce que la table
-    # soit editee. On prend desormais TOUTES ses rencontres, et le slug se
-    # deduit du nom par slugify() — verifie sur les dix boss de la saison 2.
-    # BORNE : extension courante, et raids seulement.
-    #
-    # Sans borne, /zones remonte tout l'historique de Warcraft Logs : 310
-    # rencontres et 41 zones inconnues — Throne of Thunder, Torghast, les
-    # saisons Mythique+, les Gouffres... Du contenu qu'on ne generera jamais,
-    # qui noyait les vraies nouveautes dans le rapport et polluait BOSSES.
-    #
-    # Deux criteres, tous deux lus dans la reponse, aucun nom devine :
-    #   - `expansion.id` le plus eleve : l'extension en cours ;
-    #   - `difficulties` contenant "Mythic" ou "Heroic" a l'identique. Un raid
-    #     les propose ; une zone Mythique+ annonce "Mythic+", qui n'est PAS
-    #     "Mythic" — d'ou la comparaison exacte et non par inclusion.
-    # Une zone sans `difficulties` exploitable est conservee : mieux vaut une
-    # ligne de trop qu'un raid disparu sans bruit.
-    expansions = [(z.get("expansion") or {}).get("id") for z in zones]
-    current_expansion = max((e for e in expansions if isinstance(e, int)),
-                            default=None)
-    RAID_DIFFICULTIES = {"Mythic", "Heroic"}
-
-    def is_current_raid(zone):
-        exp = (zone.get("expansion") or {}).get("id")
-        if current_expansion is not None and exp != current_expansion:
-            return False
-        diffs = zone.get("difficulties")
-        if not isinstance(diffs, list) or not diffs:
-            return True
-        names = {(d.get("name") or "").strip() for d in diffs if isinstance(d, dict)}
-        return bool(names & RAID_DIFFICULTIES)
-
-    relevant = []
-    discovered = 0
-    skipped_zones = 0
-    for zone in zones:
-        encounters = [e for e in (zone.get("encounters") or [])
-                      if isinstance(e.get("id"), int)]
-        if not encounters:
+    # Saison COURANTE du site : tous ses boss, y compris ceux d'un raid que
+    # nos tables ne connaissent pas encore (contenu neuf de la saison). Autres
+    # saisons : seulement les raids connus de SEASONS, pour pouvoir ignorer
+    # leurs boss (ancien contenu).
+    detected_seasons, unresolved = [], []
+    for season in seasons:
+        if not isinstance(season, dict):
             continue
-        if not is_current_raid(zone):
-            skipped_zones += 1
-            continue
-        zname = zone.get("name") or f"Zone {zone.get('id')}"
-        for e in encounters:
-            enc_id, ename = e["id"], (e.get("name") or "").strip()
-            if not ename:
+        is_current = bool(season.get("current"))
+        for raid in season.get("zones") or []:
+            if not isinstance(raid, dict):
                 continue
-            # `season` : celle du raid si son nom est connu, sinon None
-            # (contenu nouveau). BOSSES n'est complete qu'une fois la saison
-            # courante connue, plus bas : voir « BOSSES : saison courante ».
-            WCL_ENCOUNTERS[enc_id] = {
-                "name": ename, "slug": slugify(ename),
-                "zone": zname, "zone_id": zone.get("id"),
-                "season": known_season_for_raid(zname),
-            }
-        relevant.append((zone, sorted(e["id"] for e in encounters)))
-    relevant.sort(key=lambda item: int(item[0].get("id") or 0))
-    if skipped_zones:
-        exp_name = next(((z.get("expansion") or {}).get("name") for z in zones
-                         if (z.get("expansion") or {}).get("id") == current_expansion
-                         and (z.get("expansion") or {}).get("name")), None)
-        print(f"  {skipped_zones} zone(s) ignoree(s) : hors de l'extension "
-              f"courante{f' ({exp_name})' if exp_name else ''}, ou sans "
-              f"difficulte Mythique/Heroique (Mythique+, Gouffres...).")
-    detected_seasons = []
-    unresolved = []
-    for zone, overlap in relevant:
-        zone_name = zone.get("name") or f"Zone {zone.get('id')}"
-        season = known_season_for_raid(zone_name)
-        if season is None:
-            unresolved.append((zone_name, len(overlap)))
-            continue
-        print(f"  [OK  ] {zone_name} : saison {season}, {len(overlap)} rencontre(s)")
-        detected_seasons.append(season)
+            raid_name = (raid.get("name") or "").strip()
+            known = known_season_for_raid(raid_name) if raid_name else None
+            if known is None and not is_current:
+                continue
+            encounters = [e for e in (raid.get("encounters") or [])
+                          if isinstance(e, dict) and isinstance(e.get("id"), int)]
+            for e in encounters:
+                ename = (e.get("name") or "").strip()
+                if not ename:
+                    continue
+                SITE_ENCOUNTERS[e["id"]] = {
+                    "name": ename, "slug": slugify(ename),
+                    "raid": raid_name, "season": known,
+                }
+                if is_current:
+                    SITE_CURRENT_ENCOUNTER_IDS.add(e["id"])
+            if not is_current:
+                continue
+            if known is None:
+                unresolved.append((raid_name, len(encounters)))
+            else:
+                print(f"  [OK  ] {raid_name} : saison {known}, "
+                      f"{len(encounters)} rencontre(s)")
+                detected_seasons.append(known)
 
     if unresolved:
-        print(f"  [WARN] {len(unresolved)} zone(s) Warcraft Logs non "
-              f"reconnue(s) (nom absent de SEASONS/RAID_NAMES) :")
-        for zone_name, n in unresolved:
-            print(f"       - \"{zone_name}\" ({n} rencontre(s))")
-        print("       -> si c'est du contenu légitime, ajoute son nom "
-              "dans SEASONS et RAID_NAMES avec la bonne saison, puis relance.")
-
-    if not relevant:
-        print("[WARN] Aucune zone Warcraft Logs ne correspond aux boss NSRT connus.")
+        print(f"  [WARN] {len(unresolved)} raid(s) de la saison courante de WoW "
+              f"Timeline non reconnu(s) (nom absent de SEASONS/RAID_NAMES) :")
+        for raid_name, n in unresolved:
+            print(f"       - \"{raid_name}\" ({n} rencontre(s))")
+        print("       -> ses boss sont rangés dans la saison courante ; ajoute "
+              "son nom dans SEASONS et RAID_NAMES, puis relance.")
+    if not SITE_CURRENT_ENCOUNTER_IDS:
+        print("[WARN] WoW Timeline n'annonce aucun boss en saison courante.")
 
     # CHANGEMENT DE SAISON : uniquement par les raids CONNUS de SEASONS.
-    # Une zone inconnue (un raid ou un boss ajoute en cours de saison, comme
-    # Kith'ix le 14 octobre) n'entre jamais dans ce calcul : elle ne peut pas
-    # faire passer a la saison suivante. On change de saison en ajoutant a la
-    # main les raids de la nouvelle saison dans SEASONS.
+    # Un raid inconnu (un raid ajoute en cours de saison, comme Kith'ix le
+    # 14 octobre) ne peut pas faire passer a la saison suivante. On change de
+    # saison en ajoutant a la main les raids de la nouvelle saison dans SEASONS.
     current = args.current_season or max(detected_seasons, default=fallback)
     print(f"  Saison courante utilisée : {current}")
 
     # BOSSES : saison courante. Un boss d'un raid connu d'une AUTRE saison est
-    # ignore. Un boss d'un raid inconnu est du contenu neuf de l'extension en
-    # cours : il appartient a la saison courante.
-    old_season_skipped = 0
-    for enc_id, info in WCL_ENCOUNTERS.items():
+    # ignore. Un boss d'un raid inconnu de la saison courante du site est du
+    # contenu neuf : il appartient a la saison courante.
+    discovered = old_season_skipped = 0
+    for enc_id, info in SITE_ENCOUNTERS.items():
         if info["season"] is not None and info["season"] != current:
             old_season_skipped += 1
             continue
@@ -1657,16 +1296,24 @@ def sync_seasons_from_wcl(args):
             BOSSES[info["slug"]] = (enc_id, info["name"])
             discovered += 1
             if info["season"] is None:
-                print(f"  [NOUVEAU] {info['name']} ({enc_id}), zone \"{info['zone']}\" "
-                      f"inconnue : rangé dans la saison courante ({current}).")
+                print(f"  [NOUVEAU] {info['name']} ({enc_id}), raid \"{info['raid']}\" "
+                      f"inconnu : rangé dans la saison courante ({current}).")
     if discovered:
-        print(f"  {discovered} rencontre(s) de la saison courante découverte(s) chez "
-              f"Warcraft Logs et absente(s) de la table locale — ajoutées automatiquement.")
+        print(f"  {discovered} rencontre(s) de la saison courante découverte(s) "
+              f"sur WoW Timeline et absente(s) de la table locale — ajoutées "
+              f"automatiquement.")
     if old_season_skipped:
         print(f"  {old_season_skipped} rencontre(s) d'anciennes saisons ignorée(s).")
-    print("  (Ces zones viennent de Warcraft Logs, utilisées ici uniquement "
-          "pour confirmer la saison — le découpage réel en raids séparés "
-          "vient de RAID_BY_ENCOUNTER.)")
+
+    # Raids repérés par le service chez Warcraft Logs, pas encore collectés.
+    new_raids, ok = api_fetch(f"{WOWTIMELINE_API}/v1/new-raids", args.cache_hours)
+    for zone in (new_raids if ok and isinstance(new_raids, list) else []):
+        if not isinstance(zone, dict):
+            continue
+        print(f"  [NOUVEAU RAID] {zone.get('name')} (zone Warcraft Logs "
+              f"{zone.get('id')}, {len(zone.get('encounters') or [])} boss) : "
+              f"repéré par WoW Timeline mais pas encore collecté — l'ajouter à "
+              f"une saison dans le config.yaml du service.")
     return current
 
 
@@ -2397,14 +2044,14 @@ def build_toplogs(args):
                 # Nom de zone inconnu : on rattache par ID de rencontre
                 # plutot que de laisser la saison a 0 (voir ENCOUNTER_SEASONS).
                 boss_season = season or ENCOUNTER_SEASONS.get(enc, 0)
-                # Toujours inconnu : Warcraft Logs tranche. Raid connu de lui
-                # -> sa saison ; raid inconnu de l'extension en cours -> contenu
-                # ajoute en cours de saison, donc saison COURANTE (jamais la
-                # suivante). Absent de Warcraft Logs (ou WCL non configure) :
-                # 0, ignore comme avant.
-                wcl = WCL_ENCOUNTERS.get(enc)
-                if not boss_season and wcl:
-                    boss_season = wcl["season"] if wcl["season"] is not None else current
+                # Toujours inconnu : les saisons de WoW Timeline tranchent.
+                # Raid connu de nos tables -> sa saison ; raid inconnu de la
+                # saison courante du site -> contenu ajoute en cours de
+                # saison, donc saison COURANTE (jamais la suivante). Absent
+                # du site (ou saisons non lues) : 0, ignore comme avant.
+                site = SITE_ENCOUNTERS.get(enc)
+                if not boss_season and site:
+                    boss_season = site["season"] if site["season"] is not None else current
                 if boss_season and not season:
                     print(f"  [INFO] {name} rattaché à la saison "
                           f"{boss_season} par son ID ({enc}) — zone "
@@ -2704,17 +2351,6 @@ def build_toplogs(args):
                         "phase_starts": dict(phase_starts),
                     })
                     added_any = True
-                    # Personal CD : les premiers vrais logs de la spe (pas le
-                    # consensus), dont write_personal_curves lira la courbe
-                    # du joueur. Les healers n'en ont pas besoin (degats du
-                    # raid, deja dans Data/RaidCD).
-                    code_ = report.get("report_id")
-                    if (rank and code_ and code_ != "consensus"
-                            and spec_id not in PERSONAL_HEALER_SPECS
-                            and fight.get("fight_id") is not None):
-                        refs = PERSONAL_LOG_REFS[(enc, used_difficulty, spec_id)]
-                        if len(refs) < PERSONAL_CURVE_LOGS:
-                            refs.append((code_, int(fight["fight_id"]), pname))
             if not added_any:
                 continue
             enc_names[enc] = bname
@@ -2895,60 +2531,31 @@ def archive_previous_season_if_needed(args):
           f"saison {new_season} uniquement).")
 
 
-def cross_check_wcl_nsrt(args):
-    """Compare tot la saison courante selon Warcraft Logs et selon NSRT."""
-    print("\n=== Vérification croisée Warcraft Logs <-> NSRT ===")
-    if args.no_wcl:
-        print("  --no-wcl actif : vérification ignorée.")
+def cross_check_site_nsrt(args):
+    """Compare tot la saison courante selon WoW Timeline et selon NSRT."""
+    print("\n=== Vérification croisée WoW Timeline <-> NSRT ===")
+    if not SITE_CURRENT_ENCOUNTER_IDS:
+        print("  Saisons de WoW Timeline non lues : vérification ignorée.")
         return
-
-    load_dotenv(args.env_file)
-    client_id = os.environ.get("WCL_CLIENT_ID", "").strip()
-    client_secret = os.environ.get("WCL_CLIENT_SECRET", "").strip()
-    if not client_id or not client_secret:
-        print("  Warcraft Logs non configuré : vérification ignorée.")
+    if not NSRT_CURRENT_ENCOUNTER_IDS:
+        print("  Liste « saison courante » de NSRT non lue : vérification ignorée.")
         return
-
-    try:
-        zones = wcl_zones(client_id, client_secret)
-    except RuntimeError as exc:
-        print(f"  [WARN] {exc} — vérification ignorée.")
+    # La liste "saison courante" tenue a la main par NSRT lui-meme (voir
+    # sync_bosses_from_nsrt), face aux boss que le service collecte.
+    missing_in_nsrt = sorted(SITE_CURRENT_ENCOUNTER_IDS - NSRT_CURRENT_ENCOUNTER_IDS)
+    missing_on_site = sorted(NSRT_CURRENT_ENCOUNTER_IDS - SITE_CURRENT_ENCOUNTER_IDS)
+    if not missing_in_nsrt and not missing_on_site:
+        print("  [OK] NSRT est d'accord avec WoW Timeline sur la composition "
+              "de la saison courante.")
         return
-
-    known_encounters = {enc_id for enc_id, _ in BOSSES.values()}
-    wcl_season_of = {}
-    for zone in zones:
-        zone_name = zone.get("name") or ""
-        season = known_season_for_raid(zone_name)
-        if season is None:
-            continue
-        for encounter in zone.get("encounters") or []:
-            enc_id = encounter.get("id")
-            if isinstance(enc_id, int) and enc_id in known_encounters:
-                wcl_season_of[enc_id] = (season, zone_name)
-
-    # La liste "saison courante" tenue à la main par NSRT lui-même (voir
-    # sync_bosses_from_nsrt).
-    if NSRT_CURRENT_ENCOUNTER_IDS:
-        current_season_ids = {
-            enc_id for enc_id, (season, _) in wcl_season_of.items()
-            if season == args.current_season
-        }
-        missing_in_nsrt = sorted(current_season_ids - NSRT_CURRENT_ENCOUNTER_IDS)
-        missing_in_wcl = sorted(NSRT_CURRENT_ENCOUNTER_IDS - current_season_ids)
-        if not missing_in_nsrt and not missing_in_wcl:
-            print("  [OK] NSRT est d'accord avec Warcraft Logs sur la "
-                  "composition de la saison courante.")
-        else:
-            if missing_in_nsrt:
-                print(f"  [WARN] Warcraft Logs classe ces rencontres en "
-                      f"saison {args.current_season}, mais NSRT ne les a "
-                      f"pas (encore) dans sa liste \"saison courante\" : "
-                      f"{missing_in_nsrt}")
-            if missing_in_wcl:
-                print(f"  [WARN] NSRT classe ces rencontres comme \"saison "
-                      f"courante\", mais Warcraft Logs ne les met pas en "
-                      f"saison {args.current_season} : {missing_in_wcl}")
+    if missing_in_nsrt:
+        print(f"  [WARN] WoW Timeline collecte ces rencontres en saison courante, "
+              f"mais NSRT ne les a pas (encore) dans sa liste \"saison "
+              f"courante\" : {missing_in_nsrt}")
+    if missing_on_site:
+        print(f"  [WARN] NSRT classe ces rencontres comme \"saison courante\", "
+              f"mais WoW Timeline ne les collecte pas : {missing_on_site} — "
+              f"les ajouter à la saison courante du config.yaml du service.")
 
 
 # Version d'addon minimale capable de lire ce que ce script produit. A monter
@@ -3075,16 +2682,19 @@ def check_addon_version(hint_dir):
 # ---------------------------------------------------------------------------
 # Raid CD : plan de cooldowns de raid par boss (Data/RaidCD/<boss>.lua)
 # ---------------------------------------------------------------------------
-# Source : Warcraft Logs API v2, directement (identifiants du .env).
-# Les donnees WoW Timeline ne suffisent pas ici : elles sont decoupees par
-# spe, un log n'y montre qu'UN joueur, donc jamais tous les CD d'un meme kill.
+# Source : WoW Timeline, /api/v1/export/<boss>/<diff>/raidcd. Les top logs
+# par spe ne suffisent pas ici (un log n'y montre qu'UN joueur, donc jamais
+# tous les CD d'un meme kill) : le service collecte a part quelques kills
+# entiers par boss (section `raidcd` de son config.yaml).
 #
 # Methode, par boss et par difficulte (Heroique, Mythique) :
-#   1. RAIDCD_TOP_KILLS kills du classement « speed » : les plus rapides en
-#      Mythique, des kills de duree mediane en Heroique (RAIDCD_SELECTION) ;
+#   1. RAIDCD_TOP_KILLS kills du classement « speed », choisis par le
+#      service : les plus rapides en Mythique, des kills de duree mediane en
+#      Heroique ;
 #   2. dans chaque kill, les casts des CD de raid de NOTRE liste
-#      (EP.RaidCDSpells dans Core/RaidCD.lua, lue telle quelle), par tout le
-#      raid, et les changements de phase ;
+#      (EP.RaidCDSpells dans Core/RaidCD.lua, lue telle quelle ; le service
+#      doit avoir la meme dans raidcd.spells), par tout le raid, et les
+#      changements de phase ;
 #   3. temps cales sur le debut de chaque phase, puis comparaison : un CD est
 #      retenu s'il tombe au meme moment (± RAIDCD_TOLERANCE_MS) dans au moins
 #      RAIDCD_MIN_AGREE kills. Temps retenu : la mediane. Deux casts du meme
@@ -3095,7 +2705,7 @@ def check_addon_version(hint_dir):
 #   5. les CD a moins de RAIDCD_WINDOW_MS du debut d'un groupe forment une
 #      FENETRE de degats (champ `w`), base du futur rapport de couverture.
 
-RAIDCD_DIFFICULTIES = {"Heroic": 4, "Mythic": 5}   # identifiants WCL
+RAIDCD_DIFFICULTIES = {"Heroic": 4, "Mythic": 5}   # identifiants de difficulte
 # Choix des kills compares, par difficulte. Heroique : kills de duree
 # mediane, car les plus rapides sont faits par des groupes surstuffes qui ne
 # lancent presque aucun CD (1er run : 1 CD retenu sur Coiled Altar, 2 sur
@@ -3154,180 +2764,37 @@ def raidcd_encounters(hint_dir):
                                              block.group(1) if block else "")}
 
 
-def wcl_graphql(token, query, variables):
-    """Requete GraphQL WCL ; leve RuntimeError sur toute erreur."""
-    try:
-        response = wcl_post(
-            WCL_API_URL,
-            json_body={"query": query, "variables": variables},
-            headers={**UA, "Authorization": f"Bearer {token}",
-                     "Content-Type": "application/json"},
-            timeout=60,
-        )
-    except requests.RequestException as exc:
-        raise RuntimeError(f"Requête Warcraft Logs impossible : {exc}") from exc
-    if response.status_code != 200:
-        raise RuntimeError(f"API Warcraft Logs en erreur (HTTP {response.status_code}).")
-    try:
-        payload = response.json()
-    except ValueError as exc:
-        raise RuntimeError("Réponse GraphQL Warcraft Logs invalide.") from exc
-    if payload.get("errors"):
-        raise RuntimeError("Warcraft Logs GraphQL : " + "; ".join(
-            str(e.get("message", e)) if isinstance(e, dict) else str(e)
-            for e in payload["errors"]))
-    return payload.get("data") or {}
-
-
-_RAIDCD_RANKINGS_QUERY = """
-query RaidCDRankings($enc: Int!, $diff: Int!, $page: Int!) {
-  worldData { encounter(id: $enc) {
-    fightRankings(difficulty: $diff, metric: speed, page: $page)
-  } }
-}
-"""
-
-_RAIDCD_FIGHT_QUERY = """
-query RaidCDFight($code: String!, $fid: Int!, $filter: String!) {
-  reportData { report(code: $code) {
-    fights(fightIDs: [$fid]) { id startTime endTime kill
-                               phaseTransitions { id startTime } }
-    events(fightIDs: [$fid], dataType: Casts, hostilityType: Friendlies,
-           filterExpression: $filter, limit: 10000) {
-      data nextPageTimestamp }
-  } }
-}
-"""
-
-_RAIDCD_MORE_EVENTS_QUERY = """
-query RaidCDMore($code: String!, $fid: Int!, $filter: String!,
-                 $start: Float!, $end: Float!) {
-  reportData { report(code: $code) {
-    events(fightIDs: [$fid], dataType: Casts, hostilityType: Friendlies,
-           filterExpression: $filter, startTime: $start, endTime: $end,
-           limit: 10000) { data nextPageTimestamp }
-  } }
-}
-"""
-
-
-_RAIDCD_DAMAGE_QUERY = """
-query RaidCDDamage($code: String!, $fid: Int!) {
-  reportData { report(code: $code) {
-    graph(fightIDs: [$fid], dataType: DamageTaken, hostilityType: Friendlies)
-  } }
-}
-"""
-
 RAIDCD_DAMAGE_STEP = 5   # secondes par case de la bande des degats
-_RAIDCD_GRAPH_LOGGED = False
 
 
-def raidcd_log_graph_shape(code, fid, graph, body, series, totals, start, end):
-    """Diagnostic, UNE fois par run : la forme de la reponse `graph` de WCL.
-
-    Les courbes Heroique sortent a plus de moitie a zero (avertissement de
-    raidcd_damage_profile) : soit le raid ne prend rien, soit la reponse est
-    mal lue (pointStart en temps de report ou de combat, intervalle, serie
-    « Total » absente...). Ces lignes disent laquelle, sans rien changer
-    au calcul."""
-    global _RAIDCD_GRAPH_LOGGED
-    if _RAIDCD_GRAPH_LOGGED:
-        return
-    _RAIDCD_GRAPH_LOGGED = True
-    print(f"[DIAG] Raid CD graph {code}#{fid} : clés {sorted(graph)[:8]}, "
-          f"corps {sorted(body)[:8]}, {len(series)} série(s), "
-          f"Total={'oui' if totals else 'non'}, combat {start}..{end} ms "
-          f"({(end - start) / 1000:.0f} s)")
-    for s in series[:4]:
-        data = s.get("data") or []
-        first = data[0] if data else None
-        nonzero = sum(1 for p in data
-                      if (p[1] if isinstance(p, (list, tuple)) and len(p) >= 2 else p)
-                      not in (0, None))
-        print(f"[DIAG]   série « {s.get('name')} » : pointStart={s.get('pointStart')}, "
-              f"pointInterval={s.get('pointInterval')}, {len(data)} points "
-              f"({nonzero} non nuls), 1er point={first!r}")
-
-
-def raidcd_fetch_damage(token, code, fid, start, end):
-    """Degats subis par tout le raid, seconde par seconde depuis le pull
-    (liste de floats), ou None si la courbe est absente ou illisible.
-
-    La reponse de `graph` est une serie par joueur ou par source, chacune
-    avec `pointStart`/`pointInterval` (ms, temps du report) et ses valeurs ;
-    certaines versions donnent des couples [ts, valeur]. Une serie « Total »
-    est prise seule si elle existe, sinon on additionne toutes les series.
-    Seule la FORME de la courbe compte : elle est normalisee ensuite.
-    """
-    try:
-        data = wcl_graphql(token, _RAIDCD_DAMAGE_QUERY, {"code": code, "fid": fid})
-    except RuntimeError as exc:
-        print(f"[WARN] Raid CD : dégâts de {code}#{fid} illisibles ({exc}).")
-        return None
-    graph, body, series = graph_series(
-        ((data.get("reportData") or {}).get("report") or {}).get("graph"))
-    if graph is None:
-        return None
-    totals = [s for s in series if str(s.get("name", "")).lower() == "total"]
-    raidcd_log_graph_shape(code, fid, graph, body, series, totals, start, end)
-    return graph_series_seconds(totals[:1] or series, start, end)
-
-
-def graph_series(graph):
-    """(graph, corps, series) d'une reponse `graph` WCL, ou (None, None, [])."""
-    if isinstance(graph, str):
+def site_phase_transitions(raw):
+    """[(ts_ms, id)] depuis les phases brutes du service ([[ms, id]] ou
+    [{"t", "id"}]), meme regle que log_phase_transitions : la phase 1 est
+    implicite (une transition 1 en tete est ignoree), ts > 0."""
+    phases = []
+    for p in raw or []:
+        if isinstance(p, dict):
+            ts, pid = p.get("t"), p.get("id")
+        elif isinstance(p, (list, tuple)) and len(p) >= 2:
+            ts, pid = p[0], p[1]
+        else:
+            continue
         try:
-            graph = json.loads(graph)
-        except ValueError:
-            return None, None, []
-    if not isinstance(graph, dict):
-        return None, None, []
-    body = graph.get("data") if isinstance(graph.get("data"), dict) else graph
-    series = [s for s in (body.get("series") or []) if isinstance(s, dict)]
-    return graph, body, series
+            ts, pid = int(ts), int(pid)
+        except (TypeError, ValueError):
+            continue
+        if pid and ts > 0 and not (pid == 1 and not phases):
+            phases.append((ts, pid))
+    return sorted(phases)
 
 
-def graph_series_seconds(series, start, end):
-    """Somme des series, seconde par seconde depuis le pull (liste de
-    floats), ou None si aucune valeur. Voir raidcd_fetch_damage."""
-    seconds = max(1, int((end - start) / 1000) + 1)
-    acc = [0.0] * seconds
-    found = False
-    for s in series:
-        p_start = s.get("pointStart")
-        p_step = s.get("pointInterval")
-        points = []
-        for idx, point in enumerate(s.get("data") or []):
-            if isinstance(point, (list, tuple)) and len(point) >= 2:
-                ts, value = point[0], point[1]
-            elif isinstance(p_start, (int, float)) and isinstance(p_step, (int, float)):
-                ts, value = p_start + idx * p_step, point
-            else:
-                continue
-            if not isinstance(ts, (int, float)) or not isinstance(value, (int, float)):
-                continue
-            points.append(((ts - start) / 1000, value))
-        # Un point vaut pour tout l'intervalle jusqu'au suivant. Warcraft Logs
-        # en espace plus ou moins selon la duree du combat : ranges dans leur
-        # seule seconde, ils laissaient des tranches entieres a zero alors que
-        # le raid prenait des degats.
-        points.sort()
-        for idx, (at, value) in enumerate(points):
-            if idx + 1 < len(points):
-                until = points[idx + 1][0]
-            elif isinstance(p_step, (int, float)) and p_step > 0:
-                until = at + p_step / 1000
-            else:
-                until = at + (at - points[idx - 1][0] if idx else 1)
-            if value <= 0:
-                continue
-            for sec in range(max(0, int(at)), min(seconds, math.ceil(until))):
-                overlap = min(until, sec + 1) - max(at, sec)
-                if overlap > 0:
-                    acc[sec] += value * overlap
-                    found = True
-    return acc if found else None
+def site_damage(values):
+    """Courbe du service (une valeur par seconde depuis le pull) -> liste de
+    floats, ou None si elle est absente ou entierement a zero."""
+    if not isinstance(values, list):
+        return None
+    out = [float(v) if isinstance(v, (int, float)) else 0.0 for v in values]
+    return out if any(v > 0 for v in out) else None
 
 
 def raidcd_damage_profile(kills, label="Raid CD"):
@@ -3373,105 +2840,59 @@ def raidcd_damage_profile(kills, label="Raid CD"):
     packed = "".join(str(min(9, round(9 * v / top))) for v in avg)
     if packed.count("0") > len(packed) / 2:
         print(f"[WARN] {label} : plus de la moitié des tranches de dégâts sont à 0, "
-              "courbe Warcraft Logs sans doute mal lue.")
+              "courbe sans doute mal lue par WoW Timeline (voir les lignes "
+              "« Forme du graph » des journaux de son collecteur).")
     return RAIDCD_DAMAGE_STEP, packed
 
 
-def raidcd_rankings_page(token, enc, diff_id, page):
-    """Une page du classement « speed » : {"rankings": [...], "count", ...}."""
-    data = wcl_graphql(token, _RAIDCD_RANKINGS_QUERY,
-                       {"enc": enc, "diff": diff_id, "page": page})
-    rankings = ((((data.get("worldData") or {}).get("encounter") or {})
-                 .get("fightRankings")) or {})
-    if isinstance(rankings, str):
-        rankings = json.loads(rankings)
-    return rankings if isinstance(rankings, dict) else {}
+_RAIDCD_SPELLS_WARNED = False
 
 
-def raidcd_select_kills(token, enc, diff_id, mode):
-    """([(code du report, fightID)], description du choix).
-
-    mode "fastest" : les RAIDCD_TOP_KILLS premiers du classement.
-    mode "median"  : des kills de duree NORMALE. Les plus rapides en Heroique
-      sont faits par des groupes surstuffes qui n'ont presque pas besoin de
-      CD (Coiled Altar : 1 CD retenu). On lit la page du MILIEU du
-      classement, puis on garde les kills les plus proches de sa duree
-      mediane. Le classement etant trie par duree, cette page est celle du
-      kill median de tous les groupes. Une requete de plus par difficulte.
-    """
-    first = raidcd_rankings_page(token, enc, diff_id, 1)
-    rows = first.get("rankings") or []
-    how = "les plus rapides"
-    if mode == "median" and rows:
-        try:
-            count = int(first.get("count") or 0)
-        except (TypeError, ValueError):
-            count = 0
-        pages = math.ceil(count / len(rows)) if count else 1
-        middle = max(1, (pages + 1) // 2)
-        if middle > 1:
-            mid_rows = raidcd_rankings_page(token, enc, diff_id, middle).get("rankings") or []
-            if mid_rows:
-                rows = mid_rows
-        durations = [r.get("duration") for r in rows
-                     if isinstance(r.get("duration"), (int, float)) and r["duration"] > 0]
-        if durations:
-            med = statistics.median(durations)
-            rows = sorted(rows, key=lambda r: abs((r.get("duration") or 0) - med)
-                          if isinstance(r.get("duration"), (int, float)) else float("inf"))
-            how = (f"durée médiane ~{round(med / 1000)} s, page {middle}/{pages} "
-                   f"du classement ({count} kills)")
-        else:
-            how = f"page {middle}/{pages} du classement (durées absentes)"
-    kills, seen = [], set()
-    for row in rows:
-        report = row.get("report") or {}
-        code, fid = report.get("code"), report.get("fightID")
-        if code and fid is not None and (code, fid) not in seen:
-            seen.add((code, fid))
-            kills.append((code, int(fid)))
-        if len(kills) >= RAIDCD_TOP_KILLS:
-            break
-    return kills, how
-
-
-def raidcd_fetch_kill(token, code, fid, spells):
-    """{"duration", "phases": [(ts_ms, id)], "casts": [(t_ms, spellID)]}, temps
-    depuis le pull ; None si le combat n'est pas un kill lisible."""
-    flt = "ability.id IN (" + ",".join(str(s) for s in sorted(spells)) + ")"
-    data = wcl_graphql(token, _RAIDCD_FIGHT_QUERY,
-                       {"code": code, "fid": fid, "filter": flt})
-    report = (data.get("reportData") or {}).get("report") or {}
-    fights = report.get("fights") or []
-    if not fights:
-        return None
-    fight = fights[0]
-    start, end = fight.get("startTime") or 0, fight.get("endTime") or 0
-    events = list(((report.get("events") or {}).get("data")) or [])
-    next_ts = (report.get("events") or {}).get("nextPageTimestamp")
-    while next_ts:
-        more = wcl_graphql(token, _RAIDCD_MORE_EVENTS_QUERY,
-                           {"code": code, "fid": fid, "filter": flt,
-                            "start": float(next_ts), "end": float(end)})
-        page = (((more.get("reportData") or {}).get("report") or {})
-                .get("events")) or {}
-        events += page.get("data") or []
-        next_ts = page.get("nextPageTimestamp")
-    casts = sorted({
-        (int(ev["timestamp"]) - start, int(ev["abilityGameID"]))
-        for ev in events
-        if ev.get("type") == "cast" and ev.get("abilityGameID") in spells
-        and ev.get("timestamp") is not None})
-    phases = []
-    for tr in fight.get("phaseTransitions") or []:
-        ts = int(tr.get("startTime") or 0) - start
-        pid = tr.get("id")
-        # Meme regle que log_phase_transitions : la phase 1 est implicite.
-        if pid and ts > 0 and not (pid == 1 and not phases):
-            phases.append((ts, int(pid)))
-    return {"duration": end - start, "phases": sorted(phases), "casts": casts,
-            # Requete a part : si elle echoue, seule la bande de degats manque.
-            "damage": raidcd_fetch_damage(token, code, fid, start, end)}
+def raidcd_fetch_site(enc, diff_id, spells, cache_hours):
+    """(kills, description du choix, mode de selection) collectes par WoW
+    Timeline pour ce boss et cette difficulte (/api/v1/export/<boss>/<diff>/
+    raidcd), dans l'ordre de preference du service. Un kill :
+    {"duration", "phases": [(ts_ms, id)], "casts": [(t_ms, spellID)],
+     "damage": [par seconde] ou None, "source": "code#fight"}.
+    ([], raison, None) si le service n'a encore rien ; RuntimeError s'il n'a
+    pas repondu."""
+    global _RAIDCD_SPELLS_WARNED
+    data, ok = api_fetch(f"{WOWTIMELINE_API}/v1/export/{enc}/{diff_id}/raidcd",
+                         cache_hours)
+    if not ok:
+        raise RuntimeError("WoW Timeline n'a pas répondu")
+    if not data:
+        return [], "aucun kill collecté par WoW Timeline", None
+    collected = set()
+    for s in data.get("spells") or []:
+        if isinstance(s, int):
+            collected.add(s)
+    missing = sorted(set(spells) - collected)
+    if missing and not _RAIDCD_SPELLS_WARNED:
+        _RAIDCD_SPELLS_WARNED = True
+        print(f"[WARN] Raid CD : {len(missing)} sort(s) de Core/RaidCD.lua non "
+              f"collecté(s) par WoW Timeline : {', '.join(map(str, missing))} — "
+              "les ajouter à raidcd.spells dans le config.yaml du service.")
+    kills = []
+    for k in data.get("kills") or []:
+        if not isinstance(k, dict):
+            continue
+        duration = k.get("duration")
+        if not isinstance(duration, (int, float)) or duration <= 0:
+            continue
+        casts = set()
+        for c in k.get("casts") or []:
+            if (isinstance(c, (list, tuple)) and len(c) >= 2
+                    and isinstance(c[0], (int, float)) and c[1] in spells):
+                casts.add((int(c[0]), int(c[1])))
+        kills.append({
+            "duration": int(duration),
+            "phases": site_phase_transitions(k.get("phases")),
+            "casts": sorted(casts),
+            "damage": site_damage(k.get("damage")),
+            "source": f"{k.get('report')}#{k.get('fight')}",
+        })
+    return kills[:RAIDCD_TOP_KILLS], data.get("how") or "", data.get("selection")
 
 
 def raidcd_compare_kills(kills):
@@ -3542,33 +2963,23 @@ def write_raidcd_files(args, hint_dir):
     """Ecrit Data/RaidCD/<boss>.lua (Heroic et Mythic dans le meme fichier)
     et le bloc « # BEGIN RAIDCD DATA » du .toc.
 
-    Rien n'est ecrase sans donnees : sans identifiants WCL, ou si un boss ne
-    renvoie aucun kill dans AUCUNE difficulte, son fichier reste tel quel. Si
-    UNE seule difficulte n'a rien de neuf (panne, quota, aucun kill, aucun
+    Rien n'est ecrase sans donnees : sans l'export de WoW Timeline, ou si un
+    boss ne renvoie aucun kill dans AUCUNE difficulte, son fichier reste tel
+    quel. Si UNE seule difficulte n'a rien de neuf (panne, aucun kill, aucun
     CD), son ancien bloc est recopie tel quel (raidcd_previous_blocks).
     """
     data_root = os.path.join(hint_dir, "Data", "RaidCD")
-    if args.no_wcl:
-        return
-    load_dotenv(args.env_file)
-    client_id = os.environ.get("WCL_CLIENT_ID", "").strip()
-    client_secret = os.environ.get("WCL_CLIENT_SECRET", "").strip()
-    if not client_id or not client_secret:
-        print("\n[INFO] Raid CD : Warcraft Logs non configuré — Data/RaidCD/ conservé.")
+    if not (WOWTIMELINE_API and WOWTIMELINE_EXPORT):
+        print("\n[INFO] Raid CD : export WoW Timeline indisponible — Data/RaidCD/ conservé.")
         return
     spells = raidcd_spell_ids(hint_dir)
     encounters = raidcd_encounters(hint_dir)
     if not (spells and encounters):
         print("\n[WARN] Raid CD : liste de sorts ou de boss vide — Data/RaidCD/ conservé.")
         return
-    print(f"\n=== Raid CD (Warcraft Logs, {RAIDCD_TOP_KILLS} kills : Héroïque durée médiane, "
+    print(f"\n=== Raid CD (WoW Timeline, {RAIDCD_TOP_KILLS} kills : Héroïque durée médiane, "
           f"Mythique les plus rapides ; accord {RAIDCD_MIN_AGREE}/{RAIDCD_TOP_KILLS}, "
           f"±{RAIDCD_TOLERANCE_MS // 1000} s) ===")
-    try:
-        token = wcl_access_token(client_id, client_secret)
-    except RuntimeError as exc:
-        print(f"[WARN] Raid CD : {exc} — Data/RaidCD/ conservé.")
-        return
 
     seen_spells, written = set(), 0
     for enc in sorted(encounters, key=boss_sort_key):
@@ -3578,24 +2989,23 @@ def write_raidcd_files(args, hint_dir):
             selection = RAIDCD_SELECTION.get(diff, "fastest")
             chosen = ""
             try:
-                kills = []
-                picked, chosen = raidcd_select_kills(token, enc, diff_id, selection)
-                for code, fid in picked:
-                    kill = raidcd_fetch_kill(token, code, fid, spells)
-                    if kill and kill["duration"] > 0:
-                        kill["source"] = f"{code}#{fid}"
-                        kills.append(kill)
-            except (RuntimeError, WCLRateLimitExhausted) as exc:
+                kills, chosen, served = raidcd_fetch_site(enc, diff_id, spells,
+                                                          args.cache_hours)
+                # Le service choisit les kills (config.yaml, raidcd.selection) :
+                # c'est son mode qui est ecrit dans le fichier.
+                if served in ("fastest", "median"):
+                    selection = served
+            except RuntimeError as exc:
                 print(f"[WARN] Raid CD {bname} {diff} : {exc}")
                 kills = []
             for k in kills:
                 seen_spells.update(sid for _, sid in k["casts"])
             if not kills:
-                summary.append(f"{diff} : aucun kill")
+                summary.append(f"{diff} : aucun kill" + (f" ({chosen})" if chosen else ""))
                 continue
             # Kill n°1 : le premier retenu qu'on a pu lire — le plus rapide en
             # mode "fastest", le plus proche de la duree mediane en "median"
-            # (l'ordre est conserve par raidcd_select_kills).
+            # (ordre de preference du service, conserve par raidcd_fetch_site).
             top = kills[0]
             casts = raidcd_compare_kills(kills) if len(kills) >= RAIDCD_MIN_AGREE else []
             # Repli sur le kill n°1 : un seul kill lisible, ou des strategies
@@ -3729,104 +3139,24 @@ def write_raidcd_files(args, hint_dir):
 # ---------------------------------------------------------------------------
 # Personal CD : courbe du joueur de chaque spe (Data/PersonalCD/<boss>.lua)
 # ---------------------------------------------------------------------------
-# DPS (et Augmentation) : degats INFLIGES par le joueur du top log, pour
-# montrer ses fenetres de burst. Tanks : degats SUBIS par le tank du top log,
-# pour montrer les gros coups. Healers : rien ici, l'addon prend les degats
-# du raid de Data/RaidCD. Meme normalisation que la bande Raid CD
+# DPS (et Augmentation) : degats INFLIGES par le joueur des top logs, pour
+# montrer ses fenetres de burst. Tanks : degats SUBIS par le tank, pour
+# montrer les gros coups. Healers : rien ici, l'addon prend les degats du
+# raid de Data/RaidCD. Meme normalisation que la bande Raid CD
 # (raidcd_damage_profile) : moyenne des logs, calee sur les phases, 0 a 9.
 #
-# Cout : une requete `graph` par log (deux si la serie du joueur n'est pas
-# trouvee), PERSONAL_CURVE_LOGS logs par spe, boss et difficulte. Les
-# courbes lues sont gardees dans PERSONAL_CURVE_CACHE (un log ne change
-# plus une fois publie) : seuls les nouveaux top logs coutent une requete.
-# Format de `graph` NON VERIFIE pour une serie par joueur : voir les lignes
-# [DIAG] Personal CD du premier run.
+# Les courbes sont collectees par WoW Timeline juste apres les logs, quand
+# le rapport est encore public (/api/v1/export/<boss>/<diff>/curves) : une
+# requete par boss et difficulte ici, rien sur Warcraft Logs. Le service
+# decide du type de courbe (tank_specs de son config.yaml).
 PERSONAL_CURVE_LOGS = 3
-PERSONAL_CURVE_CACHE = ".cache_personal_curves.json"
 PERSONAL_HEALER_SPECS = {65, 105, 256, 257, 264, 270, 1468}
-PERSONAL_TANK_SPECS = {66, 73, 104, 250, 268, 581}
-# (encID, "Mythic"/"Heroic", specID) -> [(code, fightID, joueur)], rempli par
-# build_toplogs.
-PERSONAL_LOG_REFS = defaultdict(list)
-_PERSONAL_DIAG = set()
-
-_PERSONAL_GRAPH_QUERY = """
-query PersonalCurve($code: String!, $fid: Int!) {
-  reportData { report(code: $code) {
-    fights(fightIDs: [$fid]) { startTime endTime phaseTransitions { id startTime } }
-    graph(fightIDs: [$fid], dataType: %s, hostilityType: Friendlies)
-  } }
-}
-"""
-
-_PERSONAL_FILTERED_QUERY = """
-query PersonalCurveFiltered($code: String!, $fid: Int!, $filter: String!) {
-  reportData { report(code: $code) {
-    graph(fightIDs: [$fid], dataType: %s, hostilityType: Friendlies,
-          filterExpression: $filter)
-  } }
-}
-"""
 
 
-def personal_curve_kind(spec_id):
-    """("taken", "DamageTaken") pour un tank, ("done", "DamageDone") sinon."""
-    if spec_id in PERSONAL_TANK_SPECS:
-        return "taken", "DamageTaken"
-    return "done", "DamageDone"
-
-
-def _personal_diag(kind, code, fid, player, series, picked):
-    """Une ligne par type de courbe et par run : les noms des series."""
-    if kind in _PERSONAL_DIAG:
-        return
-    _PERSONAL_DIAG.add(kind)
-    names = [str(s.get("name")) for s in series[:8]]
-    print(f"[DIAG] Personal CD {kind} {code}#{fid} : {len(series)} série(s) "
-          f"{names}, joueur « {player} » "
-          + ("trouvé par son nom" if picked else "NON trouvé — requête filtrée"))
-
-
-def personal_fetch_curve(token, code, fid, player, spec_id):
-    """{"phases": [(ts_ms, id)], "damage": [par seconde]} pour le joueur
-    d'un top log, ou None."""
-    kind, data_type = personal_curve_kind(spec_id)
-    data = wcl_graphql(token, _PERSONAL_GRAPH_QUERY % data_type,
-                       {"code": code, "fid": fid})
-    report = (data.get("reportData") or {}).get("report") or {}
-    fights = report.get("fights") or []
-    if not fights:
-        return None
-    fight = fights[0]
-    start, end = fight.get("startTime") or 0, fight.get("endTime") or 0
-    if end <= start:
-        return None
-    phases = []
-    for tr in fight.get("phaseTransitions") or []:
-        ts = int(tr.get("startTime") or 0) - start
-        pid = tr.get("id")
-        if pid and ts > 0 and not (pid == 1 and not phases):
-            phases.append((ts, int(pid)))
-    _graph, _body, series = graph_series(report.get("graph"))
-    wanted = str(player or "").lower()
-    # La serie du joueur, par son nom (avec ou sans royaume).
-    mine = [s for s in series
-            if str(s.get("name", "")).lower().split("-")[0] == wanted.split("-")[0]]
-    _personal_diag(kind, code, fid, player, series, bool(mine))
-    if not mine and wanted:
-        side = "target" if kind == "taken" else "source"
-        name = str(player).split("-")[0].replace('"', '')
-        more = wcl_graphql(token, _PERSONAL_FILTERED_QUERY % data_type,
-                           {"code": code, "fid": fid,
-                            "filter": f'{side}.name = "{name}"'})
-        _g, _b, mine = graph_series(
-            ((more.get("reportData") or {}).get("report") or {}).get("graph"))
-        totals = [s for s in mine if str(s.get("name", "")).lower() == "total"]
-        mine = totals[:1] or mine
-    damage = graph_series_seconds(mine, start, end) if mine else None
-    if not damage:
-        return None
-    return {"phases": sorted(phases), "damage": damage}
+def spec_id_from_site(name):
+    """« DeathKnight-Blood » (cle du service) -> specID Blizzard, ou None."""
+    cls, _sep, spec = str(name or "").lower().partition("-")
+    return SPEC_IDS.get((cls, spec))
 
 
 def personal_previous_entries(path):
@@ -3850,90 +3180,64 @@ def personal_previous_entries(path):
 
 def write_personal_curves(args, hint_dir):
     """Ecrit Data/PersonalCD/<boss>.lua et le bloc « # BEGIN PERSONALCD
-    DATA » du .toc. Rien n'est perdu sans donnees neuves : une spe sans
-    nouvelle courbe ce run garde sa ligne precedente."""
+    DATA » du .toc, depuis les courbes collectees par WoW Timeline. Rien
+    n'est perdu sans donnees neuves : une spe sans nouvelle courbe ce run
+    garde sa ligne precedente."""
     data_root = os.path.join(hint_dir, "Data", "PersonalCD")
-    if args.no_wcl or getattr(args, "no_personal_curves", False):
+    if getattr(args, "no_personal_curves", False):
         return
-    if not PERSONAL_LOG_REFS:
-        print("\n[INFO] Personal CD : aucun top log ce run — Data/PersonalCD/ conservé.")
+    if not (WOWTIMELINE_API and WOWTIMELINE_EXPORT):
+        print("\n[INFO] Personal CD : export WoW Timeline indisponible — "
+              "Data/PersonalCD/ conservé.")
         return
-    load_dotenv(args.env_file)
-    client_id = os.environ.get("WCL_CLIENT_ID", "").strip()
-    client_secret = os.environ.get("WCL_CLIENT_SECRET", "").strip()
-    if not client_id or not client_secret:
-        print("\n[INFO] Personal CD : Warcraft Logs non configuré — Data/PersonalCD/ conservé.")
-        return
-    try:
-        token = wcl_access_token(client_id, client_secret)
-    except RuntimeError as exc:
-        print(f"[WARN] Personal CD : {exc} — Data/PersonalCD/ conservé.")
-        return
-    try:
-        with open(PERSONAL_CURVE_CACHE, encoding="utf-8") as f:
-            cache = json.load(f)
-        if not isinstance(cache, dict):
-            cache = {}
-    except (OSError, ValueError):
-        cache = {}
-
     encounters = raidcd_encounters(hint_dir)
-    print(f"\n=== Personal CD : courbes par spé ({PERSONAL_CURVE_LOGS} top logs, "
-          f"DPS = dégâts infligés, tanks = dégâts subis) ===")
+    if not encounters:
+        print("\n[WARN] Personal CD : liste de boss vide — Data/PersonalCD/ conservé.")
+        return
+    print(f"\n=== Personal CD : courbes par spé (WoW Timeline, {PERSONAL_CURVE_LOGS} "
+          f"top logs, DPS = dégâts infligés, tanks = dégâts subis) ===")
     os.makedirs(data_root, exist_ok=True)
-    stopped = False
-    fetched = cached = errors = 0
-    for enc in sorted({e for e, _, _ in PERSONAL_LOG_REFS}, key=boss_sort_key):
-        bname = encounters.get(enc) or canonical_boss_name(enc, f"encounter-{enc}")
+    total = failed = 0
+    for enc in sorted(encounters, key=boss_sort_key):
+        bname = encounters[enc]
         base = slugify(canonical_boss_name(enc, bname)) or f"encounter-{enc}"
         path = os.path.join(data_root, f"{base}.lua")
         entries = personal_previous_entries(path)
         fresh = 0
-        for (e, diff, spec_id), refs in sorted(PERSONAL_LOG_REFS.items()):
-            if e != enc:
+        for diff, diff_id in RAIDCD_DIFFICULTIES.items():
+            data, ok = api_fetch(
+                f"{WOWTIMELINE_API}/v1/export/{enc}/{diff_id}/curves?top=5",
+                args.cache_hours)
+            if not ok:
+                failed += 1
                 continue
-            kind, _ = personal_curve_kind(spec_id)
-            logs = []
-            for code, fid, player in refs:
-                key = f"{code}#{fid}#{player}#{kind}"
-                curve = cache.get(key)
-                if curve is None and not stopped:
-                    try:
-                        curve = personal_fetch_curve(token, code, fid, player, spec_id)
-                    except WCLRateLimitExhausted as exc:
-                        print(f"[WARN] Personal CD : {exc} — les courbes restantes "
-                              "gardent leur version précédente.")
-                        stopped = True
-                        curve = None
-                    except RuntimeError as exc:
-                        print(f"[WARN] Personal CD {bname} {diff} {spec_id} "
-                              f"{code}#{fid} : {exc}")
-                        curve = None
-                        errors += 1
-                        # Requete refusee a chaque fois (schema WCL different
-                        # de celui attendu) : inutile d'en envoyer 2000.
-                        if errors >= 10 and not fetched:
-                            print("[WARN] Personal CD : 10 échecs sans aucune courbe lue — "
-                                  "arrêt, Data/PersonalCD/ garde sa version précédente.")
-                            stopped = True
-                    if curve:
-                        fetched += 1
-                        curve["damage"] = [round(v) for v in curve["damage"]]
-                        cache[key] = curve
-                elif curve is not None:
-                    cached += 1
-                if curve:
-                    logs.append({"phases": [tuple(p) for p in curve["phases"]],
-                                 "damage": curve["damage"]})
-            profile = raidcd_damage_profile(
-                logs, f"Personal CD {bname} {diff} {spec_id}") if logs else None
-            if not profile:
-                continue
-            step, digits = profile
-            entries[(diff, spec_id)] = (
-                f'        [{spec_id}] = {{ kind = "{kind}", step = {step}, '
-                f'curve = "{digits}", logs = {len(logs)} }},')
-            fresh += 1
+            for name, logs in ((data or {}).get("specs") or {}).items():
+                spec_id = spec_id_from_site(name)
+                if spec_id is None or spec_id in PERSONAL_HEALER_SPECS:
+                    continue
+                kind, usable = None, []
+                for lg in logs or []:
+                    if len(usable) >= PERSONAL_CURVE_LOGS:
+                        break
+                    if not isinstance(lg, dict) or lg.get("kind") not in ("done", "taken"):
+                        continue
+                    damage = site_damage(lg.get("damage"))
+                    # Une seule sorte de courbe par spe (le service la fixe).
+                    if not damage or (kind and lg["kind"] != kind):
+                        continue
+                    kind = lg["kind"]
+                    usable.append({"phases": site_phase_transitions(lg.get("phases")),
+                                   "damage": damage})
+                profile = raidcd_damage_profile(
+                    usable, f"Personal CD {bname} {diff} {spec_id}") if usable else None
+                if not profile:
+                    continue
+                step, digits = profile
+                entries[(diff, spec_id)] = (
+                    f'        [{spec_id}] = {{ kind = "{kind}", step = {step}, '
+                    f'curve = "{digits}", logs = {len(usable)} }},')
+                fresh += 1
+        total += fresh
         if not entries:
             continue
         out = [
@@ -3957,12 +3261,11 @@ def write_personal_curves(args, hint_dir):
         print(f"[OK  ] Personal CD {bname} : {fresh} courbe(s) à jour, "
               f"{len(entries)} au total")
 
-    try:
-        with open(PERSONAL_CURVE_CACHE, "w", encoding="utf-8") as f:
-            json.dump(cache, f)
-    except OSError as exc:
-        print(f"[WARN] Personal CD : cache non écrit ({exc}).")
-    print(f"  {fetched} courbe(s) lue(s) sur Warcraft Logs, {cached} reprise(s) du cache.")
+    if failed:
+        print(f"[WARN] Personal CD : WoW Timeline n'a pas répondu pour {failed} "
+              "couple(s) boss/difficulté — leurs courbes gardent leur version "
+              "précédente.")
+    print(f"  {total} courbe(s) reçue(s) de WoW Timeline.")
 
     entries_toc = sorted(
         os.path.join("Data", "PersonalCD", n).replace(os.sep, "\\")
@@ -4373,15 +3676,16 @@ def main():
         prog="NSRTAutoReminders-build.py",
         description=(
             "Construit les fichiers de donnees Lua de NSRT AutoReminders "
-            "depuis WoW Timeline. Le script detecte aussi les nouveaux "
-            "raids et les associe a leur saison via Warcraft Logs API v2."
+            "depuis WoW Timeline (https://wowtimeline.fr), seule source : "
+            "top logs, plans Raid CD, courbes Personal CD, raids et saisons. "
+            "Le script ne contacte jamais Warcraft Logs directement."
         ),
         epilog="""EXEMPLES
   Afficher cette aide :
     python3 NSRTAutoReminders-build.py --help
 
-  Verifier uniquement les raids et saisons Warcraft Logs :
-    python3 NSRTAutoReminders-build.py --wcl-only
+  Verifier uniquement les raids et saisons de WoW Timeline :
+    python3 NSRTAutoReminders-build.py --seasons-only
 
   Generer les donnees avec les reglages recommandes :
     python3 NSRTAutoReminders-build.py
@@ -4389,18 +3693,18 @@ def main():
   Generer uniquement les trois meilleurs logs :
     python3 NSRTAutoReminders-build.py --top 3
 
-  Ignorer Warcraft Logs et utiliser les saisons locales :
-    python3 NSRTAutoReminders-build.py --no-wcl
+  Ne pas lire les saisons du site et utiliser les tables locales :
+    python3 NSRTAutoReminders-build.py --no-seasons-check
 
-LIMITES WARCRAFT LOGS (HTTP 429)
-  Toutes les requetes WCL sont espacees de 1.10 seconde en mode standard.
-  Le script surveille aussi les points GraphQL et conserve une marge d'au
-  moins 200 points, ajustee au cout reel des grosses pages d'evenements. Si le
-  quota approche de cette marge ou si WCL repond HTTP 429, il affiche une
-  seule ligne [PAUSE], attend la remise a zero, puis reprend automatiquement
-  la meme requete.
-  --wcl-delay permet de ralentir davantage; --wcl-max-retries controle le
-  nombre de reprises. Il ne faut pas relancer le script pendant une [PAUSE].
+WARCRAFT LOGS
+  Depuis la 7.0.0, plus aucune requete ne part vers Warcraft Logs : WoW
+  Timeline les lit pour nous (un seul acces, un seul quota) et sert tout ce
+  dont l'addon a besoin. Les routes /api/v1/export/* (top logs en une
+  requete, Raid CD, Personal CD) sont reservees aux IP de la liste blanche
+  du service (RATE_LIMIT_ALLOW) ou a un lancement depuis le serveur.
+  --wcl-only et --no-wcl restent acceptes comme anciens noms de
+  --seasons-only et --no-seasons-check ; --wcl-delay et --wcl-max-retries
+  sont ignores.
 
 GESTION DES TIMELINES INVALIDES
   Par defaut, WoW Timeline garde jusqu'a 5 logs par boss/spe/difficulte
@@ -4410,12 +3714,12 @@ GESTION DES TIMELINES INVALIDES
   demande.
 
 FICHIERS LOCAUX
-  .env                 contient WCL_CLIENT_ID et WCL_CLIENT_SECRET
+  .env                 optionnel : WOWTIMELINE_API, WOWTIMELINE_CA
   .cache_wowtimeline/  cree seulement si --cache-hours > 0 (voir plus haut)
 
 SECURITE
-  Ne publie jamais le fichier .env et ne place jamais le Client Secret
-  Warcraft Logs dans le script ou dans le ZIP de l'addon.
+  Ne publie jamais le fichier .env. Le script n'a plus besoin d'identifiants
+  Warcraft Logs : s'il en reste dans le .env, ils ne sont plus lus.
 """,
         formatter_class=argparse.RawDescriptionHelpFormatter,
         add_help=False,
@@ -4525,7 +3829,8 @@ SECURITE
             "demarrage et utilise s'il repond (une requete par boss et "
             "difficulte au lieu d'une par spe). Il est reserve aux IP de "
             "RATE_LIMIT_ALLOW cote service ; un refus fait repartir le script "
-            "sur l'ancien mode, sans rien perdre."
+            "sur l'ancien mode pour les top logs. Sans export, Raid CD et "
+            "Personal CD ne sont pas mis a jour (leurs fichiers sont gardes)."
         ),
     )
     generation.add_argument(
@@ -4555,63 +3860,50 @@ SECURITE
             "conserver. Defaut : 5."
         ),
     )
-    wcl = ap.add_argument_group("Warcraft Logs et saisons")
-    wcl.add_argument(
-        "--wcl-only", action="store_true",
+    seasons = ap.add_argument_group("Saisons et donnees de l'addon")
+    seasons.add_argument(
+        "--seasons-only", "--wcl-only", dest="seasons_only", action="store_true",
         help=(
-            "Synchroniser les boss NSRT, detecter les raids/saisons via "
-            "Warcraft Logs, puis quitter sans "
-            "generer de fichier Lua."
+            "Synchroniser les boss NSRT, lire les raids/saisons sur WoW "
+            "Timeline, puis quitter sans generer de fichier Lua. "
+            "(--wcl-only : ancien nom.)"
         ),
     )
-    wcl.add_argument(
-        "--no-wcl", action="store_true",
+    seasons.add_argument(
+        "--no-seasons-check", "--no-wcl", dest="no_seasons_check", action="store_true",
         help=(
-            "Ne pas contacter Warcraft Logs. Utile hors ligne ou si aucun "
-            "client API v2 n'est configure."
+            "Ne pas lire les raids/saisons sur WoW Timeline : le script s'en "
+            "tient a ses tables (SEASONS, RAID_NAMES). (--no-wcl : ancien nom.)"
         ),
     )
-    wcl.add_argument(
+    seasons.add_argument(
         "--no-personal-curves", action="store_true",
         help=(
             "Ne pas lire les courbes Personal CD (degats infliges des DPS, "
-            "subis des tanks) sur Warcraft Logs : Data/PersonalCD/ reste tel "
-            "quel. Les courbes deja lues sont gardees dans "
-            f"{PERSONAL_CURVE_CACHE} et ne coutent plus rien."
+            "subis des tanks) sur WoW Timeline : Data/PersonalCD/ reste tel "
+            "quel."
         ),
     )
-    wcl.add_argument(
+    seasons.add_argument(
         "--current-season", type=int, default=None, metavar="N",
         help=(
             "Forcer la saison courante. A utiliser pour corriger ou imposer "
-            "un choix; sinon le script utilise ses tables internes et la "
-            "detection Warcraft Logs."
+            "un choix; sinon le script utilise ses tables internes et les "
+            "saisons de WoW Timeline."
         ),
     )
-    wcl.add_argument(
+    seasons.add_argument(
         "--env-file", default=".env", metavar="FICHIER",
         help=(
-            "Fichier contenant WCL_CLIENT_ID et WCL_CLIENT_SECRET. "
-            "Defaut : .env."
+            "Fichier .env (WOWTIMELINE_API, WOWTIMELINE_CA). Defaut : .env."
         ),
     )
-    wcl.add_argument(
-        "--wcl-delay", type=float, default=1.10, metavar="SECONDES",
-        help=(
-            "Delai minimal entre deux requetes Warcraft Logs. Le mode "
-            "standard utilise 1.10 s et respecte aussi Retry-After ainsi que "
-            "le budget de points GraphQL. Augmente cette valeur si ton client "
-            "API dispose d'un quota reduit. Defaut : 1.10."
-        ),
-    )
-    wcl.add_argument(
-        "--wcl-max-retries", type=int, default=8, metavar="N",
-        help=(
-            "Nombre maximal de reprises automatiques apres HTTP 429. "
-            "L'attente est progressive et les caches deja telecharges sont "
-            "conserves. Defaut : 8."
-        ),
-    )
+    # Anciennes options Warcraft Logs : acceptees pour ne pas casser les
+    # scripts de lancement, sans effet depuis la 7.0.0.
+    seasons.add_argument("--wcl-delay", type=float, default=None,
+                         help=argparse.SUPPRESS)
+    seasons.add_argument("--wcl-max-retries", type=int, default=None,
+                         help=argparse.SUPPRESS)
 
     execution = ap.add_argument_group("Cache et execution")
     execution.add_argument(
@@ -4676,8 +3968,9 @@ SECURITE
             "le module 'requests' est requis. Installe-le avec : "
             "python3 -m pip install requests"
         )
-    if args.wcl_only and args.no_wcl:
-        ap.error("--wcl-only et --no-wcl ne peuvent pas etre utilises ensemble")
+    if args.seasons_only and args.no_seasons_check:
+        ap.error("--seasons-only et --no-seasons-check ne peuvent pas etre "
+                 "utilises ensemble")
     # "lorrgs" reste accepte comme ancien nom de la source des top logs, pour
     # ne pas casser les scripts et les habitudes. Un seul nom circule ensuite.
     if args.source in ("lorrgs", "both"):
@@ -4686,16 +3979,13 @@ SECURITE
         print("[INFO] --difficulty : sans effet depuis la 14.0.0, ignoree.")
     if args.current_season is not None and args.current_season <= 0:
         ap.error("--current-season doit etre superieur a zero")
-    if args.wcl_delay < 0:
-        ap.error("--wcl-delay doit etre egal ou superieur a zero")
-    if args.wcl_max_retries <= 0:
-        ap.error("--wcl-max-retries doit etre superieur a zero")
+    if args.wcl_delay is not None or args.wcl_max_retries is not None:
+        print("[INFO] --wcl-delay / --wcl-max-retries : sans effet depuis la "
+              "7.0.0 (plus aucune requête Warcraft Logs), ignorées.")
     if args.top < 0:
         ap.error("--top doit etre egal ou superieur a zero")
     if args.cache_hours < 0:
         ap.error("--cache-hours doit etre egal ou superieur a zero")
-
-    configure_wcl_rate_limit(args)
 
     print("=== Préparation : boss connus (synchro NSRT) ===")
     migrate_lorrgs_layout(addon_root(args))
@@ -4704,10 +3994,10 @@ SECURITE
     # lit ensuite le cache memorise, et --no-nsrt-fetch est donc respecte par
     # tous ses appels sans avoir a le propager partout.
     nsrt_phase_models(offline=args.no_nsrt_fetch)
-    args.current_season = sync_seasons_from_wcl(args)
-    cross_check_wcl_nsrt(args)
-    if args.wcl_only:
-        print("\nDétection Warcraft Logs terminée.")
+    args.current_season = sync_seasons_from_site(args)
+    cross_check_site_nsrt(args)
+    if args.seasons_only:
+        print("\nLecture des raids et saisons terminée.")
         return
     archive_previous_season_if_needed(args)
     aborted_sources = []
