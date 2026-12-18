@@ -72,9 +72,12 @@ local P = {
     danger       = Hex("ff9592"),   -- danger : libelle d'une action destructrice
     -- Barres des degats subis par le raid, sous la regle : jaune = faible,
     -- orange = moyen, rouge = pic (voir LANE.DamageColor).
-    damageLow    = Hex("ffcf5c"),
-    damageMid    = Hex("ff9142"),
-    damageHigh   = Hex("f2433f"),
+    -- Carte des degats : bleu acier (calme) -> ambre -> rouge vif. L'ancien
+    -- jaune -> orange -> rouge se confondait sur le fond sombre ; ici la
+    -- teinte ET la luminosite changent d'un bout a l'autre.
+    damageLow    = Hex("4f6d8f"),
+    damageMid    = Hex("f2b23c"),
+    damageHigh   = Hex("ff3b3b"),
     dangerBorder = Hex("7a363b"),   -- dangerSoft : son contour au repos
 
     thumb       = Hex("c2c6cc"),   -- pastille du curseur, au repos
@@ -1479,15 +1482,44 @@ end
 
 --[[ Degats subis par le raid ------------------------------------------------
   Une barre par tranche de `damage.step` secondes : hauteur ET couleur disent
-  la meme chose (jaune -> orange -> rouge), donc la carte se lit aussi sans
+  la meme chose (bleu -> ambre -> rouge), donc la carte se lit aussi sans
   distinguer les couleurs. Les pics descendent en colonne claire a travers les
   pistes, pour voir d'un coup d'oeil quel CD les couvre.
+
+  Echelle ETIREE sur la plage reelle de la courbe (LANE.Stretch) : la plupart
+  des courbes restent entre 6 et 9 (normalisees sur leur pic), et une
+  echelle fixe 0-9 les peignait toutes du meme rouge. Le creux du combat est
+  bleu, son pic rouge. L'infobulle garde la valeur reelle (% du pic).
 
   Ranges dans LANE et non en locaux : CreateMainWindow frole la limite de 60
   upvalues de Lua 5.1 (voir plus haut).
 ------------------------------------------------------------------------]]
 
--- `v` : niveau de 0 a 9.
+-- Plage d'une courbe { values } : plus petite valeur non nulle et pic,
+-- calculee une fois et gardee sur la table de la courbe.
+function LANE.CurveRange(profile)
+    if not profile then return nil end
+    if not profile.range then
+        local lo, hi = nil, 0
+        for _, v in ipairs(profile.values or {}) do
+            if v > 0 and (not lo or v < lo) then lo = v end
+            if v > hi then hi = v end
+        end
+        lo = lo or 0
+        -- Courbe plate : pas d'etirement (tout au meme niveau, c'est vrai).
+        if hi - lo < 1 then lo = 0 end
+        profile.range = { lo = lo, hi = math.max(hi, 1) }
+    end
+    return profile.range
+end
+
+-- Niveau `v` (0-9) ramene sur la plage de la courbe : 0 au creux, 9 au pic.
+function LANE.Stretch(range, v)
+    if not range or range.hi <= range.lo then return v end
+    return math.min(math.max((v - range.lo) / (range.hi - range.lo) * 9, 0), 9)
+end
+
+-- `v` : niveau de 0 a 9 (etire : voir LANE.Stretch).
 function LANE.DamageColor(v)
     local from, to, k = P.damageLow, P.damageMid, v / 4.5
     if k > 1 then from, to, k = P.damageMid, P.damageHigh, k - 1 end
@@ -1530,8 +1562,11 @@ end
 
 -- Dessine les barres et renvoie les zones survolables. `X` convertit un temps
 -- en abscisse ; `beamH` = hauteur des pistes sous la carte.
+-- Titre de la carte selon sa courbe (band.kind, voir EP.GetTimelineBands).
+LANE.BAND_TITLES = { done = "YOUR DAMAGE DONE", taken = "YOUR DAMAGE TAKEN" }
+
 function LANE.DrawDamage(band, damage, X, trackW, top, beamH)
-    ReText(band.label, L["RAID DAMAGE"])
+    ReText(band.label, L[LANE.BAND_TITLES[band.kind] or "RAID DAMAGE"])
     Tint(band.label, P.text)
     ReText(band.low, L["Low"])
     Tint(band.low, P.textFaint)
@@ -1544,14 +1579,20 @@ function LANE.DrawDamage(band, damage, X, trackW, top, beamH)
     band.base:SetColorTexture(P.border[1], P.border[2], P.border[3], 1)
 
     local hits, count = {}, 0
+    -- Echelle etiree sur la plage de CETTE courbe (voir plus haut) ; gardee
+    -- sur la carte pour l'infobulle (couleur du pic d'un moment).
+    local range = LANE.CurveRange(damage)
+    band.range = range
     for i, v in ipairs(damage.values) do
         local from, to = (i - 1) * damage.step, i * damage.step
         -- Rogne aux bords de la fenetre visible, comme les barres de recharge.
         local x1 = math.max(X(from), LANE.LABEL)
         local x2 = math.min(X(to), LANE.LABEL + trackW)
+        local sv = LANE.Stretch(range, v)
         if x2 > x1 then
-            hits[#hits + 1] = { damage = true, y = top, v = v, from = from, to = to,
-                                x1 = x1 - LANE.LABEL, x2 = x2 - LANE.LABEL }
+            hits[#hits + 1] = { damage = true, y = top, v = v, sv = sv, from = from, to = to,
+                                x1 = x1 - LANE.LABEL, x2 = x2 - LANE.LABEL,
+                                band = band, kind = band.kind }
         end
         if v > 0 and x2 > x1 then
             count = count + 1
@@ -1564,21 +1605,24 @@ function LANE.DrawDamage(band, damage, X, trackW, top, beamH)
                 cell.cap:SetHeight(2)
                 band.cells[count] = cell
             end
-            local r, g, b = LANE.DamageColor(v)
+            local r, g, b = LANE.DamageColor(sv)
             -- Un pixel d'air entre deux barres, des qu'il y a la place.
             local w = math.max(x2 - x1 - (x2 - x1 > 4 and 1 or 0), 1)
-            local h = math.max((LANE.BAND - 14) * v / 9, 3)
+            local h = math.max((LANE.BAND - 14) * sv / 9, 3)
+            -- Opacite qui monte avec le niveau : les creux s'effacent, les
+            -- pics ressortent, en plus de la teinte.
+            local alpha = 0.45 + 0.55 * sv / 9
             cell.bar:Show(); cell.bar:ClearAllPoints()
             cell.bar:SetPoint("BOTTOMLEFT", x1, 6)
             cell.bar:SetSize(w, h)
             cell.bar:SetGradient("VERTICAL",
-                CreateColor(r, g, b, 0.30), CreateColor(r, g, b, 0.85))
+                CreateColor(r, g, b, alpha * 0.35), CreateColor(r, g, b, alpha))
             cell.cap:Show(); cell.cap:ClearAllPoints()
             cell.cap:SetPoint("BOTTOMLEFT", x1, 6 + h - 2)
             cell.cap:SetWidth(w)
-            cell.cap:SetColorTexture(r, g, b, 1)
-            cell.beam:SetShown(v >= LANE.PEAK)
-            if v >= LANE.PEAK then
+            cell.cap:SetColorTexture(r, g, b, alpha)
+            cell.beam:SetShown(sv >= LANE.PEAK)
+            if sv >= LANE.PEAK then
                 cell.beam:ClearAllPoints()
                 cell.beam:SetPoint("TOPLEFT", band, "BOTTOMLEFT", x1, 0)
                 cell.beam:SetSize(x2 - x1, math.max(beamH, 1))
@@ -1591,6 +1635,80 @@ function LANE.DrawDamage(band, damage, X, trackW, top, beamH)
         cell.bar:Hide(); cell.cap:Hide(); cell.beam:Hide()
     end
     return hits
+end
+
+-- Les cartes de courbe sous la regle de temps, une par entree de `bands`
+-- (EP.GetTimelineBands) : barres, puis moments et leur couverture par les
+-- CD du plan (`casts`, modifs comprises) quand la carte en a. `details` :
+-- le panneau de detail (cartes rangees dans details.damageBands). Renvoie
+-- le nouveau `ly` et toutes les zones survolables (hit.band = leur carte).
+function LANE.DrawBands(details, bands, ly, X, trackW, blockH, contentLevel, casts)
+    details.damageBands = details.damageBands or {}
+    local allHits = {}
+    for k, def in ipairs(bands) do
+        local band = details.damageBands[k]
+        if not band then
+            band = LANE.CreateDamageBand(details.timeContent)
+            details.damageBands[k] = band
+        end
+        band.kind = def.kind
+        band:Show(); band:ClearAllPoints()
+        band:SetPoint("TOPLEFT", 0, -ly)
+        band:SetPoint("RIGHT", 0, 0)
+        band:SetFrameLevel(contentLevel + 2)
+        -- Le trait des gros pics descend a travers tout ce qui suit la carte.
+        local hits = LANE.DrawDamage(band, def.profile, X, trackW, ly,
+            blockH - k * (LANE.BAND + LANE.GAP) + LANE.GAP)
+        if def.moments and def.moments[1] then
+            local uncovered = LANE.DrawMoments(band, def.moments, casts,
+                X, trackW, hits, def.isCover)
+            if not band.summary then
+                band.summary = Typeset(band:CreateFontString(
+                    nil, "OVERLAY", "GameFontDisableSmall"), "hint")
+                band.summary:SetPoint("LEFT", band.label, "RIGHT", 8, 0)
+            end
+            band.summary:Show()
+            if uncovered > 0 then
+                ReText(band.summary, L["%d/%d without CD"]:format(uncovered, #def.moments))
+                Tint(band.summary, P.damageHigh)
+            else
+                ReText(band.summary, L["%d moments covered"]:format(#def.moments))
+                Tint(band.summary, P.success)
+            end
+        else
+            LANE.HideMoments(band)
+        end
+        for _, h in ipairs(hits) do allHits[#allHits + 1] = h end
+        ly = ly + LANE.BAND + LANE.GAP
+    end
+    for k = #bands + 1, #details.damageBands do
+        details.damageBands[k]:Hide()
+    end
+    -- Premiere carte : celle que l'infobulle eteint quand rien n'est survole.
+    details.damageBand = details.damageBands[1]
+    return ly, allHits
+end
+
+--[[ Defilement de la frise ------------------------------------------------
+  Le curseur et le glisser envoient des dizaines d'evenements par seconde.
+  Chacun appelait owner:Refresh() (toute la fenetre : raids, boss, listes),
+  d'ou les saccades. Ici on note le decalage voulu et on ne redessine que
+  le panneau de detail, une seule fois a l'image suivante.
+------------------------------------------------------------------------]]
+
+local scrollPump = CreateFrame("Frame")
+scrollPump:Hide()
+scrollPump:SetScript("OnUpdate", function(pump)
+    pump:Hide()
+    local owner = pump.owner
+    pump.owner = nil
+    if owner and owner:IsShown() then owner:RefreshDetails() end
+end)
+
+function LANE.ScrollTo(owner, offset)
+    owner.details.laneOffset = offset
+    scrollPump.owner = owner
+    scrollPump:Show()
 end
 
 --[[ Moments dangereux (Raid CD seulement) ----------------------------------
@@ -1609,11 +1727,15 @@ function LANE.CoverColor(cover, need)
 end
 
 -- Renvoie le nombre de moments sans aucun CD.
-function LANE.DrawMoments(band, moments, casts, X, trackW, hits)
+-- `isCover(spellID)` : CD qui comptent pour ces moments (nil = CD heal/raid
+-- de Raid CD). Le compte est range dans m.cover et RECALCULE a chaque
+-- dessin : les moments du raid sont partages (cache) entre Raid CD, un
+-- healer et l'Augmentation, mais une seule frise est affichee a la fois.
+function LANE.DrawMoments(band, moments, casts, X, trackW, hits, isCover)
     band.moments = band.moments or {}
     local shown, uncovered = 0, 0
     for _, m in ipairs(moments or {}) do
-        m.cover = EP.CountMomentCover(m, casts)
+        m.cover = EP.CountMomentCover(m, casts, isCover)
         if m.cover == 0 then uncovered = uncovered + 1 end
         local x1 = math.max(X(m.from), LANE.LABEL)
         local x2 = math.min(X(m.to), LANE.LABEL + trackW)
@@ -1658,50 +1780,93 @@ function LANE.HideMoments(band)
     if band and band.summary then band.summary:Hide() end
 end
 
--- Colonne eclairee sous la souris ; `hit` nil = aucune.
+-- Colonne eclairee sous la souris ; `hit` nil = aucune. Plusieurs cartes
+-- possibles (Augmentation) : la colonne est dessinee sur la carte du hit,
+-- et celle de la carte survolee juste avant est eteinte.
 function LANE.HoverDamage(band, hit)
+    if LANE.hoverBand then
+        LANE.hoverBand.hover:Hide()
+        LANE.hoverBand = nil
+    end
+    band = (hit and hit.band) or band
     if not band then return end
     if not (hit and hit.damage) then band.hover:Hide() return end
+    LANE.hoverBand = band
     band.hover:ClearAllPoints()
     band.hover:SetPoint("TOPLEFT", LANE.LABEL + hit.x1, -4)
     band.hover:SetSize(math.max(hit.x2 - hit.x1, 1), LANE.BAND - 9)
     band.hover:Show()
 end
 
+-- Textes de l'infobulle selon la courbe de la carte (hit.kind) : raid
+-- (Raid CD, Augmentation), heal (healer en Personal CD), done (burst d'un
+-- DPS), taken (gros coups d'un tank).
+LANE.TIP_TEXTS = {
+    raid = {
+        title = "Raid damage taken", moment = "Danger moment %d/%d",
+        levels = { "Moderate damage", "Heavy damage", "Very heavy damage" },
+        boss = "Caused by: %s",
+        cover = "Raid cooldowns: %d placed, %d recommended",
+        advice = "Add a healing or damage reduction raid cooldown just before this moment.",
+        hint = "Taller and redder = more damage taken by the raid, averaged over the Warcraft Logs kills of the Raid CD plan.",
+    },
+    heal = {
+        title = "Raid damage taken", moment = "Danger moment %d/%d",
+        levels = { "Moderate damage", "Heavy damage", "Very heavy damage" },
+        boss = "Caused by: %s",
+        cover = "Healing cooldowns: %d placed, %d recommended",
+        advice = "Use a healing cooldown just before this moment.",
+        hint = "Taller and redder = more damage taken by the raid, averaged over the Warcraft Logs kills of the Raid CD plan.",
+    },
+    done = {
+        title = "Your damage done", moment = "Burst window %d/%d",
+        levels = { "Burst", "Burst", "Biggest burst" },
+        boss = "Boss ability: %s",
+        cover = "Offensive cooldowns: %d placed, %d recommended",
+        advice = "Use an offensive cooldown in this window.",
+        hint = "Taller and redder = more damage done by this spec, averaged over its top Warcraft Logs kills.",
+    },
+    taken = {
+        title = "Your damage taken", moment = "Tank buster %d/%d",
+        levels = { "Moderate damage", "Heavy damage", "Very heavy damage" },
+        boss = "Caused by: %s",
+        cover = "Defensive cooldowns: %d placed, %d recommended",
+        advice = "Use a defensive cooldown just before this hit.",
+        hint = "Taller and redder = more damage taken by this tank, averaged over its top Warcraft Logs kills.",
+    },
+}
+
 function LANE.DamageTip(hit)
-    GameTooltip:SetText(L["Raid damage taken"], 1, 1, 1)
+    local T = LANE.TIP_TEXTS[hit.kind] or LANE.TIP_TEXTS.raid
+    GameTooltip:SetText(L[T.title], 1, 1, 1)
     GameTooltip:AddLine(FormatTime(hit.from) .. " - " .. FormatTime(hit.to),
         P.accent[1], P.accent[2], P.accent[3])
     if hit.v > 0 then
-        local r, g, b = LANE.DamageColor(hit.v)
+        local r, g, b = LANE.DamageColor(hit.sv or hit.v)
         GameTooltip:AddLine(L["About %d%% of the fight's peak"]:format(
             math.floor(hit.v / 9 * 100 + 0.5)), r, g, b)
     end
     local m = hit.moment
     if m then
         GameTooltip:AddLine(" ")
-        GameTooltip:AddLine(L["Danger moment %d/%d"]:format(m.index, hit.momentCount or m.index),
+        GameTooltip:AddLine(L[T.moment]:format(m.index, hit.momentCount or m.index),
             1, 1, 1)
         GameTooltip:AddLine(FormatTime(m.from) .. " - " .. FormatTime(m.to),
             P.accent[1], P.accent[2], P.accent[3])
-        local r, g, b = LANE.DamageColor(m.peak)
-        GameTooltip:AddLine((m.level == 3 and L["Very heavy damage"])
-            or (m.level == 2 and L["Heavy damage"]) or L["Moderate damage"], r, g, b)
+        local r, g, b = LANE.DamageColor(LANE.Stretch(hit.band and hit.band.range, m.peak))
+        GameTooltip:AddLine(L[T.levels[m.level] or T.levels[1]], r, g, b)
         local bossName = m.bossSpell and C_Spell.GetSpellName(m.bossSpell)
         if bossName then
-            GameTooltip:AddLine(L["Caused by: %s"]:format(bossName), 1, 1, 1)
+            GameTooltip:AddLine(L[T.boss]:format(bossName), 1, 1, 1)
         end
         local c = LANE.CoverColor(m.cover or 0, m.need)
-        GameTooltip:AddLine(L["Raid cooldowns: %d placed, %d recommended"]:format(
-            m.cover or 0, m.need), c[1], c[2], c[3])
+        GameTooltip:AddLine(L[T.cover]:format(m.cover or 0, m.need), c[1], c[2], c[3])
         if (m.cover or 0) < m.need then
-            GameTooltip:AddLine(L["Add a healing or damage reduction raid cooldown just before this moment."],
-                nil, nil, nil, true)
+            GameTooltip:AddLine(L[T.advice], nil, nil, nil, true)
         end
         return
     end
-    GameTooltip:AddLine(L["Taller and redder = more damage taken by the raid, averaged over the Warcraft Logs kills of the Raid CD plan."],
-        nil, nil, nil, true)
+    GameTooltip:AddLine(L[T.hint], nil, nil, nil, true)
 end
 
 --[[ Fenetre « Moments dangereux » (Raid CD) --------------------------------
@@ -1762,16 +1927,11 @@ function LANE.CreateMomentsWindow()
     -- Option : rappel « defensif perso » pour tout le raid.
     w.defCheck = CheckBox(w, 16)
     w.defCheck:SetPoint("BOTTOMLEFT", 14, 16)
-    -- Recharges par joueur (talents) : fenetre a part, LANE.ToggleCooldownsWindow.
-    w.cdButton = Button(w, L["Cooldowns"], 130, 24, false, MEDIA .. "UI\\clock")
-    w.cdButton:SetPoint("BOTTOMRIGHT", -14, 12)
-    w.cdButton:SetScript("OnClick", function()
-        if w.owner then LANE.ToggleCooldownsWindow(w.owner) end
-    end)
-    Tooltip(w.cdButton, "Cooldown of each player's raid cooldowns, talents included: from Details! when the player has it, or typed by hand.")
+    -- Les recharges par joueur ne sont plus ici : bouton de la barre
+    -- d'outils principale et colonne de la liste des CD.
     w.defLabel = Typeset(w:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall"), "hint")
     w.defLabel:SetPoint("LEFT", w.defCheck, "RIGHT", 8, 0)
-    w.defLabel:SetPoint("RIGHT", w.cdButton, "LEFT", -10, 0)
+    w.defLabel:SetPoint("RIGHT", -14, 0)
     w.defLabel:SetJustifyH("LEFT")
     Tint(w.defLabel, P.textDim)
     w.defCheck:SetScript("OnClick", function()
@@ -1819,8 +1979,13 @@ function LANE.UpdateMomentsWindow(w)
     local sel = w.sel
     ReText(w.title, L["Danger moments"])
     local moments = sel and EP.GetDangerMoments(sel.encID, sel.difficulty)
+    -- Courbe plate (EP.GetDangerMoments, `steady`) : on le dit, sinon des
+    -- moments a intervalles reguliers ont l'air arbitraires.
+    local steady = moments and moments[1] and moments[1].steady
     ReText(w.sub, sel and (EP.GetEncounterDisplayName(sel.encID) .. " — "
-        .. L[sel.difficulty] .. " — " .. L["the moments where the raid takes heavy damage, and the raid cooldowns placed on them."]) or "")
+        .. L[sel.difficulty] .. " — " .. (steady
+            and L["Steady damage: no clear peak in this fight, the moments are spread evenly."]
+            or L["the moments where the raid takes heavy damage, and the raid cooldowns placed on them."])) or "")
     local width = math.max((w.scroll:GetWidth() or 0), 200)
     w.content:SetWidth(width)
     local shown = 0
@@ -1837,7 +2002,8 @@ function LANE.UpdateMomentsWindow(w)
         row.strip:SetColorTexture(c[1], c[2], c[3], 1)
         row.time:SetText(FormatTime(m.from) .. "-" .. FormatTime(m.to))
         Tint(row.time, P.accent)
-        local r, g, b = LANE.DamageColor(m.peak)
+        local r, g, b = LANE.DamageColor(LANE.Stretch(
+            LANE.CurveRange(EP.GetDamageProfile(sel.encID, sel.difficulty)), m.peak))
         ReText(row.level, (m.level == 3 and L["Very heavy damage"])
             or (m.level == 2 and L["Heavy damage"]) or L["Moderate damage"])
         row.level:SetTextColor(r, g, b)
@@ -1879,7 +2045,6 @@ function LANE.UpdateMomentsWindow(w)
     local on = sel and EP.GetRaidCDOption(sel.modKey, "personalDefensives") and true or false
     w.defCheck:SetChecked(on)
     ReText(w.defLabel, L["Remind the whole raid to use a personal defensive on very heavy moments"])
-    w.cdButton:SetText(L["Cooldowns"])
 end
 
 --[[ Fenetre « Temps de recharge » (Raid CD) ---------------------------------
@@ -2034,10 +2199,14 @@ function LANE.ToggleCooldownsWindow(owner)
     if not w then
         w = LANE.CreateCooldownsWindow()
         LANE.cooldownsWindow = w
+        -- A droite de la fenetre principale, sous celle des moments si
+        -- elle est ouverte.
         local moments = LANE.momentsWindow
-        if moments then
-            w:ClearAllPoints()
+        w:ClearAllPoints()
+        if moments and moments:IsShown() then
             w:SetPoint("TOPLEFT", moments, "BOTTOMLEFT", 0, -8)
+        else
+            w:SetPoint("TOPLEFT", owner, "TOPRIGHT", 8, 0)
         end
     end
     w.owner = owner
@@ -2628,6 +2797,17 @@ local function CreateMainWindow()
     Tooltip(f.momentsButton, "The written list of the moments where the raid takes heavy damage, with the raid cooldowns placed on each one.")
     f.momentsButton:SetScript("OnClick", function()
         if f.raidCDSel then LANE.ToggleMomentsWindow(f) end
+    end)
+
+    -- Recharges de tous les joueurs du groupe et du plan (talents) : la
+    -- liste complete, y compris les joueurs pas encore places. Chaque ligne
+    -- de CD porte aussi sa recharge, modifiable sur place.
+    f.cooldownsButton = Button(f.details.toolbar, L["Cooldowns"], 150, CTRL_SIZE, false, MEDIA .. "UI\\clock")
+    f.cooldownsButton:SetPoint("LEFT", f.momentsButton, "RIGHT", 8, 0)
+    f.cooldownsButton:Hide()
+    Tooltip(f.cooldownsButton, "Cooldown of each player's raid cooldowns, talents included: from Details! when the player has it, or typed by hand.")
+    f.cooldownsButton:SetScript("OnClick", function()
+        if f.raidCDSel then LANE.ToggleCooldownsWindow(f) end
     end)
 
     f.details.track = CreateFrame("Frame", nil, f.details, "BackdropTemplate")
@@ -3290,6 +3470,7 @@ local function CreateMainWindow()
             self.addLineButton:Hide()
             self.fillRoster:Hide()
             self.momentsButton:Hide()
+            self.cooldownsButton:Hide()
             self.raidCDSel = nil
             LANE.SyncMomentsWindow(self)
             self.details.toolbar:Reflow()
@@ -3551,6 +3732,8 @@ local function CreateMainWindow()
         self.momentsButton:SetText(L["Danger moments"])
         self.fillRoster:SetShown(raidCD and true or false)
         self.momentsButton:SetShown(raidCD and true or false)
+        self.cooldownsButton:SetText(L["Cooldowns"])
+        self.cooldownsButton:SetShown(raidCD and true or false)
         LANE.SyncMomentsWindow(self)
 
         local lo, hi = TimeBounds(reminders)
@@ -3735,8 +3918,12 @@ local function CreateMainWindow()
             -- sur les kills Warcraft Logs) : des barres sous la regle, pour
             -- toutes les sources des qu'un profil existe pour ce boss et
             -- cette difficulte.
-            local damage = EP.GetDamageProfile and EP.GetDamageProfile(encID, difficulty)
-            local blockH = (damage and (LANE.BAND + LANE.GAP) or 0)
+            -- Personal CD : cartes choisies selon le role de la spe (burst
+            -- pour un DPS, gros coups pour un tank...) : Core/PersonalCD.lua.
+            -- Une liste, car l'Augmentation en a deux.
+            local damage = EP.GetTimelineBands and EP.GetTimelineBands(encID, difficulty,
+                raidCD, (not fullRaid) and entry.sourceId == "wowtimeline" and specID or nil) or {}
+            local blockH = #damage * (LANE.BAND + LANE.GAP)
                 + (bossCount > 0 and (LANE.HEAD + bossCount * LANE.H + LANE.PAD + LANE.GAP) or 0)
                 + (mineCount > 0 and (LANE.HEAD + mineCount * LANE.H + LANE.PAD) or 0)
 
@@ -3834,46 +4021,12 @@ local function CreateMainWindow()
 
             -- ----- DEGATS SUBIS PAR LE RAID -----
             -- Barres et pics : voir LANE.DrawDamage.
-            local band, damageHits = self.details.damageBand, nil
-            if damage then
-                if not band then
-                    band = LANE.CreateDamageBand(self.details.timeContent)
-                    self.details.damageBand = band
-                end
-                band:Show(); band:ClearAllPoints()
-                band:SetPoint("TOPLEFT", 0, -ly)
-                band:SetPoint("RIGHT", 0, 0)
-                band:SetFrameLevel(contentLevel + 2)
-                damageHits = LANE.DrawDamage(band, damage, X, trackW, ly,
-                    blockH - LANE.BAND)
-                -- Raid CD seulement : moments dangereux et leur couverture
-                -- par les CD du plan (modifs comprises). Personal CD et les
-                -- autres sources gardent la carte telle quelle.
-                local moments = raidCD and EP.GetDangerMoments
-                    and EP.GetDangerMoments(encID, difficulty)
-                if moments and moments[1] then
-                    local uncovered = LANE.DrawMoments(band, moments, reminders,
-                        X, trackW, damageHits)
-                    if not band.summary then
-                        band.summary = Typeset(band:CreateFontString(
-                            nil, "OVERLAY", "GameFontDisableSmall"), "hint")
-                        band.summary:SetPoint("LEFT", band.label, "RIGHT", 8, 0)
-                    end
-                    band.summary:Show()
-                    if uncovered > 0 then
-                        ReText(band.summary, L["%d/%d without CD"]:format(uncovered, #moments))
-                        Tint(band.summary, P.damageHigh)
-                    else
-                        ReText(band.summary, L["%d moments covered"]:format(#moments))
-                        Tint(band.summary, P.success)
-                    end
-                else
-                    LANE.HideMoments(band)
-                end
-                ly = ly + LANE.BAND + LANE.GAP
-            elseif band then
-                band:Hide()
-            end
+            -- Une carte par entree de `damage` (EP.GetTimelineBands) :
+            -- LANE.DrawBands. Fonction a part : RefreshDetails frole la
+            -- limite de 200 variables locales de Lua 5.1.
+            local damageHits
+            ly, damageHits = LANE.DrawBands(self.details, damage, ly, X, trackW,
+                blockH, contentLevel, reminders)
 
             -- ----- PANNEAUX -----
             -- Chaque bloc est une VRAIE carte : fond, en-tete, marge. Les
@@ -4192,11 +4345,13 @@ local function CreateMainWindow()
                     local moved = (x - (fr.fromX or x)) / (fr.pxPerSec or 1)
                     local want = math.min(math.max(
                         (fr.fromOffset or 0) - moved, 0), fr.maxOffset or 0)
-                    -- Seuil d'un demi-second : sans lui, chaque image
-                    -- declencherait un rafraichissement complet de la vue.
-                    if math.abs(want - (fr.owner.details.laneOffset or 0)) >= 0.5 then
-                        fr.owner.details.laneOffset = want
-                        fr.owner:Refresh()
+                    -- Au moins un pixel de deplacement ; le redessin est
+                    -- regroupe a une fois par image (LANE.ScrollTo). L'ancien
+                    -- seuil d'une demi-seconde faisait des sauts visibles une
+                    -- fois zoome.
+                    if math.abs(want - (fr.owner.details.laneOffset or 0))
+                        * (fr.pxPerSec or 1) >= 1 then
+                        LANE.ScrollTo(fr.owner, want)
                     end
                 end)
                 self.details.lanePanner = panner
@@ -4232,9 +4387,13 @@ local function CreateMainWindow()
                 slider:SetScript("OnValueChanged", function(sl, value)
                     local owner = sl.owner
                     if not owner or sl.updating then return end
-                    owner.details.laneOffset = value
-                    owner:Refresh()
+                    LANE.ScrollTo(owner, value)
                 end)
+                -- Pendant le glisser, le redessin ne remet pas la valeur du
+                -- curseur : il la repoussait sous la souris (saccades).
+                slider:SetScript("OnMouseDown", function(sl) sl.dragging = true end)
+                slider:SetScript("OnMouseUp", function(sl) sl.dragging = nil end)
+                slider:SetScript("OnHide", function(sl) sl.dragging = nil end)
                 slider:EnableMouseWheel(true)
                 slider:SetScript("OnMouseWheel", function(sl, delta)
                     sl:SetValue((sl:GetValue() or 0) - delta * (sl.pageStep or 10))
@@ -4281,8 +4440,11 @@ local function CreateMainWindow()
                 slider:SetPoint("RIGHT", -14, 0)
                 slider.pageStep = math.max(trackW / pxPerSec / 4, 1)
                 slider.updating = true
-                slider:SetMinMaxValues(0, maxOffset)
-                slider:SetValue(offset)
+                if slider.maxOffset ~= maxOffset then
+                    slider:SetMinMaxValues(0, maxOffset)
+                    slider.maxOffset = maxOffset
+                end
+                if not slider.dragging then slider:SetValue(offset) end
                 slider.updating = nil
                 Tooltip(slider, "Scroll the timeline")
             else
@@ -4339,7 +4501,7 @@ local function CreateMainWindow()
             end
         else
             if self.details.ruler then self.details.ruler:Hide() end
-            if self.details.damageBand then self.details.damageBand:Hide() end
+            for _, b in ipairs(self.details.damageBands or {}) do b:Hide() end
             if self.details.legend then self.details.legend:Hide() end
             if self.details.laneSlider then self.details.laneSlider:Hide() end
             if self.details.lanePanner then self.details.lanePanner:Hide() end
@@ -4677,6 +4839,63 @@ local function CreateMainWindow()
                 line.targetControl = TargetPicker(line, self.details, 150)
                 line.targetControl:SetPoint("RIGHT", line.spellControl, "LEFT", -6, 0)
                 line.targetControl:Hide()
+                -- Raid CD : recharge du sort chez le joueur de la ligne
+                -- (talents compris), modifiable ici. Enregistree par joueur
+                -- et par sort pour toute la saison
+                -- (EP.SetRaidCDCooldownOverride) : elle vaut donc pour
+                -- toutes ses lignes de ce sort. Vide + Entree = valeur
+                -- automatique. Contexte de la ligne : line.cdBox.ctx.
+                line.cdBox = StyleSearchBox(CreateFrame("EditBox", nil, line, "InputBoxTemplate"))
+                line.cdBox:SetSize(44, 20)
+                line.cdBox:SetAutoFocus(false)
+                line.cdBox:SetNumeric(true)
+                line.cdBox:SetMaxLetters(3)
+                line.cdBox:SetFontObject("GameFontHighlightSmall")
+                line.cdBox:SetJustifyH("RIGHT")
+                line.cdBox:SetPoint("RIGHT", line.targetControl, "LEFT", -18, 0)
+                line.cdUnit = Typeset(line:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall"), "hint")
+                line.cdUnit:SetPoint("LEFT", line.cdBox, "RIGHT", 3, 0)
+                line.cdUnit:SetText("s")
+                Tint(line.cdUnit, P.textFaint)
+                line.cdBox:Hide(); line.cdUnit:Hide()
+                local function ShowCD(box)
+                    local ctx = box.ctx
+                    box:SetText(ctx and ctx.cd and tostring(ctx.cd) or "")
+                    local _, color = LANE.CDSourceLabel(ctx and ctx.source)
+                    box:SetTextColor(color[1], color[2], color[3])
+                end
+                line.cdBox.Paint = ShowCD
+                line.cdBox:SetScript("OnEnterPressed", function(box)
+                    local ctx = box.ctx
+                    -- Lire AVANT ClearFocus : la perte de focus remet la
+                    -- valeur affichee (ShowCD).
+                    local v = tonumber(box:GetText())
+                    box:ClearFocus()
+                    if not (ctx and ctx.name) then return end
+                    local auto = (ctx.source ~= "manual") and ctx.cd or nil
+                    if not v or (auto and v == auto) then v = nil end
+                    EP.SetRaidCDCooldownOverride(ctx.name, ctx.spellID, v)
+                    if ctx.owner then ctx.owner:Refresh() end
+                end)
+                line.cdBox:SetScript("OnEscapePressed", function(box) box:ClearFocus() end)
+                -- Focus perdu sans Entree : on annule la saisie.
+                line.cdBox:HookScript("OnEditFocusLost", ShowCD)
+                line.cdBox:SetScript("OnEnter", function(box)
+                    local ctx = box.ctx
+                    GameTooltip:SetOwner(box, "ANCHOR_TOP")
+                    GameTooltip:SetText(L["Cooldowns"], 1, 1, 1)
+                    if ctx and ctx.cd then
+                        local label, color = LANE.CDSourceLabel(ctx.source)
+                        GameTooltip:AddLine(("%d s — %s"):format(ctx.cd, label),
+                            color[1], color[2], color[3])
+                    end
+                    GameTooltip:AddLine(ctx and ctx.name
+                        and L["Type this player's cooldown for this spell (talents included), then Enter. Saved for the whole season, for all their lines of this spell. Empty + Enter = automatic value."]
+                        or L["Choose the player first: the cooldown is saved per player."],
+                        nil, nil, nil, true)
+                    GameTooltip:Show()
+                end)
+                line.cdBox:SetScript("OnLeave", function() GameTooltip:Hide() end)
                 self.details.lines[i] = line
             end
             line:Show(); line:ClearAllPoints()
@@ -4868,9 +5087,34 @@ local function CreateMainWindow()
             end
             line.text:SetShown(not mergedControl)
 
+            -- Raid CD : recharge du sort pour le joueur de la ligne. Rangee
+            -- sur la ligne et non dans un local : RefreshDetails frole la
+            -- limite de 200 variables locales de Lua 5.1.
+            line.showCD = raidCD and isCustom and canEditTarget
+                and displaySpellID ~= nil
+            if line.showCD then
+                local cdTarget
+                for _, custom in ipairs(EP.GetCustomLines(modKey)) do
+                    if custom.lineKey == lineKey then cdTarget = custom.target end
+                end
+                if type(cdTarget) ~= "string" or cdTarget == "" then cdTarget = nil end
+                local cd, source = EP.GetRaidCDCooldown(cdTarget, displaySpellID)
+                line.cdBox.ctx = { owner = self, name = cdTarget,
+                    spellID = displaySpellID, cd = cd, source = source }
+                line.cdBox:Show(); line.cdUnit:Show()
+                line.cdBox:EnableMouse(true)
+                line.cdBox:SetEnabled(cdTarget ~= nil)
+                if not line.cdBox:HasFocus() then line.cdBox:Paint() end
+            else
+                line.cdBox.ctx = nil
+                if line.cdBox:HasFocus() then line.cdBox:ClearFocus() end
+                line.cdBox:Hide(); line.cdUnit:Hide()
+            end
+
             if canEditSpell then
                 line.text:SetPoint("RIGHT",
-                    canEditTarget and line.targetControl or line.spellControl,
+                    (line.showCD and line.cdBox)
+                    or (canEditTarget and line.targetControl) or line.spellControl,
                     "LEFT", -8, 0)
                 line.spellControl:Show()
                 ReText(line.spellControl.text, displayName)

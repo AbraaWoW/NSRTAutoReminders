@@ -258,9 +258,9 @@ end
 
 --[[ Moments dangereux -----------------------------------------------------
   Les moments ou le raid prend beaucoup de degats, tires de la courbe
-  (EP.GetDamageProfile) : des tranches d'au moins DANGER_MIN sur 9, deux
-  tranches proches (au plus DANGER_GAP tranches calmes entre elles) formant
-  un seul moment. Si la courbe en donne trop peu, le seuil descend d'un cran.
+  (EP.GetDamageProfile) : des tranches au-dessus du seuil (voir plus bas),
+  deux tranches proches (au plus DANGER_GAP tranches calmes entre elles)
+  formant un seul moment.
   Chaque moment porte :
     from, to : debut et fin (secondes depuis le pull) ;
     peak     : niveau le plus haut (0 a 9) ;
@@ -270,12 +270,20 @@ end
                une juste avant ou pendant (nil sinon).
   L'intensite est RELATIVE au pic du combat : la courbe n'est pas mesuree
   en PV du raid.
+
+  Le seuil est RELATIF A LA COURBE (au-dessus de sa mediane), pas un
+  niveau fixe : une courbe presque partout a 8-9 (Nymrissa) passait tout
+  entiere au-dessus d'un seuil fixe et donnait UN seul moment, du pull a
+  la fin. Un moment trop long est coupe en morceaux d'au plus
+  DANGER_MAX_LEN secondes (un CD par morceau, comme une rotation).
+  Courbe plate (aucun pic au-dessus de la mediane) : degats constants, la
+  partie haute est decoupee de la meme facon et chaque moment porte
+  `steady = true`.
 ------------------------------------------------------------------------]]
 
-local DANGER_MIN = 6        -- niveau minimal d'une tranche dangereuse (0-9)
-local DANGER_MIN_FLOOR = 5  -- seuil de repli si la courbe donne trop peu
-local DANGER_MIN_COUNT = 3  -- en dessous de ce nombre de moments : repli
+local DANGER_FLOOR = 5      -- jamais de moment sous ce niveau (0-9)
 local DANGER_GAP = 1        -- tranches calmes tolerees dans un moment
+local DANGER_MAX_LEN = 25   -- secondes : au-dela, le moment est decoupe
 local BOSS_LEAD = 8         -- secondes : capacite lancee juste avant le pic
 
 -- Groupes places sur les moments dangereux (les externes suivent un joueur).
@@ -284,53 +292,110 @@ function EP.IsRaidCDCoverSpell(spellID)
     return COVER_GROUPS[spellGroup[spellID]] == true
 end
 
-local function FindMoments(values, step, minLevel)
-    local moments, cur, calm = {}, nil, 0
+-- Plages de tranches (indices) d'au moins `minLevel`, deux plages separees
+-- d'au plus DANGER_GAP tranches calmes n'en faisant qu'une.
+local function FindRanges(values, minLevel)
+    local ranges, cur, calm = {}, nil, 0
     for i, v in ipairs(values) do
         if v >= minLevel then
-            if not cur then
-                cur = { first = i, last = i, peak = v, peakAt = i }
-            else
-                cur.last = i
-                if v > cur.peak then cur.peak, cur.peakAt = v, i end
-            end
+            if not cur then cur = { first = i, last = i } else cur.last = i end
             calm = 0
         elseif cur then
             calm = calm + 1
             if calm > DANGER_GAP then
-                moments[#moments + 1] = cur
+                ranges[#ranges + 1] = cur
                 cur, calm = nil, 0
             end
         end
     end
-    if cur then moments[#moments + 1] = cur end
+    if cur then ranges[#ranges + 1] = cur end
+    return ranges
+end
+
+-- Decoupe les plages trop longues en morceaux egaux, puis en fait des
+-- moments (secondes, pic, debut du pic).
+local function RangesToMoments(ranges, values, step)
+    local maxSlices = math.max(math.floor(DANGER_MAX_LEN / step), 1)
+    local moments = {}
+    for _, r in ipairs(ranges) do
+        local n = r.last - r.first + 1
+        local parts = math.ceil(n / maxSlices)
+        local size = n / parts
+        for p = 1, parts do
+            local first = r.first + math.floor((p - 1) * size + 0.5)
+            local last = r.first + math.floor(p * size + 0.5) - 1
+            local peak, peakAt = -1, first
+            for i = first, last do
+                if values[i] > peak then peak, peakAt = values[i], i end
+            end
+            moments[#moments + 1] = {
+                from = (first - 1) * step, to = last * step,
+                peak = peak, peakFrom = (peakAt - 1) * step,
+            }
+        end
+    end
+    return moments
+end
+
+local function Median(values)
+    local sorted = {}
+    for i, v in ipairs(values) do sorted[i] = v end
+    table.sort(sorted)
+    local n = #sorted
+    if n == 0 then return 0 end
+    if n % 2 == 1 then return sorted[(n + 1) / 2] end
+    return (sorted[n / 2] + sorted[n / 2 + 1]) / 2
+end
+
+-- `allowSteady` : sur une courbe plate, decouper quand meme la partie haute
+-- (degats du raid constants : il faut des CD quand meme). Faux pour les
+-- courbes Personal CD : un DPS ou un tank sans pic n'a pas de fenetre a
+-- montrer, on n'en invente pas.
+local function FindMoments(values, step, allowSteady)
+    local top = 0
+    for _, v in ipairs(values) do if v > top then top = v end end
+    local median = Median(values)
+    -- Seuil : nettement au-dessus du niveau habituel du combat (milieu
+    -- entre la mediane et le pic, au moins mediane + 1).
+    local threshold = math.max(math.floor(median) + 1,
+        math.ceil((median + top) / 2), DANGER_FLOOR)
+    if top >= threshold then
+        local relief = top - median
+        local moments = RangesToMoments(FindRanges(values, threshold), values, step)
+        for _, m in ipairs(moments) do
+            -- Tres fort : le pic du combat, et un vrai pic (2 crans au-dessus
+            -- de l'habituel). Fort : au-dessus du seuil. Moyen : le reste.
+            m.level = (m.peak >= top and relief >= 2 and 3)
+                or (m.peak >= threshold and 2) or 1
+        end
+        return moments
+    end
+    -- Courbe plate : degats constants. On decoupe la partie haute.
+    if not allowSteady or top < DANGER_FLOOR then return {} end
+    local moments = RangesToMoments(
+        FindRanges(values, math.max(math.floor(median), DANGER_FLOOR)), values, step)
     for _, m in ipairs(moments) do
-        m.from = (m.first - 1) * step
-        m.to = m.last * step
-        m.peakFrom = (m.peakAt - 1) * step
-        m.first, m.last, m.peakAt = nil, nil, nil
+        m.level = 2
+        m.steady = true
     end
     return moments
 end
 
 local momentCache = {}
 
-function EP.GetDangerMoments(encID, difficulty)
-    local profile = EP.GetDamageProfile(encID, difficulty)
+-- Moments d'une courbe quelconque (degats du raid, ou courbe Personal CD
+-- d'une spe : Core/PersonalCD.lua), avec la capacite du boss la plus proche.
+-- `key` : cle de cache, unique par courbe.
+function EP.GetCurveMoments(key, profile, encID, difficulty, allowSteady)
     if not profile then return nil end
-    local key = encID .. "|" .. difficulty
     if momentCache[key] then return momentCache[key] end
 
-    local moments = FindMoments(profile.values, profile.step, DANGER_MIN)
-    if #moments < DANGER_MIN_COUNT then
-        moments = FindMoments(profile.values, profile.step, DANGER_MIN_FLOOR)
-    end
+    local moments = FindMoments(profile.values, profile.step, allowSteady)
 
     local byDiff = EP.BossTimeline and EP.BossTimeline[encID]
     local casts = (byDiff and byDiff[difficulty]) or {}
     for i, m in ipairs(moments) do
         m.index = i
-        m.level = (m.peak >= 8 and 3) or (m.peak >= 6 and 2) or 1
         m.need = m.level == 3 and 2 or 1
         -- Capacite du boss : la plus proche AVANT le pic, dans le moment ou
         -- juste avant son debut. Un degat suit le cast, jamais l'inverse.
@@ -349,15 +414,23 @@ function EP.GetDangerMoments(encID, difficulty)
     return moments
 end
 
--- Couverture d'un moment par les CD du plan : nombre de CD heal ou raid
--- lances entre COVER_LEAD secondes avant son debut et sa fin. `casts` :
--- liste de { time = s, spellid = id } (les rappels du plan, modifs comprises).
+-- Moments dangereux du raid (Raid CD, et healers en Personal CD).
+function EP.GetDangerMoments(encID, difficulty)
+    return EP.GetCurveMoments("raid|" .. encID .. "|" .. difficulty,
+        EP.GetDamageProfile(encID, difficulty), encID, difficulty, true)
+end
+
+-- Couverture d'un moment par les CD du plan : nombre de CD qui comptent
+-- (`isCover(spellID)`, par defaut les CD heal ou raid de Raid CD) lances
+-- entre COVER_LEAD secondes avant son debut et sa fin. `casts` : liste de
+-- { time = s, spellid = id } (les rappels du plan, modifs comprises).
 local COVER_LEAD = 10
-function EP.CountMomentCover(moment, casts)
+function EP.CountMomentCover(moment, casts, isCover)
+    isCover = isCover or EP.IsRaidCDCoverSpell
     local count = 0
     for _, c in ipairs(casts or {}) do
         local t = tonumber(c.time)
-        if t and c.spellid and EP.IsRaidCDCoverSpell(c.spellid)
+        if t and c.spellid and isCover(c.spellid)
             and t >= moment.from - COVER_LEAD and t <= moment.to then
             count = count + 1
         end

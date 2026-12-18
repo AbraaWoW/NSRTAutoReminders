@@ -7,7 +7,10 @@
 - **Raid CD — danger moments**: the raid damage chart now highlights the moments where the
   raid takes heavy damage. Each one is tinted green (enough raid cooldowns), orange (not
   enough) or red (none), and hovering it shows when it happens, how strong it is, the boss
-  ability behind it and how many cooldowns are placed versus recommended.
+  ability behind it and how many cooldowns are placed versus recommended. The moments are
+  the peaks above the fight's usual level, and a long peak is split into 25-second moments.
+  When damage is steady with no clear peak, the moments are spread evenly and the window
+  says so.
 - **Raid CD — Danger moments window**: the same moments as a written list, with the
   cooldowns (and players) placed on each one, and an **Add a CD** button on every moment
   that lacks cooldowns.
@@ -20,7 +23,8 @@
   player is shown in orange, with the time it comes back.
 - **Raid CD — cooldowns per player, talents included**: when a player has **Details!**,
   the real cooldown they send (talents included) is used. Otherwise, type it by hand in
-  the new **Cooldowns** window (from the Danger moments window), once per player and
+  each cooldown line of the plan (the field next to the player), or in the new
+  **Cooldowns** window (toolbar button) that lists every player of your group, once per player and
   spell for the whole season. The cooldown check and **Fill with my raid** both use it.
 - **Raid CD — personal defensive reminder** (optional, off by default): on very heavy
   moments, NSRT shows a text reminder to the whole raid. Test it on a pull first.
@@ -29,7 +33,21 @@
   external cooldowns Pain Suppression, Ironbark, Life Cocoon, Blessing of Protection,
   Blessing of Spellwarding, Spatial Paradox, Innervate and Power Infusion.
 
+- **Personal CD — highlights by role**: above your cooldown lanes, the timeline now
+  shows what matters for your spec. **Healers**: the raid's danger moments, covered by your
+  healing cooldowns. **DPS**: your burst windows (your damage done in the top logs), covered by
+  your offensive cooldowns. **Tanks**: the big hits you take, covered by your defensive
+  cooldowns. **Augmentation**: both the raid's danger moments and your burst windows. Each
+  moment is green, orange or red depending on the cooldowns placed on it. DPS and tank curves
+  arrive with the next data update; until then the raid damage chart stays as before.
+
+### Fixed
+- **Timeline**: the scroll bar and dragging the timeline no longer stutter.
+
 ### Changed
+- **Damage chart colors**: blue (calm) to amber to bright red, and the scale now follows each
+  fight's own range, from its quietest moment to its peak. Before, most bars came out the same
+  red because the curves sit near their peak most of the time.
 - **Raid CD**: cooldowns are sorted into four groups: healer raid cooldowns, raid damage
   reduction, externals, and others. The spell menu lists them in that order. The "others"
   (Avenging Wrath, Tip the Scales, Stasis, Time Spiral, Blessing of Freedom, Stampeding
@@ -55,6 +73,9 @@
   où le raid prend de gros dégâts. Chacun est teinté en vert (assez de CD de raid), orange
   (pas assez) ou rouge (aucun), et son survol indique quand il arrive, sa force, la
   capacité du boss qui le cause et le nombre de CD placés par rapport au nombre conseillé.
+  Les moments sont les pics au-dessus du niveau habituel du combat, et un long pic est
+  découpé en moments de 25 secondes. Quand les dégâts sont constants, sans pic net, les
+  moments sont répartis régulièrement et la fenêtre l'indique.
 - **Raid CD — fenêtre Moments dangereux** : les mêmes moments sous forme de liste écrite,
   avec les CD (et les joueurs) placés sur chacun, et un bouton **Ajouter un CD** sur chaque
   moment qui en manque.
@@ -67,7 +88,8 @@
   recharge pour ce joueur s'affiche en orange, avec l'heure à laquelle il revient.
 - **Raid CD — recharges par joueur, talents compris** : quand un joueur a **Details!**, la
   vraie recharge qu'il envoie (talents compris) est utilisée. Sinon, saisissez-la à la main
-  dans la nouvelle fenêtre **Temps de recharge** (depuis la fenêtre Moments dangereux),
+  sur chaque ligne de CD du plan (le champ à côté du joueur), ou dans la nouvelle fenêtre
+  **Temps de recharge** (bouton de la barre d'outils) qui liste tous les joueurs du groupe,
   une fois par joueur et par sort pour toute la saison. La vérification des recharges et
   **Remplir avec mon raid** l'utilisent.
 - **Raid CD — rappel défensif perso** (option, désactivée par défaut) : sur les moments
@@ -77,7 +99,22 @@
   et les CD externes Pain Suppression, Ironbark, Life Cocoon, Blessing of Protection,
   Blessing of Spellwarding, Spatial Paradox, Innervate et Power Infusion.
 
+- **Personal CD — repères selon le rôle** : au-dessus de vos pistes de CD, la frise montre
+  maintenant ce qui compte pour votre spé. **Healers** : les moments dangereux du raid,
+  couverts par vos CD de soin. **DPS** : vos fenêtres de burst (vos dégâts infligés dans les
+  top logs), couvertes par vos CD offensifs. **Tanks** : les gros coups que vous prenez,
+  couverts par vos CD défensifs. **Augmentation** : les moments dangereux du raid et vos
+  fenêtres de burst. Chaque moment est vert, orange ou rouge selon les CD placés dessus. Les
+  courbes DPS et tank arrivent avec la prochaine mise à jour des données ; d'ici là, la carte
+  des dégâts du raid reste comme avant.
+
+#### Corrections
+- **Timeline** : le curseur de défilement et le glisser de la frise ne saccadent plus.
+
 #### Modifications
+- **Couleurs de la carte des dégâts** : du bleu (calme) à l'ambre puis au rouge vif, et l'échelle
+  suit maintenant la plage de chaque combat, de son moment le plus calme à son pic. Avant, la
+  plupart des barres sortaient du même rouge, car les courbes restent souvent près de leur pic.
 - **Raid CD** : les CD sont rangés en quatre groupes : CD de raid des healers, réduction de
   dégâts de raid, externes et autres. Le menu de sorts suit cet ordre. Les « autres »
   (Avenging Wrath, Tip the Scales, Stasis, Time Spiral, Blessing of Freedom, Stampeding

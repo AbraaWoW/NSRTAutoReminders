@@ -2704,6 +2704,17 @@ def build_toplogs(args):
                         "phase_starts": dict(phase_starts),
                     })
                     added_any = True
+                    # Personal CD : les premiers vrais logs de la spe (pas le
+                    # consensus), dont write_personal_curves lira la courbe
+                    # du joueur. Les healers n'en ont pas besoin (degats du
+                    # raid, deja dans Data/RaidCD).
+                    code_ = report.get("report_id")
+                    if (rank and code_ and code_ != "consensus"
+                            and spec_id not in PERSONAL_HEALER_SPECS
+                            and fight.get("fight_id") is not None):
+                        refs = PERSONAL_LOG_REFS[(enc, used_difficulty, spec_id)]
+                        if len(refs) < PERSONAL_CURVE_LOGS:
+                            refs.append((code_, int(fight["fight_id"]), pname))
             if not added_any:
                 continue
             enc_names[enc] = bname
@@ -3254,19 +3265,32 @@ def raidcd_fetch_damage(token, code, fid, start, end):
     except RuntimeError as exc:
         print(f"[WARN] Raid CD : dégâts de {code}#{fid} illisibles ({exc}).")
         return None
-    graph = ((data.get("reportData") or {}).get("report") or {}).get("graph")
+    graph, body, series = graph_series(
+        ((data.get("reportData") or {}).get("report") or {}).get("graph"))
+    if graph is None:
+        return None
+    totals = [s for s in series if str(s.get("name", "")).lower() == "total"]
+    raidcd_log_graph_shape(code, fid, graph, body, series, totals, start, end)
+    return graph_series_seconds(totals[:1] or series, start, end)
+
+
+def graph_series(graph):
+    """(graph, corps, series) d'une reponse `graph` WCL, ou (None, None, [])."""
     if isinstance(graph, str):
         try:
             graph = json.loads(graph)
         except ValueError:
-            return None
+            return None, None, []
     if not isinstance(graph, dict):
-        return None
+        return None, None, []
     body = graph.get("data") if isinstance(graph.get("data"), dict) else graph
     series = [s for s in (body.get("series") or []) if isinstance(s, dict)]
-    totals = [s for s in series if str(s.get("name", "")).lower() == "total"]
-    raidcd_log_graph_shape(code, fid, graph, body, series, totals, start, end)
-    series = totals[:1] or series
+    return graph, body, series
+
+
+def graph_series_seconds(series, start, end):
+    """Somme des series, seconde par seconde depuis le pull (liste de
+    floats), ou None si aucune valeur. Voir raidcd_fetch_damage."""
     seconds = max(1, int((end - start) / 1000) + 1)
     acc = [0.0] * seconds
     found = False
@@ -3306,7 +3330,7 @@ def raidcd_fetch_damage(token, code, fid, start, end):
     return acc if found else None
 
 
-def raidcd_damage_profile(kills):
+def raidcd_damage_profile(kills, label="Raid CD"):
     """(pas en s, chaine de chiffres 0-9) : degats subis, moyenne des kills,
     ou None. Meme calage sur les phases que les CD (raidcd_compare_kills),
     pour que des kills de durees differentes restent comparables. Chaque
@@ -3348,7 +3372,7 @@ def raidcd_damage_profile(kills):
     top = max(avg) or 1.0
     packed = "".join(str(min(9, round(9 * v / top))) for v in avg)
     if packed.count("0") > len(packed) / 2:
-        print("[WARN] Raid CD : plus de la moitié des tranches de dégâts sont à 0, "
+        print(f"[WARN] {label} : plus de la moitié des tranches de dégâts sont à 0, "
               "courbe Warcraft Logs sans doute mal lue.")
     return RAIDCD_DAMAGE_STEP, packed
 
@@ -3702,6 +3726,264 @@ def write_raidcd_files(args, hint_dir):
     print(f"  {written} fichier(s) écrit(s) dans {data_root}.")
 
 
+# ---------------------------------------------------------------------------
+# Personal CD : courbe du joueur de chaque spe (Data/PersonalCD/<boss>.lua)
+# ---------------------------------------------------------------------------
+# DPS (et Augmentation) : degats INFLIGES par le joueur du top log, pour
+# montrer ses fenetres de burst. Tanks : degats SUBIS par le tank du top log,
+# pour montrer les gros coups. Healers : rien ici, l'addon prend les degats
+# du raid de Data/RaidCD. Meme normalisation que la bande Raid CD
+# (raidcd_damage_profile) : moyenne des logs, calee sur les phases, 0 a 9.
+#
+# Cout : une requete `graph` par log (deux si la serie du joueur n'est pas
+# trouvee), PERSONAL_CURVE_LOGS logs par spe, boss et difficulte. Les
+# courbes lues sont gardees dans PERSONAL_CURVE_CACHE (un log ne change
+# plus une fois publie) : seuls les nouveaux top logs coutent une requete.
+# Format de `graph` NON VERIFIE pour une serie par joueur : voir les lignes
+# [DIAG] Personal CD du premier run.
+PERSONAL_CURVE_LOGS = 3
+PERSONAL_CURVE_CACHE = ".cache_personal_curves.json"
+PERSONAL_HEALER_SPECS = {65, 105, 256, 257, 264, 270, 1468}
+PERSONAL_TANK_SPECS = {66, 73, 104, 250, 268, 581}
+# (encID, "Mythic"/"Heroic", specID) -> [(code, fightID, joueur)], rempli par
+# build_toplogs.
+PERSONAL_LOG_REFS = defaultdict(list)
+_PERSONAL_DIAG = set()
+
+_PERSONAL_GRAPH_QUERY = """
+query PersonalCurve($code: String!, $fid: Int!) {
+  reportData { report(code: $code) {
+    fights(fightIDs: [$fid]) { startTime endTime phaseTransitions { id startTime } }
+    graph(fightIDs: [$fid], dataType: %s, hostilityType: Friendlies)
+  } }
+}
+"""
+
+_PERSONAL_FILTERED_QUERY = """
+query PersonalCurveFiltered($code: String!, $fid: Int!, $filter: String!) {
+  reportData { report(code: $code) {
+    graph(fightIDs: [$fid], dataType: %s, hostilityType: Friendlies,
+          filterExpression: $filter)
+  } }
+}
+"""
+
+
+def personal_curve_kind(spec_id):
+    """("taken", "DamageTaken") pour un tank, ("done", "DamageDone") sinon."""
+    if spec_id in PERSONAL_TANK_SPECS:
+        return "taken", "DamageTaken"
+    return "done", "DamageDone"
+
+
+def _personal_diag(kind, code, fid, player, series, picked):
+    """Une ligne par type de courbe et par run : les noms des series."""
+    if kind in _PERSONAL_DIAG:
+        return
+    _PERSONAL_DIAG.add(kind)
+    names = [str(s.get("name")) for s in series[:8]]
+    print(f"[DIAG] Personal CD {kind} {code}#{fid} : {len(series)} série(s) "
+          f"{names}, joueur « {player} » "
+          + ("trouvé par son nom" if picked else "NON trouvé — requête filtrée"))
+
+
+def personal_fetch_curve(token, code, fid, player, spec_id):
+    """{"phases": [(ts_ms, id)], "damage": [par seconde]} pour le joueur
+    d'un top log, ou None."""
+    kind, data_type = personal_curve_kind(spec_id)
+    data = wcl_graphql(token, _PERSONAL_GRAPH_QUERY % data_type,
+                       {"code": code, "fid": fid})
+    report = (data.get("reportData") or {}).get("report") or {}
+    fights = report.get("fights") or []
+    if not fights:
+        return None
+    fight = fights[0]
+    start, end = fight.get("startTime") or 0, fight.get("endTime") or 0
+    if end <= start:
+        return None
+    phases = []
+    for tr in fight.get("phaseTransitions") or []:
+        ts = int(tr.get("startTime") or 0) - start
+        pid = tr.get("id")
+        if pid and ts > 0 and not (pid == 1 and not phases):
+            phases.append((ts, int(pid)))
+    _graph, _body, series = graph_series(report.get("graph"))
+    wanted = str(player or "").lower()
+    # La serie du joueur, par son nom (avec ou sans royaume).
+    mine = [s for s in series
+            if str(s.get("name", "")).lower().split("-")[0] == wanted.split("-")[0]]
+    _personal_diag(kind, code, fid, player, series, bool(mine))
+    if not mine and wanted:
+        side = "target" if kind == "taken" else "source"
+        name = str(player).split("-")[0].replace('"', '')
+        more = wcl_graphql(token, _PERSONAL_FILTERED_QUERY % data_type,
+                           {"code": code, "fid": fid,
+                            "filter": f'{side}.name = "{name}"'})
+        _g, _b, mine = graph_series(
+            ((more.get("reportData") or {}).get("report") or {}).get("graph"))
+        totals = [s for s in mine if str(s.get("name", "")).lower() == "total"]
+        mine = totals[:1] or mine
+    damage = graph_series_seconds(mine, start, end) if mine else None
+    if not damage:
+        return None
+    return {"phases": sorted(phases), "damage": damage}
+
+
+def personal_previous_entries(path):
+    """{(difficulte, specID): ligne Lua} du fichier deja sur le disque."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            text = f.read().replace("\r\n", "\n")
+    except OSError:
+        return {}
+    out, diff = {}, None
+    for line in text.split("\n"):
+        m = re.match(r'^    \["(\w+)"\] = \{', line)
+        if m:
+            diff = m.group(1)
+            continue
+        m = re.match(r'^        \[(\d+)\] = \{.*\},$', line)
+        if m and diff:
+            out[(diff, int(m.group(1)))] = line
+    return out
+
+
+def write_personal_curves(args, hint_dir):
+    """Ecrit Data/PersonalCD/<boss>.lua et le bloc « # BEGIN PERSONALCD
+    DATA » du .toc. Rien n'est perdu sans donnees neuves : une spe sans
+    nouvelle courbe ce run garde sa ligne precedente."""
+    data_root = os.path.join(hint_dir, "Data", "PersonalCD")
+    if args.no_wcl or getattr(args, "no_personal_curves", False):
+        return
+    if not PERSONAL_LOG_REFS:
+        print("\n[INFO] Personal CD : aucun top log ce run — Data/PersonalCD/ conservé.")
+        return
+    load_dotenv(args.env_file)
+    client_id = os.environ.get("WCL_CLIENT_ID", "").strip()
+    client_secret = os.environ.get("WCL_CLIENT_SECRET", "").strip()
+    if not client_id or not client_secret:
+        print("\n[INFO] Personal CD : Warcraft Logs non configuré — Data/PersonalCD/ conservé.")
+        return
+    try:
+        token = wcl_access_token(client_id, client_secret)
+    except RuntimeError as exc:
+        print(f"[WARN] Personal CD : {exc} — Data/PersonalCD/ conservé.")
+        return
+    try:
+        with open(PERSONAL_CURVE_CACHE, encoding="utf-8") as f:
+            cache = json.load(f)
+        if not isinstance(cache, dict):
+            cache = {}
+    except (OSError, ValueError):
+        cache = {}
+
+    encounters = raidcd_encounters(hint_dir)
+    print(f"\n=== Personal CD : courbes par spé ({PERSONAL_CURVE_LOGS} top logs, "
+          f"DPS = dégâts infligés, tanks = dégâts subis) ===")
+    os.makedirs(data_root, exist_ok=True)
+    stopped = False
+    fetched = cached = errors = 0
+    for enc in sorted({e for e, _, _ in PERSONAL_LOG_REFS}, key=boss_sort_key):
+        bname = encounters.get(enc) or canonical_boss_name(enc, f"encounter-{enc}")
+        base = slugify(canonical_boss_name(enc, bname)) or f"encounter-{enc}"
+        path = os.path.join(data_root, f"{base}.lua")
+        entries = personal_previous_entries(path)
+        fresh = 0
+        for (e, diff, spec_id), refs in sorted(PERSONAL_LOG_REFS.items()):
+            if e != enc:
+                continue
+            kind, _ = personal_curve_kind(spec_id)
+            logs = []
+            for code, fid, player in refs:
+                key = f"{code}#{fid}#{player}#{kind}"
+                curve = cache.get(key)
+                if curve is None and not stopped:
+                    try:
+                        curve = personal_fetch_curve(token, code, fid, player, spec_id)
+                    except WCLRateLimitExhausted as exc:
+                        print(f"[WARN] Personal CD : {exc} — les courbes restantes "
+                              "gardent leur version précédente.")
+                        stopped = True
+                        curve = None
+                    except RuntimeError as exc:
+                        print(f"[WARN] Personal CD {bname} {diff} {spec_id} "
+                              f"{code}#{fid} : {exc}")
+                        curve = None
+                        errors += 1
+                        # Requete refusee a chaque fois (schema WCL different
+                        # de celui attendu) : inutile d'en envoyer 2000.
+                        if errors >= 10 and not fetched:
+                            print("[WARN] Personal CD : 10 échecs sans aucune courbe lue — "
+                                  "arrêt, Data/PersonalCD/ garde sa version précédente.")
+                            stopped = True
+                    if curve:
+                        fetched += 1
+                        curve["damage"] = [round(v) for v in curve["damage"]]
+                        cache[key] = curve
+                elif curve is not None:
+                    cached += 1
+                if curve:
+                    logs.append({"phases": [tuple(p) for p in curve["phases"]],
+                                 "damage": curve["damage"]})
+            profile = raidcd_damage_profile(
+                logs, f"Personal CD {bname} {diff} {spec_id}") if logs else None
+            if not profile:
+                continue
+            step, digits = profile
+            entries[(diff, spec_id)] = (
+                f'        [{spec_id}] = {{ kind = "{kind}", step = {step}, '
+                f'curve = "{digits}", logs = {len(logs)} }},')
+            fresh += 1
+        if not entries:
+            continue
+        out = [
+            "-- Généré par NSRTAutoReminders-build.py — ne pas éditer.",
+            "-- Personal CD : courbe du joueur des top logs de chaque spé.",
+            "-- kind = \"done\" : dégâts infligés (DPS) ; \"taken\" : dégâts subis (tanks).",
+            "-- curve : un chiffre (0-9) par tranche de `step` secondes ; 9 = le pic.",
+            "local ADDON_NAME, EP = ...",
+            "EP.PersonalCurves = EP.PersonalCurves or {}",
+            f"EP.PersonalCurves[{enc}] = {{ -- {bname}",
+        ]
+        for diff in ("Mythic", "Heroic"):
+            rows = [line for (d, _s), line in sorted(entries.items()) if d == diff]
+            if not rows:
+                continue
+            out.append(f'    ["{diff}"] = {{')
+            out += rows
+            out.append("    },")
+        out.append("}")
+        write_file_atomic(path, "\n".join(out) + "\n")
+        print(f"[OK  ] Personal CD {bname} : {fresh} courbe(s) à jour, "
+              f"{len(entries)} au total")
+
+    try:
+        with open(PERSONAL_CURVE_CACHE, "w", encoding="utf-8") as f:
+            json.dump(cache, f)
+    except OSError as exc:
+        print(f"[WARN] Personal CD : cache non écrit ({exc}).")
+    print(f"  {fetched} courbe(s) lue(s) sur Warcraft Logs, {cached} reprise(s) du cache.")
+
+    entries_toc = sorted(
+        os.path.join("Data", "PersonalCD", n).replace(os.sep, "\\")
+        for n in os.listdir(data_root) if n.endswith(".lua"))
+    toc_path = os.path.join(hint_dir, "NSRTAutoReminders.toc")
+    if os.path.isfile(toc_path) and entries_toc:
+        with open(toc_path, encoding="utf-8") as f:
+            toc = f.read()
+        begin, end = "# BEGIN PERSONALCD DATA", "# END PERSONALCD DATA"
+        block = begin + "\n" + "\n".join(entries_toc) + "\n" + end
+        if begin in toc and end in toc:
+            new_toc = re.sub(re.escape(begin) + r".*?" + re.escape(end),
+                             lambda _m: block, toc, flags=re.S)
+        else:
+            anchor = "# END RAIDCD DATA"
+            new_toc = (toc.replace(anchor, anchor + "\n" + block, 1) if anchor in toc
+                       else toc.rstrip("\n") + "\n" + block + "\n")
+        if new_toc != toc:
+            write_file_atomic(toc_path, new_toc)
+
+
 OBSERVED_BOSS_CASTS = defaultdict(list)
 
 # Une occurrence n'est retenue que si elle apparait dans au moins cette part des
@@ -4022,7 +4304,7 @@ def prune_stale_toc_entries(hint_dir):
         toc = f.read()
 
     removed_lines, removed_blocks = 0, 0
-    for label in ("TOPLOGS", "LORRGS", "RAIDCD"):
+    for label in ("TOPLOGS", "LORRGS", "RAIDCD", "PERSONALCD"):
         begin, end = f"# BEGIN {label} DATA", f"# END {label} DATA"
         m = re.search(re.escape(begin) + r"(.*?)" + re.escape(end), toc, flags=re.S)
         if not m:
@@ -4290,6 +4572,15 @@ SECURITE
         ),
     )
     wcl.add_argument(
+        "--no-personal-curves", action="store_true",
+        help=(
+            "Ne pas lire les courbes Personal CD (degats infliges des DPS, "
+            "subis des tanks) sur Warcraft Logs : Data/PersonalCD/ reste tel "
+            "quel. Les courbes deja lues sont gardees dans "
+            f"{PERSONAL_CURVE_CACHE} et ne coutent plus rien."
+        ),
+    )
+    wcl.add_argument(
         "--current-season", type=int, default=None, metavar="N",
         help=(
             "Forcer la saison courante. A utiliser pour corriger ou imposer "
@@ -4443,6 +4734,7 @@ SECURITE
     write_phase_table(hint_dir)
     write_boss_timelines(hint_dir)
     write_raidcd_files(args, hint_dir)
+    write_personal_curves(args, hint_dir)
     write_spell_table(hint_dir, spell_meta_table(args.cache_hours))
     prune_stale_toc_entries(hint_dir)
 
