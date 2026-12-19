@@ -1740,7 +1740,7 @@ local function BuildFullNoteString(encID, note, modKey)
     if EP.IsRaidCDModKey(modKey) and EP.GetRaidCDOption(modKey, "personalDefensives")
         and EP.GetDangerMoments then
         local text = tostring(L["Personal defensive!"]):gsub("[;\r\n]", " ")
-        for _, m in ipairs(EP.GetDangerMoments(encID, note.difficulty) or {}) do
+        for _, m in ipairs(EP.GetDangerMoments(encID, note.difficulty, note.planKey) or {}) do
             if m.level == 3 then
                 local ph, rel = EP.SplitPhase(m.from, bounds)
                 lines[#lines + 1] = table.concat({
@@ -2022,6 +2022,9 @@ SlashCmdList["NSRTAUTOREMINDERS"] = function(msg)
         EP.PrintDiagnostic()
     elseif cmd == "news" then
         if EP.ShowRemovalNotice then EP.ShowRemovalNotice(true) end
+    elseif cmd == "review" then
+        -- /ar review : bilan du dernier pull de boss (Core/Review.lua).
+        if EP.ToggleReview then EP.ToggleReview() end
     elseif cmd == "diff" then
         -- /ar diff : active/desactive le changement de note selon la difficulte.
         local on = not EP.IsAutoDifficulty()

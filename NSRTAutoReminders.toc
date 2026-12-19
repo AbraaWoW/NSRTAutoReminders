@@ -62,6 +62,7 @@ Core\Core.lua
 Core\News.lua
 Core\RaidCD.lua
 Core\PersonalCD.lua
+Core\Review.lua
 Core\UI.lua
 Core\Integration.lua
 Core\Launcher.lua

@@ -69,7 +69,7 @@ except ImportError:
 
 import builtins
 
-SCRIPT_VERSION = "7.0.0"
+SCRIPT_VERSION = "7.1.0"
 
 
 def console_text(value):
@@ -886,6 +886,7 @@ WOWTIMELINE_EXPORT_INDEX = set()  # (encounterID, difficulte) exportables
 EXPORT_CONSENSUS = True           # ajouter la variante « Plan consensus »
 EXPORT_CONSENSUS_SHARE = 0.4      # cf. consensus_min_share dans config.yaml
 EXPORT_DIFFICULTY_IDS = {"normal": 3, "heroic": 4, "mythic": 5}
+EXPORT_STANDARD_LOGS = 2          # variantes « Standard » par spe (--standard)
 _EXPORT_CACHE = {}                # (enc, diffID) -> {slug de spe: format Lorrgs}
 
 # Plan consensus : repris de app/analysis.py du service. L'export ne le fournit
@@ -993,8 +994,9 @@ def consensus_plan(logs, min_share=EXPORT_CONSENSUS_SHARE):
     }
 
 
-def _export_spec_to_reports(spec_data):
-    """Une spe de l'export -> le schema de /spec_ranking, consensus compris."""
+def _export_spec_to_reports(spec_data, consensus=True):
+    """Une spe de l'export -> le schema de /spec_ranking, consensus compris
+    (sauf consensus=False : logs standard)."""
     logs = (spec_data or {}).get("logs") or []
     reports = []
     for lg in logs:
@@ -1021,7 +1023,7 @@ def _export_spec_to_reports(spec_data):
             }],
         })
     out = {"reports": reports}
-    if not (EXPORT_CONSENSUS and reports):
+    if not (consensus and EXPORT_CONSENSUS and reports):
         return out
     plan = consensus_plan(
         [{"duration": lg.get("duration") or 0,
@@ -1104,6 +1106,23 @@ def fetch_boss_export(enc, difficulty, cache_hours):
         return None
     out = {str(name).lower(): _export_spec_to_reports(spec)
            for name, spec in (specs or {}).items()}
+    # Logs STANDARD (kills d'un raid moyen, rangs 500 et suivants du
+    # classement de vitesse) : variantes en plus des top logs. Un service
+    # trop ancien ignore `kind` et renverrait les top logs : sa reponse doit
+    # porter kind = "standard", sinon rien n'est ajoute.
+    if EXPORT_STANDARD_LOGS > 0:
+        std, ok = api_fetch(f"{WOWTIMELINE_API}/v1/export/{enc}/{diff_id}?kind=standard",
+                            cache_hours)
+        if ok and isinstance(std, dict) and std.get("kind") == "standard":
+            for name, spec in (std.get("specs") or {}).items():
+                reports = _export_spec_to_reports(
+                    {"logs": (spec or {}).get("logs") or []}, consensus=False)["reports"]
+                if reports:
+                    out.setdefault(str(name).lower(), {"reports": []})[
+                        "standard_reports"] = reports[:EXPORT_STANDARD_LOGS]
+        elif ok and std:
+            print(f"[WARN] Export {enc}/{diff_id} : logs standard absents (service "
+                  "WoW Timeline antérieur à la v0.17 ?)")
     _EXPORT_CACHE[key] = out
     return out
 
@@ -2206,7 +2225,15 @@ def build_toplogs(args):
                 # Il vient en plus des --top logs, sans en prendre la place.
                 if source == "wowtimeline" and not args.no_consensus:
                     selected += [(None, r) for r in (data or {}).get("extra_reports") or []]
+                # Logs STANDARD : joueurs de la spe dans les kills d'un raid
+                # moyen (fetch_boss_export), en plus des top logs. Rang note
+                # « S1 », « S2 » : ni short_fight_limit (leur duree est
+                # normale pour eux) ni les tables de phases et de deroulement
+                # du boss, calees sur les top logs.
+                selected += [(f"S{i}", r) for i, r in enumerate(
+                    (data or {}).get("standard_reports") or [], start=1)]
                 for rank, report in selected:
+                    standard = isinstance(rank, str)
                     try:
                         fight = report["fights"][0]
                         player = fight["players"][0]
@@ -2244,7 +2271,7 @@ def build_toplogs(args):
                     # par l'API, traduits dans la convention NSRT.
                     resolved = resolve_log_phases(transitions, model)
                     for start_s, ph in resolved:
-                        if start_s > 0:
+                        if start_s > 0 and not standard:
                             OBSERVED_PHASE_STARTS[
                                 (enc, used_difficulty, ph)].append(start_s)
                     # Capacites du boss DANS CE LOG : instants reels, pas une
@@ -2277,7 +2304,7 @@ def build_toplogs(args):
                     # Deroulement du boss, pour l'afficher a cote des rappels.
                     # Numerote par occurrence : "Ravage (3)" n'est pas au meme
                     # instant que "Ravage (1)".
-                    if boss_casts:
+                    if boss_casts and not standard:
                         occ = defaultdict(int)
                         for bts, bspell in boss_casts:
                             occ[bspell] += 1
@@ -2343,8 +2370,12 @@ def build_toplogs(args):
                     # s'entremelent d'une phase a l'autre.
                     reminders.sort(key=lambda r: (r[2], r[0]))
                     pname = player.get("name") or "?"
+                    if standard:
+                        label = f"Standard #{rank[1:]} : {pname}"
+                    else:
+                        label = f"Top #{rank} : {pname}" if rank else pname
                     plans[(enc, used_difficulty, spec_id)].append({
-                        "name": f"Top #{rank} : {pname}" if rank else pname,
+                        "name": label,
                         "author": SOURCE_LABELS[source],
                         "casts": reminders,
                         "duration": max(fight_duration, last_cast_abs),
@@ -2706,11 +2737,11 @@ def check_addon_version(hint_dir):
 #      FENETRE de degats (champ `w`), base du futur rapport de couverture.
 
 RAIDCD_DIFFICULTIES = {"Heroic": 4, "Mythic": 5}   # identifiants de difficulte
-# Choix des kills compares, par difficulte. Heroique : kills de duree
-# mediane, car les plus rapides sont faits par des groupes surstuffes qui ne
-# lancent presque aucun CD (1er run : 1 CD retenu sur Coiled Altar, 2 sur
-# Ula'tek). Mythique : les plus rapides, qui donnent des plans solides.
-RAIDCD_SELECTION = {"Heroic": "median", "Mythic": "fastest"}
+# Choix des kills compares pour le plan des meilleurs : les plus rapides,
+# dans les deux difficultes (le service decide ; valeur ecrite si sa reponse
+# n'en dit rien). Le cas des groupes surstuffes qui lancent peu de CD est
+# couvert par les plans Standard (RAIDCD_PLANS).
+RAIDCD_SELECTION = {"Heroic": "fastest", "Mythic": "fastest"}
 RAIDCD_TOP_KILLS = 3
 RAIDCD_MIN_AGREE = 2
 RAIDCD_TOLERANCE_MS = 10_000
@@ -2719,6 +2750,22 @@ RAIDCD_WINDOW_MS = 10_000
 # 3 guildes ne jouent pas la meme strategie ; le plan reprend alors le kill
 # n°1 tel quel (meme chose quand un seul kill est lisible).
 RAIDCD_FALLBACK_SHARE = 0.5
+# Plans « Standard » : ceux d'un raid MOYEN, a cote des plans des meilleurs.
+# WoW Timeline sert les kills classes a partir du 500e rang en vitesse
+# (`?kind=standard`, 20 kills). Un CD est garde s'il tombe au meme moment
+# dans au moins RAIDCD_STANDARD_SHARE des kills lus (40 % : 8 kills sur 20),
+# puis RAIDCD_STANDARD_RETRY_SHARE si cela en garde trop peu : des raids
+# moyens s'accordent moins que les meilleurs.
+RAIDCD_STANDARD_KILLS = 20
+RAIDCD_STANDARD_SHARE = 0.4
+RAIDCD_STANDARD_RETRY_SHARE = 0.25
+# Blocs ecrits dans chaque Data/RaidCD/<boss>.lua : (difficulte, type de kills).
+RAIDCD_PLANS = {
+    "Heroic": (4, "top"),
+    "Mythic": (5, "top"),
+    "HeroicStandard": (4, "standard"),
+    "MythicStandard": (5, "standard"),
+}
 _RAIDCD_SPELLS = None
 
 
@@ -2848,21 +2895,27 @@ def raidcd_damage_profile(kills, label="Raid CD"):
 _RAIDCD_SPELLS_WARNED = False
 
 
-def raidcd_fetch_site(enc, diff_id, spells, cache_hours):
+def raidcd_fetch_site(enc, diff_id, spells, cache_hours, kind="top"):
     """(kills, description du choix, mode de selection) collectes par WoW
     Timeline pour ce boss et cette difficulte (/api/v1/export/<boss>/<diff>/
     raidcd), dans l'ordre de preference du service. Un kill :
     {"duration", "phases": [(ts_ms, id)], "casts": [(t_ms, spellID)],
      "damage": [par seconde] ou None, "source": "code#fight"}.
+    kind="standard" : les kills d'un raid moyen (RAIDCD_STANDARD_KILLS).
     ([], raison, None) si le service n'a encore rien ; RuntimeError s'il n'a
     pas repondu."""
     global _RAIDCD_SPELLS_WARNED
-    data, ok = api_fetch(f"{WOWTIMELINE_API}/v1/export/{enc}/{diff_id}/raidcd",
-                         cache_hours)
+    standard = kind == "standard"
+    url = f"{WOWTIMELINE_API}/v1/export/{enc}/{diff_id}/raidcd"
+    data, ok = api_fetch(url + ("?kind=standard" if standard else ""), cache_hours)
     if not ok:
         raise RuntimeError("WoW Timeline n'a pas répondu")
     if not data:
         return [], "aucun kill collecté par WoW Timeline", None
+    # Un service anterieur a la v0.17 ignore `kind` et renverrait les kills
+    # les plus rapides : ils ne doivent pas devenir le plan standard.
+    if standard and data.get("kind") != "standard":
+        return [], "kills standard non servis (WoW Timeline antérieur à la v0.17)", None
     collected = set()
     for s in data.get("spells") or []:
         if isinstance(s, int):
@@ -2892,12 +2945,14 @@ def raidcd_fetch_site(enc, diff_id, spells, cache_hours):
             "damage": site_damage(k.get("damage")),
             "source": f"{k.get('report')}#{k.get('fight')}",
         })
-    return kills[:RAIDCD_TOP_KILLS], data.get("how") or "", data.get("selection")
+    limit = RAIDCD_STANDARD_KILLS if standard else RAIDCD_TOP_KILLS
+    return kills[:limit], data.get("how") or "", data.get("selection")
 
 
-def raidcd_compare_kills(kills):
+def raidcd_compare_kills(kills, min_agree=RAIDCD_MIN_AGREE):
     """Compare les kills : [(t_ms, spellID, kills d'accord)], une entree par
-    cast retenu (deux paladins au meme moment = deux entrees)."""
+    cast retenu (deux paladins au meme moment = deux entrees). Un CD est
+    garde s'il tombe au meme moment dans au moins `min_agree` kills."""
     n = len(kills)
     starts = defaultdict(list)
     for k in kills:
@@ -2931,7 +2986,7 @@ def raidcd_compare_kills(kills):
             per_kill = defaultdict(int)
             for _, i in g:
                 per_kill[i] += 1
-            if len(per_kill) < RAIDCD_MIN_AGREE:
+            if len(per_kill) < min_agree:
                 continue
             t = phase_start[ph] + int(statistics.median(r for r, _ in g))
             copies = max(1, int(statistics.median_low(per_kill.values())))
@@ -2954,7 +3009,7 @@ def raidcd_previous_blocks(path):
     blocks = {}
     for m in re.finditer(r'^    \["(\w+)"\] = \{\n.*?^    \},[ \t]*$', text,
                          flags=re.M | re.S):
-        if m.group(1) in RAIDCD_DIFFICULTIES:
+        if m.group(1) in RAIDCD_PLANS:
             blocks[m.group(1)] = m.group(0)
     return blocks
 
@@ -2977,23 +3032,25 @@ def write_raidcd_files(args, hint_dir):
     if not (spells and encounters):
         print("\n[WARN] Raid CD : liste de sorts ou de boss vide — Data/RaidCD/ conservé.")
         return
-    print(f"\n=== Raid CD (WoW Timeline, {RAIDCD_TOP_KILLS} kills : Héroïque durée médiane, "
-          f"Mythique les plus rapides ; accord {RAIDCD_MIN_AGREE}/{RAIDCD_TOP_KILLS}, "
-          f"±{RAIDCD_TOLERANCE_MS // 1000} s) ===")
+    print(f"\n=== Raid CD (WoW Timeline, {RAIDCD_TOP_KILLS} kills les plus rapides, "
+          f"accord {RAIDCD_MIN_AGREE}/{RAIDCD_TOP_KILLS} ; Standard : "
+          f"{RAIDCD_STANDARD_KILLS} kills d'un raid moyen, accord "
+          f"{int(RAIDCD_STANDARD_SHARE * 100)} % ; ±{RAIDCD_TOLERANCE_MS // 1000} s) ===")
 
     seen_spells, written = set(), 0
     for enc in sorted(encounters, key=boss_sort_key):
         bname = encounters[enc]
         plans, summary = {}, []
-        for diff, diff_id in RAIDCD_DIFFICULTIES.items():
-            selection = RAIDCD_SELECTION.get(diff, "fastest")
+        for diff, (diff_id, kind) in RAIDCD_PLANS.items():
+            standard = kind == "standard"
+            selection = "standard" if standard else RAIDCD_SELECTION.get(diff, "fastest")
             chosen = ""
             try:
                 kills, chosen, served = raidcd_fetch_site(enc, diff_id, spells,
-                                                          args.cache_hours)
+                                                          args.cache_hours, kind)
                 # Le service choisit les kills (config.yaml, raidcd.selection) :
                 # c'est son mode qui est ecrit dans le fichier.
-                if served in ("fastest", "median"):
+                if served in ("fastest", "median", "standard"):
                     selection = served
             except RuntimeError as exc:
                 print(f"[WARN] Raid CD {bname} {diff} : {exc}")
@@ -3004,15 +3061,30 @@ def write_raidcd_files(args, hint_dir):
                 summary.append(f"{diff} : aucun kill" + (f" ({chosen})" if chosen else ""))
                 continue
             # Kill n°1 : le premier retenu qu'on a pu lire — le plus rapide en
-            # mode "fastest", le plus proche de la duree mediane en "median"
+            # mode "fastest", le premier des rangs standard en "standard"
             # (ordre de preference du service, conserve par raidcd_fetch_site).
             top = kills[0]
-            casts = raidcd_compare_kills(kills) if len(kills) >= RAIDCD_MIN_AGREE else []
+            if standard:
+                # Accord exige : une part des kills lus (au moins
+                # RAIDCD_MIN_AGREE), puis une part plus basse si trop peu de
+                # CD passent. Reference : le nombre MEDIAN de CD par kill, car
+                # le kill n°1 d'un raid moyen n'a rien de representatif.
+                ref = statistics.median(len(k["casts"]) for k in kills)
+                casts = []
+                if len(kills) >= RAIDCD_MIN_AGREE:
+                    for share in (RAIDCD_STANDARD_SHARE, RAIDCD_STANDARD_RETRY_SHARE):
+                        need = max(RAIDCD_MIN_AGREE, math.ceil(share * len(kills)))
+                        casts = raidcd_compare_kills(kills, need)
+                        if len(casts) >= RAIDCD_FALLBACK_SHARE * ref:
+                            break
+            else:
+                ref = len(top["casts"])
+                casts = raidcd_compare_kills(kills) if len(kills) >= RAIDCD_MIN_AGREE else []
             # Repli sur le kill n°1 : un seul kill lisible, ou des strategies
             # trop differentes pour que la comparaison garde assez de CD
-            # (moins de RAIDCD_FALLBACK_SHARE des CD du kill n°1).
+            # (moins de RAIDCD_FALLBACK_SHARE des CD de reference).
             method = "compare"
-            if len(casts) < RAIDCD_FALLBACK_SHARE * len(top["casts"]):
+            if len(casts) < RAIDCD_FALLBACK_SHARE * ref:
                 casts = [(t, sid, 1) for t, sid in top["casts"]]
                 method = "top1"
             lines, window, window_start = [], 0, None
@@ -3060,18 +3132,23 @@ def write_raidcd_files(args, hint_dir):
         previous = raidcd_previous_blocks(path)
         out = [
             "-- Généré par NSRTAutoReminders-build.py — ne pas éditer.",
-            "-- Plan Raid CD d'origine de ce boss : Heroique et Mythique.",
-            f"-- {RAIDCD_TOP_KILLS} kills Warcraft Logs compares (selection = \"fastest\" :",
-            "-- les plus rapides ; \"median\" : duree proche de la mediane de tous les kills).",
+            "-- Plans Raid CD d'origine de ce boss : Heroique et Mythique, chacun en",
+            f"-- deux versions : {RAIDCD_TOP_KILLS} kills Warcraft Logs les plus rapides "
+            "(selection = \"fastest\"),",
+            f"-- et {RAIDCD_STANDARD_KILLS} kills d'un raid moyen, classes a partir du "
+            "500e rang (\"standard\",",
+            "-- blocs HeroicStandard et MythicStandard).",
             f"-- Un CD est garde s'il tombe au meme moment (±{RAIDCD_TOLERANCE_MS // 1000} s) "
-            f"dans au moins {RAIDCD_MIN_AGREE} kills.",
+            f"dans au moins {RAIDCD_MIN_AGREE} kills",
+            f"-- (standard : {int(RAIDCD_STANDARD_SHARE * 100)} % des kills, "
+            f"{int(RAIDCD_STANDARD_RETRY_SHARE * 100)} % si trop peu de CD passent).",
             "-- t = secondes depuis le pull, spell = spellID, w = fenetre de degats,",
             "-- n = nombre de kills ou ce CD tombe a ce moment.",
             "local ADDON_NAME, EP = ...",
             "EP.RaidCDPlans = EP.RaidCDPlans or {}",
             f"EP.RaidCDPlans[{enc}] = {{ -- {bname}",
         ]
-        for diff in RAIDCD_DIFFICULTIES:
+        for diff in RAIDCD_PLANS:
             plan = plans.get(diff)
             if not plan and diff in previous:
                 # Rien de neuf pour cette difficulte ce run (panne, quota,
@@ -3664,7 +3741,7 @@ def main():
     # Declarees ici, avant tout usage : argparse lit certains de ces
     # reglages comme valeur par defaut d'option plus bas.
     global WOWTIMELINE_API, WOWTIMELINE_BASE, WOWTIMELINE_CA
-    global WOWTIMELINE_EXPORT, EXPORT_CONSENSUS, EXPORT_CONSENSUS_SHARE
+    global WOWTIMELINE_EXPORT, EXPORT_CONSENSUS, EXPORT_CONSENSUS_SHARE, EXPORT_STANDARD_LOGS
     # argparse(action="version") quitte déjà normalement. Ce chemin explicite
     # garantit aussi qu'un lanceur Python inhabituel ne poursuive jamais la
     # génération après une simple demande de version.
@@ -3852,12 +3929,21 @@ SECURITE
         ),
     )
     generation.add_argument(
-        "--top", type=int, default=5, metavar="N",
+        "--top", type=int, default=3, metavar="N",
         help=(
             "Quota de donnees valides pour les top logs : N logs par boss, "
             "specialisation ET difficulte (Mythic et Heroic sont gardes "
             "separement, l'un n'exclut plus l'autre). Utilise 0 pour tout "
-            "conserver. Defaut : 5."
+            "conserver. Defaut : 3."
+        ),
+    )
+    generation.add_argument(
+        "--standard", type=int, default=2, metavar="N",
+        help=(
+            "Variantes « Standard » par spe, boss et difficulte : N joueurs "
+            "de la spe pris dans les kills d'un raid moyen (classes a partir "
+            "du 500e rang en vitesse, export WoW Timeline). 0 pour aucune. "
+            "Defaut : 2."
         ),
     )
     seasons = ap.add_argument_group("Saisons et donnees de l'addon")
@@ -3934,6 +4020,7 @@ SECURITE
     WOWTIMELINE_CA = ca or None
     EXPORT_CONSENSUS = not args.no_consensus
     EXPORT_CONSENSUS_SHARE = args.consensus_share
+    EXPORT_STANDARD_LOGS = max(0, args.standard)
     if wt_api:
         WOWTIMELINE_BASE = wt_api
         ok, why = wowtimeline_alive(wt_api)

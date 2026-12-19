@@ -185,17 +185,19 @@ end
   source (qui garde la carte des degats du raid, sans moments).
 ------------------------------------------------------------------------]]
 
-function EP.GetTimelineBands(encID, difficulty, raidCD, personalSpec)
+function EP.GetTimelineBands(encID, difficulty, raidCD, personalSpec, planKey)
     local bands = {}
     if not (encID and difficulty) then return bands end
-    local raid = EP.GetDamageProfile and EP.GetDamageProfile(encID, difficulty)
     if raidCD then
-        if raid then
-            bands[1] = { kind = "raid", profile = raid,
-                         moments = EP.GetDangerMoments(encID, difficulty) }
+        -- Plan Raid CD standard (`planKey`) : sa propre courbe de degats.
+        local own = EP.GetDamageProfile and EP.GetDamageProfile(encID, planKey or difficulty)
+        if own then
+            bands[1] = { kind = "raid", profile = own,
+                         moments = EP.GetDangerMoments(encID, difficulty, planKey) }
         end
         return bands
     end
+    local raid = EP.GetDamageProfile and EP.GetDamageProfile(encID, difficulty)
     if not personalSpec then
         if raid then bands[1] = { kind = "raid", profile = raid } end
         return bands

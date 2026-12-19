@@ -1978,7 +1978,7 @@ end
 function LANE.UpdateMomentsWindow(w)
     local sel = w.sel
     ReText(w.title, L["Danger moments"])
-    local moments = sel and EP.GetDangerMoments(sel.encID, sel.difficulty)
+    local moments = sel and EP.GetDangerMoments(sel.encID, sel.difficulty, sel.planKey)
     -- Courbe plate (EP.GetDangerMoments, `steady`) : on le dit, sinon des
     -- moments a intervalles reguliers ont l'air arbitraires.
     local steady = moments and moments[1] and moments[1].steady
@@ -2003,7 +2003,7 @@ function LANE.UpdateMomentsWindow(w)
         row.time:SetText(FormatTime(m.from) .. "-" .. FormatTime(m.to))
         Tint(row.time, P.accent)
         local r, g, b = LANE.DamageColor(LANE.Stretch(
-            LANE.CurveRange(EP.GetDamageProfile(sel.encID, sel.difficulty)), m.peak))
+            LANE.CurveRange(EP.GetDamageProfile(sel.encID, sel.planKey or sel.difficulty)), m.peak))
         ReText(row.level, (m.level == 3 and L["Very heavy damage"])
             or (m.level == 2 and L["Heavy damage"]) or L["Moderate damage"])
         row.level:SetTextColor(r, g, b)
@@ -2029,7 +2029,7 @@ function LANE.UpdateMomentsWindow(w)
         row.add:SetScript("OnClick", function()
             local cur = w.sel
             if not cur then return end
-            local _, assigned = EP.AddRaidCDToMoment(cur.modKey, cur.encID, cur.difficulty, index)
+            local _, assigned = EP.AddRaidCDToMoment(cur.modKey, cur.encID, cur.difficulty, index, cur.planKey)
             if not assigned then
                 MomentsPrint(L["No free raid cooldown in your group for this moment: an empty line was added, pick the spell and the player."])
             end
@@ -2257,7 +2257,7 @@ function LANE.FillFromRoster(owner)
         MomentsPrint(L["Not available during combat."])
         return
     end
-    local result, reason, unknown = EP.FillRaidCDFromRoster(sel.modKey, sel.encID, sel.difficulty)
+    local result, reason, unknown = EP.FillRaidCDFromRoster(sel.modKey, sel.encID, sel.difficulty, sel.planKey)
     if not result then
         if reason == "nomoments" then
             MomentsPrint(L["No raid damage data for this boss and difficulty."])
@@ -2277,6 +2277,318 @@ function LANE.FillFromRoster(owner)
             table.concat(unknown, ", ")))
     end
     owner:Refresh()
+end
+
+--[[ Fenetre « Bilan du pull » ----------------------------------------------
+  Le bilan construit par Core/Review.lua apres chaque pull de boss : morts,
+  mes CD, CD de raid (compteur de Blizzard), degats evitables. S'ouvre seule
+  a la fin du pull (option en bas), ou par /ar review. Les fleches
+  parcourent les derniers bilans gardes.
+------------------------------------------------------------------------]]
+
+LANE.REVIEW_ROW = 24
+
+function LANE.CreateReviewWindow()
+    local w = CreateFrame("Frame", "NSRTAutoRemindersReview", UIParent, "BackdropTemplate")
+    w:SetSize(680, 500)
+    w:SetPoint("CENTER", 0, 60)
+    w:SetFrameStrata("DIALOG")
+    w:SetToplevel(true)
+    w:SetClampedToScreen(true)
+    w:SetMovable(true)
+    w:EnableMouse(true)
+    w:RegisterForDrag("LeftButton")
+    w:SetScript("OnDragStart", w.StartMoving)
+    w:SetScript("OnDragStop", w.StopMovingOrSizing)
+    RoundedBox(w, "BACKGROUND", P.panel, P.border, CARD_R)
+    tinsert(UISpecialFrames, "NSRTAutoRemindersReview")
+
+    w.title = Typeset(w:CreateFontString(nil, "OVERLAY", "GameFontNormalLarge"), "section")
+    w.title:SetPoint("TOPLEFT", 14, -12)
+    Tint(w.title, P.text)
+    w.sub = Typeset(w:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall"), "hint")
+    w.sub:SetPoint("TOPLEFT", w.title, "BOTTOMLEFT", 0, -4)
+    w.sub:SetPoint("RIGHT", -110, 0)
+    w.sub:SetJustifyH("LEFT")
+    Tint(w.sub, P.textFaint)
+    w.close = CreateFrame("Button", nil, w, "UIPanelCloseButton")
+    w.close:SetPoint("TOPRIGHT", -4, -4)
+
+    -- < : bilan plus ancien ; > : plus recent.
+    w.older = Button(w, "<", 30, 22)
+    w.older:SetPoint("TOPRIGHT", -66, -12)
+    w.newer = Button(w, ">", 30, 22)
+    w.newer:SetPoint("LEFT", w.older, "RIGHT", 4, 0)
+    w.older:SetScript("OnClick", function()
+        w.index = (w.index or 1) + 1
+        LANE.UpdateReviewWindow(w)
+    end)
+    w.newer:SetScript("OnClick", function()
+        w.index = (w.index or 1) - 1
+        LANE.UpdateReviewWindow(w)
+    end)
+    Tooltip(w.older, "Older pull")
+    Tooltip(w.newer, "Newer pull")
+
+    w.scroll = CreateFrame("ScrollFrame", nil, w, "UIPanelScrollFrameTemplate")
+    w.scroll:SetPoint("TOPLEFT", 10, -54)
+    w.scroll:SetPoint("BOTTOMRIGHT", -30, 44)
+    w.content = CreateFrame("Frame", nil, w.scroll)
+    w.content:SetSize(1, 1)
+    w.scroll:SetScrollChild(w.content)
+    w.rows = {}
+    w.empty = Typeset(w:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall"), "hint")
+    w.empty:SetPoint("CENTER", w.scroll, "CENTER", 0, 0)
+    w.empty:SetWidth(420)
+    Tint(w.empty, P.textFaint)
+
+    w.autoCheck = CheckBox(w, 16)
+    w.autoCheck:SetPoint("BOTTOMLEFT", 14, 16)
+    w.autoLabel = Typeset(w:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall"), "hint")
+    w.autoLabel:SetPoint("LEFT", w.autoCheck, "RIGHT", 8, 0)
+    w.autoLabel:SetPoint("RIGHT", -14, 0)
+    w.autoLabel:SetJustifyH("LEFT")
+    Tint(w.autoLabel, P.textDim)
+    w.autoCheck:SetScript("OnClick", function()
+        EP.SetReviewAutoOpen(not EP.IsReviewAutoOpen())
+        w.autoCheck:SetChecked(EP.IsReviewAutoOpen())
+    end)
+    return w
+end
+
+function LANE.ReviewRow(w, i)
+    local row = w.rows[i]
+    if row then return row end
+    row = CreateFrame("Frame", nil, w.content)
+    row:SetHeight(LANE.REVIEW_ROW)
+    row.bg = row:CreateTexture(nil, "BACKGROUND")
+    row.bg:SetAllPoints()
+    row.icon = row:CreateTexture(nil, "ARTWORK")
+    row.icon:SetSize(16, 16)
+    row.icon:SetPoint("LEFT", 8, 0)
+    row.icon:SetTexCoord(0.08, 0.92, 0.08, 0.92)
+    row.text = Typeset(row:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall"), "text")
+    row.text:SetJustifyH("LEFT")
+    if row.text.SetWordWrap then row.text:SetWordWrap(false) end
+    row.right = Typeset(row:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall"), "text")
+    row.right:SetPoint("LEFT", 262, 0)
+    row.right:SetPoint("RIGHT", -8, 0)
+    row.right:SetJustifyH("LEFT")
+    if row.right.SetWordWrap then row.right:SetWordWrap(false) end
+    -- Texte coupe : le survol le montre en entier.
+    row:EnableMouse(true)
+    row:SetScript("OnEnter", function(self)
+        if not self.full then return end
+        GameTooltip:SetOwner(self, "ANCHOR_TOP")
+        GameTooltip:SetText(self.full, 1, 1, 1, 1, true)
+        GameTooltip:Show()
+    end)
+    row:SetScript("OnLeave", function() GameTooltip:Hide() end)
+    w.rows[i] = row
+    return row
+end
+
+-- Pseudo sans royaume, a la couleur de sa classe.
+function LANE.ClassName(name, class)
+    name = (type(name) == "string" and (name:match("^[^-]+") or name)) or "?"
+    local c = class and RAID_CLASS_COLORS and RAID_CLASS_COLORS[class]
+    if c and c.colorStr then return "|c" .. c.colorStr .. name .. "|r" end
+    return name
+end
+
+function LANE.ShortNumber(n)
+    n = tonumber(n) or 0
+    if AbbreviateNumbers then return AbbreviateNumbers(n) end
+    return tostring(math.floor(n + 0.5))
+end
+
+-- Les lignes du bilan : { section = true, text } ou { icon, text, right,
+-- color, rightColor }.
+function LANE.ReviewSpecs(r)
+    local specs = {}
+    local function Section(text) specs[#specs + 1] = { section = true, text = text } end
+    local function Item(icon, text, right, color, rightColor)
+        specs[#specs + 1] = { icon = icon, text = text, right = right,
+                              color = color, rightColor = rightColor }
+    end
+    local SKULL = "Interface\\TargetingFrame\\UI-RaidTargetingIcon_8"
+
+    -- 1. Morts
+    Section(L["DEATHS"] .. " (" .. #(r.deaths or {}) .. ")")
+    if not (r.deaths and r.deaths[1]) then
+        Item(nil, L["Nobody died."], nil, P.success)
+    end
+    for _, d in ipairs(r.deaths or {}) do
+        local text = FormatTime(d.t) .. "   " .. LANE.ClassName(d.name, d.class)
+        local m = d.moment
+        if m then
+            local right = L["Danger moment %s-%s"]:format(FormatTime(m.from), FormatTime(m.to))
+            local boss = m.bossSpell and C_Spell.GetSpellName(m.bossSpell)
+            if boss then right = right .. " · " .. boss end
+            right = right .. " · " .. L["CDs planned: %d/%d"]:format(m.cover or 0, m.need or 1)
+            Item(SKULL, text, right, P.text, LANE.CoverColor(m.cover or 0, m.need or 1))
+        else
+            Item(SKULL, text, L["Outside the danger moments"], P.text, P.textFaint)
+        end
+    end
+
+    -- 2. Mes CD
+    Section(L["YOUR COOLDOWNS"])
+    if not r.hasMine then
+        Item(nil, L["No cooldown planned for you in the NSRT notes for this boss."], nil, P.textFaint)
+    elseif not (r.mine and r.mine[1]) then
+        Item(nil, L["The pull ended before your planned cooldowns."], nil, P.textFaint)
+    end
+    for _, p in ipairs(r.mine or {}) do
+        local right = L["planned %s"]:format(FormatTime(p.planned)) .. "  →  "
+        local color
+        if p.cast then
+            right = right .. L["cast %s"]:format(FormatTime(p.cast))
+                .. (" (%+d s)"):format(math.floor(p.delta + 0.5))
+            color = (p.status == "ok") and P.success or P.warning
+        else
+            right = right .. L["not cast"]
+            color = P.damageHigh
+        end
+        Item(C_Spell.GetSpellTexture(p.spell) or 134400,
+            C_Spell.GetSpellName(p.spell) or tostring(p.spell), right, P.text, color)
+    end
+
+    -- 3. CD de raid (compteur de Blizzard)
+    Section(L["RAID COOLDOWNS (DAMAGE METER)"])
+    if not r.hasShared then
+        Item(nil, L["No shared NSRT note for this boss and difficulty."], nil, P.textFaint)
+    elseif not r.meter then
+        Item(nil, L["Blizzard's damage meter has no data for this pull."], nil, P.textFaint)
+    elseif not (r.raidCDs and r.raidCDs[1]) then
+        Item(nil, L["No raid cooldown planned in the shared note."], nil, P.textFaint)
+    else
+        for _, e in ipairs(r.raidCDs) do
+            local right = (C_Spell.GetSpellName(e.spell) or tostring(e.spell))
+                .. (e.planned > 1 and (" ×" .. e.planned) or "") .. "  —  "
+            local color
+            if e.used == true then
+                right = right .. L["used"] .. " (" .. LANE.ShortNumber(e.amount) .. ")"
+                color = P.success
+            elseif e.used == false then
+                right = right .. L["not seen"]
+                color = P.warning
+            else
+                right = right .. L["can't be measured"]
+                color = P.textFaint
+            end
+            Item(C_Spell.GetSpellTexture(e.spell) or 134400,
+                LANE.ClassName(e.name, e.class), right, P.text, color)
+        end
+        Item(nil, L["Only cooldowns that heal or absorb show up in the damage meter."], nil, P.textFaint)
+    end
+
+    -- 4. Degats evitables
+    Section(L["AVOIDABLE DAMAGE"])
+    if r.avoidable == nil then
+        Item(nil, L["Blizzard's damage meter has no data for this pull."], nil, P.textFaint)
+    elseif not r.avoidable[1] then
+        Item(nil, L["Nobody took avoidable damage."], nil, P.success)
+    end
+    for _, a in ipairs(r.avoidable or {}) do
+        local parts = {}
+        for _, s in ipairs(a.spells or {}) do
+            parts[#parts + 1] = (C_Spell.GetSpellName(s.spell) or tostring(s.spell))
+                .. " (" .. LANE.ShortNumber(s.amount) .. ")"
+        end
+        local right = LANE.ShortNumber(a.total)
+        if parts[1] then right = right .. "  —  " .. table.concat(parts, ", ") end
+        Item(nil, LANE.ClassName(a.name, a.class), right, P.text, P.textDim)
+    end
+    return specs
+end
+
+function LANE.UpdateReviewWindow(w)
+    local reviews = EP.GetReviews()
+    local n = #reviews
+    local i = math.min(math.max(w.index or 1, 1), math.max(n, 1))
+    w.index = i
+    local r = reviews[i]
+    ReText(w.title, L["Pull review"])
+    w.older:SetShown(i < n)
+    w.newer:SetShown(i > 1)
+    w.autoCheck:SetChecked(EP.IsReviewAutoOpen())
+    ReText(w.autoLabel, L["Open this review after each boss pull"])
+
+    local specs = {}
+    if r then
+        ReText(w.sub, ("%s — %s — %s %s — %s   (%d/%d)"):format(
+            EP.GetEncounterDisplayName(r.encID), L[r.difficulty or "?"],
+            r.success and L["Kill"] or L["Wipe"], FormatTime(r.duration or 0),
+            date("%d/%m %H:%M", r.at or 0), i, n))
+        specs = LANE.ReviewSpecs(r)
+    else
+        ReText(w.sub, "")
+    end
+
+    w.content:SetWidth(math.max(w.scroll:GetWidth() or 0, 200))
+    local y = 0
+    for k, s in ipairs(specs) do
+        local row = LANE.ReviewRow(w, k)
+        row:Show(); row:ClearAllPoints()
+        -- Un peu d'air avant chaque intertitre, sauf le premier.
+        if s.section and k > 1 then y = y + 10 end
+        row:SetPoint("TOPLEFT", 0, -y)
+        row:SetPoint("RIGHT", w.content, "RIGHT", 0, 0)
+        y = y + LANE.REVIEW_ROW + 2
+        row.text:ClearAllPoints()
+        if s.section then
+            row.bg:SetColorTexture(P.panelHead[1], P.panelHead[2], P.panelHead[3], 1)
+            row.icon:Hide()
+            Typeset(row.text, "strong")
+            row.text:SetPoint("LEFT", 8, 0)
+            row.text:SetPoint("RIGHT", -8, 0)
+            ReText(row.text, s.text)
+            Tint(row.text, P.textDim)
+            row.right:Hide()
+            row.full = nil
+        else
+            row.bg:SetColorTexture(0, 0, 0, 0)
+            row.icon:SetShown(s.icon ~= nil)
+            if s.icon then row.icon:SetTexture(s.icon) end
+            Typeset(row.text, "text")
+            row.text:SetPoint("LEFT", 30, 0)
+            if s.right then
+                row.text:SetWidth(224)
+            else
+                row.text:SetPoint("RIGHT", -8, 0)
+            end
+            ReText(row.text, s.text)
+            Tint(row.text, s.color or P.text)
+            row.right:SetShown(s.right ~= nil)
+            if s.right then
+                ReText(row.right, s.right)
+                Tint(row.right, s.rightColor or P.textDim)
+            end
+            row.full = s.right and (s.text .. "\n" .. s.right) or nil
+        end
+    end
+    for j = #specs + 1, #w.rows do w.rows[j]:Hide() end
+    w.content:SetHeight(math.max(y, 1))
+    w.empty:SetShown(r == nil)
+    ReText(w.empty, L["No pull recorded yet. The review appears after each boss pull of the season."])
+end
+
+function EP.ShowReview(index)
+    local w = LANE.reviewWindow
+    if not w then
+        w = LANE.CreateReviewWindow()
+        LANE.reviewWindow = w
+    end
+    w.index = index or 1
+    w:Show()
+    LANE.UpdateReviewWindow(w)
+end
+
+function EP.ToggleReview()
+    local w = LANE.reviewWindow
+    if w and w:IsShown() then w:Hide() return end
+    EP.ShowReview(1)
 end
 
 --[[ Fenêtre principale -------------------------------------------------------]]
@@ -3405,6 +3717,9 @@ local function CreateMainWindow()
             -- Nom genere en anglais par le script : traduit a l'affichage.
             local top = name:match("^Plan consensus %(top (%d+)%)$")
             if top then name = L["Consensus plan (top %d)"]:format(tonumber(top)) end
+            -- Log d'un raid moyen (kills classes a partir du 500e rang).
+            local stdRank, stdWho = name:match("^Standard #(%d+) : (.+)$")
+            if stdRank then name = L["Standard raid #%d: %s"]:format(tonumber(stdRank), stdWho) end
             name = ColoredDifficultyPrefix(e.difficulty) .. "  " .. name
             -- La durée vient du champ `duration` (généré par le script pour
             -- les données récentes) ou, à défaut, du dernier rappel de la
@@ -3727,7 +4042,7 @@ local function CreateMainWindow()
         -- Raid CD : selection courante pour les boutons « Remplir avec mon
         -- raid » / « Moments dangereux » et la fenetre des moments.
         self.raidCDSel = raidCD and { modKey = modKey, encID = encID,
-            difficulty = difficulty } or nil
+            difficulty = difficulty, planKey = entry.note and entry.note.planKey } or nil
         self.fillRoster:SetText(L["Fill with my raid"])
         self.momentsButton:SetText(L["Danger moments"])
         self.fillRoster:SetShown(raidCD and true or false)
@@ -3922,7 +4237,8 @@ local function CreateMainWindow()
             -- pour un DPS, gros coups pour un tank...) : Core/PersonalCD.lua.
             -- Une liste, car l'Augmentation en a deux.
             local damage = EP.GetTimelineBands and EP.GetTimelineBands(encID, difficulty,
-                raidCD, (not fullRaid) and entry.sourceId == "wowtimeline" and specID or nil) or {}
+                raidCD, (not fullRaid) and entry.sourceId == "wowtimeline" and specID or nil,
+                raidCD and entry.note and entry.note.planKey or nil) or {}
             local blockH = #damage * (LANE.BAND + LANE.GAP)
                 + (bossCount > 0 and (LANE.HEAD + bossCount * LANE.H + LANE.PAD + LANE.GAP) or 0)
                 + (mineCount > 0 and (LANE.HEAD + mineCount * LANE.H + LANE.PAD) or 0)

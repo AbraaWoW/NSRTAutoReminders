@@ -28,19 +28,29 @@ local SOURCE_ID = "raidcd"
 local PLAN_NAME = "Raid CD"
 local PLAN_AUTHOR = "AutoReminders"
 -- Ordre d'affichage : Mythique d'abord, comme Personal CD (DIFF_ORDER).
-local DIFFICULTIES = { "Mythic", "Heroic" }
+-- Deux plans par difficulte : celui des kills les plus rapides, et celui
+-- d'un raid moyen (« Standard » : kills classes a partir du 500e rang en
+-- vitesse). `key` : bloc du fichier Data/RaidCD/<boss>.lua ; `name` entre
+-- dans la cle des modifications sauvegardees, il ne doit pas changer.
+local PLANS = {
+    { difficulty = "Mythic", key = "Mythic",         name = PLAN_NAME,               labelKey = "Raid CD plan" },
+    { difficulty = "Mythic", key = "MythicStandard", name = PLAN_NAME .. " Standard", labelKey = "Raid CD plan (standard raid)" },
+    { difficulty = "Heroic", key = "Heroic",         name = PLAN_NAME,               labelKey = "Raid CD plan" },
+    { difficulty = "Heroic", key = "HeroicStandard", name = PLAN_NAME .. " Standard", labelKey = "Raid CD plan (standard raid)" },
+}
 
--- Plan d'origine d'un boss pour une difficulte (Data/RaidCD/<boss>.lua).
-local function OriginPlan(encID, difficulty)
+-- Plan d'origine d'un boss pour un bloc (Data/RaidCD/<boss>.lua) : "Mythic",
+-- "Heroic", "MythicStandard" ou "HeroicStandard".
+local function OriginPlan(encID, key)
     local byDiff = EP.RaidCDPlans and EP.RaidCDPlans[encID]
-    return byDiff and byDiff[difficulty] or nil
+    return byDiff and byDiff[key] or nil
 end
 
 -- Duree de la piste : celle du plan s'il la donne, sinon jusqu'a la
 -- derniere capacite connue du boss (ou au dernier CD du plan), plus une
 -- marge pour pouvoir poser un CD apres.
-local function PlanDuration(encID, difficulty)
-    local plan = OriginPlan(encID, difficulty)
+local function PlanDuration(encID, difficulty, key)
+    local plan = OriginPlan(encID, key or difficulty)
     if plan and tonumber(plan.duration) then return plan.duration end
     local byDiff = EP.BossTimeline and EP.BossTimeline[encID]
     local last = 0
@@ -82,17 +92,20 @@ end })
 
 for encID in pairs(def.EncounterNames) do
     local notes = {}
-    for _, difficulty in ipairs(DIFFICULTIES) do
-        local plan = OriginPlan(encID, difficulty)
+    for _, p in ipairs(PLANS) do
+        local plan = OriginPlan(encID, p.key)
         notes[#notes + 1] = {
             -- `name` reste en anglais : il entre dans la cle des
             -- modifications sauvegardees, qui ne doit pas changer avec la
             -- langue. L'affichage passe par `labelKey`, traduit.
-            name = PLAN_NAME,
-            labelKey = "Raid CD plan",
+            name = p.name,
+            labelKey = p.labelKey,
             author = PLAN_AUTHOR,
-            difficulty = difficulty,
-            duration = PlanDuration(encID, difficulty),
+            difficulty = p.difficulty,
+            -- Bloc du fichier de donnees : courbe de degats et moments
+            -- dangereux propres a ce plan (EP.GetDangerMoments).
+            planKey = p.key,
+            duration = PlanDuration(encID, p.difficulty, p.key),
             -- Aucun bloc par spe : toutes les lignes d'un plan Raid CD sont
             -- des lignes ajoutees, une par CD (voir EP.SeedCustomLines).
             specs = {},
@@ -114,10 +127,16 @@ EP.RegisterSource(def)
 
 local damageCache = {}
 
+-- `difficulty` : "Mythic", "Heroic", ou un bloc standard ("MythicStandard").
+-- Un plan standard sans courbe reprend celle du plan des meilleurs.
 function EP.GetDamageProfile(encID, difficulty)
     local plan = encID and difficulty and OriginPlan(encID, difficulty)
     local packed = plan and plan.damage
-    if type(packed) ~= "string" or packed == "" then return nil end
+    if type(packed) ~= "string" or packed == "" then
+        local base = type(difficulty) == "string" and difficulty:match("^(%a-)Standard$")
+        if base and base ~= "" then return EP.GetDamageProfile(encID, base) end
+        return nil
+    end
     local key = encID .. "|" .. difficulty
     local profile = damageCache[key]
     if not profile then
@@ -415,9 +434,13 @@ function EP.GetCurveMoments(key, profile, encID, difficulty, allowSteady)
 end
 
 -- Moments dangereux du raid (Raid CD, et healers en Personal CD).
-function EP.GetDangerMoments(encID, difficulty)
-    return EP.GetCurveMoments("raid|" .. encID .. "|" .. difficulty,
-        EP.GetDamageProfile(encID, difficulty), encID, difficulty, true)
+-- `planKey` (optionnel) : bloc standard ("MythicStandard"), dont la courbe
+-- remplace celle du plan des meilleurs ; `difficulty` sert toujours au
+-- deroulement du boss.
+function EP.GetDangerMoments(encID, difficulty, planKey)
+    local key = planKey or difficulty
+    return EP.GetCurveMoments("raid|" .. encID .. "|" .. key,
+        EP.GetDamageProfile(encID, key), encID, difficulty, true)
 end
 
 -- Couverture d'un moment par les CD du plan : nombre de CD qui comptent
@@ -738,8 +761,8 @@ end
 -- Les externes et les autres CD ne bougent pas. Renvoie un resume, ou nil
 -- et une raison ("nomoments" : pas de courbe ; "nopool" : aucun CD heal ou
 -- raid dans le groupe).
-function EP.FillRaidCDFromRoster(modKey, encID, difficulty)
-    local moments = EP.GetDangerMoments(encID, difficulty)
+function EP.FillRaidCDFromRoster(modKey, encID, difficulty, planKey)
+    local moments = EP.GetDangerMoments(encID, difficulty, planKey)
     if not (moments and moments[1]) then return nil, "nomoments" end
     local members, unknown = RosterMembers()
     local pool = BuildPool(members)
@@ -780,8 +803,8 @@ end
 -- meilleur CD libre de la compo ; s'il n'y en a aucun, ajoute une ligne
 -- vide a ce moment, que le raid lead complete. Renvoie la ligne et true si
 -- un joueur a pu etre choisi.
-function EP.AddRaidCDToMoment(modKey, encID, difficulty, index)
-    local moments = EP.GetDangerMoments(encID, difficulty)
+function EP.AddRaidCDToMoment(modKey, encID, difficulty, index, planKey)
+    local moments = EP.GetDangerMoments(encID, difficulty, planKey)
     local m = moments and moments[index]
     if not m then return nil end
     local t = math.max(0, m.from - CAST_LEAD)
