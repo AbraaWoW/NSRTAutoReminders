@@ -1,73 +1,8 @@
 # Changelog
 
-## v15.0.7
+## v15.0.6 (2026-12-18)
 
-### Added
-- **Pull review**: after each boss pull of the season (Normal, Heroic, Mythic), a window
-  sums up the pull in four parts:
-  - **Deaths**: who died and when, and the danger moment of the plan they fall on, with
-    the number of raid cooldowns planned on it.
-  - **Your cooldowns**: each cooldown the NSRT notes give you (shared note and personal
-    note), planned at what time and cast at what time, late, early or missed. Phases are
-    followed live, so the times stay right when your raid is slower than the top logs.
-  - **Raid cooldowns**: for the cooldowns planned for the other players in the shared
-    note, whether they were used, read from Blizzard's damage meter after the pull. Only
-    cooldowns that heal or absorb can be checked this way (Spirit Link Totem, Healing Tide
-    Totem, Divine Hymn, Tranquility, Revival, Rewind, Ultimate Penitence, Life Cocoon).
-  - **Avoidable damage**: the players who took the most avoidable damage, and from which
-    boss abilities.
-  The window opens by itself after each pull (untick the option at the bottom to stop
-  it), or with `/ar review`. The arrows show the last 10 pulls.
-- **Plans for a standard raid**: most raids don't kill the boss as fast as the top logs.
-  Next to the plans built from the fastest kills, each boss now has plans built from the
-  kills ranked from 500th in Warcraft Logs' speed ranking (Heroic and Mythic):
-  - **Raid CD**: a second plan per difficulty, "Raid CD plan (standard raid)", compared
-    over 20 kills, with its own raid damage curve and danger moments. "Fill with my raid"
-    and the danger moments window follow the plan you're looking at.
-  - **Personal CD**: 2 "Standard raid" timelines per spec, from players of that spec in
-    those kills, after the top logs and the consensus plan.
-
-### Changed
-- **Raid CD, Heroic**: the "best times" plan now uses the fastest kills, like Mythic
-  (it used kills of median length). Slower kills now have their own plan.
-- **Personal CD**: 3 top logs per spec instead of 5, so the list stays short with the
-  standard timelines added.
-
-### Français
-
-#### Ajouts
-- **Bilan du pull** : après chaque pull d'un boss de la saison (Normal, Héroïque,
-  Mythique), une fenêtre résume le pull en quatre parties :
-  - **Morts** : qui est mort et quand, et le moment dangereux du plan sur lequel la mort
-    tombe, avec le nombre de CD de raid prévus dessus.
-  - **Vos CD** : chaque CD que les notes NSRT vous donnent (note partagée et note
-    perso), prévu à quelle heure et lancé à quelle heure, en retard, en avance ou oublié.
-    Les phases sont suivies en direct : les heures restent justes quand votre raid est
-    plus lent que les top logs.
-  - **CD de raid** : pour les CD prévus pour les autres joueurs dans la note partagée,
-    s'ils ont été utilisés, d'après le compteur de dégâts de Blizzard lu après le pull.
-    Seuls les CD qui soignent ou absorbent se vérifient ainsi (Spirit Link Totem, Healing
-    Tide Totem, Divine Hymn, Tranquility, Revival, Rewind, Ultimate Penitence, Life Cocoon).
-  - **Dégâts évitables** : les joueurs qui ont pris le plus de dégâts évitables, et par
-    quelles capacités du boss.
-  La fenêtre s'ouvre seule après chaque pull (décochez l'option en bas pour l'arrêter),
-  ou avec `/ar review`. Les flèches montrent les 10 derniers pulls.
-- **Plans pour un raid standard** : la plupart des raids ne tuent pas le boss aussi vite
-  que les top logs. À côté des plans tirés des kills les plus rapides, chaque boss a
-  maintenant des plans tirés des kills classés à partir du 500e rang du classement de
-  vitesse de Warcraft Logs (Héroïque et Mythique) :
-  - **Raid CD** : un second plan par difficulté, « Plan Raid CD (raid standard) », comparé
-    sur 20 kills, avec sa propre courbe de dégâts du raid et ses moments dangereux.
-    « Remplir avec mon raid » et la fenêtre des moments dangereux suivent le plan affiché.
-  - **Personal CD** : 2 timelines « Raid standard » par spé, tirées de joueurs de cette
-    spé dans ces kills, après les top logs et le plan consensus.
-
-#### Changements
-- **Raid CD, Héroïque** : le plan « meilleurs temps » prend maintenant les kills les plus
-  rapides, comme en Mythique (il prenait des kills de durée médiane). Les kills plus
-  lents ont désormais leur propre plan.
-- **Personal CD** : 3 top logs par spé au lieu de 5, pour que la liste reste courte avec
-  les timelines standard en plus.
+- Data update (WoW Timeline) - 2026-12-18 21:47 UTC
 
 ## v15.0.5 (2026-12-18)
 

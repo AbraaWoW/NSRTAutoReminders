@@ -3,7 +3,7 @@
 ## Notes: Cooldown timelines from top Warcraft Logs (WoW Timeline) straight into Northern Sky Raid Tools, per spec. Raid cooldown plans per boss to edit and share to the group.
 ## Notes-frFR: Timelines de cooldowns tirées des meilleurs logs Warcraft Logs (WoW Timeline) directement dans Northern Sky Raid Tools, par spécialisation. Plans de CD de raid par boss à modifier et à partager au groupe.
 ## Author: Abraa
-## Version: 15.0.5
+## Version: 15.0.6
 ## Dependencies: NorthernSkyRaidTools
 ## OptionalDeps: NorthernSkyRaidTools_UI
 ## SavedVariables: NSRTAutoRemindersDB
