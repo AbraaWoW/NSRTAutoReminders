@@ -438,9 +438,12 @@ local function BuildAvoidable(sid)
 end
 
 -- Moments dangereux du plan, a l'heure de CE pull (les moments sont mesures
--- sur les top logs : on les recale phase par phase).
+-- sur les logs : on les recale phase par phase). Mode « Standard logs » :
+-- ceux du plan standard (kills classes a partir du 500e rang).
 local function PullMoments(r)
-    local moments = EP.GetDangerMoments and EP.GetDangerMoments(r.encID, r.difficulty)
+    local planKey = EP.GetLogMode and EP.GetLogMode() == "standard"
+        and (r.difficulty .. "Standard") or nil
+    local moments = EP.GetDangerMoments and EP.GetDangerMoments(r.encID, r.difficulty, planKey)
     if not moments then return {} end
     local bounds = EP.PhaseBoundaries and EP.PhaseBoundaries(r.encID, r.difficulty)
     local out = {}

@@ -105,6 +105,9 @@ for encID in pairs(def.EncounterNames) do
             -- Bloc du fichier de donnees : courbe de degats et moments
             -- dangereux propres a ce plan (EP.GetDangerMoments).
             planKey = p.key,
+            -- Plan tire des kills standard : montre seulement en mode
+            -- « Standard logs » (EP.GetLogMode).
+            standard = p.key ~= p.difficulty,
             duration = PlanDuration(encID, p.difficulty, p.key),
             -- Aucun bloc par spe : toutes les lignes d'un plan Raid CD sont
             -- des lignes ajoutees, une par CD (voir EP.SeedCustomLines).

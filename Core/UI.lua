@@ -2855,8 +2855,13 @@ local function CreateMainWindow()
     f.source.icon:SetTexture(MEDIA .. "UI\\swatch")
     f.source.icon:SetSize(14, 14)
 
+    -- Top logs / Standard logs (EP.GetLogMode), juste a cote de la source
+    -- qu'il filtre : Personal CD comme Raid CD.
+    f.logMode = Dropdown(f.controls, f, 150, false)
+    f.logMode:SetPoint("LEFT", f.source, "RIGHT", 8, 0)
+
     f.season = Dropdown(f.controls, f, 150, false)
-    f.season:SetPoint("LEFT", f.source, "RIGHT", 8, 0)
+    f.season:SetPoint("LEFT", f.logMode, "RIGHT", 8, 0)
 
     f.dataDate = Typeset(f.controls:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall"), "hint")
     f.dataDate:SetPoint("RIGHT", -PAD, 0)
@@ -3422,6 +3427,30 @@ local function CreateMainWindow()
         self.source:SetItems(items)
     end
 
+    -- Top logs : meilleurs logs ; Standard logs : kills classes a partir du
+    -- 500e rang en vitesse (WoW Timeline). Changer de mode repart sur la
+    -- premiere timeline du boss, la liste n'etant plus la meme.
+    function f:RefreshLogMode()
+        local mode = EP.GetLogMode()
+        local labels = { top = L["Top logs"], standard = L["Standard logs"] }
+        self.logMode.text:SetText(labels[mode])
+        if self.logMode.AutoSize then self.logMode:AutoSize() end
+        local items = {}
+        for _, m in ipairs({ "top", "standard" }) do
+            items[#items + 1] = {
+                text = labels[m],
+                selected = (m == mode),
+                onClick = function()
+                    if m == EP.GetLogMode() then return end
+                    SEL().entryIndex = nil
+                    -- Vide le cache et redessine la fenetre (EP.RefreshUI).
+                    EP.SetLogMode(m)
+                end,
+            }
+        end
+        self.logMode:SetItems(items)
+    end
+
     function f:RefreshSeason()
         local seasons = GetSeasons()
         local selected = SEL().season
@@ -3561,6 +3590,7 @@ local function CreateMainWindow()
         -- maintenant a chaque raid deplie.
         local function BossStates(encounters)
         local items = {}
+        local standard = EP.GetLogMode() == "standard"
         for _, enc in ipairs(encounters) do
             local statusText, statusColor
             local available = 0
@@ -3568,7 +3598,8 @@ local function CreateMainWindow()
                 local notes = EP.GetFullNotesForBoss(enc)
                 available = notes and #notes or 0
                 if not notes then
-                    statusText, statusColor = L["No complete note for this boss"], P.textFaint
+                    statusText, statusColor = standard and L["No Standard logs yet"]
+                        or L["No complete note for this boss"], P.textFaint
                 else
                     statusText, statusColor = ("%d"):format(#notes), P.success
                 end
@@ -3578,7 +3609,8 @@ local function CreateMainWindow()
                 local hasTimeline = variants ~= nil
                 local status = hasTimeline and EP.GetBossImportState(enc) or "none"
                 if not hasTimeline then
-                    statusText, statusColor = L["No timeline for current specialization"], P.textFaint
+                    statusText, statusColor = standard and L["No Standard logs yet"]
+                        or L["No timeline for current specialization"], P.textFaint
                 elseif not EP.IsBossEnabled(enc) then
                     statusText, statusColor = L["Disabled for this boss"], P.textFaint
                 elseif status == "up_to_date" then
@@ -3770,7 +3802,11 @@ local function CreateMainWindow()
             self.details.trackStart:SetText("")
             self.details.trackEnd:SetText("")
             self.details.track:Hide()
+            -- Mode Standard logs sans donnees pour ce boss (build pas encore
+            -- passe, ou trop peu de kills classes a partir du 500e rang).
             self.details.hint:SetText(not encID and L["Select a boss"]
+                or (not entries and EP.GetLogMode() == "standard"
+                    and L["No Standard logs for this boss yet. Choose Top logs, or wait for the next data update."])
                 or L["Select a timeline"])
             self.details.hint:Show()
             for _, line in ipairs(self.details.lines) do line:Hide() end
@@ -4238,7 +4274,7 @@ local function CreateMainWindow()
             -- Une liste, car l'Augmentation en a deux.
             local damage = EP.GetTimelineBands and EP.GetTimelineBands(encID, difficulty,
                 raidCD, (not fullRaid) and entry.sourceId == "wowtimeline" and specID or nil,
-                raidCD and entry.note and entry.note.planKey or nil) or {}
+                EP.IsStandardEntry(entry)) or {}
             local blockH = #damage * (LANE.BAND + LANE.GAP)
                 + (bossCount > 0 and (LANE.HEAD + bossCount * LANE.H + LANE.PAD + LANE.GAP) or 0)
                 + (mineCount > 0 and (LANE.HEAD + mineCount * LANE.H + LANE.PAD) or 0)
@@ -5730,6 +5766,7 @@ local function CreateMainWindow()
         self.dataDate:SetText(date and (L["Data from %s"]):format(date) or "")
 
         self:RefreshSource()
+        self:RefreshLogMode()
         self:RefreshSeason()
         self:RefreshLanguage()
         self:RefreshStaticText()
@@ -5744,6 +5781,7 @@ local function CreateMainWindow()
     end)
     f:SetScript("OnHide", function(self)
         self.source.menu:Hide()
+        self.logMode.menu:Hide()
         self.season.menu:Hide()
         self.language.menu:Hide()
         self.timelineSelect.menu:Hide()

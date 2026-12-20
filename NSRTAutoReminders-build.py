@@ -886,7 +886,11 @@ WOWTIMELINE_EXPORT_INDEX = set()  # (encounterID, difficulte) exportables
 EXPORT_CONSENSUS = True           # ajouter la variante « Plan consensus »
 EXPORT_CONSENSUS_SHARE = 0.4      # cf. consensus_min_share dans config.yaml
 EXPORT_DIFFICULTY_IDS = {"normal": 3, "heroic": 4, "mythic": 5}
-EXPORT_STANDARD_LOGS = 2          # variantes « Standard » par spe (--standard)
+EXPORT_STANDARD = True            # logs standard (--no-standard pour les retirer)
+# Personal CD : timelines par spe et par boss, en Top logs comme en Standard
+# logs (--mythic-logs / --heroic-logs). Le plan consensus des top logs vient
+# en plus.
+PERSONAL_LOGS = {"Mythic": 3, "Heroic": 2}
 _EXPORT_CACHE = {}                # (enc, diffID) -> {slug de spe: format Lorrgs}
 
 # Plan consensus : repris de app/analysis.py du service. L'export ne le fournit
@@ -1110,16 +1114,18 @@ def fetch_boss_export(enc, difficulty, cache_hours):
     # classement de vitesse) : variantes en plus des top logs. Un service
     # trop ancien ignore `kind` et renverrait les top logs : sa reponse doit
     # porter kind = "standard", sinon rien n'est ajoute.
-    if EXPORT_STANDARD_LOGS > 0:
+    if EXPORT_STANDARD:
         std, ok = api_fetch(f"{WOWTIMELINE_API}/v1/export/{enc}/{diff_id}?kind=standard",
                             cache_hours)
         if ok and isinstance(std, dict) and std.get("kind") == "standard":
             for name, spec in (std.get("specs") or {}).items():
+                # Dans l'ordre des kills (rang 500, 501...) : build_toplogs
+                # garde les PERSONAL_LOGS premiers de chaque difficulte.
                 reports = _export_spec_to_reports(
                     {"logs": (spec or {}).get("logs") or []}, consensus=False)["reports"]
                 if reports:
                     out.setdefault(str(name).lower(), {"reports": []})[
-                        "standard_reports"] = reports[:EXPORT_STANDARD_LOGS]
+                        "standard_reports"] = reports
         elif ok and std:
             print(f"[WARN] Export {enc}/{diff_id} : logs standard absents (service "
                   "WoW Timeline antérieur à la v0.17 ?)")
@@ -1461,7 +1467,31 @@ def cache_is_fresh(path, max_age_hours):
 # ---------------------------------------------------------------------------
 
 def lua_escape(s):
-    return s.replace("\\", "\\\\").replace('"', '\\"')
+    """Texte sur pour une chaine Lua entre guillemets : antislash, guillemets
+    et caracteres de controle (retours a la ligne compris) echappes. Un nom
+    venu de l'API ne peut ainsi ni casser le fichier ni y ajouter du code."""
+    out = []
+    for ch in str(s):
+        if ch == "\\":
+            out.append("\\\\")
+        elif ch == '"':
+            out.append('\\"')
+        elif ch == "\n":
+            out.append("\\n")
+        elif ch == "\r":
+            out.append("\\r")
+        elif ord(ch) < 32 or ord(ch) == 127:
+            out.append(f"\\{ord(ch):03d}")
+        else:
+            out.append(ch)
+    return "".join(out)
+
+
+def lua_comment(s):
+    """Texte sur une seule ligne pour un commentaire Lua « -- ... ». Un retour
+    a la ligne venu de l'API (nom de boss ou de sort) ferait sinon du reste
+    du texte du code Lua, execute chez tous les joueurs de l'addon."""
+    return re.sub(r"[\x00-\x1f\x7f]+", " ", str(s or "")).strip()
 
 
 def validate_plans(plans, encounter_names, source_label, allow_dense=False):
@@ -1839,7 +1869,7 @@ def _write_toplogs_boss_file(data_root, enc_id, plans, encounter_names):
         "-- Généré par NSRTAutoReminders-build.py — ne pas éditer.",
         "local ADDON_NAME, EP = ...",
         "EP.WowTimelinePlans = EP.WowTimelinePlans or {}",
-        f"EP.WowTimelinePlans[{enc_id}] = {{ -- {encounter_names.get(enc_id, '')}",
+        f"EP.WowTimelinePlans[{enc_id}] = {{ -- {lua_comment(encounter_names.get(enc_id, ''))}",
     ]
     # Mythic avant Heroic dans les données générées (et donc dans l'ordre
     # d'affichage du menu déroulant de l'addon) — un tri alphabétique brut
@@ -1856,6 +1886,10 @@ def _write_toplogs_boss_file(data_root, enc_id, plans, encounter_names):
                 lines.append("            {")
                 lines.append(f'                name = "{lua_escape(variant["name"])}",')
                 lines.append(f'                author = "{lua_escape(variant["author"])}",')
+                # Log standard (kills a partir du 500e rang en vitesse) :
+                # montre seulement en mode « Standard logs » de l'addon.
+                if variant.get("standard"):
+                    lines.append("                standard = true,")
                 # Duree REELLE du combat, calculee sur les temps absolus et
                 # transportee depuis build_toplogs. Depuis le passage aux
                 # phases, c[0] est un temps RELATIF au debut de sa phase :
@@ -2189,7 +2223,9 @@ def build_toplogs(args):
                 data, source = fetch_spec_ranking(
                     sslug, bslug, enc, difficulty, metric, args.cache_hours)
                 reports = (data or {}).get("reports") or []
-                if not reports:
+                # Une spe peut n'avoir que des logs standard (ou que des top
+                # logs) : on continue tant que l'un des deux existe.
+                if not reports and not (data or {}).get("standard_reports"):
                     continue
                 SOURCE_COUNTS[source] += 1
                 used_difficulty = difficulty.capitalize()
@@ -2218,20 +2254,28 @@ def build_toplogs(args):
                             continue
                         kept.append((rank_, rep_))
                     ranked = kept
-                top_n = args.top if args.top and args.top > 0 else len(ranked)
+                # Top logs : 3 en Mythique, 2 en Heroique (PERSONAL_LOGS) ;
+                # --top N force le meme nombre partout (0 = tout garder).
+                if args.top is not None:
+                    top_n = args.top if args.top > 0 else len(ranked)
+                else:
+                    top_n = PERSONAL_LOGS.get(used_difficulty, 3)
                 selected = ranked[:top_n]
                 # WoW Timeline ajoute un « Plan consensus » : les moments communs
                 # a la majorite du top, plus fiables que le plan d'un seul joueur.
                 # Il vient en plus des --top logs, sans en prendre la place.
                 if source == "wowtimeline" and not args.no_consensus:
                     selected += [(None, r) for r in (data or {}).get("extra_reports") or []]
-                # Logs STANDARD : joueurs de la spe dans les kills d'un raid
-                # moyen (fetch_boss_export), en plus des top logs. Rang note
+                # Logs STANDARD : joueurs de la spe dans les kills classes a
+                # partir du 500e rang en vitesse (fetch_boss_export), les
+                # PERSONAL_LOGS premiers. Marques `standard = true` : l'addon
+                # ne les montre qu'en mode « Standard logs ». Rang note
                 # « S1 », « S2 » : ni short_fight_limit (leur duree est
                 # normale pour eux) ni les tables de phases et de deroulement
                 # du boss, calees sur les top logs.
+                std_n = PERSONAL_LOGS.get(used_difficulty, 3)
                 selected += [(f"S{i}", r) for i, r in enumerate(
-                    (data or {}).get("standard_reports") or [], start=1)]
+                    ((data or {}).get("standard_reports") or [])[:std_n], start=1)]
                 for rank, report in selected:
                     standard = isinstance(rank, str)
                     try:
@@ -2375,6 +2419,7 @@ def build_toplogs(args):
                     else:
                         label = f"Top #{rank} : {pname}" if rank else pname
                     plans[(enc, used_difficulty, spec_id)].append({
+                        "standard": standard,
                         "name": label,
                         "author": SOURCE_LABELS[source],
                         "casts": reminders,
@@ -2752,11 +2797,11 @@ RAIDCD_WINDOW_MS = 10_000
 RAIDCD_FALLBACK_SHARE = 0.5
 # Plans « Standard » : ceux d'un raid MOYEN, a cote des plans des meilleurs.
 # WoW Timeline sert les kills classes a partir du 500e rang en vitesse
-# (`?kind=standard`, 20 kills). Un CD est garde s'il tombe au meme moment
-# dans au moins RAIDCD_STANDARD_SHARE des kills lus (40 % : 8 kills sur 20),
+# (`?kind=standard`, 10 kills, rangs 500 a 509). Un CD est garde s'il tombe au meme moment
+# dans au moins RAIDCD_STANDARD_SHARE des kills lus (40 % : 4 kills sur 10),
 # puis RAIDCD_STANDARD_RETRY_SHARE si cela en garde trop peu : des raids
 # moyens s'accordent moins que les meilleurs.
-RAIDCD_STANDARD_KILLS = 20
+RAIDCD_STANDARD_KILLS = 10
 RAIDCD_STANDARD_SHARE = 0.4
 RAIDCD_STANDARD_RETRY_SHARE = 0.25
 # Blocs ecrits dans chaque Data/RaidCD/<boss>.lua : (difficulte, type de kills).
@@ -3065,10 +3110,17 @@ def write_raidcd_files(args, hint_dir):
             # (ordre de preference du service, conserve par raidcd_fetch_site).
             top = kills[0]
             if standard:
+                # CALCUL MEDIAN sur les kills 500 a 509 : chaque CD garde est
+                # place au temps MEDIAN des kills qui l'utilisent a ce moment
+                # (raidcd_compare_kills), les phases a leur debut median, et
+                # la duree du plan est la duree mediane des kills.
                 # Accord exige : une part des kills lus (au moins
                 # RAIDCD_MIN_AGREE), puis une part plus basse si trop peu de
-                # CD passent. Reference : le nombre MEDIAN de CD par kill, car
-                # le kill n°1 d'un raid moyen n'a rien de representatif.
+                # CD passent. Reference : le nombre MEDIAN de CD par kill.
+                # Kill de repli : celui dont la duree est la plus proche de la
+                # mediane (le kill n°1, classe 500e, n'a rien de representatif).
+                med = statistics.median(k["duration"] for k in kills)
+                top = min(kills, key=lambda k: abs(k["duration"] - med))
                 ref = statistics.median(len(k["casts"]) for k in kills)
                 casts = []
                 if len(kills) >= RAIDCD_MIN_AGREE:
@@ -3083,10 +3135,12 @@ def write_raidcd_files(args, hint_dir):
             # Repli sur le kill n°1 : un seul kill lisible, ou des strategies
             # trop differentes pour que la comparaison garde assez de CD
             # (moins de RAIDCD_FALLBACK_SHARE des CD de reference).
-            method = "compare"
+            # "compare" : comparaison des kills (standard : calcul median) ;
+            # "top1" : repli sur un seul kill (standard : le kill median).
+            method = "median" if standard else "compare"
             if len(casts) < RAIDCD_FALLBACK_SHARE * ref:
                 casts = [(t, sid, 1) for t, sid in top["casts"]]
-                method = "top1"
+                method = "medianKill" if standard else "top1"
             lines, window, window_start = [], 0, None
             for t, sid, agree in casts:
                 if window_start is None or t - window_start > RAIDCD_WINDOW_MS:
@@ -3098,7 +3152,7 @@ def write_raidcd_files(args, hint_dir):
                 # l'ancien plan de cette difficulte sera garde.
                 summary.append(f"{diff} : aucun CD relevé dans {len(kills)} kill(s)")
                 continue
-            used = kills if method == "compare" else [top]
+            used = kills if method in ("compare", "median") else [top]
             # Degats : TOUS les kills lus, meme en repli sur le kill n°1 —
             # la courbe ne depend pas de la strategie de CD.
             damage = raidcd_damage_profile(kills)
@@ -3113,6 +3167,11 @@ def write_raidcd_files(args, hint_dir):
             raw = sum(len(k["casts"]) for k in kills) / len(kills)
             if method == "compare":
                 how = f"comparaison de {len(kills)} kills"
+            elif method == "median":
+                how = f"calcul médian sur {len(kills)} kills"
+            elif method == "medianKill":
+                how = (f"REPLI kill médian ({round(top['duration'] / 1000)} s, "
+                       f"stratégies trop différentes entre les {len(kills)} kills)")
             elif len(kills) >= RAIDCD_MIN_AGREE:
                 how = f"REPLI kill n°1 (stratégies trop différentes entre les {len(kills)} kills)"
             else:
@@ -3146,7 +3205,7 @@ def write_raidcd_files(args, hint_dir):
             "-- n = nombre de kills ou ce CD tombe a ce moment.",
             "local ADDON_NAME, EP = ...",
             "EP.RaidCDPlans = EP.RaidCDPlans or {}",
-            f"EP.RaidCDPlans[{enc}] = {{ -- {bname}",
+            f"EP.RaidCDPlans[{enc}] = {{ -- {lua_comment(bname)}",
         ]
         for diff in RAIDCD_PLANS:
             plan = plans.get(diff)
@@ -3281,20 +3340,32 @@ def write_personal_curves(args, hint_dir):
         path = os.path.join(data_root, f"{base}.lua")
         entries = personal_previous_entries(path)
         fresh = 0
-        for diff, diff_id in RAIDCD_DIFFICULTIES.items():
+        # Blocs Mythic / Heroic (top logs) et MythicStandard / HeroicStandard
+        # (logs standard, montres en mode « Standard logs » de l'addon).
+        for diff, (diff_id, logs_kind) in RAIDCD_PLANS.items():
+            standard = logs_kind == "standard"
+            if standard and not EXPORT_STANDARD:
+                continue
             data, ok = api_fetch(
-                f"{WOWTIMELINE_API}/v1/export/{enc}/{diff_id}/curves?top=5",
+                f"{WOWTIMELINE_API}/v1/export/{enc}/{diff_id}/curves?top=5"
+                + ("&kind=standard" if standard else ""),
                 args.cache_hours)
             if not ok:
                 failed += 1
                 continue
+            # Service anterieur a la v0.17 : il ignore `kind` et renverrait
+            # les courbes des top logs.
+            if standard and (data or {}).get("kind") != "standard":
+                continue
+            # Meme nombre de logs que les timelines : 3 Mythique, 2 Heroique.
+            want = PERSONAL_LOGS.get(diff.replace("Standard", ""), PERSONAL_CURVE_LOGS)
             for name, logs in ((data or {}).get("specs") or {}).items():
                 spec_id = spec_id_from_site(name)
                 if spec_id is None or spec_id in PERSONAL_HEALER_SPECS:
                     continue
                 kind, usable = None, []
                 for lg in logs or []:
-                    if len(usable) >= PERSONAL_CURVE_LOGS:
+                    if len(usable) >= want:
                         break
                     if not isinstance(lg, dict) or lg.get("kind") not in ("done", "taken"):
                         continue
@@ -3319,14 +3390,16 @@ def write_personal_curves(args, hint_dir):
             continue
         out = [
             "-- Généré par NSRTAutoReminders-build.py — ne pas éditer.",
-            "-- Personal CD : courbe du joueur des top logs de chaque spé.",
+            "-- Personal CD : courbe du joueur des top logs de chaque spé (Mythic,",
+            "-- Heroic) et des logs standard, kills classés à partir du 500e rang",
+            "-- en vitesse (MythicStandard, HeroicStandard).",
             "-- kind = \"done\" : dégâts infligés (DPS) ; \"taken\" : dégâts subis (tanks).",
             "-- curve : un chiffre (0-9) par tranche de `step` secondes ; 9 = le pic.",
             "local ADDON_NAME, EP = ...",
             "EP.PersonalCurves = EP.PersonalCurves or {}",
-            f"EP.PersonalCurves[{enc}] = {{ -- {bname}",
+            f"EP.PersonalCurves[{enc}] = {{ -- {lua_comment(bname)}",
         ]
-        for diff in ("Mythic", "Heroic"):
+        for diff in ("Mythic", "Heroic", "MythicStandard", "HeroicStandard"):
             rows = [line for (d, _s), line in sorted(entries.items()) if d == diff]
             if not rows:
                 continue
@@ -3637,7 +3710,7 @@ def write_spell_table(hint_dir, meta):
         dur = float(entry.get("duration") or 0)
         if cd <= 0 and dur <= 0:
             continue
-        rows.append((spell_id, cd, dur, entry.get("name") or ""))
+        rows.append((int(spell_id), cd, dur, entry.get("name") or ""))
     if not rows:
         print("[WARN] Aucune recharge connue : Data/Spells.lua non ecrit.")
         return
@@ -3655,7 +3728,7 @@ def write_spell_table(hint_dir, meta):
             parts.append(f"cd = {cd:g}")
         if dur > 0:
             parts.append(f"dur = {dur:g}")
-        comment = f"  -- {name}" if name else ""
+        comment = f"  -- {lua_comment(name)}" if name else ""
         lines.append(f"    [{spell_id}] = {{ {', '.join(parts)} }},{comment}")
     lines.append("}")
 
@@ -3741,7 +3814,7 @@ def main():
     # Declarees ici, avant tout usage : argparse lit certains de ces
     # reglages comme valeur par defaut d'option plus bas.
     global WOWTIMELINE_API, WOWTIMELINE_BASE, WOWTIMELINE_CA
-    global WOWTIMELINE_EXPORT, EXPORT_CONSENSUS, EXPORT_CONSENSUS_SHARE, EXPORT_STANDARD_LOGS
+    global WOWTIMELINE_EXPORT, EXPORT_CONSENSUS, EXPORT_CONSENSUS_SHARE, EXPORT_STANDARD
     # argparse(action="version") quitte déjà normalement. Ce chemin explicite
     # garantit aussi qu'un lanceur Python inhabituel ne poursuive jamais la
     # génération après une simple demande de version.
@@ -3767,8 +3840,8 @@ def main():
   Generer les donnees avec les reglages recommandes :
     python3 NSRTAutoReminders-build.py
 
-  Generer uniquement les trois meilleurs logs :
-    python3 NSRTAutoReminders-build.py --top 3
+  Personal CD avec 4 timelines Mythique et 2 Heroique, sans logs standard :
+    python3 NSRTAutoReminders-build.py --mythic-logs 4 --no-standard
 
   Ne pas lire les saisons du site et utiliser les tables locales :
     python3 NSRTAutoReminders-build.py --no-seasons-check
@@ -3784,8 +3857,11 @@ WARCRAFT LOGS
   sont ignores.
 
 GESTION DES TIMELINES INVALIDES
-  Par defaut, WoW Timeline garde jusqu'a 5 logs par boss/spe/difficulte
-  (--top). Un log vide ou illisible est ignore sans consommer le quota. Le script continue alors
+  Par defaut, 3 logs Mythique et 2 Heroique par boss et par spe, en top
+  logs comme en logs standard (--mythic-logs, --heroic-logs ; --top N force
+  N top logs partout). Les logs standard sont marques `standard = true` :
+  l'addon ne les montre qu'en mode « Standard logs ». Un log vide ou
+  illisible est ignore sans consommer le quota. Le script continue alors
   avec la candidate suivante classee par popularite. Un bilan n'est affiche
   que si toutes les candidates sont epuisees avant d'obtenir le quota
   demande.
@@ -3929,21 +4005,32 @@ SECURITE
         ),
     )
     generation.add_argument(
-        "--top", type=int, default=3, metavar="N",
+        "--top", type=int, default=None, metavar="N",
         help=(
-            "Quota de donnees valides pour les top logs : N logs par boss, "
-            "specialisation ET difficulte (Mythic et Heroic sont gardes "
-            "separement, l'un n'exclut plus l'autre). Utilise 0 pour tout "
-            "conserver. Defaut : 3."
+            "Force N top logs par boss, specialisation ET difficulte, au lieu "
+            "de --mythic-logs / --heroic-logs. 0 pour tout conserver."
         ),
     )
     generation.add_argument(
-        "--standard", type=int, default=2, metavar="N",
+        "--mythic-logs", type=int, default=3, metavar="N",
         help=(
-            "Variantes « Standard » par spe, boss et difficulte : N joueurs "
-            "de la spe pris dans les kills d'un raid moyen (classes a partir "
-            "du 500e rang en vitesse, export WoW Timeline). 0 pour aucune. "
-            "Defaut : 2."
+            "Personal CD : N timelines Mythique par spe et par boss, en Top "
+            "logs comme en Standard logs. Defaut : 3."
+        ),
+    )
+    generation.add_argument(
+        "--heroic-logs", type=int, default=2, metavar="N",
+        help=(
+            "Personal CD : N timelines Heroique par spe et par boss, en Top "
+            "logs comme en Standard logs. Defaut : 2."
+        ),
+    )
+    generation.add_argument(
+        "--no-standard", action="store_true",
+        help=(
+            "Ne pas ecrire les Standard logs (joueurs de la spe dans les "
+            "kills classes a partir du 500e rang en vitesse, export WoW "
+            "Timeline)."
         ),
     )
     seasons = ap.add_argument_group("Saisons et donnees de l'addon")
@@ -4020,7 +4107,9 @@ SECURITE
     WOWTIMELINE_CA = ca or None
     EXPORT_CONSENSUS = not args.no_consensus
     EXPORT_CONSENSUS_SHARE = args.consensus_share
-    EXPORT_STANDARD_LOGS = max(0, args.standard)
+    EXPORT_STANDARD = not args.no_standard
+    PERSONAL_LOGS["Mythic"] = max(1, args.mythic_logs)
+    PERSONAL_LOGS["Heroic"] = max(1, args.heroic_logs)
     if wt_api:
         WOWTIMELINE_BASE = wt_api
         ok, why = wowtimeline_alive(wt_api)
@@ -4069,8 +4158,10 @@ SECURITE
     if args.wcl_delay is not None or args.wcl_max_retries is not None:
         print("[INFO] --wcl-delay / --wcl-max-retries : sans effet depuis la "
               "7.0.0 (plus aucune requête Warcraft Logs), ignorées.")
-    if args.top < 0:
+    if args.top is not None and args.top < 0:
         ap.error("--top doit etre egal ou superieur a zero")
+    if args.mythic_logs < 1 or args.heroic_logs < 1:
+        ap.error("--mythic-logs et --heroic-logs doivent etre superieurs a zero")
     if args.cache_hours < 0:
         ap.error("--cache-hours doit etre egal ou superieur a zero")
 

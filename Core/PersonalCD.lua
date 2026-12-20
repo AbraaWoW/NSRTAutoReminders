@@ -156,10 +156,15 @@ end
 
 local profileCache = {}
 
+-- `difficulty` : "Mythic", "Heroic", ou un bloc standard ("MythicStandard",
+-- courbe des logs standard). Un bloc standard absent reprend la courbe des
+-- top logs de la meme difficulte.
 function EP.GetPersonalProfile(encID, difficulty, specID)
     local byDiff = EP.PersonalCurves and EP.PersonalCurves[encID]
     local entry = byDiff and byDiff[difficulty] and byDiff[difficulty][specID]
     if type(entry) ~= "table" or type(entry.curve) ~= "string" or entry.curve == "" then
+        local base = type(difficulty) == "string" and difficulty:match("^(%a-)Standard$")
+        if base and base ~= "" then return EP.GetPersonalProfile(encID, base, specID) end
         return nil
     end
     local key = encID .. "|" .. difficulty .. "|" .. specID
@@ -185,42 +190,45 @@ end
   source (qui garde la carte des degats du raid, sans moments).
 ------------------------------------------------------------------------]]
 
-function EP.GetTimelineBands(encID, difficulty, raidCD, personalSpec, planKey)
+-- `standard` : plan tire des logs standard (rangs 500 et suivants) ; les
+-- courbes viennent alors des blocs "MythicStandard" / "HeroicStandard",
+-- avec repli sur celles des top logs quand le build ne les a pas encore.
+function EP.GetTimelineBands(encID, difficulty, raidCD, personalSpec, standard)
     local bands = {}
     if not (encID and difficulty) then return bands end
+    local key = standard and (difficulty .. "Standard") or difficulty
+    local planKey = standard and key or nil
+    local raid = EP.GetDamageProfile and EP.GetDamageProfile(encID, key)
     if raidCD then
-        -- Plan Raid CD standard (`planKey`) : sa propre courbe de degats.
-        local own = EP.GetDamageProfile and EP.GetDamageProfile(encID, planKey or difficulty)
-        if own then
-            bands[1] = { kind = "raid", profile = own,
+        if raid then
+            bands[1] = { kind = "raid", profile = raid,
                          moments = EP.GetDangerMoments(encID, difficulty, planKey) }
         end
         return bands
     end
-    local raid = EP.GetDamageProfile and EP.GetDamageProfile(encID, difficulty)
     if not personalSpec then
         if raid then bands[1] = { kind = "raid", profile = raid } end
         return bands
     end
 
     local role = EP.GetSpecRole(personalSpec)
-    local own = EP.GetPersonalProfile(encID, difficulty, personalSpec)
+    local own = EP.GetPersonalProfile(encID, key, personalSpec)
     local function OwnBand(isCover)
         return { kind = own.kind, profile = own, isCover = isCover,
                  moments = EP.GetCurveMoments(
-                     "spec|" .. encID .. "|" .. difficulty .. "|" .. personalSpec,
+                     "spec|" .. encID .. "|" .. key .. "|" .. personalSpec,
                      own, encID, difficulty, false) }
     end
 
     if role == "healer" then
         if raid then
             bands[1] = { kind = "heal", profile = raid, isCover = IsHealerCover,
-                         moments = EP.GetDangerMoments(encID, difficulty) }
+                         moments = EP.GetDangerMoments(encID, difficulty, planKey) }
         end
     elseif role == "aug" then
         if raid then
             bands[#bands + 1] = { kind = "raid", profile = raid, isCover = IsRaid,
-                                  moments = EP.GetDangerMoments(encID, difficulty) }
+                                  moments = EP.GetDangerMoments(encID, difficulty, planKey) }
         end
         if own then bands[#bands + 1] = OwnBand(IsOff) end
     elseif own then

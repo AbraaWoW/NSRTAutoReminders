@@ -99,6 +99,41 @@ function EP.SelectSource(id)
     if EP.RefreshUI then EP.RefreshUI() end
 end
 
+--[[ Top logs / Standard logs ------------------------------------------------
+  Un seul choix pour Personal CD et Raid CD, garde d'une session a l'autre :
+    "top"      : les meilleurs logs (Personal CD : 3 Mythique et 2 Heroique ;
+                 Raid CD : le plan des kills les plus rapides) ;
+    "standard" : les logs d'un raid moyen, kills classes a partir du 500e
+                 rang en vitesse sur WoW Timeline (memes nombres de logs ;
+                 Raid CD : le plan median des kills 500 a 509).
+  Une variante ou un plan porte `standard = true` quand il vient de ces
+  kills ; EP.GetVariantsAll et EP.GetFullNotesForBoss ne montrent que ceux
+  du mode choisi.
+------------------------------------------------------------------------]]
+
+function EP.GetLogMode()
+    return DB().logMode == "standard" and "standard" or "top"
+end
+
+function EP.SetLogMode(mode)
+    mode = mode == "standard" and "standard" or "top"
+    if DB().logMode == mode then return end
+    DB().logMode = mode
+    EP.InvalidateCache()
+    if EP.RefreshUI then EP.RefreshUI() end
+end
+
+-- Vrai pour une entree (variante Personal CD ou plan Raid CD) tiree des
+-- kills standard.
+function EP.IsStandardEntry(entry)
+    local item = entry and (entry.variant or entry.note)
+    return (item and item.standard) and true or false
+end
+
+local function InLogMode(item)
+    return ((item and item.standard) and true or false) == (EP.GetLogMode() == "standard")
+end
+
 -- Garantit qu'exactement une source est active (défaut : la première).
 function EP.NormalizeSourceSelection()
     local db = DB()
@@ -503,7 +538,7 @@ local DIFF_ORDER = { "Mythic", "Heroic" }
 
 function EP.GetVariantsAll(encID, specID)
     if not (encID and specID) then return nil end
-    local key = encID .. ":" .. specID
+    local key = encID .. ":" .. specID .. ":" .. EP.GetLogMode()
     local hit = cache.variants[key]
     if hit ~= nil then
         if hit == false then return nil end
@@ -518,7 +553,10 @@ function EP.GetVariantsAll(encID, specID)
                 local variants = specs and specs[specID]
                 if variants then
                     for _, v in ipairs(variants) do
-                        table.insert(merged, { variant = v, difficulty = diff, sourceId = def.id })
+                        -- Top logs ou Standard logs (EP.GetLogMode).
+                        if InLogMode(v) then
+                            table.insert(merged, { variant = v, difficulty = diff, sourceId = def.id })
+                        end
                     end
                 end
             end
@@ -990,7 +1028,10 @@ function EP.GetFullNotesForBoss(encID)
         local notes = def.FullNotes[encID]
         if notes then
             for _, note in ipairs(notes) do
-                table.insert(merged, { note = note, sourceId = def.id })
+                -- Raid CD : plan des meilleurs ou plan standard (EP.GetLogMode).
+                if InLogMode(note) then
+                    table.insert(merged, { note = note, sourceId = def.id })
+                end
             end
         end
     end
