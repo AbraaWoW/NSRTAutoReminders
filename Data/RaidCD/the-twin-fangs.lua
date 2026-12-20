@@ -1,26 +1,38 @@
 -- Généré par NSRTAutoReminders-build.py — ne pas éditer.
--- Plan Raid CD d'origine de ce boss : Heroique et Mythique.
--- 3 kills Warcraft Logs compares (selection = "fastest" :
--- les plus rapides ; "median" : duree proche de la mediane de tous les kills).
--- Un CD est garde s'il tombe au meme moment (±10 s) dans au moins 2 kills.
+-- Plans Raid CD d'origine de ce boss : Heroique et Mythique, chacun en
+-- deux versions : 3 kills Warcraft Logs les plus rapides (selection = "fastest"),
+-- et 10 kills d'un raid moyen, classes a partir du 500e rang ("standard",
+-- blocs HeroicStandard et MythicStandard).
+-- Un CD est garde s'il tombe au meme moment (±10 s) dans au moins 2 kills
+-- (standard : 40 % des kills, 25 % si trop peu de CD passent).
 -- t = secondes depuis le pull, spell = spellID, w = fenetre de degats,
 -- n = nombre de kills ou ce CD tombe a ce moment.
 local ADDON_NAME, EP = ...
 EP.RaidCDPlans = EP.RaidCDPlans or {}
 EP.RaidCDPlans[3421] = { -- The Twin Fangs
     ["Heroic"] = {
-        duration = 226,
-        method = "compare",
-        selection = "median",
+        duration = 207,
+        method = "top1",
+        selection = "fastest",
         damageStep = 5,
-        damage = "7788888888888888999999999999999999999999998882",
-        kills = { "JwhKz6jyATZrf14V#27", "Rvbxj4wn1WKcm82p#51", "A8prtkPC7LTQB49b#36" },
+        damage = "6666777777788888888999999999999888888877764",
+        kills = { "7fVA63DjYrPn9xaW#23" },
         lines = {
-            { t = 4, spell = 10060, w = 1, n = 2 },
-            { t = 52, spell = 31821, w = 2, n = 3 },
-            { t = 55, spell = 116849, w = 2, n = 2 },
-            { t = 131, spell = 10060, w = 3, n = 2 },
-            { t = 131, spell = 10060, w = 3, n = 2 },
+            { t = 2, spell = 10060, w = 1, n = 1 },
+            { t = 4, spell = 10060, w = 1, n = 1 },
+            { t = 4, spell = 10060, w = 1, n = 1 },
+            { t = 24, spell = 200183, w = 2, n = 1 },
+            { t = 55, spell = 322118, w = 3, n = 1 },
+            { t = 56, spell = 64843, w = 3, n = 1 },
+            { t = 124, spell = 115310, w = 4, n = 1 },
+            { t = 146, spell = 200183, w = 5, n = 1 },
+            { t = 149, spell = 374227, w = 5, n = 1 },
+            { t = 167, spell = 10060, w = 6, n = 1 },
+            { t = 167, spell = 10060, w = 6, n = 1 },
+            { t = 173, spell = 10060, w = 6, n = 1 },
+            { t = 173, spell = 10060, w = 6, n = 1 },
+            { t = 195, spell = 64843, w = 7, n = 1 },
+            { t = 195, spell = 322118, w = 7, n = 1 },
         },
     },
     ["Mythic"] = {
@@ -49,6 +61,61 @@ EP.RaidCDPlans[3421] = { -- The Twin Fangs
             { t = 249, spell = 10060, w = 9, n = 2 },
             { t = 249, spell = 98008, w = 9, n = 2 },
             { t = 253, spell = 391528, w = 9, n = 2 },
+        },
+    },
+    ["HeroicStandard"] = {
+        duration = 260,
+        method = "median",
+        selection = "standard",
+        damageStep = 5,
+        damage = "6777777778888888888999999999999999999999988888888888",
+        kills = { "kxj1FCJ8RVrdNLhQ#27", "Agb1azQ4pJTDZy3m#26", "yj7ktNv1AXpqM3V9#54", "3PyHmfrCFca2T9GL#11", "2q6vPKRJxZfb7Dyh#36", "1VZMKFhN4Avy7H2X#23", "2qRD7wPtVYQ1pTdA#33", "khxTpvf6ZC1cQa9r#33", "CZhV2gpxvfA34DMt#38", "BQn8HdrzvqRGAjLb#30" },
+        lines = {
+            { t = 5, spell = 10060, w = 1, n = 8 },
+            { t = 5, spell = 10060, w = 1, n = 8 },
+            { t = 5, spell = 10060, w = 1, n = 8 },
+            { t = 5, spell = 10060, w = 1, n = 8 },
+            { t = 8, spell = 391528, w = 1, n = 4 },
+            { t = 44, spell = 64843, w = 2, n = 6 },
+            { t = 55, spell = 200183, w = 3, n = 4 },
+            { t = 130, spell = 10060, w = 4, n = 8 },
+            { t = 130, spell = 10060, w = 4, n = 8 },
+            { t = 213, spell = 200183, w = 5, n = 4 },
+            { t = 216, spell = 64843, w = 5, n = 4 },
+            { t = 251, spell = 10060, w = 6, n = 5 },
+            { t = 251, spell = 10060, w = 6, n = 5 },
+        },
+    },
+    ["MythicStandard"] = {
+        duration = 348,
+        method = "median",
+        selection = "standard",
+        damageStep = 5,
+        damage = "5555566666666777778888888889999999999999999999999999988888888887777774",
+        kills = { "wQFfW6mkLPGYzg9T#38", "PXqJQ2dpaGkjLA9t#34", "cJ3dL1MnHQtXK9Pk#35", "gVJtAnxGhkCa14zB#7", "J6ZWvBbhM4DP1mKH#38", "bYc6HPCyKhdv8Rrw#5", "dGB8kwT6q3zgbyR9#31", "41RNGzqXTvQJmnMB#29", "VFpQWdvCTrMzthZa#16", "Gp3QaY96FZHgW8Kz#45" },
+        lines = {
+            { t = 6, spell = 10060, w = 1, n = 9 },
+            { t = 6, spell = 10060, w = 1, n = 9 },
+            { t = 19, spell = 363534, w = 2, n = 4 },
+            { t = 34, spell = 322118, w = 3, n = 4 },
+            { t = 38, spell = 114052, w = 3, n = 7 },
+            { t = 59, spell = 51052, w = 4, n = 5 },
+            { t = 59, spell = 374227, w = 4, n = 5 },
+            { t = 59, spell = 97462, w = 4, n = 4 },
+            { t = 99, spell = 64843, w = 5, n = 4 },
+            { t = 117, spell = 97462, w = 6, n = 4 },
+            { t = 122, spell = 98008, w = 6, n = 7 },
+            { t = 122, spell = 51052, w = 6, n = 4 },
+            { t = 130, spell = 10060, w = 7, n = 8 },
+            { t = 130, spell = 10060, w = 7, n = 8 },
+            { t = 154, spell = 10060, w = 8, n = 4 },
+            { t = 154, spell = 10060, w = 8, n = 4 },
+            { t = 191, spell = 200183, w = 9, n = 4 },
+            { t = 218, spell = 114052, w = 10, n = 6 },
+            { t = 255, spell = 64843, w = 11, n = 4 },
+            { t = 257, spell = 10060, w = 11, n = 8 },
+            { t = 257, spell = 10060, w = 11, n = 8 },
+            { t = 343, spell = 98008, w = 12, n = 4 },
         },
     },
 }

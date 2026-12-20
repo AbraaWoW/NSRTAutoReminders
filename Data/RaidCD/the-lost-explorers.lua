@@ -1,41 +1,32 @@
 -- Généré par NSRTAutoReminders-build.py — ne pas éditer.
--- Plan Raid CD d'origine de ce boss : Heroique et Mythique.
--- 3 kills Warcraft Logs compares (selection = "fastest" :
--- les plus rapides ; "median" : duree proche de la mediane de tous les kills).
--- Un CD est garde s'il tombe au meme moment (±10 s) dans au moins 2 kills.
+-- Plans Raid CD d'origine de ce boss : Heroique et Mythique, chacun en
+-- deux versions : 3 kills Warcraft Logs les plus rapides (selection = "fastest"),
+-- et 10 kills d'un raid moyen, classes a partir du 500e rang ("standard",
+-- blocs HeroicStandard et MythicStandard).
+-- Un CD est garde s'il tombe au meme moment (±10 s) dans au moins 2 kills
+-- (standard : 40 % des kills, 25 % si trop peu de CD passent).
 -- t = secondes depuis le pull, spell = spellID, w = fenetre de degats,
 -- n = nombre de kills ou ce CD tombe a ce moment.
 local ADDON_NAME, EP = ...
 EP.RaidCDPlans = EP.RaidCDPlans or {}
 EP.RaidCDPlans[3497] = { -- The Lost Explorers
     ["Heroic"] = {
-        duration = 143,
-        method = "top1",
-        selection = "median",
+        duration = 137,
+        method = "compare",
+        selection = "fastest",
         damageStep = 5,
-        damage = "9999644555544555555555553",
-        kills = { "9vQbJ7R1wY2tNVqK#12" },
+        damage = "998754444443644444444444",
+        kills = { "hpP3TjKdgyZQcFV6#5", "1bzg2pX9JrvVFMTH#18", "9YJA1dhj8wCzr6Kp#15" },
         lines = {
-            { t = 2, spell = 10060, w = 1, n = 1 },
-            { t = 10, spell = 10060, w = 1, n = 1 },
-            { t = 10, spell = 10060, w = 1, n = 1 },
-            { t = 11, spell = 10060, w = 1, n = 1 },
-            { t = 11, spell = 10060, w = 1, n = 1 },
-            { t = 18, spell = 391528, w = 2, n = 1 },
-            { t = 19, spell = 200183, w = 2, n = 1 },
-            { t = 49, spell = 29166, w = 3, n = 1 },
-            { t = 49, spell = 740, w = 3, n = 1 },
-            { t = 78, spell = 391528, w = 4, n = 1 },
-            { t = 90, spell = 64843, w = 5, n = 1 },
-            { t = 112, spell = 47788, w = 6, n = 1 },
-            { t = 122, spell = 10060, w = 7, n = 1 },
-            { t = 128, spell = 102342, w = 7, n = 1 },
-            { t = 132, spell = 10060, w = 7, n = 1 },
-            { t = 132, spell = 10060, w = 7, n = 1 },
-            { t = 134, spell = 10060, w = 8, n = 1 },
-            { t = 134, spell = 10060, w = 8, n = 1 },
-            { t = 139, spell = 391528, w = 8, n = 1 },
-            { t = 140, spell = 200183, w = 8, n = 1 },
+            { t = 8, spell = 10060, w = 1, n = 3 },
+            { t = 8, spell = 10060, w = 1, n = 3 },
+            { t = 8, spell = 10060, w = 1, n = 3 },
+            { t = 8, spell = 10060, w = 1, n = 3 },
+            { t = 8, spell = 10060, w = 1, n = 3 },
+            { t = 8, spell = 10060, w = 1, n = 3 },
+            { t = 8, spell = 10060, w = 1, n = 3 },
+            { t = 8, spell = 10060, w = 1, n = 3 },
+            { t = 73, spell = 98008, w = 2, n = 2 },
         },
     },
     ["Mythic"] = {
@@ -58,6 +49,53 @@ EP.RaidCDPlans[3497] = { -- The Lost Explorers
             { t = 67, spell = 97462, w = 3, n = 2 },
             { t = 72, spell = 374227, w = 3, n = 2 },
             { t = 98, spell = 97462, w = 4, n = 2 },
+        },
+    },
+    ["HeroicStandard"] = {
+        duration = 169,
+        method = "median",
+        selection = "standard",
+        damageStep = 5,
+        damage = "9999999997545555555555551",
+        kills = { "cQVdk12NxvzqR8YA#30", "gwaPbAknZ7QBr6Jd#13", "ATqtnzkBZgdL29x8#28", "Dfy3MBhAzXRPK1G7#22", "QRPWXrGdkAMjYVLF#20", "GaHPr3ypM2vN876n#115", "23qPtNXyRKd4jVpC#11", "7pMNtgDFcYdKq19B#19", "9FRxBazynjYTfwDd#6", "m3Z9yxX8jQ1kvpP6#16" },
+        lines = {
+            { t = 7, spell = 10060, w = 1, n = 9 },
+            { t = 7, spell = 10060, w = 1, n = 9 },
+            { t = 7, spell = 10060, w = 1, n = 9 },
+            { t = 7, spell = 10060, w = 1, n = 9 },
+            { t = 19, spell = 64843, w = 2, n = 4 },
+            { t = 19, spell = 200183, w = 2, n = 4 },
+            { t = 19, spell = 200183, w = 2, n = 4 },
+            { t = 46, spell = 200183, w = 3, n = 4 },
+            { t = 48, spell = 64843, w = 3, n = 5 },
+        },
+    },
+    ["MythicStandard"] = {
+        duration = 264,
+        method = "median",
+        selection = "standard",
+        damageStep = 5,
+        damage = "999987666665333333333333200000000002333333333332",
+        kills = { "Kqy6mX4NZTDgx9h7#23", "vykJCqVpTQMgwY7R#18", "JKnR4Zav3gA67Ttd#8", "HQTDr1jKZpPc8WAm#30", "yLGp2FrYTmRX1VWz#23", "NpPfBjkq1XwC3Tx2#20", "GmzDk4ZQPLthqrxA#10", "1dWJTZNG79ztFL2b#28", "FrVBQDvbAyzm7qn1#10", "jWCFQwgxB61rm74z#20" },
+        lines = {
+            { t = 6, spell = 391528, w = 1, n = 6 },
+            { t = 6, spell = 391528, w = 1, n = 6 },
+            { t = 8, spell = 10060, w = 1, n = 9 },
+            { t = 8, spell = 10060, w = 1, n = 9 },
+            { t = 8, spell = 10060, w = 1, n = 9 },
+            { t = 8, spell = 10060, w = 1, n = 9 },
+            { t = 8, spell = 10060, w = 1, n = 9 },
+            { t = 8, spell = 10060, w = 1, n = 9 },
+            { t = 9, spell = 29166, w = 1, n = 4 },
+            { t = 18, spell = 740, w = 2, n = 4 },
+            { t = 32, spell = 391528, w = 3, n = 7 },
+            { t = 32, spell = 391528, w = 3, n = 7 },
+            { t = 40, spell = 29166, w = 3, n = 4 },
+            { t = 43, spell = 740, w = 4, n = 5 },
+            { t = 45, spell = 31821, w = 4, n = 4 },
+            { t = 55, spell = 391528, w = 5, n = 4 },
+            { t = 71, spell = 29166, w = 6, n = 4 },
+            { t = 215, spell = 391528, w = 7, n = 4 },
         },
     },
 }

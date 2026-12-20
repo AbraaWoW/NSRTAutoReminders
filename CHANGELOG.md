@@ -1,5 +1,9 @@
 # Changelog
 
+## v15.0.8 (2026-12-20)
+
+- Data update (WoW Timeline) - 2026-12-20 17:07 UTC
+
 ## v15.0.7 (2026-12-19)
 
 - Data update (WoW Timeline) - 2026-12-19 12:48 UTC

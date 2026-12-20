@@ -1,30 +1,32 @@
 -- Généré par NSRTAutoReminders-build.py — ne pas éditer.
--- Plan Raid CD d'origine de ce boss : Heroique et Mythique.
--- 3 kills Warcraft Logs compares (selection = "fastest" :
--- les plus rapides ; "median" : duree proche de la mediane de tous les kills).
--- Un CD est garde s'il tombe au meme moment (±10 s) dans au moins 2 kills.
+-- Plans Raid CD d'origine de ce boss : Heroique et Mythique, chacun en
+-- deux versions : 3 kills Warcraft Logs les plus rapides (selection = "fastest"),
+-- et 10 kills d'un raid moyen, classes a partir du 500e rang ("standard",
+-- blocs HeroicStandard et MythicStandard).
+-- Un CD est garde s'il tombe au meme moment (±10 s) dans au moins 2 kills
+-- (standard : 40 % des kills, 25 % si trop peu de CD passent).
 -- t = secondes depuis le pull, spell = spellID, w = fenetre de degats,
 -- n = nombre de kills ou ce CD tombe a ce moment.
 local ADDON_NAME, EP = ...
 EP.RaidCDPlans = EP.RaidCDPlans or {}
 EP.RaidCDPlans[3379] = { -- Nymrissa Wavecaller
     ["Heroic"] = {
-        duration = 157,
+        duration = 142,
         method = "compare",
-        selection = "median",
+        selection = "fastest",
         damageStep = 5,
-        damage = "89999999999999999999999999999995",
-        kills = { "WAyTwFz2VZrCcMJK#2", "K4MFAjtxgDRzXHpf#6", "nmQPLw3kVqWvfc6H#20" },
+        damage = "999999999999999999999999999964",
+        kills = { "aWKyw86Jt2gGPBVf#31", "FzdmAZnjXBMbwH6N#30", "cRpzgJTk3AFf98qB#4" },
         lines = {
-            { t = 2, spell = 10060, w = 1, n = 3 },
-            { t = 2, spell = 10060, w = 1, n = 3 },
-            { t = 2, spell = 10060, w = 1, n = 3 },
-            { t = 46, spell = 64843, w = 2, n = 2 },
-            { t = 91, spell = 64843, w = 3, n = 2 },
-            { t = 92, spell = 200183, w = 3, n = 2 },
-            { t = 126, spell = 10060, w = 4, n = 3 },
-            { t = 126, spell = 10060, w = 4, n = 3 },
-            { t = 126, spell = 10060, w = 4, n = 3 },
+            { t = 6, spell = 10060, w = 1, n = 3 },
+            { t = 6, spell = 10060, w = 1, n = 3 },
+            { t = 8, spell = 391528, w = 1, n = 2 },
+            { t = 45, spell = 64843, w = 2, n = 2 },
+            { t = 90, spell = 200183, w = 3, n = 2 },
+            { t = 129, spell = 10060, w = 4, n = 2 },
+            { t = 129, spell = 10060, w = 4, n = 2 },
+            { t = 129, spell = 10060, w = 4, n = 2 },
+            { t = 129, spell = 10060, w = 4, n = 2 },
         },
     },
     ["Mythic"] = {
@@ -48,6 +50,59 @@ EP.RaidCDPlans[3379] = { -- Nymrissa Wavecaller
             { t = 155, spell = 10060, w = 4, n = 2 },
             { t = 155, spell = 10060, w = 4, n = 2 },
             { t = 201, spell = 98008, w = 5, n = 2 },
+        },
+    },
+    ["HeroicStandard"] = {
+        duration = 193,
+        method = "median",
+        selection = "standard",
+        damageStep = 5,
+        damage = "888899999999999999999999999999999999996",
+        kills = { "pW8VPxbqwcfkTFJh#38", "9cPDfFMAtaQb3BRd#11", "jpnycR4tHhgVCv37#33", "tqFZLCW1J76jBAvd#41", "hbrQjVZzgyTk7PWp#34", "v6AFycNBMrh9nf3G#51", "nTtyYDfC9KmhjQ4P#32", "MaZYDNPK74TtcR96#7", "gxKRY79wfaF4n3zV#27", "wHdtJr3ApFm4NfY2#32" },
+        lines = {
+            { t = 5, spell = 10060, w = 1, n = 9 },
+            { t = 5, spell = 10060, w = 1, n = 9 },
+            { t = 13, spell = 391528, w = 1, n = 6 },
+            { t = 32, spell = 29166, w = 2, n = 3 },
+            { t = 45, spell = 31821, w = 3, n = 3 },
+            { t = 91, spell = 391528, w = 4, n = 3 },
+            { t = 124, spell = 391528, w = 5, n = 3 },
+            { t = 125, spell = 51052, w = 5, n = 3 },
+            { t = 125, spell = 51052, w = 5, n = 3 },
+            { t = 126, spell = 10060, w = 5, n = 8 },
+            { t = 126, spell = 10060, w = 5, n = 8 },
+            { t = 153, spell = 391528, w = 6, n = 4 },
+            { t = 164, spell = 6940, w = 7, n = 3 },
+            { t = 184, spell = 116849, w = 8, n = 3 },
+        },
+    },
+    ["MythicStandard"] = {
+        duration = 296,
+        method = "median",
+        selection = "standard",
+        damageStep = 5,
+        damage = "666667777777778888888888888888999999999999888888888787777771",
+        kills = { "Za2Q381dkMqhX9cB#31", "LCBqGA2wdbkpFD3v#14", "12z7myCMht3j8cJK#3", "4R39nwVZFcyJ7QAX#46", "mwjbp9dJZaqWR6yn#1", "VrAFY7x9NwyQ8BL6#3", "rCXtDcnZTGNxRg8y#8", "T1pzvAZHLbmyxYDB#14", "ryLk6v7x8TtAnfWw#4", "DWkvNMmGLjHpy7Bx#11" },
+        lines = {
+            { t = 5, spell = 10060, w = 1, n = 10 },
+            { t = 5, spell = 10060, w = 1, n = 10 },
+            { t = 5, spell = 10060, w = 1, n = 10 },
+            { t = 5, spell = 10060, w = 1, n = 10 },
+            { t = 43, spell = 200183, w = 2, n = 4 },
+            { t = 46, spell = 740, w = 2, n = 4 },
+            { t = 46, spell = 64843, w = 2, n = 4 },
+            { t = 53, spell = 114052, w = 2, n = 6 },
+            { t = 129, spell = 10060, w = 3, n = 10 },
+            { t = 129, spell = 10060, w = 3, n = 10 },
+            { t = 156, spell = 391528, w = 4, n = 4 },
+            { t = 201, spell = 200183, w = 5, n = 4 },
+            { t = 253, spell = 10060, w = 6, n = 8 },
+            { t = 253, spell = 10060, w = 6, n = 8 },
+            { t = 265, spell = 391528, w = 7, n = 4 },
+            { t = 267, spell = 114052, w = 7, n = 9 },
+            { t = 271, spell = 31821, w = 7, n = 5 },
+            { t = 271, spell = 10060, w = 7, n = 5 },
+            { t = 271, spell = 10060, w = 7, n = 5 },
         },
     },
 }
