@@ -1,34 +1,32 @@
 -- Généré par NSRTAutoReminders-build.py — ne pas éditer.
--- Plan Raid CD d'origine de ce boss : Heroique et Mythique.
--- 3 kills Warcraft Logs compares (selection = "fastest" :
--- les plus rapides ; "median" : duree proche de la mediane de tous les kills).
--- Un CD est garde s'il tombe au meme moment (±10 s) dans au moins 2 kills.
+-- Plans Raid CD d'origine de ce boss : Heroique et Mythique, chacun en
+-- deux versions : 3 kills Warcraft Logs les plus rapides (selection = "fastest"),
+-- et 10 kills d'un raid moyen, classes a partir du 500e rang ("standard",
+-- blocs HeroicStandard et MythicStandard).
+-- Un CD est garde s'il tombe au meme moment (±10 s) dans au moins 2 kills
+-- (standard : 40 % des kills, 25 % si trop peu de CD passent).
 -- t = secondes depuis le pull, spell = spellID, w = fenetre de degats,
 -- n = nombre de kills ou ce CD tombe a ce moment.
 local ADDON_NAME, EP = ...
 EP.RaidCDPlans = EP.RaidCDPlans or {}
 EP.RaidCDPlans[3455] = { -- Vashnik the Malignant
     ["Heroic"] = {
-        duration = 167,
-        method = "top1",
-        selection = "median",
+        duration = 156,
+        method = "compare",
+        selection = "fastest",
         damageStep = 5,
-        damage = "9999999999999999999999999999999994",
-        kills = { "qLn9Rm38dF2H4bNk#18" },
+        damage = "888999999999999999999999999998962",
+        kills = { "aWKyw86Jt2gGPBVf#18", "cRpzgJTk3AFf98qB#20", "YdZw9MngFmLVaCHN#23" },
         lines = {
-            { t = 0, spell = 10060, w = 1, n = 1 },
-            { t = 0, spell = 10060, w = 1, n = 1 },
-            { t = 6, spell = 391528, w = 1, n = 1 },
-            { t = 14, spell = 200183, w = 2, n = 1 },
-            { t = 34, spell = 114052, w = 3, n = 1 },
-            { t = 46, spell = 64843, w = 4, n = 1 },
-            { t = 108, spell = 98008, w = 5, n = 1 },
-            { t = 116, spell = 391528, w = 5, n = 1 },
-            { t = 123, spell = 10060, w = 6, n = 1 },
-            { t = 123, spell = 10060, w = 6, n = 1 },
-            { t = 126, spell = 6940, w = 6, n = 1 },
-            { t = 138, spell = 200183, w = 7, n = 1 },
-            { t = 159, spell = 97462, w = 8, n = 1 },
+            { t = 5, spell = 10060, w = 1, n = 3 },
+            { t = 5, spell = 10060, w = 1, n = 3 },
+            { t = 5, spell = 10060, w = 1, n = 3 },
+            { t = 5, spell = 10060, w = 1, n = 3 },
+            { t = 98, spell = 64843, w = 2, n = 2 },
+            { t = 129, spell = 10060, w = 3, n = 3 },
+            { t = 129, spell = 10060, w = 3, n = 3 },
+            { t = 129, spell = 10060, w = 3, n = 3 },
+            { t = 129, spell = 10060, w = 3, n = 3 },
         },
     },
     ["Mythic"] = {
@@ -56,6 +54,59 @@ EP.RaidCDPlans[3455] = { -- Vashnik the Malignant
             { t = 164, spell = 200183, w = 7, n = 1 },
             { t = 166, spell = 374227, w = 7, n = 1 },
             { t = 183, spell = 47788, w = 8, n = 1 },
+        },
+    },
+    ["HeroicStandard"] = {
+        duration = 192,
+        method = "median",
+        selection = "standard",
+        damageStep = 5,
+        damage = "888888888899999999999999999999999999995",
+        kills = { "HNL8DwYbK73yFACW#39", "pD2aL61dPrChZTvX#67", "XbKf4v83jTxGrqBz#22", "MKcNLadBDA7Y1VRj#14", "9RaQ38BtcMAmx1yr#17", "2w7pGnZmgd8AQRqj#5", "TGarQKdkfhNqHzjc#3", "tJdmC8w32A9yDGFb#10", "VJkhACxd8RqYrv92#17", "ZBM2pPgvTF9WdXxY#22" },
+        lines = {
+            { t = 5, spell = 10060, w = 1, n = 8 },
+            { t = 5, spell = 10060, w = 1, n = 8 },
+            { t = 5, spell = 10060, w = 1, n = 8 },
+            { t = 48, spell = 31821, w = 2, n = 3 },
+            { t = 100, spell = 322118, w = 3, n = 3 },
+            { t = 124, spell = 116849, w = 4, n = 3 },
+            { t = 130, spell = 10060, w = 4, n = 8 },
+            { t = 130, spell = 10060, w = 4, n = 8 },
+            { t = 130, spell = 10060, w = 4, n = 8 },
+            { t = 130, spell = 10060, w = 4, n = 8 },
+            { t = 131, spell = 391528, w = 4, n = 3 },
+            { t = 175, spell = 116849, w = 5, n = 3 },
+        },
+    },
+    ["MythicStandard"] = {
+        duration = 287,
+        method = "median",
+        selection = "standard",
+        damageStep = 5,
+        damage = "7777778888888888999999999999999999999999999999999999888883",
+        kills = { "BNnt7zPRpM4gxCJK#31", "CDAVcrXa4bpjw3ZQ#26", "HXCvxM4gkF6JD2rK#19", "1Gqah7yHrtV3vJNW#12", "ZwWxDd3MkKBfQmAh#28", "cP28nJgtvHCNAZMr#24", "4h3bwQ7FgZdVfqM6#21", "GjYBN3aKQxZzvRDA#14", "8YHxvB4fzWX1wb3j#31", "8K9LqV7xQgGZRfJb#30" },
+        lines = {
+            { t = 5, spell = 10060, w = 1, n = 10 },
+            { t = 5, spell = 10060, w = 1, n = 10 },
+            { t = 5, spell = 10060, w = 1, n = 10 },
+            { t = 33, spell = 391528, w = 2, n = 5 },
+            { t = 39, spell = 200183, w = 2, n = 6 },
+            { t = 41, spell = 114052, w = 2, n = 5 },
+            { t = 99, spell = 64843, w = 3, n = 6 },
+            { t = 105, spell = 51052, w = 3, n = 4 },
+            { t = 129, spell = 10060, w = 4, n = 10 },
+            { t = 129, spell = 10060, w = 4, n = 10 },
+            { t = 129, spell = 10060, w = 4, n = 10 },
+            { t = 183, spell = 200183, w = 5, n = 5 },
+            { t = 185, spell = 391528, w = 5, n = 4 },
+            { t = 251, spell = 10060, w = 6, n = 8 },
+            { t = 251, spell = 10060, w = 6, n = 8 },
+            { t = 272, spell = 10060, w = 7, n = 4 },
+            { t = 272, spell = 10060, w = 7, n = 4 },
+            { t = 273, spell = 51052, w = 7, n = 6 },
+            { t = 274, spell = 64843, w = 7, n = 4 },
+            { t = 277, spell = 391528, w = 7, n = 5 },
+            { t = 277, spell = 114052, w = 7, n = 4 },
         },
     },
 }

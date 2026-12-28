@@ -1,25 +1,27 @@
 -- Généré par NSRTAutoReminders-build.py — ne pas éditer.
--- Plan Raid CD d'origine de ce boss : Heroique et Mythique.
--- 3 kills Warcraft Logs compares (selection = "fastest" :
--- les plus rapides ; "median" : duree proche de la mediane de tous les kills).
--- Un CD est garde s'il tombe au meme moment (±10 s) dans au moins 2 kills.
+-- Plans Raid CD d'origine de ce boss : Heroique et Mythique, chacun en
+-- deux versions : 3 kills Warcraft Logs les plus rapides (selection = "fastest"),
+-- et 10 kills d'un raid moyen, classes a partir du 500e rang ("standard",
+-- blocs HeroicStandard et MythicStandard).
+-- Un CD est garde s'il tombe au meme moment (±10 s) dans au moins 2 kills
+-- (standard : 40 % des kills, 25 % si trop peu de CD passent).
 -- t = secondes depuis le pull, spell = spellID, w = fenetre de degats,
 -- n = nombre de kills ou ce CD tombe a ce moment.
 local ADDON_NAME, EP = ...
 EP.RaidCDPlans = EP.RaidCDPlans or {}
 EP.RaidCDPlans[3445] = { -- Entombed Sentinels
     ["Heroic"] = {
-        duration = 179,
+        duration = 161,
         method = "compare",
-        selection = "median",
+        selection = "fastest",
         damageStep = 5,
-        damage = "9999866664333333331561",
-        kills = { "aybtk8FcWC3xLVPB#17", "NFtmx7YHLBQrATqz#6", "C3XLK2FZtzMbhQ4G#38" },
+        damage = "986666667533333333164",
+        kills = { "jJVFLzXC3amGH6rk#16", "L2qjJbN8hDCVyxZg#25", "94ZRmnXbQpdNYCzj#16" },
         lines = {
-            { t = 7, spell = 10060, w = 1, n = 2 },
-            { t = 23, spell = 51052, w = 2, n = 2 },
-            { t = 26, spell = 31821, w = 2, n = 2 },
-            { t = 77, spell = 10060, w = 3, n = 2 },
+            { t = 5, spell = 10060, w = 1, n = 3 },
+            { t = 5, spell = 10060, w = 1, n = 3 },
+            { t = 76, spell = 10060, w = 2, n = 3 },
+            { t = 76, spell = 10060, w = 2, n = 3 },
         },
     },
     ["Mythic"] = {
@@ -41,6 +43,56 @@ EP.RaidCDPlans[3445] = { -- Entombed Sentinels
             { t = 67, spell = 10060, w = 4, n = 2 },
             { t = 82, spell = 374227, w = 5, n = 2 },
             { t = 86, spell = 200183, w = 5, n = 2 },
+        },
+    },
+    ["HeroicStandard"] = {
+        duration = 206,
+        method = "median",
+        selection = "standard",
+        damageStep = 5,
+        damage = "8899999997433333331641",
+        kills = { "dgGZQb87KxfBmN9T#14", "wMrDFHxpZg9K8Jda#15", "tqpT7kJRx1BZ4Cvc#17", "nhRmgdpPLqJ4WyTv#16", "9VJTQnLZYXNw4r8P#26", "cm4ThwDv9WV3HBQN#15", "Kh9tr3XDJvTCkGBf#14", "QYAPTFfC4ngyMNqd#3", "3MhLpAP6bCrK8wcH#5", "YtCXF3WQrTmPLDb9#18" },
+        lines = {
+            { t = 7, spell = 10060, w = 1, n = 7 },
+            { t = 7, spell = 10060, w = 1, n = 7 },
+            { t = 7, spell = 10060, w = 1, n = 7 },
+            { t = 7, spell = 10060, w = 1, n = 7 },
+            { t = 24, spell = 98008, w = 2, n = 4 },
+            { t = 72, spell = 10060, w = 3, n = 5 },
+            { t = 72, spell = 10060, w = 3, n = 5 },
+            { t = 72, spell = 10060, w = 3, n = 5 },
+        },
+    },
+    ["MythicStandard"] = {
+        duration = 292,
+        method = "median",
+        selection = "standard",
+        damageStep = 5,
+        damage = "9999877776555555551000000000006752",
+        kills = { "Y4jDxVXPtL9zryvN#4", "MLk41AmNRanr2jcg#10", "Zk4qGWVmRctfCXJr#41", "ZChD41rqnjvmVgbx#29", "yW3qrPN7canQCZpH#8", "qv9BYzNGw37fbp6d#11", "JzVKdy3g68t7bwD1#27", "HGAYfKcF6z2kBQwW#10", "8rpLHZ7RMK3wxynA#20", "ChTXJwrHztGjapqN#33" },
+        lines = {
+            { t = 5, spell = 10060, w = 1, n = 10 },
+            { t = 5, spell = 10060, w = 1, n = 10 },
+            { t = 5, spell = 10060, w = 1, n = 10 },
+            { t = 5, spell = 10060, w = 1, n = 10 },
+            { t = 5, spell = 10060, w = 1, n = 10 },
+            { t = 12, spell = 200183, w = 1, n = 7 },
+            { t = 12, spell = 200183, w = 1, n = 7 },
+            { t = 19, spell = 114052, w = 2, n = 4 },
+            { t = 22, spell = 64843, w = 2, n = 6 },
+            { t = 22, spell = 98008, w = 2, n = 5 },
+            { t = 23, spell = 97462, w = 2, n = 5 },
+            { t = 23, spell = 31821, w = 2, n = 5 },
+            { t = 23, spell = 31821, w = 2, n = 5 },
+            { t = 23, spell = 51052, w = 2, n = 4 },
+            { t = 25, spell = 374227, w = 2, n = 5 },
+            { t = 25, spell = 374227, w = 2, n = 5 },
+            { t = 28, spell = 363534, w = 2, n = 4 },
+            { t = 64, spell = 51052, w = 3, n = 5 },
+            { t = 71, spell = 10060, w = 3, n = 9 },
+            { t = 71, spell = 10060, w = 3, n = 9 },
+            { t = 77, spell = 200183, w = 4, n = 4 },
+            { t = 87, spell = 10060, w = 5, n = 4 },
         },
     },
 }
