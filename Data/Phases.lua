@@ -1,5 +1,5 @@
 -- Généré automatiquement par NSRTAutoReminders-build.py — NE PAS ÉDITER.
--- Source : médiane des top logs (wowtimeline.fr), filtrée par le
+-- Source : médiane des top logs (wowtools.fr/timeline), filtrée par le
 -- modèle de phases runtime de NSRT (EncounterAlerts).
 -- Bornes de phase NSRT, en secondes absolues depuis le début du combat.
 local _, EP = ...

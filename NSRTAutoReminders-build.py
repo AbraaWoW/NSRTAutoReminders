@@ -9,7 +9,7 @@ UNE SEULE COMMANDE, AUCUN ARGUMENT NÉCESSAIRE :
 
 UNE SEULE SOURCE DE DONNEES :
 
-  WoW Timeline (https://wowtimeline.fr/api) — les top logs Warcraft Logs.
+  WoW Timeline (https://wowtools.fr/timeline/api) — les top logs Warcraft Logs.
   Les cooldowns joueurs, les bornes de phase (`fight.phases`) et le
   déroulement des capacités du boss (`fight.boss.casts`) viennent tous de là,
   mesurés sur des pulls réels.
@@ -69,7 +69,7 @@ except ImportError:
 
 import builtins
 
-SCRIPT_VERSION = "7.1.0"
+SCRIPT_VERSION = "7.1.1"
 
 
 def console_text(value):
@@ -630,7 +630,7 @@ def log_phase_transitions(fight):
     """Normalise le champ `phases` d'un fight en une liste triee de
     transitions (ts_ms, phase_id).
 
-    Format renvoye par l'API (confirme sur wowtimeline.fr) :
+    Format renvoye par l'API (confirme sur wowtools.fr/timeline) :
         "phases": [ {"ts":165232,"phase_id":2}, {"ts":276147,"phase_id":3} ]
     - `ts` est en MILLISECONDES depuis le debut du combat ;
     - `phase_id` est la phase qui COMMENCE a cet instant ;
@@ -807,7 +807,7 @@ RAID_NAMES = {
 # Au demarrage, /health est teste. S'il ne repond pas, l'etape des top logs
 # est abandonnee proprement : il n'y a plus de source de secours, et mieux
 # vaut conserver les donnees du run precedent que d'en ecrire des fausses.
-WOWTIMELINE_DEFAULT = "https://wowtimeline.fr/api"
+WOWTIMELINE_DEFAULT = "https://wowtools.fr/timeline/api"
 WOWTIMELINE_API = None          # renseigne dans main() si le service repond
 WOWTIMELINE_BASE = None         # adresse configuree (meme si injoignable)
 WOWTIMELINE_CA = None           # certificat racine de Caddy, ou None
@@ -3661,7 +3661,7 @@ def write_phase_table(hint_dir):
 
     lines = [
         "-- Généré automatiquement par NSRTAutoReminders-build.py — NE PAS ÉDITER.",
-        "-- Source : médiane des top logs (wowtimeline.fr), filtrée par le",
+        "-- Source : médiane des top logs (wowtools.fr/timeline), filtrée par le",
         "-- modèle de phases runtime de NSRT (EncounterAlerts).",
         "-- Bornes de phase NSRT, en secondes absolues depuis le début du combat.",
         "local _, EP = ...",
@@ -3826,7 +3826,7 @@ def main():
         prog="NSRTAutoReminders-build.py",
         description=(
             "Construit les fichiers de donnees Lua de NSRT AutoReminders "
-            "depuis WoW Timeline (https://wowtimeline.fr), seule source : "
+            "depuis WoW Timeline (https://wowtools.fr/timeline/), seule source : "
             "top logs, plans Raid CD, courbes Personal CD, raids et saisons. "
             "Le script ne contacte jamais Warcraft Logs directement."
         ),
