@@ -1,7 +1,7 @@
 -- Généré par NSRTAutoReminders-build.py — ne pas éditer.
 -- Personal CD : courbe du joueur des top logs de chaque spé (Mythic,
--- Heroic) et des logs standard, kills classés à partir du 500e rang
--- en vitesse (MythicStandard, HeroicStandard).
+-- Heroic) et des logs standard, rangs 400 à 410 du classement de la
+-- spé (MythicStandard, HeroicStandard).
 -- kind = "done" : dégâts infligés (DPS) ; "taken" : dégâts subis (tanks).
 -- curve : un chiffre (0-9) par tranche de `step` secondes ; 9 = le pic.
 local ADDON_NAME, EP = ...

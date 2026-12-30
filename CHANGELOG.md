@@ -1,5 +1,9 @@
 # Changelog
 
+## v15.0.10 (2026-12-30)
+
+- Data update (Timeline) - 2026-12-30 13:14 UTC
+
 ## v15.0.9 (2026-12-30)
 
 - Data update (Timeline) - 2026-12-30 08:58 UTC
