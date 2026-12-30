@@ -3749,9 +3749,12 @@ local function CreateMainWindow()
             -- Nom genere en anglais par le script : traduit a l'affichage.
             local top = name:match("^Plan consensus %(top (%d+)%)$")
             if top then name = L["Consensus plan (top %d)"]:format(tonumber(top)) end
-            -- Log d'un raid moyen (kills classes a partir du 500e rang).
+            -- Log standard (rangs 400 a 410 du classement de la spe).
             local stdRank, stdWho = name:match("^Standard #(%d+) : (.+)$")
             if stdRank then name = L["Standard raid #%d: %s"]:format(tonumber(stdRank), stdWho) end
+            -- Plan consensus des logs standard.
+            local stdPlan = name:match("^Standard plan %((%d+) logs%)$")
+            if stdPlan then name = L["Standard plan (%d logs)"]:format(tonumber(stdPlan)) end
             name = ColoredDifficultyPrefix(e.difficulty) .. "  " .. name
             -- La durée vient du champ `duration` (généré par le script pour
             -- les données récentes) ou, à défaut, du dernier rappel de la

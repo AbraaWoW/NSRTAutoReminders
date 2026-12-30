@@ -149,6 +149,7 @@ do
     L["Raid CD plan"] = "Piano CD dell'incursione"
     L["Raid CD plan (standard raid)"] = "Piano CD dell'incursione (incursione standard)"
     L["Standard raid #%d: %s"] = "Incursione standard #%d: %s"
+    L["Standard plan (%d logs)"] = "Piano standard (%d log)"
     L["Top logs"] = "Log migliori"
     L["Standard logs"] = "Log standard"
     L["No Standard logs yet"] = "Ancora nessun log standard"

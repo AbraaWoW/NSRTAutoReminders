@@ -149,6 +149,7 @@ do
     L["Raid CD plan"] = "공격대 생존기 계획"
     L["Raid CD plan (standard raid)"] = "공격대 생존기 계획 (일반 공격대)"
     L["Standard raid #%d: %s"] = "일반 공격대 #%d: %s"
+    L["Standard plan (%d logs)"] = "일반 계획 (기록 %d개)"
     L["Top logs"] = "상위 기록"
     L["Standard logs"] = "일반 기록"
     L["No Standard logs yet"] = "아직 일반 기록 없음"

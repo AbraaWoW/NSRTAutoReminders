@@ -69,7 +69,7 @@ except ImportError:
 
 import builtins
 
-SCRIPT_VERSION = "7.1.1"
+SCRIPT_VERSION = "7.2.0"
 
 
 def console_text(value):
@@ -102,10 +102,15 @@ print = console_print
 #
 #   CONFIGURATION SAISON  —  C'EST ICI QU'ON CHANGE DE SAISON
 #
-#   Au lancement d'une nouvelle saison :
-#     1. Passe CURRENT_SEASON au nouveau numéro (ex: 2)
-#     2. Si le nouveau raid n'est pas dans SEASONS, ajoute sa ligne
-#     3. Relance simplement :  python3 build_data.py
+#   Au lancement d'une nouvelle saison : RIEN a changer ici. Il suffit que
+#   le config.yaml du service Timeline ait la nouvelle saison en
+#   `current: true`, nommee « <Extension> Season <N> » (ex. « Midnight
+#   Season 3 »). Le script en tire le numero, la liste NSRT de la saison et
+#   le dossier EncounterAlerts/<Extension>S<N>, archive l'ancienne saison et
+#   genere les nouveaux boss comme les autres. Un boss ou un raid ajoute en
+#   cours de saison est range dans la saison courante.
+#   Les tables ci-dessous ne servent que de repli (service injoignable, nom
+#   de saison sans numero) ; --current-season N force le numero.
 #
 ###############################################################################
 
@@ -163,13 +168,12 @@ ENCOUNTER_SEASONS = {
     3513: 2,   # Kith'ix — raid "The Unbinding of Kith'ix", sorti le 14 octobre
 }
 
+# Repli seulement : remplace a l'execution par la saison courante du service.
 CURRENT_SEASON = 2
 
-# La saison courante et ses raids sont confirmés par Timeline
-# (/api/v1/seasons), sans état persistant : une nouvelle zone/raid doit être
-# ajoutée à la main dans SEASONS et RAID_NAMES ci-dessus (voir
-# sync_seasons_from_site et le cross-check avec NSRT plus bas, qui signalent
-# clairement quand quelque chose d'inconnu apparaît).
+# La saison courante et ses raids viennent de Timeline (/api/v1/seasons),
+# sans état persistant (voir sync_seasons_from_site et le cross-check avec
+# NSRT plus bas, qui signalent ce qui ne concorde pas).
 #
 # Depuis la 7.0.0, le script ne contacte JAMAIS Warcraft Logs directement :
 # tout passe par Timeline, qui lit Warcraft Logs pour nous (un seul accès,
@@ -256,7 +260,8 @@ HEALER_SPECS = {
 # runtime, lu dans EncounterAlerts, qui est le code reellement execute en
 # combat. C'est la seule facon de savoir qu'un ph:2 sur Sszorak est injouable.
 # Saison courante UNIQUEMENT : les boss de la saison 1 ne sont plus jamais
-# generes. >>> A passer a "MidnightS3" au lancement de la saison 3. <<<
+# generes. Valeur de repli : remplacee a l'execution par apply_current_season
+# d'apres la saison courante du service (« Midnight Season 3 » -> MidnightS3).
 NSRT_ALERT_DIRS = ["MidnightS2"]
 NSRT_ALERTS_API = ("https://api.github.com/repos/Reloe/"
                    "NorthernSkyRaidTools/contents/NorthernSkyRaidTools/"
@@ -1055,6 +1060,45 @@ def _export_spec_to_reports(spec_data, consensus=True):
     return out
 
 
+def standard_plan_report(reports):
+    """« Plan standard » : plan consensus calcule sur TOUS les logs standard
+    recus (schema /spec_ranking), au meme format qu'un report. None sous
+    CONSENSUS_MIN_LOGS logs concordants. Montre en mode « Standard logs »."""
+    logs = []
+    for rep in reports or []:
+        try:
+            fight = rep["fights"][0]
+            casts = fight["players"][0].get("casts") or []
+        except (KeyError, IndexError, TypeError):
+            continue
+        logs.append({
+            "duration": fight.get("duration") or 0,
+            "phases": [(p.get("ts"), p.get("phase_id")) for p in fight.get("phases") or []
+                       if p.get("ts") is not None and p.get("phase_id") is not None],
+            "casts": [(c.get("ts"), c.get("id")) for c in casts
+                      if c.get("ts") is not None and c.get("id") is not None],
+        })
+    plan = consensus_plan(logs, EXPORT_CONSENSUS_SHARE)
+    if not plan:
+        return None
+    return {
+        "report_id": "standard-consensus",
+        "fights": [{
+            "fight_id": 0,
+            "duration": plan["duration"],
+            "phases": [{"ts": ts, "phase_id": pid} for ts, pid in plan["phases"]],
+            # Frise du boss : celle du premier log standard.
+            "boss": reports[0]["fights"][0].get("boss") or {"casts": []},
+            "players": [{
+                # Nom anglais, traduit a l'affichage par l'addon (UI.lua).
+                "name": f"Standard plan ({plan['logs']} logs)",
+                "total": None,
+                "casts": [{"ts": t, "id": sid} for t, sid in plan["casts"]],
+            }],
+        }],
+    }
+
+
 def timeline_export_ready(base):
     """(True, raison) si /api/v1/export repond a cette IP. Remplit l'index."""
     url = base + "/v1/export"
@@ -1110,8 +1154,8 @@ def fetch_boss_export(enc, difficulty, cache_hours):
         return None
     out = {str(name).lower(): _export_spec_to_reports(spec)
            for name, spec in (specs or {}).items()}
-    # Logs STANDARD (kills d'un raid moyen, rangs 500 et suivants du
-    # classement de vitesse) : variantes en plus des top logs. Un service
+    # Logs STANDARD (tranche standard : rangs 400 a 410 du classement de
+    # chaque spe) : variantes en plus des top logs. Un service
     # trop ancien ignore `kind` et renverrait les top logs : sa reponse doit
     # porter kind = "standard", sinon rien n'est ajoute.
     if EXPORT_STANDARD:
@@ -1119,7 +1163,7 @@ def fetch_boss_export(enc, difficulty, cache_hours):
                             cache_hours)
         if ok and isinstance(std, dict) and std.get("kind") == "standard":
             for name, spec in (std.get("specs") or {}).items():
-                # Dans l'ordre des kills (rang 500, 501...) : build_toplogs
+                # Dans l'ordre des rangs (400, 401...) : build_toplogs
                 # garde les PERSONAL_LOGS premiers de chaque difficulte.
                 reports = _export_spec_to_reports(
                     {"logs": (spec or {}).get("logs") or []}, consensus=False)["reports"]
@@ -1227,16 +1271,41 @@ RAID_BY_ENCOUNTER = {
 }
 
 
+_RE_SEASON_NAME = re.compile(r"^\s*(.*?)\s*(?:season|saison)\s*(\d+)\b", re.I)
+
+
+def season_from_name(name):
+    """("Midnight", 3) pour "Midnight Season 3", nom d'une saison du
+    config.yaml du service ; (None, None) si le nom ne porte pas de numero."""
+    m = _RE_SEASON_NAME.match(name or "")
+    if not m:
+        return None, None
+    return re.sub(r"[^A-Za-z0-9]", "", m.group(1)) or None, int(m.group(2))
+
+
+def apply_current_season(current, expansion=None):
+    """Saison courante pour tout le run : CURRENT_SEASON (liste NSRT de la
+    saison) et NSRT_ALERT_DIRS (dossier EncounterAlerts/<Extension>S<n>)."""
+    global CURRENT_SEASON, NSRT_ALERT_DIRS
+    prefix = expansion or re.sub(r"S\d+$", "", NSRT_ALERT_DIRS[0])
+    NSRT_ALERT_DIRS = [f"{prefix}S{current}"]
+    CURRENT_SEASON = current
+
+
 def sync_seasons_from_site(args):
     """Saisons et raids selon Timeline ; renvoie la saison courante.
 
     /api/v1/seasons donne les saisons du service (son config.yaml), la
     courante marquee `current`, chacune avec ses raids et leurs boss. Le
-    NUMERO de saison vient toujours de SEASONS/RAID_NAMES, par nom de raid.
+    NUMERO de saison vient du nom de la saison chez le service (« Midnight
+    Season 3 » -> 3) ; a defaut, de SEASONS/RAID_NAMES par nom de raid.
+    Changer de saison = passer la nouvelle saison en `current` dans le
+    config.yaml du service, rien a modifier ici. Un raid ajoute en cours de
+    saison est range dans la saison du service qui le contient : il ne fait
+    jamais changer de saison.
 
-    Sans etat persistant : une zone non reconnue n'est pas devinee, elle est
-    juste signalee, a ajouter a la main dans les tables (on prefere un script
-    deterministe a un etat cache qui peut se perdre d'un poste a l'autre).
+    Les boss decouverts sont ajoutes a BOSSES plus tard, par
+    add_site_bosses, apres la synchro NSRT (dont les noms courts gagnent).
 
     /api/v1/new-raids liste les raids que le service a reperes chez Warcraft
     Logs sans encore les suivre : a ajouter a une saison de son config.yaml.
@@ -1257,18 +1326,22 @@ def sync_seasons_from_site(args):
 
     # Saison COURANTE du site : tous ses boss, y compris ceux d'un raid que
     # nos tables ne connaissent pas encore (contenu neuf de la saison). Autres
-    # saisons : seulement les raids connus de SEASONS, pour pouvoir ignorer
-    # leurs boss (ancien contenu).
+    # saisons : les raids dont on connait la saison (nom de saison numerote
+    # ou SEASONS), pour pouvoir ignorer leurs boss (ancien contenu).
     detected_seasons, unresolved = [], []
+    site_current, site_expansion = None, None
     for season in seasons:
         if not isinstance(season, dict):
             continue
         is_current = bool(season.get("current"))
+        expansion, season_no = season_from_name(season.get("name"))
+        if is_current and season_no:
+            site_current, site_expansion = season_no, expansion
         for raid in season.get("zones") or []:
             if not isinstance(raid, dict):
                 continue
             raid_name = (raid.get("name") or "").strip()
-            known = known_season_for_raid(raid_name) if raid_name else None
+            known = season_no or (known_season_for_raid(raid_name) if raid_name else None)
             if known is None and not is_current:
                 continue
             encounters = [e for e in (raid.get("encounters") or [])
@@ -1293,42 +1366,24 @@ def sync_seasons_from_site(args):
                 detected_seasons.append(known)
 
     if unresolved:
-        print(f"  [WARN] {len(unresolved)} raid(s) de la saison courante de WoW "
-              f"Timeline non reconnu(s) (nom absent de SEASONS/RAID_NAMES) :")
+        print(f"  [WARN] {len(unresolved)} raid(s) de la saison courante de "
+              f"Timeline sans numéro de saison (nom de saison sans « Season N » "
+              f"et raid absent de SEASONS/RAID_NAMES) :")
         for raid_name, n in unresolved:
             print(f"       - \"{raid_name}\" ({n} rencontre(s))")
-        print("       -> ses boss sont rangés dans la saison courante ; ajoute "
-              "son nom dans SEASONS et RAID_NAMES, puis relance.")
+        print("       -> ses boss sont rangés dans la saison courante.")
     if not SITE_CURRENT_ENCOUNTER_IDS:
         print("[WARN] Timeline n'annonce aucun boss en saison courante.")
 
-    # CHANGEMENT DE SAISON : uniquement par les raids CONNUS de SEASONS.
-    # Un raid inconnu (un raid ajoute en cours de saison, comme Kith'ix le
-    # 14 octobre) ne peut pas faire passer a la saison suivante. On change de
-    # saison en ajoutant a la main les raids de la nouvelle saison dans SEASONS.
-    current = args.current_season or max(detected_seasons, default=fallback)
-    print(f"  Saison courante utilisée : {current}")
-
-    # BOSSES : saison courante. Un boss d'un raid connu d'une AUTRE saison est
-    # ignore. Un boss d'un raid inconnu de la saison courante du site est du
-    # contenu neuf : il appartient a la saison courante.
-    discovered = old_season_skipped = 0
-    for enc_id, info in SITE_ENCOUNTERS.items():
-        if info["season"] is not None and info["season"] != current:
-            old_season_skipped += 1
-            continue
-        if info["slug"] and info["slug"] not in BOSSES:
-            BOSSES[info["slug"]] = (enc_id, info["name"])
-            discovered += 1
-            if info["season"] is None:
-                print(f"  [NOUVEAU] {info['name']} ({enc_id}), raid \"{info['raid']}\" "
-                      f"inconnu : rangé dans la saison courante ({current}).")
-    if discovered:
-        print(f"  {discovered} rencontre(s) de la saison courante découverte(s) "
-              f"sur Timeline et absente(s) de la table locale — ajoutées "
-              f"automatiquement.")
-    if old_season_skipped:
-        print(f"  {old_season_skipped} rencontre(s) d'anciennes saisons ignorée(s).")
+    # CHANGEMENT DE SAISON : la saison marquee `current` chez le service, par
+    # son numero (« Midnight Season 3 »). A defaut de numero, les raids
+    # CONNUS de SEASONS. Un raid ajoute en cours de saison (Kith'ix le 14
+    # octobre) est dans la saison courante du service : pas de changement.
+    current = (args.current_season or site_current
+               or max(detected_seasons, default=fallback))
+    apply_current_season(current, site_expansion)
+    print(f"  Saison courante utilisée : {current} "
+          f"(dossier NSRT : {', '.join(NSRT_ALERT_DIRS)})")
 
     # Raids repérés par le service chez Warcraft Logs, pas encore collectés.
     new_raids, ok = api_fetch(f"{TIMELINE_API}/v1/new-raids", args.cache_hours)
@@ -1340,6 +1395,36 @@ def sync_seasons_from_site(args):
               f"repéré par Timeline mais pas encore collecté — l'ajouter à "
               f"une saison dans le config.yaml du service.")
     return current
+
+
+def add_site_bosses(current):
+    """Ajoute a BOSSES les boss de la saison courante servis par Timeline et
+    absents de la table (nouveaux boss, nouvelle saison). Appele APRES
+    sync_bosses_from_nsrt : pour un boss connu des deux, le nom NSRT reste
+    celui des fichiers (canonical_boss_name)."""
+    # Un boss d'une AUTRE saison est ignore. Un boss sans saison connue,
+    # servi en saison courante par le site, est du contenu neuf : saison
+    # courante.
+    known_ids = {enc for enc, _ in BOSSES.values()}
+    discovered = old_season_skipped = 0
+    for enc_id, info in SITE_ENCOUNTERS.items():
+        if info["season"] is not None and info["season"] != current:
+            old_season_skipped += 1
+            continue
+        if (info["slug"] and enc_id not in known_ids
+                and info["slug"] not in BOSSES):
+            BOSSES[info["slug"]] = (enc_id, info["name"])
+            known_ids.add(enc_id)
+            discovered += 1
+            if info["season"] is None:
+                print(f"  [NOUVEAU] {info['name']} ({enc_id}), raid \"{info['raid']}\" "
+                      f"inconnu : rangé dans la saison courante ({current}).")
+    if discovered:
+        print(f"  {discovered} rencontre(s) de la saison courante découverte(s) "
+              f"sur Timeline et absente(s) de la table locale — ajoutées "
+              f"automatiquement.")
+    if old_season_skipped:
+        print(f"  {old_season_skipped} rencontre(s) d'anciennes saisons ignorée(s).")
 
 
 NSRT_CURRENT_ENCOUNTER_IDS = set()  # rempli par sync_bosses_from_nsrt()
@@ -1886,7 +1971,7 @@ def _write_toplogs_boss_file(data_root, enc_id, plans, encounter_names):
                 lines.append("            {")
                 lines.append(f'                name = "{lua_escape(variant["name"])}",')
                 lines.append(f'                author = "{lua_escape(variant["author"])}",')
-                # Log standard (kills a partir du 500e rang en vitesse) :
+                # Log standard (rangs 400 a 410 du classement de la spe) :
                 # montre seulement en mode « Standard logs » de l'addon.
                 if variant.get("standard"):
                     lines.append("                standard = true,")
@@ -2113,7 +2198,10 @@ def build_toplogs(args):
                 # zone de l'API des top logs n'est qu'un repli, car il suit
                 # le decoupage de Warcraft Logs et peut couvrir plusieurs
                 # raids a la fois.
-                boss_raid = RAID_BY_ENCOUNTER.get(enc) or raid_name
+                # Boss neuf (absent de la table) : le raid que lui donne la
+                # saison du service, plus juste que la zone Warcraft Logs.
+                boss_raid = (RAID_BY_ENCOUNTER.get(enc)
+                             or (site or {}).get("raid") or raid_name)
                 boss_info[slug] = (enc, name, boss_raid, boss_season)
     if not boss_info:
         raise SourceBuildAborted(
@@ -2266,16 +2354,23 @@ def build_toplogs(args):
                 # Il vient en plus des --top logs, sans en prendre la place.
                 if source == "timeline" and not args.no_consensus:
                     selected += [(None, r) for r in (data or {}).get("extra_reports") or []]
-                # Logs STANDARD : joueurs de la spe dans les kills classes a
-                # partir du 500e rang en vitesse (fetch_boss_export), les
-                # PERSONAL_LOGS premiers. Marques `standard = true` : l'addon
-                # ne les montre qu'en mode « Standard logs ». Rang note
+                # Logs STANDARD : rangs 400 a 410 du classement de la spe
+                # (fetch_boss_export), les PERSONAL_LOGS premiers. Marques
+                # `standard = true` : l'addon ne les montre qu'en mode
+                # « Standard logs ». Rang note
                 # « S1 », « S2 » : ni short_fight_limit (leur duree est
                 # normale pour eux) ni les tables de phases et de deroulement
                 # du boss, calees sur les top logs.
                 std_n = PERSONAL_LOGS.get(used_difficulty, 3)
-                selected += [(f"S{i}", r) for i, r in enumerate(
-                    ((data or {}).get("standard_reports") or [])[:std_n], start=1)]
+                std_reports = (data or {}).get("standard_reports") or []
+                selected += [(f"S{i}", r) for i, r in enumerate(std_reports[:std_n], start=1)]
+                # « Plan standard » : les moments communs a la majorite des
+                # logs standard (tous, pas seulement les std_n affiches), en
+                # plus d'eux. Rang « SP » : variante standard, sans numero.
+                if source == "timeline" and not args.no_consensus and std_reports:
+                    plan_rep = standard_plan_report(std_reports)
+                    if plan_rep:
+                        selected.append(("SP", plan_rep))
                 for rank, report in selected:
                     standard = isinstance(rank, str)
                     try:
@@ -2414,7 +2509,9 @@ def build_toplogs(args):
                     # s'entremelent d'une phase a l'autre.
                     reminders.sort(key=lambda r: (r[2], r[0]))
                     pname = player.get("name") or "?"
-                    if standard:
+                    if standard and not rank[1:].isdigit():
+                        label = pname   # « Standard plan (N logs) »
+                    elif standard:
                         label = f"Standard #{rank[1:]} : {pname}"
                     else:
                         label = f"Top #{rank} : {pname}" if rank else pname
@@ -2804,12 +2901,13 @@ RAIDCD_WINDOW_MS = 10_000
 # n°1 tel quel (meme chose quand un seul kill est lisible).
 RAIDCD_FALLBACK_SHARE = 0.5
 # Plans « Standard » : ceux d'un raid MOYEN, a cote des plans des meilleurs.
-# Timeline sert les kills classes a partir du 500e rang en vitesse
-# (`?kind=standard`, 10 kills, rangs 500 a 509). Un CD est garde s'il tombe au meme moment
-# dans au moins RAIDCD_STANDARD_SHARE des kills lus (40 % : 4 kills sur 10),
+# Timeline sert les kills classes aux rangs 400 a 410 en vitesse
+# (`?kind=standard`, 11 kills ; moins de kills classes : les derniers du
+# classement). Un CD est garde s'il tombe au meme moment
+# dans au moins RAIDCD_STANDARD_SHARE des kills lus (40 % : 5 kills sur 11),
 # puis RAIDCD_STANDARD_RETRY_SHARE si cela en garde trop peu : des raids
 # moyens s'accordent moins que les meilleurs.
-RAIDCD_STANDARD_KILLS = 10
+RAIDCD_STANDARD_KILLS = 11
 RAIDCD_STANDARD_SHARE = 0.4
 RAIDCD_STANDARD_RETRY_SHARE = 0.25
 # Blocs ecrits dans chaque Data/RaidCD/<boss>.lua : (difficulte, type de kills).
@@ -3118,7 +3216,7 @@ def write_raidcd_files(args, hint_dir):
             # (ordre de preference du service, conserve par raidcd_fetch_site).
             top = kills[0]
             if standard:
-                # CALCUL MEDIAN sur les kills 500 a 509 : chaque CD garde est
+                # CALCUL MEDIAN sur les kills 400 a 410 : chaque CD garde est
                 # place au temps MEDIAN des kills qui l'utilisent a ce moment
                 # (raidcd_compare_kills), les phases a leur debut median, et
                 # la duree du plan est la duree mediane des kills.
@@ -3126,7 +3224,7 @@ def write_raidcd_files(args, hint_dir):
                 # RAIDCD_MIN_AGREE), puis une part plus basse si trop peu de
                 # CD passent. Reference : le nombre MEDIAN de CD par kill.
                 # Kill de repli : celui dont la duree est la plus proche de la
-                # mediane (le kill n°1, classe 500e, n'a rien de representatif).
+                # mediane (le kill n°1, classe 400e, n'a rien de representatif).
                 med = statistics.median(k["duration"] for k in kills)
                 top = min(kills, key=lambda k: abs(k["duration"] - med))
                 ref = statistics.median(len(k["casts"]) for k in kills)
@@ -3202,8 +3300,8 @@ def write_raidcd_files(args, hint_dir):
             "-- Plans Raid CD d'origine de ce boss : Heroique et Mythique, chacun en",
             f"-- deux versions : {RAIDCD_TOP_KILLS} kills Warcraft Logs les plus rapides "
             "(selection = \"fastest\"),",
-            f"-- et {RAIDCD_STANDARD_KILLS} kills d'un raid moyen, classes a partir du "
-            "500e rang (\"standard\",",
+            f"-- et {RAIDCD_STANDARD_KILLS} kills d'un raid moyen, classes aux rangs "
+            "400 a 410 (\"standard\",",
             "-- blocs HeroicStandard et MythicStandard).",
             f"-- Un CD est garde s'il tombe au meme moment (±{RAIDCD_TOLERANCE_MS // 1000} s) "
             f"dans au moins {RAIDCD_MIN_AGREE} kills",
@@ -3399,8 +3497,8 @@ def write_personal_curves(args, hint_dir):
         out = [
             "-- Généré par NSRTAutoReminders-build.py — ne pas éditer.",
             "-- Personal CD : courbe du joueur des top logs de chaque spé (Mythic,",
-            "-- Heroic) et des logs standard, kills classés à partir du 500e rang",
-            "-- en vitesse (MythicStandard, HeroicStandard).",
+            "-- Heroic) et des logs standard, rangs 400 à 410 du classement de la",
+            "-- spé (MythicStandard, HeroicStandard).",
             "-- kind = \"done\" : dégâts infligés (DPS) ; \"taken\" : dégâts subis (tanks).",
             "-- curve : un chiffre (0-9) par tranche de `step` secondes ; 9 = le pic.",
             "local ADDON_NAME, EP = ...",
@@ -4008,8 +4106,9 @@ SECURITE
     generation.add_argument(
         "--no-consensus", action="store_true",
         help=(
-            "Ne pas ajouter la variante « Plan consensus » fournie par NSRT "
-            "Timeline (moments communs a la majorite des top logs)."
+            "Ne pas ajouter les variantes « Plan consensus » (moments communs "
+            "a la majorite des top logs) et « Plan standard » (meme calcul "
+            "sur les logs standard) fournies par Timeline."
         ),
     )
     generation.add_argument(
@@ -4036,9 +4135,8 @@ SECURITE
     generation.add_argument(
         "--no-standard", action="store_true",
         help=(
-            "Ne pas ecrire les Standard logs (joueurs de la spe dans les "
-            "kills classes a partir du 500e rang en vitesse, export WoW "
-            "Timeline)."
+            "Ne pas ecrire les Standard logs ni le Plan standard (rangs "
+            "400 a 410 du classement de la spe, export Timeline)."
         ),
     )
     seasons = ap.add_argument_group("Saisons et donnees de l'addon")
@@ -4178,12 +4276,16 @@ SECURITE
 
     print("=== Préparation : boss connus (synchro NSRT) ===")
     migrate_lorrgs_layout(addon_root(args))
+    # Saison d'abord : la liste NSRT de la saison et son dossier
+    # EncounterAlerts en dependent (nouvelle saison sans rien modifier ici).
+    args.current_season = sync_seasons_from_site(args)
+    apply_current_season(args.current_season)
     sync_bosses_from_nsrt(offline=args.no_nsrt_fetch)
+    add_site_bosses(args.current_season)
     # Modele de phases charge ici, une fois pour tout le run : phase_model_for()
     # lit ensuite le cache memorise, et --no-nsrt-fetch est donc respecte par
     # tous ses appels sans avoir a le propager partout.
     nsrt_phase_models(offline=args.no_nsrt_fetch)
-    args.current_season = sync_seasons_from_site(args)
     cross_check_site_nsrt(args)
     if args.seasons_only:
         print("\nLecture des raids et saisons terminée.")

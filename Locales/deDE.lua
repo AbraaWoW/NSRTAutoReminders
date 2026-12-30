@@ -149,6 +149,7 @@ do
     L["Raid CD plan"] = "Raid-CD-Plan"
     L["Raid CD plan (standard raid)"] = "Raid-CD-Plan (Standard-Raid)"
     L["Standard raid #%d: %s"] = "Standard-Raid #%d: %s"
+    L["Standard plan (%d logs)"] = "Standardplan (%d Logs)"
     L["Top logs"] = "Top-Logs"
     L["Standard logs"] = "Standard-Logs"
     L["No Standard logs yet"] = "Noch keine Standard-Logs"

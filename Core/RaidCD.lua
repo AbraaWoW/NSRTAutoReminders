@@ -76,10 +76,20 @@ local function CopyRaids(src)
     return out
 end
 
+-- Saison courante d'apres les raids generes (marques `current`) : suit une
+-- nouvelle saison sans modifier ce fichier. 2 si aucun raid n'est marque.
+local function CurrentSeasonOf(raids)
+    local s = 0
+    for _, raid in ipairs(raids or {}) do
+        if raid.current and (raid.season or 0) > s then s = raid.season end
+    end
+    return s > 0 and s or nil
+end
+
 local def = {
     id = SOURCE_ID,
     GeneratedAt = "2026-12-14",
-    CurrentSeason = 2,
+    CurrentSeason = CurrentSeasonOf(EP.TimelineRaid) or 2,
     Raid = CopyRaids(EP.TimelineRaid),
     EncounterNames = EP.TimelineEncounterNames or {},
     Plans = {},

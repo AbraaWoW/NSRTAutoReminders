@@ -149,6 +149,7 @@ do
     L["Raid CD plan"] = "План рейдовых КД"
     L["Raid CD plan (standard raid)"] = "План рейдовых КД (обычный рейд)"
     L["Standard raid #%d: %s"] = "Обычный рейд #%d: %s"
+    L["Standard plan (%d logs)"] = "Обычный план (%d логов)"
     L["Top logs"] = "Лучшие логи"
     L["Standard logs"] = "Обычные логи"
     L["No Standard logs yet"] = "Обычных логов пока нет"

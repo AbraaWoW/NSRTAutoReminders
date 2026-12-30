@@ -149,6 +149,7 @@ do
     L["Raid CD plan"] = "Plan de CD de banda"
     L["Raid CD plan (standard raid)"] = "Plan de CD de banda (banda estándar)"
     L["Standard raid #%d: %s"] = "Banda estándar #%d: %s"
+    L["Standard plan (%d logs)"] = "Plan estándar (%d registros)"
     L["Top logs"] = "Mejores registros"
     L["Standard logs"] = "Registros estándar"
     L["No Standard logs yet"] = "Aún sin registros estándar"

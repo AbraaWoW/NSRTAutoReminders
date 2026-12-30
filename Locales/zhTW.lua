@@ -149,6 +149,7 @@ do
     L["Raid CD plan"] = "團隊減傷方案"
     L["Raid CD plan (standard raid)"] = "團隊減傷方案（一般團隊）"
     L["Standard raid #%d: %s"] = "一般團隊 #%d：%s"
+    L["Standard plan (%d logs)"] = "一般計畫（%d 筆紀錄）"
     L["Top logs"] = "頂尖紀錄"
     L["Standard logs"] = "一般紀錄"
     L["No Standard logs yet"] = "尚無一般紀錄"
