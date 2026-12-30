@@ -1,12 +1,12 @@
 -- Généré par NSRTAutoReminders-build.py — ne pas éditer.
 local ADDON_NAME, EP = ...
-EP.WowTimelinePlans = EP.WowTimelinePlans or {}
-EP.WowTimelinePlans[3513] = { -- Kith'ix
+EP.TimelinePlans = EP.TimelinePlans or {}
+EP.TimelinePlans[3513] = { -- Kith'ix
     ["Mythic"] = {
         [62] = {
             {
                 name = "Top #1 : Shoemaker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [2] = 261 },
                 reminders = {
@@ -36,7 +36,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Xiffy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0, [2] = 255 },
                 reminders = {
@@ -66,7 +66,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Neverr",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0, [2] = 252 },
                 reminders = {
@@ -105,7 +105,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Konradm",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 278,
                 phaseStarts = { [1] = 0, [2] = 242 },
                 reminders = {
@@ -139,7 +139,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : 魏琦琦",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [2] = 255 },
                 reminders = {
@@ -169,7 +169,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0, [2] = 257 },
                 reminders = {
@@ -201,7 +201,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [63] = {
             {
                 name = "Top #1 : Padflash",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0, [2] = 257 },
                 reminders = {
@@ -241,7 +241,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Shimon",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0, [2] = 261 },
                 reminders = {
@@ -270,7 +270,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Ashslash",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 257 },
                 reminders = {
@@ -308,7 +308,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Blockwiz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 262 },
                 reminders = {
@@ -342,7 +342,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 4)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0, [2] = 259 },
                 reminders = {
@@ -369,7 +369,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [64] = {
             {
                 name = "Top #1 : Choechoi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 252 },
                 reminders = {
@@ -406,7 +406,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Zhenglanxin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 308,
                 phaseStarts = { [1] = 0, [2] = 260 },
                 reminders = {
@@ -452,7 +452,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Frostdomain",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0, [2] = 239 },
                 reminders = {
@@ -487,7 +487,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Agitateur",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 313,
                 phaseStarts = { [1] = 0, [2] = 253 },
                 reminders = {
@@ -536,7 +536,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : 泡茉",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 318,
                 phaseStarts = { [1] = 0, [2] = 261 },
                 reminders = {
@@ -574,7 +574,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 7)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 308,
                 phaseStarts = { [1] = 0, [2] = 253 },
                 reminders = {
@@ -606,7 +606,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [65] = {
             {
                 name = "Top #1 : 缈缈丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 288,
                 phaseStarts = { [1] = 0, [2] = 247 },
                 reminders = {
@@ -659,7 +659,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 渺渺丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [2] = 249 },
                 reminders = {
@@ -711,7 +711,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Hopè",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 328,
                 phaseStarts = { [1] = 0, [2] = 269 },
                 reminders = {
@@ -774,7 +774,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : 緲緲丨",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 302,
                 phaseStarts = { [1] = 0, [2] = 264 },
                 reminders = {
@@ -826,7 +826,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Nostpala",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0, [2] = 251 },
                 reminders = {
@@ -891,7 +891,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [2] = 260 },
                 reminders = {
@@ -933,7 +933,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [66] = {
             {
                 name = "Top #1 : Domideus",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0, [2] = 252 },
                 reminders = {
@@ -984,7 +984,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 분홍파프리카",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0, [2] = 234 },
                 reminders = {
@@ -1034,7 +1034,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Dreamwithyou",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 280,
                 phaseStarts = { [1] = 0, [2] = 241 },
                 reminders = {
@@ -1078,7 +1078,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : 爱丽絲菲儿",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 258 },
                 reminders = {
@@ -1120,7 +1120,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Holyvi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 257 },
                 reminders = {
@@ -1168,7 +1168,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0, [2] = 257 },
                 reminders = {
@@ -1209,7 +1209,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [70] = {
             {
                 name = "Top #1 : 徐小白丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 312,
                 phaseStarts = { [1] = 0, [2] = 261 },
                 reminders = {
@@ -1258,7 +1258,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Yenvenger",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [2] = 260 },
                 reminders = {
@@ -1312,7 +1312,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Erxicn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [2] = 255 },
                 reminders = {
@@ -1357,7 +1357,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : 司马鞭",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 314,
                 phaseStarts = { [1] = 0, [2] = 260 },
                 reminders = {
@@ -1413,7 +1413,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Fiercee",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0, [2] = 258 },
                 reminders = {
@@ -1462,7 +1462,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 299,
                 phaseStarts = { [1] = 0, [2] = 258 },
                 reminders = {
@@ -1510,7 +1510,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [71] = {
             {
                 name = "Top #1 : Белегард",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 312,
                 phaseStarts = { [1] = 0, [2] = 258 },
                 reminders = {
@@ -1585,7 +1585,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Cheeklord",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 322,
                 phaseStarts = { [1] = 0, [2] = 264 },
                 reminders = {
@@ -1656,7 +1656,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : 巃丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0, [2] = 253 },
                 reminders = {
@@ -1726,7 +1726,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : 칼날비올라프",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0, [2] = 250 },
                 reminders = {
@@ -1787,7 +1787,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Mjtwarrior",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 299,
                 phaseStarts = { [1] = 0, [2] = 258 },
                 reminders = {
@@ -1846,7 +1846,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 297,
                 phaseStarts = { [1] = 0, [2] = 254 },
                 reminders = {
@@ -1889,7 +1889,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [72] = {
             {
                 name = "Top #1 : Eroka",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [2] = 233 },
                 reminders = {
@@ -1942,7 +1942,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Naxxio",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 278,
                 phaseStarts = { [1] = 0, [2] = 242 },
                 reminders = {
@@ -2012,7 +2012,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Rampagebonk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 328,
                 phaseStarts = { [1] = 0, [2] = 265 },
                 reminders = {
@@ -2099,7 +2099,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : 赵襄儿",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0, [2] = 267 },
                 reminders = {
@@ -2138,7 +2138,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Chideki",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 326,
                 phaseStarts = { [1] = 0, [2] = 268 },
                 reminders = {
@@ -2205,7 +2205,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 19)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [2] = 259 },
                 reminders = {
@@ -2252,7 +2252,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [73] = {
             {
                 name = "Top #1 : Slaintroyard",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0, [2] = 265 },
                 reminders = {
@@ -2326,7 +2326,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 盲怒",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [2] = 253 },
                 reminders = {
@@ -2400,7 +2400,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Dratak",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 241 },
                 reminders = {
@@ -2488,7 +2488,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Jaés",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0, [2] = 257 },
                 reminders = {
@@ -2572,7 +2572,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Sense",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0, [2] = 258 },
                 reminders = {
@@ -2657,7 +2657,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 17)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 303,
                 phaseStarts = { [1] = 0, [2] = 257 },
                 reminders = {
@@ -2709,7 +2709,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [102] = {
             {
                 name = "Top #1 : Scalyskin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 285,
                 phaseStarts = { [1] = 0, [2] = 237 },
                 reminders = {
@@ -2761,7 +2761,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Iamthetrain",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 241 },
                 reminders = {
@@ -2808,7 +2808,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : 펩시짱",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 280,
                 phaseStarts = { [1] = 0, [2] = 246 },
                 reminders = {
@@ -2852,7 +2852,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Faunuis",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0, [2] = 254 },
                 reminders = {
@@ -2898,7 +2898,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Dwilkz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0, [2] = 234 },
                 reminders = {
@@ -2946,7 +2946,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0, [2] = 253 },
                 reminders = {
@@ -2975,7 +2975,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [103] = {
             {
                 name = "Top #1 : Demonkingsam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [2] = 251 },
                 reminders = {
@@ -3027,7 +3027,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Palebeam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0, [2] = 256 },
                 reminders = {
@@ -3081,7 +3081,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Turbogronil",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0, [2] = 256 },
                 reminders = {
@@ -3139,7 +3139,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Rior",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0, [2] = 257 },
                 reminders = {
@@ -3195,7 +3195,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Lyrilusc",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0, [2] = 250 },
                 reminders = {
@@ -3241,7 +3241,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 6)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0, [2] = 256 },
                 reminders = {
@@ -3290,7 +3290,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [104] = {
             {
                 name = "Top #1 : Vismarck",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0, [2] = 259 },
                 reminders = {
@@ -3368,7 +3368,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Quva",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 247 },
                 reminders = {
@@ -3442,7 +3442,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : 오렌지파프리카",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0, [2] = 246 },
                 reminders = {
@@ -3524,7 +3524,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Pumps",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 308,
                 phaseStarts = { [1] = 0, [2] = 263 },
                 reminders = {
@@ -3605,7 +3605,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Vividrd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0, [2] = 259 },
                 reminders = {
@@ -3688,7 +3688,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 27)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0, [2] = 258 },
                 reminders = {
@@ -3734,7 +3734,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [105] = {
             {
                 name = "Top #1 : 壹畝良田",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 323,
                 phaseStarts = { [1] = 0, [2] = 267 },
                 reminders = {
@@ -3766,7 +3766,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Frozennine",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0, [2] = 261 },
                 reminders = {
@@ -3807,7 +3807,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : 小和尚一",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 251 },
                 reminders = {
@@ -3847,7 +3847,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Ninjaristic",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 257 },
                 reminders = {
@@ -3884,7 +3884,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Frozensix",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0, [2] = 255 },
                 reminders = {
@@ -3928,7 +3928,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0, [2] = 261 },
                 reminders = {
@@ -3964,7 +3964,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [250] = {
             {
                 name = "Top #1 : Фэксорка",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0, [2] = 253 },
                 reminders = {
@@ -4007,7 +4007,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 논논죽기",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 302,
                 phaseStarts = { [1] = 0, [2] = 258 },
                 reminders = {
@@ -4063,7 +4063,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : 천사혜오니",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 302,
                 phaseStarts = { [1] = 0, [2] = 259 },
                 reminders = {
@@ -4101,7 +4101,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : 海肆梦沉",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0, [2] = 253 },
                 reminders = {
@@ -4154,7 +4154,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Rivendellol",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0, [2] = 243 },
                 reminders = {
@@ -4204,7 +4204,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 256 },
                 reminders = {
@@ -4247,7 +4247,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [251] = {
             {
                 name = "Top #1 : Cosmickaguya",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0, [2] = 247 },
                 reminders = {
@@ -4309,7 +4309,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 최졍우",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 302,
                 phaseStarts = { [1] = 0, [2] = 258 },
                 reminders = {
@@ -4369,7 +4369,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : 艾卢死骑",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0, [2] = 265 },
                 reminders = {
@@ -4424,7 +4424,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : 쿠와아아앙",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 302,
                 phaseStarts = { [1] = 0, [2] = 259 },
                 reminders = {
@@ -4485,7 +4485,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Stinkguy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [2] = 260 },
                 reminders = {
@@ -4545,7 +4545,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 256 },
                 reminders = {
@@ -4601,7 +4601,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [252] = {
             {
                 name = "Top #1 : 紅袖添香灬",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 318,
                 phaseStarts = { [1] = 0, [2] = 261 },
                 reminders = {
@@ -4655,7 +4655,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Zzdk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 297,
                 phaseStarts = { [1] = 0, [2] = 256 },
                 reminders = {
@@ -4708,7 +4708,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Zetalive",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0, [2] = 266 },
                 reminders = {
@@ -4755,7 +4755,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : 부정은장식",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0, [2] = 256 },
                 reminders = {
@@ -4804,7 +4804,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Kayzerdk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 303,
                 phaseStarts = { [1] = 0, [2] = 258 },
                 reminders = {
@@ -4854,7 +4854,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0, [2] = 258 },
                 reminders = {
@@ -4895,7 +4895,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [253] = {
             {
                 name = "Top #1 : 티모냥꾼",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 303,
                 phaseStarts = { [1] = 0, [2] = 259 },
                 reminders = {
@@ -4928,7 +4928,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 劣人奇",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0, [2] = 261 },
                 reminders = {
@@ -4968,7 +4968,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : 击靶高手",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [2] = 250 },
                 reminders = {
@@ -5005,7 +5005,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Luumu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0, [2] = 264 },
                 reminders = {
@@ -5043,7 +5043,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Блессито",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 303,
                 phaseStarts = { [1] = 0, [2] = 259 },
                 reminders = {
@@ -5083,7 +5083,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 303,
                 phaseStarts = { [1] = 0, [2] = 259 },
                 reminders = {
@@ -5110,7 +5110,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [254] = {
             {
                 name = "Top #1 : 파개왕태우스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0, [2] = 226 },
                 reminders = {
@@ -5162,7 +5162,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 陈年风褛",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0, [2] = 252 },
                 reminders = {
@@ -5215,7 +5215,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Taewoos",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [2] = 254 },
                 reminders = {
@@ -5275,7 +5275,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Kimtaewoo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0, [2] = 247 },
                 reminders = {
@@ -5329,7 +5329,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Banshers",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 258 },
                 reminders = {
@@ -5380,7 +5380,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 253 },
                 reminders = {
@@ -5421,7 +5421,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [255] = {
             {
                 name = "Top #1 : Odyhunt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [2] = 233 },
                 reminders = {
@@ -5467,7 +5467,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Imnotanorc",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [2] = 256 },
                 reminders = {
@@ -5510,7 +5510,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Domestic",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 314,
                 phaseStarts = { [1] = 0, [2] = 267 },
                 reminders = {
@@ -5559,7 +5559,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Toughy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0, [2] = 261 },
                 reminders = {
@@ -5605,7 +5605,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Сэйджен",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [2] = 262 },
                 reminders = {
@@ -5654,7 +5654,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 7)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [2] = 258 },
                 reminders = {
@@ -5704,7 +5704,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [256] = {
             {
                 name = "Top #1 : 티에카",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0, [2] = 248 },
                 reminders = {
@@ -5748,7 +5748,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Looqp",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 253 },
                 reminders = {
@@ -5808,7 +5808,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : 素颜锡兰",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 251 },
                 reminders = {
@@ -5849,7 +5849,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Aski",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0, [2] = 238 },
                 reminders = {
@@ -5926,7 +5926,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : 你侬我侬",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 259 },
                 reminders = {
@@ -5968,7 +5968,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 12)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 297,
                 phaseStarts = { [1] = 0, [2] = 256 },
                 reminders = {
@@ -6003,7 +6003,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [257] = {
             {
                 name = "Top #1 : 暮予",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 314,
                 phaseStarts = { [1] = 0, [2] = 260 },
                 reminders = {
@@ -6040,7 +6040,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 丶鸽子四号",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0, [2] = 235 },
                 reminders = {
@@ -6078,7 +6078,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : 丶鸽纸五号",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 252 },
                 reminders = {
@@ -6116,7 +6116,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Featherbrain",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 313,
                 phaseStarts = { [1] = 0, [2] = 262 },
                 reminders = {
@@ -6161,7 +6161,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : 玄玄",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [2] = 250 },
                 reminders = {
@@ -6190,7 +6190,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [2] = 258 },
                 reminders = {
@@ -6226,7 +6226,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [258] = {
             {
                 name = "Top #1 : 圆敏丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0, [2] = 253 },
                 reminders = {
@@ -6257,7 +6257,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 박근수",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0, [2] = 226 },
                 reminders = {
@@ -6288,7 +6288,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Wolverknight",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 303,
                 phaseStarts = { [1] = 0, [2] = 253 },
                 reminders = {
@@ -6324,7 +6324,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Lerepope",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0, [2] = 247 },
                 reminders = {
@@ -6370,7 +6370,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Snowgigarat",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0, [2] = 234 },
                 reminders = {
@@ -6405,7 +6405,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 254 },
                 reminders = {
@@ -6440,7 +6440,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [259] = {
             {
                 name = "Top #1 : Sap",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0, [2] = 250 },
                 reminders = {
@@ -6478,7 +6478,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 抠脚贼",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0, [2] = 261 },
                 reminders = {
@@ -6531,7 +6531,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Quercustab",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0, [2] = 268 },
                 reminders = {
@@ -6576,7 +6576,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : 丶秘奥闪光",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 286,
                 phaseStarts = { [1] = 0, [2] = 253 },
                 reminders = {
@@ -6605,7 +6605,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Stabzemq",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0, [2] = 242 },
                 reminders = {
@@ -6638,7 +6638,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 299,
                 phaseStarts = { [1] = 0, [2] = 257 },
                 reminders = {
@@ -6678,7 +6678,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [260] = {
             {
                 name = "Top #1 : Mkflurry",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0, [2] = 257 },
                 reminders = {
@@ -6731,7 +6731,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Loktark",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0, [2] = 254 },
                 reminders = {
@@ -6786,7 +6786,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [261] = {
             {
                 name = "Top #1 : 無上流沙丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0, [2] = 243 },
                 reminders = {
@@ -6854,7 +6854,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Maluna",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0, [2] = 258 },
                 reminders = {
@@ -6924,7 +6924,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : 抖音老妖魔獣",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 299,
                 phaseStarts = { [1] = 0, [2] = 258 },
                 reminders = {
@@ -6999,7 +6999,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : 왕도둑민우",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0, [2] = 226 },
                 reminders = {
@@ -7067,7 +7067,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : 小悔小悔",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 314,
                 phaseStarts = { [1] = 0, [2] = 256 },
                 reminders = {
@@ -7145,7 +7145,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 302,
                 phaseStarts = { [1] = 0, [2] = 257 },
                 reminders = {
@@ -7187,7 +7187,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [262] = {
             {
                 name = "Top #1 : 熊小包丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 303,
                 phaseStarts = { [1] = 0, [2] = 259 },
                 reminders = {
@@ -7227,7 +7227,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Gfoo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [2] = 261 },
                 reminders = {
@@ -7271,7 +7271,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : 污橙萨",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0, [2] = 250 },
                 reminders = {
@@ -7316,7 +7316,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Петко",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [2] = 257 },
                 reminders = {
@@ -7366,7 +7366,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : 小奈电下",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 259 },
                 reminders = {
@@ -7412,7 +7412,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 302,
                 phaseStarts = { [1] = 0, [2] = 258 },
                 reminders = {
@@ -7449,7 +7449,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [263] = {
             {
                 name = "Top #1 : Zorthar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [2] = 233 },
                 reminders = {
@@ -7483,7 +7483,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Boags",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [2] = 251 },
                 reminders = {
@@ -7510,7 +7510,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Decoyy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0, [2] = 242 },
                 reminders = {
@@ -7541,7 +7541,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Toorup",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0, [2] = 257 },
                 reminders = {
@@ -7572,7 +7572,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Bigtidihou",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [2] = 268 },
                 reminders = {
@@ -7601,7 +7601,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0, [2] = 259 },
                 reminders = {
@@ -7628,7 +7628,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [264] = {
             {
                 name = "Top #1 : Meowtide",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 308,
                 phaseStarts = { [1] = 0, [2] = 268 },
                 reminders = {
@@ -7696,7 +7696,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Kehkdublju",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0, [2] = 251 },
                 reminders = {
@@ -7758,7 +7758,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Xhottie",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 322,
                 phaseStarts = { [1] = 0, [2] = 264 },
                 reminders = {
@@ -7818,7 +7818,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : 슈슈팡",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 297,
                 phaseStarts = { [1] = 0, [2] = 256 },
                 reminders = {
@@ -7873,7 +7873,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : 갓마에",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [2] = 253 },
                 reminders = {
@@ -7927,7 +7927,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 303,
                 phaseStarts = { [1] = 0, [2] = 256 },
                 reminders = {
@@ -7970,7 +7970,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [265] = {
             {
                 name = "Top #1 : Darkenedlife",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0, [2] = 265 },
                 reminders = {
@@ -8029,7 +8029,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Zhocksy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0, [2] = 257 },
                 reminders = {
@@ -8088,7 +8088,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : 诉说无言",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 286,
                 phaseStarts = { [1] = 0, [2] = 253 },
                 reminders = {
@@ -8138,7 +8138,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Guapikun",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 258 },
                 reminders = {
@@ -8192,7 +8192,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Qiaoqi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0, [2] = 264 },
                 reminders = {
@@ -8248,7 +8248,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 303,
                 phaseStarts = { [1] = 0, [2] = 257 },
                 reminders = {
@@ -8289,7 +8289,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [266] = {
             {
                 name = "Top #1 : 嘤嘤蘑菇",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [2] = 250 },
                 reminders = {
@@ -8362,7 +8362,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Babybrain",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 322,
                 phaseStarts = { [1] = 0, [2] = 264 },
                 reminders = {
@@ -8461,7 +8461,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : 닭콤",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [2] = 254 },
                 reminders = {
@@ -8539,7 +8539,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Eredinn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 297,
                 phaseStarts = { [1] = 0, [2] = 258 },
                 reminders = {
@@ -8618,7 +8618,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : 御坂三号",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [2] = 257 },
                 reminders = {
@@ -8689,7 +8689,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 297,
                 phaseStarts = { [1] = 0, [2] = 256 },
                 reminders = {
@@ -8730,7 +8730,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [267] = {
             {
                 name = "Top #1 : 트롤여캐성기사",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0, [2] = 240 },
                 reminders = {
@@ -8774,7 +8774,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 기린목베개",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0, [2] = 259 },
                 reminders = {
@@ -8815,7 +8815,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : 藻菁菁",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [2] = 255 },
                 reminders = {
@@ -8854,7 +8854,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : 肉情腥羊术",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 257 },
                 reminders = {
@@ -8891,7 +8891,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : 극세사이불",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [2] = 254 },
                 reminders = {
@@ -8934,7 +8934,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 26)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0, [2] = 256 },
                 reminders = {
@@ -8973,7 +8973,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [268] = {
             {
                 name = "Top #1 : Sinzhu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 299,
                 phaseStarts = { [1] = 0, [2] = 260 },
                 reminders = {
@@ -9025,7 +9025,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 슬레인트로이어드",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0, [2] = 247 },
                 reminders = {
@@ -9077,7 +9077,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : 小太阳尬住了",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 258 },
                 reminders = {
@@ -9134,7 +9134,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : 小太阳不高兴",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 288,
                 phaseStarts = { [1] = 0, [2] = 247 },
                 reminders = {
@@ -9183,7 +9183,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : 泡芙圈圈丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 404,
                 phaseStarts = { [1] = 0, [2] = 360 },
                 reminders = {
@@ -9263,7 +9263,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 321,
                 phaseStarts = { [1] = 0, [2] = 267 },
                 reminders = {
@@ -9306,7 +9306,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [269] = {
             {
                 name = "Top #1 : 小浣熊干脆面",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0, [2] = 235 },
                 reminders = {
@@ -9351,7 +9351,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 兔蜜酱",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 259 },
                 reminders = {
@@ -9401,7 +9401,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Lebonpseudal",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0, [2] = 255 },
                 reminders = {
@@ -9454,7 +9454,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Aidan",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [2] = 256 },
                 reminders = {
@@ -9499,7 +9499,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Neyha",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 286,
                 phaseStarts = { [1] = 0, [2] = 241 },
                 reminders = {
@@ -9538,7 +9538,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0, [2] = 257 },
                 reminders = {
@@ -9579,7 +9579,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [270] = {
             {
                 name = "Top #1 : Seeneenee",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 317,
                 phaseStarts = { [1] = 0, [2] = 259 },
                 reminders = {
@@ -9630,7 +9630,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Rinmw",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0, [2] = 256 },
                 reminders = {
@@ -9674,7 +9674,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Rolypolie",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 241 },
                 reminders = {
@@ -9722,7 +9722,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Alemonk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [2] = 233 },
                 reminders = {
@@ -9783,7 +9783,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : 曹二僧",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 317,
                 phaseStarts = { [1] = 0, [2] = 267 },
                 reminders = {
@@ -9837,7 +9837,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 312,
                 phaseStarts = { [1] = 0, [2] = 264 },
                 reminders = {
@@ -9872,7 +9872,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [577] = {
             {
                 name = "Top #1 : Jmý",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 318,
                 phaseStarts = { [1] = 0, [2] = 261 },
                 reminders = {
@@ -9964,7 +9964,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Bobybigplays",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [2] = 233 },
                 reminders = {
@@ -10043,7 +10043,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Slawabeam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0, [2] = 256 },
                 reminders = {
@@ -10123,7 +10123,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Mortex",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0, [2] = 255 },
                 reminders = {
@@ -10208,7 +10208,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Buenastardes",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 313,
                 phaseStarts = { [1] = 0, [2] = 268 },
                 reminders = {
@@ -10292,7 +10292,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 255 },
                 reminders = {
@@ -10342,7 +10342,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [581] = {
             {
                 name = "Top #1 : Xkito",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [2] = 254 },
                 reminders = {
@@ -10396,7 +10396,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 보라파프리카",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0, [2] = 240 },
                 reminders = {
@@ -10458,7 +10458,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Avade",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 302,
                 phaseStarts = { [1] = 0, [2] = 263 },
                 reminders = {
@@ -10519,7 +10519,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Thanquiol",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0, [2] = 254 },
                 reminders = {
@@ -10567,7 +10567,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : 娱乐一",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [2] = 261 },
                 reminders = {
@@ -10622,7 +10622,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 13)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [2] = 261 },
                 reminders = {
@@ -10658,7 +10658,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [1467] = {
             {
                 name = "Top #1 : 星火龙",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [2] = 255 },
                 reminders = {
@@ -10727,7 +10727,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Gilgvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [2] = 256 },
                 reminders = {
@@ -10800,7 +10800,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Mythvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 247 },
                 reminders = {
@@ -10874,7 +10874,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Blueprínt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0, [2] = 257 },
                 reminders = {
@@ -10948,7 +10948,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Archimo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0, [2] = 250 },
                 reminders = {
@@ -11027,7 +11027,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0, [2] = 258 },
                 reminders = {
@@ -11057,7 +11057,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [1468] = {
             {
                 name = "Top #1 : 八狐桃",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0, [2] = 235 },
                 reminders = {
@@ -11104,7 +11104,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 九一朱宇涵",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 323,
                 phaseStarts = { [1] = 0, [2] = 266 },
                 reminders = {
@@ -11166,7 +11166,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : 루제기원",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 258 },
                 reminders = {
@@ -11226,7 +11226,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Ellipsism",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0, [2] = 253 },
                 reminders = {
@@ -11282,7 +11282,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Mingevoh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 320,
                 phaseStarts = { [1] = 0, [2] = 268 },
                 reminders = {
@@ -11338,7 +11338,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 258 },
                 reminders = {
@@ -11381,7 +11381,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [1473] = {
             {
                 name = "Top #1 : 영능턴종영능",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 252 },
                 reminders = {
@@ -11420,7 +11420,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Juravoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0, [2] = 256 },
                 reminders = {
@@ -11452,7 +11452,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Evook",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0, [2] = 261 },
                 reminders = {
@@ -11487,7 +11487,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Biefengwo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0, [2] = 247 },
                 reminders = {
@@ -11516,7 +11516,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Notnewmen",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0, [2] = 265 },
                 reminders = {
@@ -11552,7 +11552,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [2] = 256 },
                 reminders = {
@@ -11587,7 +11587,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [1480] = {
             {
                 name = "Top #1 : Cinderdh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 247 },
                 reminders = {
@@ -11645,7 +11645,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 风恋月光",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [2] = 255 },
                 reminders = {
@@ -11686,7 +11686,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Fatedh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 248 },
                 reminders = {
@@ -11738,7 +11738,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : 可爱鸭鸭",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 312,
                 phaseStarts = { [1] = 0, [2] = 261 },
                 reminders = {
@@ -11780,7 +11780,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : 아임레드",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0, [2] = 256 },
                 reminders = {
@@ -11816,7 +11816,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0, [2] = 255 },
                 reminders = {
@@ -11840,7 +11840,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [62] = {
             {
                 name = "Top #1 : 果冻加咖啡",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 251,
                 phaseStarts = { [1] = 0, [2] = 214 },
                 reminders = {
@@ -11865,7 +11865,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Ronblink",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 168,
                 phaseStarts = { [1] = 0, [2] = 146 },
                 reminders = {
@@ -11883,7 +11883,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : 艾米妮娅",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0, [2] = 219 },
                 reminders = {
@@ -11908,7 +11908,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : 高端技术",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 263 },
                 reminders = {
@@ -11937,7 +11937,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Londrina",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0, [2] = 188 },
                 reminders = {
@@ -11963,7 +11963,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0, [2] = 187 },
                 reminders = {
@@ -11990,7 +11990,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [63] = {
             {
                 name = "Top #1 : Padflash",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 216,
                 phaseStarts = { [1] = 0, [2] = 186 },
                 reminders = {
@@ -12015,7 +12015,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Pnztwo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 163,
                 phaseStarts = { [1] = 0, [2] = 140 },
                 reminders = {
@@ -12036,7 +12036,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Hrslkks",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 236,
                 phaseStarts = { [1] = 0, [2] = 198 },
                 reminders = {
@@ -12062,7 +12062,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Portalscroll",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 163,
                 phaseStarts = { [1] = 0, [2] = 140 },
                 reminders = {
@@ -12087,7 +12087,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Criix",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0, [2] = 181 },
                 reminders = {
@@ -12114,7 +12114,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0, [2] = 189 },
                 reminders = {
@@ -12136,7 +12136,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [64] = {
             {
                 name = "Top #1 : 居仔",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 212,
                 phaseStarts = { [1] = 0, [2] = 175 },
                 reminders = {
@@ -12162,7 +12162,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Iraeri",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 189,
                 phaseStarts = { [1] = 0, [2] = 160 },
                 reminders = {
@@ -12185,7 +12185,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Frostdomain",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 145,
                 phaseStarts = { [1] = 0, [2] = 121 },
                 reminders = {
@@ -12208,7 +12208,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Plamel",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 188,
                 phaseStarts = { [1] = 0, [2] = 154 },
                 reminders = {
@@ -12233,7 +12233,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : 部落炮艇火炮",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 193,
                 phaseStarts = { [1] = 0, [2] = 155 },
                 reminders = {
@@ -12257,7 +12257,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 202,
                 phaseStarts = { [1] = 0, [2] = 170 },
                 reminders = {
@@ -12275,7 +12275,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [65] = {
             {
                 name = "Top #1 : 灰烬残余",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0, [2] = 218 },
                 reminders = {
@@ -12335,7 +12335,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Sixsaywhen",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 228,
                 phaseStarts = { [1] = 0, [2] = 198 },
                 reminders = {
@@ -12381,7 +12381,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Mloll",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 373,
                 phaseStarts = { [1] = 0, [2] = 326 },
                 reminders = {
@@ -12457,7 +12457,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Nilssoñ",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 253,
                 phaseStarts = { [1] = 0, [2] = 220 },
                 reminders = {
@@ -12505,7 +12505,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Regentgødx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 239,
                 phaseStarts = { [1] = 0, [2] = 208 },
                 reminders = {
@@ -12555,7 +12555,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 253,
                 phaseStarts = { [1] = 0, [2] = 213 },
                 reminders = {
@@ -12588,7 +12588,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [66] = {
             {
                 name = "Top #1 : 圣眷在握",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 219,
                 phaseStarts = { [1] = 0, [2] = 186 },
                 reminders = {
@@ -12625,7 +12625,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Elnosso",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 201,
                 phaseStarts = { [1] = 0, [2] = 173 },
                 reminders = {
@@ -12648,7 +12648,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Relm",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 176,
                 phaseStarts = { [1] = 0, [2] = 134 },
                 reminders = {
@@ -12677,7 +12677,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Skylän",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 170,
                 phaseStarts = { [1] = 0, [2] = 146 },
                 reminders = {
@@ -12709,7 +12709,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Qjiun",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0, [2] = 173 },
                 reminders = {
@@ -12740,7 +12740,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0, [2] = 173 },
                 reminders = {
@@ -12776,7 +12776,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [70] = {
             {
                 name = "Top #1 : Xatihr",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 146,
                 phaseStarts = { [1] = 0, [2] = 127 },
                 reminders = {
@@ -12803,7 +12803,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Playingagame",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 177,
                 phaseStarts = { [1] = 0, [2] = 149 },
                 reminders = {
@@ -12832,7 +12832,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Vikk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 162,
                 phaseStarts = { [1] = 0, [2] = 139 },
                 reminders = {
@@ -12863,7 +12863,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : 坐窗观风",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [2] = 225 },
                 reminders = {
@@ -12905,7 +12905,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 169,
                 phaseStarts = { [1] = 0, [2] = 143 },
                 reminders = {
@@ -12941,7 +12941,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [71] = {
             {
                 name = "Top #1 : Melankolia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0, [2] = 169 },
                 reminders = {
@@ -12986,7 +12986,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Shamiwarr",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 192,
                 phaseStarts = { [1] = 0, [2] = 160 },
                 reminders = {
@@ -13025,7 +13025,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : 骷髅王大帝",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 254,
                 phaseStarts = { [1] = 0, [2] = 215 },
                 reminders = {
@@ -13077,7 +13077,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Nukew",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 199,
                 phaseStarts = { [1] = 0, [2] = 165 },
                 reminders = {
@@ -13126,7 +13126,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 206,
                 phaseStarts = { [1] = 0, [2] = 174 },
                 reminders = {
@@ -13159,7 +13159,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [72] = {
             {
                 name = "Top #1 : Alorani",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 173,
                 phaseStarts = { [1] = 0, [2] = 148 },
                 reminders = {
@@ -13209,7 +13209,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 主城保安队长",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0, [2] = 225 },
                 reminders = {
@@ -13266,7 +13266,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Chestaur",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0, [2] = 229 },
                 reminders = {
@@ -13320,7 +13320,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Kratos",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 248,
                 phaseStarts = { [1] = 0, [2] = 217 },
                 reminders = {
@@ -13369,7 +13369,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : 소드아트온라인",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 153,
                 phaseStarts = { [1] = 0, [2] = 131 },
                 reminders = {
@@ -13401,7 +13401,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 27)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 228,
                 phaseStarts = { [1] = 0, [2] = 198 },
                 reminders = {
@@ -13439,7 +13439,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [73] = {
             {
                 name = "Top #3 : Dratak",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 159,
                 phaseStarts = { [1] = 0, [2] = 136 },
                 reminders = {
@@ -13481,7 +13481,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Ertheldia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 189,
                 phaseStarts = { [1] = 0, [2] = 160 },
                 reminders = {
@@ -13539,7 +13539,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 26)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 228,
                 phaseStarts = { [1] = 0, [2] = 194 },
                 reminders = {
@@ -13576,7 +13576,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [102] = {
             {
                 name = "Top #1 : Scalyskin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 142,
                 phaseStarts = { [1] = 0, [2] = 120 },
                 reminders = {
@@ -13604,7 +13604,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Нехилятут",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 145,
                 phaseStarts = { [1] = 0, [2] = 121 },
                 reminders = {
@@ -13630,7 +13630,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Faunuis",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 149,
                 phaseStarts = { [1] = 0, [2] = 130 },
                 reminders = {
@@ -13655,7 +13655,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Keelasas",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 176,
                 phaseStarts = { [1] = 0, [2] = 146 },
                 reminders = {
@@ -13684,7 +13684,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Dwilkz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 169,
                 phaseStarts = { [1] = 0, [2] = 145 },
                 reminders = {
@@ -13714,7 +13714,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 166,
                 phaseStarts = { [1] = 0, [2] = 143 },
                 reminders = {
@@ -13739,7 +13739,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [103] = {
             {
                 name = "Top #1 : 一般不吃人",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 176,
                 phaseStarts = { [1] = 0, [2] = 147 },
                 reminders = {
@@ -13773,7 +13773,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Scaricat",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 191,
                 phaseStarts = { [1] = 0, [2] = 163 },
                 reminders = {
@@ -13804,7 +13804,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Rior",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0, [2] = 180 },
                 reminders = {
@@ -13846,7 +13846,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Turbogronil",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 157,
                 phaseStarts = { [1] = 0, [2] = 133 },
                 reminders = {
@@ -13876,7 +13876,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Palebeam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 151,
                 phaseStarts = { [1] = 0, [2] = 132 },
                 reminders = {
@@ -13906,7 +13906,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0, [2] = 171 },
                 reminders = {
@@ -13943,7 +13943,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [104] = {
             {
                 name = "Top #1 : Papamoony",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 195,
                 phaseStarts = { [1] = 0, [2] = 156 },
                 reminders = {
@@ -14000,7 +14000,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Thwash",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 147,
                 phaseStarts = { [1] = 0, [2] = 127 },
                 reminders = {
@@ -14048,7 +14048,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Denerocxd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0, [2] = 220 },
                 reminders = {
@@ -14115,7 +14115,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Onestepqtlol",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 166,
                 phaseStarts = { [1] = 0, [2] = 146 },
                 reminders = {
@@ -14164,7 +14164,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Eroteick",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 145,
                 phaseStarts = { [1] = 0, [2] = 123 },
                 reminders = {
@@ -14199,7 +14199,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 199,
                 phaseStarts = { [1] = 0, [2] = 165 },
                 reminders = {
@@ -14243,7 +14243,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [105] = {
             {
                 name = "Top #1 : Móby",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 244,
                 phaseStarts = { [1] = 0, [2] = 201 },
                 reminders = {
@@ -14271,7 +14271,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 枭熊猫丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 235,
                 phaseStarts = { [1] = 0, [2] = 202 },
                 reminders = {
@@ -14292,7 +14292,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Mumzee",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 231,
                 phaseStarts = { [1] = 0, [2] = 199 },
                 reminders = {
@@ -14322,7 +14322,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Boomdudu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 256,
                 phaseStarts = { [1] = 0, [2] = 213 },
                 reminders = {
@@ -14364,7 +14364,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Crayolaa",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 219,
                 phaseStarts = { [1] = 0, [2] = 181 },
                 reminders = {
@@ -14390,7 +14390,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 245,
                 phaseStarts = { [1] = 0, [2] = 209 },
                 reminders = {
@@ -14418,7 +14418,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [250] = {
             {
                 name = "Top #1 : Teickila",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 146,
                 phaseStarts = { [1] = 0, [2] = 127 },
                 reminders = {
@@ -14444,7 +14444,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 一念帝凯",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 350,
                 phaseStarts = { [1] = 0, [2] = 312 },
                 reminders = {
@@ -14486,7 +14486,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Minineil",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0, [2] = 173 },
                 reminders = {
@@ -14526,7 +14526,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Kevlarknight",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 187,
                 phaseStarts = { [1] = 0, [2] = 150 },
                 reminders = {
@@ -14562,7 +14562,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Devbezos",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 175,
                 phaseStarts = { [1] = 0, [2] = 148 },
                 reminders = {
@@ -14592,7 +14592,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 27)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0, [2] = 173 },
                 reminders = {
@@ -14621,7 +14621,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [251] = {
             {
                 name = "Top #1 : Mynoow",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 199,
                 phaseStarts = { [1] = 0, [2] = 165 },
                 reminders = {
@@ -14660,7 +14660,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 태연이",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0, [2] = 182 },
                 reminders = {
@@ -14699,7 +14699,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Submit",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 153,
                 phaseStarts = { [1] = 0, [2] = 131 },
                 reminders = {
@@ -14732,7 +14732,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Mjndrust",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 166,
                 phaseStarts = { [1] = 0, [2] = 146 },
                 reminders = {
@@ -14769,7 +14769,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : 风灬焰",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 206,
                 phaseStarts = { [1] = 0, [2] = 175 },
                 reminders = {
@@ -14813,7 +14813,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 203,
                 phaseStarts = { [1] = 0, [2] = 169 },
                 reminders = {
@@ -14853,7 +14853,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [252] = {
             {
                 name = "Top #1 : Ataxx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 202,
                 phaseStarts = { [1] = 0, [2] = 174 },
                 reminders = {
@@ -14887,7 +14887,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Remotey",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 180,
                 phaseStarts = { [1] = 0, [2] = 149 },
                 reminders = {
@@ -14916,7 +14916,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Drimdogg",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 152,
                 phaseStarts = { [1] = 0, [2] = 132 },
                 reminders = {
@@ -14939,7 +14939,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : David",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 205,
                 phaseStarts = { [1] = 0, [2] = 178 },
                 reminders = {
@@ -14977,7 +14977,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Nmmdecay",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 215,
                 phaseStarts = { [1] = 0, [2] = 189 },
                 reminders = {
@@ -15016,7 +15016,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 212,
                 phaseStarts = { [1] = 0, [2] = 179 },
                 reminders = {
@@ -15050,7 +15050,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [253] = {
             {
                 name = "Top #1 : Arhu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 198,
                 phaseStarts = { [1] = 0, [2] = 170 },
                 reminders = {
@@ -15076,7 +15076,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Гиреслав",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0, [2] = 180 },
                 reminders = {
@@ -15103,7 +15103,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Sannith",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 205,
                 phaseStarts = { [1] = 0, [2] = 176 },
                 reminders = {
@@ -15127,7 +15127,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : 개돼지닭",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 209,
                 phaseStarts = { [1] = 0, [2] = 179 },
                 reminders = {
@@ -15153,7 +15153,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Evvers",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 168,
                 phaseStarts = { [1] = 0, [2] = 141 },
                 reminders = {
@@ -15178,7 +15178,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 199,
                 phaseStarts = { [1] = 0, [2] = 169 },
                 reminders = {
@@ -15202,7 +15202,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [254] = {
             {
                 name = "Top #1 : Unfaíthfull",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 152,
                 phaseStarts = { [1] = 0, [2] = 131 },
                 reminders = {
@@ -15240,7 +15240,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Kierraa",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 142,
                 phaseStarts = { [1] = 0, [2] = 120 },
                 reminders = {
@@ -15272,7 +15272,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Qenjua",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 145,
                 phaseStarts = { [1] = 0, [2] = 123 },
                 reminders = {
@@ -15303,7 +15303,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Funkwarriors",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 147,
                 phaseStarts = { [1] = 0, [2] = 127 },
                 reminders = {
@@ -15333,7 +15333,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Crippa",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 164,
                 phaseStarts = { [1] = 0, [2] = 142 },
                 reminders = {
@@ -15367,7 +15367,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 26)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 164,
                 phaseStarts = { [1] = 0, [2] = 143 },
                 reminders = {
@@ -15398,7 +15398,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [255] = {
             {
                 name = "Top #2 : Leaku",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 186,
                 phaseStarts = { [1] = 0, [2] = 159 },
                 reminders = {
@@ -15428,7 +15428,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Handien",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 212,
                 phaseStarts = { [1] = 0, [2] = 187 },
                 reminders = {
@@ -15463,7 +15463,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Linelli",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 196,
                 phaseStarts = { [1] = 0, [2] = 148 },
                 reminders = {
@@ -15499,7 +15499,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Tozbek",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 169,
                 phaseStarts = { [1] = 0, [2] = 141 },
                 reminders = {
@@ -15537,7 +15537,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 212,
                 phaseStarts = { [1] = 0, [2] = 181 },
                 reminders = {
@@ -15570,7 +15570,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [256] = {
             {
                 name = "Top #1 : Vinramp",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 201,
                 phaseStarts = { [1] = 0, [2] = 165 },
                 reminders = {
@@ -15611,7 +15611,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Lavènt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0, [2] = 182 },
                 reminders = {
@@ -15661,7 +15661,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Brownpriest",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 206,
                 phaseStarts = { [1] = 0, [2] = 181 },
                 reminders = {
@@ -15694,7 +15694,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Elamine",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 188,
                 phaseStarts = { [1] = 0, [2] = 159 },
                 reminders = {
@@ -15734,7 +15734,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Mudinp",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 163,
                 phaseStarts = { [1] = 0, [2] = 140 },
                 reminders = {
@@ -15766,7 +15766,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 225,
                 phaseStarts = { [1] = 0, [2] = 193 },
                 reminders = {
@@ -15793,7 +15793,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [257] = {
             {
                 name = "Top #1 : 啸铁白猫",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [2] = 251 },
                 reminders = {
@@ -15815,7 +15815,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 南区第一深情",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0, [2] = 250 },
                 reminders = {
@@ -15847,7 +15847,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : 南区第三深情",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 254,
                 phaseStarts = { [1] = 0, [2] = 215 },
                 reminders = {
@@ -15882,7 +15882,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Foidslayer",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0, [2] = 227 },
                 reminders = {
@@ -15933,7 +15933,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Xevpriest",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 253 },
                 reminders = {
@@ -15966,7 +15966,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 27)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0, [2] = 223 },
                 reminders = {
@@ -15994,7 +15994,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [258] = {
             {
                 name = "Top #1 : Pepekz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 214,
                 phaseStarts = { [1] = 0, [2] = 179 },
                 reminders = {
@@ -16025,7 +16025,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Salmer",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 191,
                 phaseStarts = { [1] = 0, [2] = 161 },
                 reminders = {
@@ -16049,7 +16049,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Claime",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 203,
                 phaseStarts = { [1] = 0, [2] = 162 },
                 reminders = {
@@ -16080,7 +16080,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : 展开战术",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 219,
                 phaseStarts = { [1] = 0, [2] = 185 },
                 reminders = {
@@ -16100,7 +16100,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 177,
                 phaseStarts = { [1] = 0, [2] = 150 },
                 reminders = {
@@ -16126,7 +16126,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [259] = {
             {
                 name = "Top #1 : Ærri",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 151,
                 phaseStarts = { [1] = 0, [2] = 128 },
                 reminders = {
@@ -16148,7 +16148,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Shxrk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 180,
                 phaseStarts = { [1] = 0, [2] = 153 },
                 reminders = {
@@ -16172,7 +16172,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Needykitten",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 179,
                 phaseStarts = { [1] = 0, [2] = 151 },
                 reminders = {
@@ -16200,7 +16200,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : 롤캐익",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 191,
                 phaseStarts = { [1] = 0, [2] = 165 },
                 reminders = {
@@ -16227,7 +16227,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Bingusguppy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 189,
                 phaseStarts = { [1] = 0, [2] = 157 },
                 reminders = {
@@ -16260,7 +16260,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 177,
                 phaseStarts = { [1] = 0, [2] = 150 },
                 reminders = {
@@ -16286,7 +16286,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [260] = {
             {
                 name = "Top #1 : 행복포포얌",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 209,
                 phaseStarts = { [1] = 0, [2] = 179 },
                 reminders = {
@@ -16322,7 +16322,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Callmesmithy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 224,
                 phaseStarts = { [1] = 0, [2] = 194 },
                 reminders = {
@@ -16369,7 +16369,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Scoreboard",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0, [2] = 238 },
                 reminders = {
@@ -16416,7 +16416,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Dentge",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 182,
                 phaseStarts = { [1] = 0, [2] = 150 },
                 reminders = {
@@ -16452,7 +16452,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Ristarte",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 217,
                 phaseStarts = { [1] = 0, [2] = 189 },
                 reminders = {
@@ -16489,7 +16489,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0, [2] = 190 },
                 reminders = {
@@ -16518,7 +16518,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [261] = {
             {
                 name = "Top #1 : Speedamn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0, [2] = 176 },
                 reminders = {
@@ -16575,7 +16575,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : 这下坏了",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 219,
                 phaseStarts = { [1] = 0, [2] = 188 },
                 reminders = {
@@ -16625,7 +16625,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Zyrius",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 212,
                 phaseStarts = { [1] = 0, [2] = 194 },
                 reminders = {
@@ -16677,7 +16677,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Lastkhehe",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 199,
                 phaseStarts = { [1] = 0, [2] = 167 },
                 reminders = {
@@ -16727,7 +16727,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0, [2] = 178 },
                 reminders = {
@@ -16759,7 +16759,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [262] = {
             {
                 name = "Top #1 : 디스커버리",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 153,
                 phaseStarts = { [1] = 0, [2] = 131 },
                 reminders = {
@@ -16784,7 +16784,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Altuhimoskva",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 219,
                 phaseStarts = { [1] = 0, [2] = 191 },
                 reminders = {
@@ -16814,7 +16814,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Lexlou",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 164,
                 phaseStarts = { [1] = 0, [2] = 142 },
                 reminders = {
@@ -16841,7 +16841,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Magabronkel",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 212,
                 phaseStarts = { [1] = 0, [2] = 185 },
                 reminders = {
@@ -16870,7 +16870,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Damastius",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 150,
                 phaseStarts = { [1] = 0, [2] = 127 },
                 reminders = {
@@ -16897,7 +16897,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 196,
                 phaseStarts = { [1] = 0, [2] = 164 },
                 reminders = {
@@ -16925,7 +16925,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [263] = {
             {
                 name = "Top #2 : Idiotboy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 168,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16943,7 +16943,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Slyfastorm",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 195,
                 phaseStarts = { [1] = 0, [2] = 163 },
                 reminders = {
@@ -16963,7 +16963,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Mozghar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 172,
                 phaseStarts = { [1] = 0, [2] = 146 },
                 reminders = {
@@ -16985,7 +16985,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Burstempest",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 264,
                 phaseStarts = { [1] = 0, [2] = 217 },
                 reminders = {
@@ -17010,7 +17010,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 198,
                 phaseStarts = { [1] = 0, [2] = 163 },
                 reminders = {
@@ -17030,7 +17030,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [264] = {
             {
                 name = "Top #2 : Outpùt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 253,
                 phaseStarts = { [1] = 0, [2] = 212 },
                 reminders = {
@@ -17071,7 +17071,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Woogieblue",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 202,
                 phaseStarts = { [1] = 0, [2] = 164 },
                 reminders = {
@@ -17111,7 +17111,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : 小白丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 248,
                 phaseStarts = { [1] = 0, [2] = 211 },
                 reminders = {
@@ -17152,7 +17152,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Babyfur",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 221,
                 phaseStarts = { [1] = 0, [2] = 191 },
                 reminders = {
@@ -17192,7 +17192,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 248,
                 phaseStarts = { [1] = 0, [2] = 208 },
                 reminders = {
@@ -17221,7 +17221,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [265] = {
             {
                 name = "Top #2 : Nexil",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 156,
                 phaseStarts = { [1] = 0, [2] = 133 },
                 reminders = {
@@ -17249,7 +17249,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Mandalock",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 163,
                 phaseStarts = { [1] = 0, [2] = 139 },
                 reminders = {
@@ -17283,7 +17283,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Furquana",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 145,
                 phaseStarts = { [1] = 0, [2] = 121 },
                 reminders = {
@@ -17315,7 +17315,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Kuumaneko",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 174,
                 phaseStarts = { [1] = 0, [2] = 147 },
                 reminders = {
@@ -17345,7 +17345,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 27)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 183,
                 phaseStarts = { [1] = 0, [2] = 153 },
                 reminders = {
@@ -17375,7 +17375,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [266] = {
             {
                 name = "Top #1 : 일산구흑마법사",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 169,
                 phaseStarts = { [1] = 0, [2] = 141 },
                 reminders = {
@@ -17417,7 +17417,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Dobrota",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 189,
                 phaseStarts = { [1] = 0, [2] = 160 },
                 reminders = {
@@ -17469,7 +17469,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Deepdreizehn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 176,
                 phaseStarts = { [1] = 0, [2] = 146 },
                 reminders = {
@@ -17520,7 +17520,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Nyrolock",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 177,
                 phaseStarts = { [1] = 0, [2] = 152 },
                 reminders = {
@@ -17568,7 +17568,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Katori",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 178,
                 phaseStarts = { [1] = 0, [2] = 148 },
                 reminders = {
@@ -17622,7 +17622,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 181,
                 phaseStarts = { [1] = 0, [2] = 152 },
                 reminders = {
@@ -17659,7 +17659,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [267] = {
             {
                 name = "Top #1 : 오나의원영님",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 168,
                 phaseStarts = { [1] = 0, [2] = 142 },
                 reminders = {
@@ -17688,7 +17688,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 藻菁菁",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 219,
                 phaseStarts = { [1] = 0, [2] = 188 },
                 reminders = {
@@ -17724,7 +17724,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Pêntex",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 199,
                 phaseStarts = { [1] = 0, [2] = 165 },
                 reminders = {
@@ -17756,7 +17756,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Diivil",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 268,
                 phaseStarts = { [1] = 0, [2] = 216 },
                 reminders = {
@@ -17793,7 +17793,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Thaidakar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 179,
                 phaseStarts = { [1] = 0, [2] = 147 },
                 reminders = {
@@ -17828,7 +17828,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 226,
                 phaseStarts = { [1] = 0, [2] = 190 },
                 reminders = {
@@ -17862,7 +17862,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [268] = {
             {
                 name = "Top #1 : 装唐阴他一手",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 240,
                 phaseStarts = { [1] = 0, [2] = 207 },
                 reminders = {
@@ -17906,7 +17906,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Issabelle",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 237,
                 phaseStarts = { [1] = 0, [2] = 205 },
                 reminders = {
@@ -17952,7 +17952,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Paoapo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 187,
                 phaseStarts = { [1] = 0, [2] = 154 },
                 reminders = {
@@ -17985,7 +17985,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : 不说话装高手",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 250,
                 phaseStarts = { [1] = 0, [2] = 215 },
                 reminders = {
@@ -18028,7 +18028,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : 천신의행운",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 259,
                 phaseStarts = { [1] = 0, [2] = 207 },
                 reminders = {
@@ -18076,7 +18076,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 229,
                 phaseStarts = { [1] = 0, [2] = 193 },
                 reminders = {
@@ -18111,7 +18111,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [269] = {
             {
                 name = "Top #1 : 秘术冲拳",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0, [2] = 257 },
                 reminders = {
@@ -18162,7 +18162,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Turbopolsaww",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 149,
                 phaseStarts = { [1] = 0, [2] = 128 },
                 reminders = {
@@ -18192,7 +18192,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Stylemonk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 161,
                 phaseStarts = { [1] = 0, [2] = 138 },
                 reminders = {
@@ -18223,7 +18223,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Raschedmonk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 170,
                 phaseStarts = { [1] = 0, [2] = 149 },
                 reminders = {
@@ -18254,7 +18254,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Xiaobaoo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 227,
                 phaseStarts = { [1] = 0, [2] = 198 },
                 reminders = {
@@ -18293,7 +18293,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 201,
                 phaseStarts = { [1] = 0, [2] = 171 },
                 reminders = {
@@ -18327,7 +18327,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [270] = {
             {
                 name = "Top #1 : 硬鼻子",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0, [2] = 171 },
                 reminders = {
@@ -18364,7 +18364,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Dog",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 239,
                 phaseStarts = { [1] = 0, [2] = 203 },
                 reminders = {
@@ -18406,7 +18406,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Elgato",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 244,
                 phaseStarts = { [1] = 0, [2] = 208 },
                 reminders = {
@@ -18446,7 +18446,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : 够盅",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0, [2] = 220 },
                 reminders = {
@@ -18487,7 +18487,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Easylazy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0, [2] = 243 },
                 reminders = {
@@ -18532,7 +18532,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 27)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 251,
                 phaseStarts = { [1] = 0, [2] = 208 },
                 reminders = {
@@ -18564,7 +18564,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [577] = {
             {
                 name = "Top #1 : Lilpadawan",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 173,
                 phaseStarts = { [1] = 0, [2] = 141 },
                 reminders = {
@@ -18609,7 +18609,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 紫色幻化弟",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 259,
                 phaseStarts = { [1] = 0, [2] = 220 },
                 reminders = {
@@ -18678,7 +18678,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Ldh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 168,
                 phaseStarts = { [1] = 0, [2] = 141 },
                 reminders = {
@@ -18728,7 +18728,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Laethia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 163,
                 phaseStarts = { [1] = 0, [2] = 139 },
                 reminders = {
@@ -18780,7 +18780,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Akadh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 173,
                 phaseStarts = { [1] = 0, [2] = 147 },
                 reminders = {
@@ -18826,7 +18826,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 186,
                 phaseStarts = { [1] = 0, [2] = 156 },
                 reminders = {
@@ -18862,7 +18862,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [581] = {
             {
                 name = "Top #1 : Deranged",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 261,
                 phaseStarts = { [1] = 0, [2] = 221 },
                 reminders = {
@@ -18909,7 +18909,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 黎厉害",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 247,
                 phaseStarts = { [1] = 0, [2] = 218 },
                 reminders = {
@@ -18950,7 +18950,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Elruth",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 255,
                 phaseStarts = { [1] = 0, [2] = 205 },
                 reminders = {
@@ -18992,7 +18992,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Jennynorman",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 245,
                 phaseStarts = { [1] = 0, [2] = 211 },
                 reminders = {
@@ -19035,7 +19035,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Rydia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0, [2] = 196 },
                 reminders = {
@@ -19068,7 +19068,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 225,
                 phaseStarts = { [1] = 0, [2] = 196 },
                 reminders = {
@@ -19095,7 +19095,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [1467] = {
             {
                 name = "Top #1 : Fistlad",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 149,
                 phaseStarts = { [1] = 0, [2] = 130 },
                 reminders = {
@@ -19137,7 +19137,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Razzvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 159,
                 phaseStarts = { [1] = 0, [2] = 138 },
                 reminders = {
@@ -19178,7 +19178,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Flygon",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0, [2] = 191 },
                 reminders = {
@@ -19233,7 +19233,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Esfenore",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 212,
                 phaseStarts = { [1] = 0, [2] = 181 },
                 reminders = {
@@ -19287,7 +19287,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Xoboolin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 170,
                 phaseStarts = { [1] = 0, [2] = 145 },
                 reminders = {
@@ -19336,7 +19336,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 199,
                 phaseStarts = { [1] = 0, [2] = 169 },
                 reminders = {
@@ -19360,7 +19360,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [1468] = {
             {
                 name = "Top #1 : 我不是他",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 322,
                 phaseStarts = { [1] = 0, [2] = 281 },
                 reminders = {
@@ -19435,7 +19435,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : 蜥蜴烤肠",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 238,
                 phaseStarts = { [1] = 0, [2] = 200 },
                 reminders = {
@@ -19487,7 +19487,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Drakich",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 248,
                 phaseStarts = { [1] = 0, [2] = 211 },
                 reminders = {
@@ -19545,7 +19545,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : 宇宙耀变龙",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0, [2] = 217 },
                 reminders = {
@@ -19598,7 +19598,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 27)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 248,
                 phaseStarts = { [1] = 0, [2] = 207 },
                 reminders = {
@@ -19634,7 +19634,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [1473] = {
             {
                 name = "Top #1 : Augmentfluup",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 145,
                 phaseStarts = { [1] = 0, [2] = 123 },
                 reminders = {
@@ -19653,7 +19653,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Maybeskraw",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 157,
                 phaseStarts = { [1] = 0, [2] = 134 },
                 reminders = {
@@ -19672,7 +19672,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : Kihmarhikin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 149,
                 phaseStarts = { [1] = 0, [2] = 130 },
                 reminders = {
@@ -19691,7 +19691,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Asâp",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 151,
                 phaseStarts = { [1] = 0, [2] = 128 },
                 reminders = {
@@ -19716,7 +19716,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Dajo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 174,
                 phaseStarts = { [1] = 0, [2] = 149 },
                 reminders = {
@@ -19736,7 +19736,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 167,
                 phaseStarts = { [1] = 0, [2] = 142 },
                 reminders = {
@@ -19757,7 +19757,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
         [1480] = {
             {
                 name = "Top #1 : Ültimate",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 195,
                 phaseStarts = { [1] = 0, [2] = 163 },
                 reminders = {
@@ -19793,7 +19793,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #2 : Vaccuum",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 157,
                 phaseStarts = { [1] = 0, [2] = 137 },
                 reminders = {
@@ -19824,7 +19824,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #3 : 이인직",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 165,
                 phaseStarts = { [1] = 0, [2] = 146 },
                 reminders = {
@@ -19855,7 +19855,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #4 : Sevdev",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0, [2] = 191 },
                 reminders = {
@@ -19897,7 +19897,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Top #5 : Domidomdom",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 152,
                 phaseStarts = { [1] = 0, [2] = 131 },
                 reminders = {
@@ -19927,7 +19927,7 @@ EP.WowTimelinePlans[3513] = { -- Kith'ix
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0, [2] = 178 },
                 reminders = {

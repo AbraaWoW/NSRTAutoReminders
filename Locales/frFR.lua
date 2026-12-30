@@ -117,7 +117,7 @@ do
     -- Timeline en pistes, composition des notes completes, infobulles.
     L["Apply"] = "Appliquer"
     L["Consensus plan (top %d)"] = "Plan consensus (top %d)"
-    -- Tag des notes WoW Timeline (spe ou nom du personnage).
+    -- Tag des notes Timeline (spe ou nom du personnage).
     L["Tag: specialization"] = "Tag : spécialisation"
     L["Tag: character name"] = "Tag : nom du personnage"
     L["Tag of your reminders in the NSRT note. Specialization: the note works on every character of that spec. Character name: NSRT's timeline lists the reminders on your line, so you can edit them there — but the note only works for this character."] = "Tag de tes rappels dans la note NSRT. Spécialisation : la note marche sur tous tes personnages de cette spé. Nom du personnage : la timeline de NSRT range les rappels sur ta ligne, tu peux donc les modifier depuis NSRT — mais la note ne marche plus que pour ce personnage."

@@ -16,7 +16,7 @@ local L = setmetatable({}, { __index = function(_, k) return (EP.L or {})[k] or 
       (EP.GetRaidCDSpellItems), pas seulement ceux du joueur : la compo d'une
       guilde n'est pas celle des top logs.
 
-  Les boss sont ceux de WoW Timeline (EP.WowTimelineRaid) : un boss ajoute
+  Les boss sont ceux de Timeline (EP.TimelineRaid) : un boss ajoute
   la-bas apparait ici sans rien dupliquer. Le plan d'origine de chaque boss
   vit dans SON fichier, Data/RaidCD/<boss>.lua (Heroic et Mythic dedans),
   pour ne pas avoir un seul gros fichier. Ces plans sont vides pour
@@ -63,7 +63,7 @@ local function PlanDuration(encID, difficulty, key)
     return last > 0 and math.ceil(last + 15) or 300
 end
 
--- Copie de la liste des raids de WoW Timeline : meme decoupage, mais deux
+-- Copie de la liste des raids de Timeline : meme decoupage, mais deux
 -- sources ne doivent jamais partager (et donc modifier) la meme table.
 local function CopyRaids(src)
     local out = {}
@@ -80,8 +80,8 @@ local def = {
     id = SOURCE_ID,
     GeneratedAt = "2026-12-14",
     CurrentSeason = 2,
-    Raid = CopyRaids(EP.WowTimelineRaid),
-    EncounterNames = EP.WowTimelineEncounterNames or {},
+    Raid = CopyRaids(EP.TimelineRaid),
+    EncounterNames = EP.TimelineEncounterNames or {},
     Plans = {},
     FullNotes = {},
     fullRaid = true,

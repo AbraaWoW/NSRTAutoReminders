@@ -1,12 +1,12 @@
 -- Généré par NSRTAutoReminders-build.py — ne pas éditer.
 local ADDON_NAME, EP = ...
-EP.WowTimelinePlans = EP.WowTimelinePlans or {}
-EP.WowTimelinePlans[3497] = { -- The Lost Explorers
+EP.TimelinePlans = EP.TimelinePlans or {}
+EP.TimelinePlans[3497] = { -- The Lost Explorers
     ["Mythic"] = {
         [62] = {
             {
                 name = "Top #1 : 티모오",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 234,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 185 },
                 reminders = {
@@ -32,7 +32,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Gavill",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119, [4] = 184 },
                 reminders = {
@@ -57,7 +57,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 완뱅크",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 250,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119, [4] = 179, [5] = 239 },
                 reminders = {
@@ -89,7 +89,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Doydo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 237,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 185 },
                 reminders = {
@@ -114,7 +114,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Нортли",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 270,
                 phaseStarts = { [1] = 0, [2] = 56, [3] = 116, [4] = 172, [5] = 232 },
                 reminders = {
@@ -144,7 +144,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 178 },
                 reminders = {
@@ -167,7 +167,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [63] = {
             {
                 name = "Top #1 : Hrslkks",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 183, [5] = 243 },
                 reminders = {
@@ -195,7 +195,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Padflash",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 250,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124, [4] = 196 },
                 reminders = {
@@ -224,7 +224,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Ashslash",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 188 },
                 reminders = {
@@ -255,7 +255,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 小鸟游小埋",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 182, [5] = 242 },
                 reminders = {
@@ -288,7 +288,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 浪迹天涯丿",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 248,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 181 },
                 reminders = {
@@ -318,7 +318,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 327,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 182, [4] = 300 },
                 reminders = {
@@ -342,7 +342,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [64] = {
             {
                 name = "Top #1 : 김낫소",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 242,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 188 },
                 reminders = {
@@ -357,7 +357,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Choechoi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 182, [5] = 242 },
                 reminders = {
@@ -373,7 +373,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 온더콘크리트",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 182, [5] = 242 },
                 reminders = {
@@ -393,7 +393,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Bs",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 235,
                 phaseStarts = { [1] = 0, [2] = 57, [3] = 117, [4] = 177 },
                 reminders = {
@@ -415,7 +415,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Thesarian",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 256,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 184, [5] = 244 },
                 reminders = {
@@ -433,7 +433,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 268,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 181 },
                 reminders = {
@@ -452,7 +452,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [65] = {
             {
                 name = "Top #1 : Mythmaster",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [2] = 57, [3] = 117, [4] = 175, [5] = 235 },
                 reminders = {
@@ -515,7 +515,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Xebernêth",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 188, [5] = 248 },
                 reminders = {
@@ -566,7 +566,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Freè",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0, [2] = 54, [3] = 114, [4] = 170, [5] = 230 },
                 reminders = {
@@ -619,7 +619,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Paladark",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 270,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 177, [5] = 237 },
                 reminders = {
@@ -670,7 +670,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Trappsy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 308,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 189, [5] = 249 },
                 reminders = {
@@ -732,7 +732,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 182 },
                 reminders = {
@@ -763,7 +763,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [66] = {
             {
                 name = "Top #1 : 분홍파프리카",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 261,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 185, [5] = 245 },
                 reminders = {
@@ -814,7 +814,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Dreamwithyou",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 243,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 185 },
                 reminders = {
@@ -852,7 +852,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 규빈",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 274,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119, [4] = 178, [5] = 238 },
                 reminders = {
@@ -902,7 +902,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 기사사기군",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124, [4] = 188, [5] = 248 },
                 reminders = {
@@ -948,7 +948,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Aloveon",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119, [4] = 185, [5] = 245 },
                 reminders = {
@@ -998,7 +998,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 273,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 184 },
                 reminders = {
@@ -1031,7 +1031,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [70] = {
             {
                 name = "Top #1 : Uuhuub",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 242,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 189 },
                 reminders = {
@@ -1078,7 +1078,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : 최고",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 182, [5] = 242 },
                 reminders = {
@@ -1131,7 +1131,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Augstakas",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 287,
                 phaseStarts = { [1] = 0, [2] = 50, [3] = 110, [4] = 163, [5] = 223 },
                 reminders = {
@@ -1184,7 +1184,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Cyer",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 235,
                 phaseStarts = { [1] = 0, [2] = 57, [3] = 117, [4] = 177 },
                 reminders = {
@@ -1229,7 +1229,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Yenvenger",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0, [2] = 54, [3] = 114, [4] = 170, [5] = 230 },
                 reminders = {
@@ -1284,7 +1284,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 266,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 180 },
                 reminders = {
@@ -1315,7 +1315,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [71] = {
             {
                 name = "Top #1 : 巃丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 303,
                 phaseStarts = { [1] = 0, [2] = 56, [3] = 116, [4] = 173, [5] = 233, [6] = 289 },
                 reminders = {
@@ -1395,7 +1395,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : 골딱",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 264,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124, [4] = 189, [5] = 249 },
                 reminders = {
@@ -1456,7 +1456,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 마스터이",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 243,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 185 },
                 reminders = {
@@ -1512,7 +1512,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 불라방",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 237,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 185 },
                 reminders = {
@@ -1570,7 +1570,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Keanew",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 247,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 185 },
                 reminders = {
@@ -1629,7 +1629,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 256,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 181 },
                 reminders = {
@@ -1666,7 +1666,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [72] = {
             {
                 name = "Top #1 : 소드아트온라인",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 186, [5] = 246 },
                 reminders = {
@@ -1708,7 +1708,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Eroka",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 188 },
                 reminders = {
@@ -1755,7 +1755,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Vitaminn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119, [4] = 184, [5] = 244 },
                 reminders = {
@@ -1800,7 +1800,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Kratos",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 255,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 185 },
                 reminders = {
@@ -1855,7 +1855,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Rampagebonk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 256,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124, [4] = 187 },
                 reminders = {
@@ -1919,7 +1919,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 308,
                 phaseStarts = { [1] = 0, [2] = 65, [3] = 184 },
                 reminders = {
@@ -1967,7 +1967,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [73] = {
             {
                 name = "Top #1 : Boost",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 182, [5] = 243 },
                 reminders = {
@@ -2035,7 +2035,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : 가로박기",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124, [4] = 187, [5] = 247 },
                 reminders = {
@@ -2102,7 +2102,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Xyrdam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 365,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 181, [5] = 241, [6] = 304 },
                 reminders = {
@@ -2187,7 +2187,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Hubartus",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 185, [5] = 246 },
                 reminders = {
@@ -2249,7 +2249,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Slaintroyard",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 186, [5] = 246 },
                 reminders = {
@@ -2309,7 +2309,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 183 },
                 reminders = {
@@ -2352,7 +2352,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [102] = {
             {
                 name = "Top #1 : Boltxb",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 247,
                 phaseStarts = { [1] = 0, [2] = 58, [3] = 118, [4] = 177 },
                 reminders = {
@@ -2388,7 +2388,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Kroghelf",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 182, [5] = 242 },
                 reminders = {
@@ -2429,7 +2429,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 펩시짱",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 182, [5] = 242 },
                 reminders = {
@@ -2464,7 +2464,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Miikeulq",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0, [2] = 65, [3] = 125, [4] = 190, [5] = 250 },
                 reminders = {
@@ -2505,7 +2505,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Tributripix",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 187, [5] = 247 },
                 reminders = {
@@ -2548,7 +2548,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 264,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 178 },
                 reminders = {
@@ -2571,7 +2571,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [103] = {
             {
                 name = "Top #1 : 참치는웃음을참치",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 272,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 186, [5] = 246 },
                 reminders = {
@@ -2620,7 +2620,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Cantrelle",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 323,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 187, [5] = 247 },
                 reminders = {
@@ -2679,7 +2679,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Demonkingsam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 256,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124, [4] = 191, [5] = 251 },
                 reminders = {
@@ -2727,7 +2727,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Tearing",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 189, [5] = 249 },
                 reminders = {
@@ -2780,7 +2780,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 外星伴侣",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 188, [5] = 248 },
                 reminders = {
@@ -2840,7 +2840,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 184 },
                 reminders = {
@@ -2872,7 +2872,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [104] = {
             {
                 name = "Top #1 : Thwash",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 256,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 181, [5] = 241 },
                 reminders = {
@@ -2942,7 +2942,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Gnomerender",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 279,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 179, [5] = 239 },
                 reminders = {
@@ -3021,7 +3021,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Vismarck",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 183, [5] = 243 },
                 reminders = {
@@ -3083,7 +3083,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Bomboclatkin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 191, [5] = 251 },
                 reminders = {
@@ -3164,7 +3164,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Meowlly",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 264,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 185, [5] = 245 },
                 reminders = {
@@ -3232,7 +3232,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 286,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 179 },
                 reminders = {
@@ -3281,7 +3281,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [105] = {
             {
                 name = "Top #1 : Rappdruid",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 184 },
                 reminders = {
@@ -3305,7 +3305,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Ninjaristic",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 188 },
                 reminders = {
@@ -3330,7 +3330,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 素主",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 286,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 183, [5] = 243 },
                 reminders = {
@@ -3359,7 +3359,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 光头马润",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 188, [5] = 248 },
                 reminders = {
@@ -3390,7 +3390,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Neton",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 188, [5] = 248 },
                 reminders = {
@@ -3414,7 +3414,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 183 },
                 reminders = {
@@ -3435,7 +3435,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [250] = {
             {
                 name = "Top #1 : Zeforusdk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 188 },
                 reminders = {
@@ -3466,7 +3466,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Фэксорка",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [2] = 56, [3] = 116, [4] = 180, [5] = 240 },
                 reminders = {
@@ -3498,7 +3498,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 海肆梦沉",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 248,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 181 },
                 reminders = {
@@ -3534,7 +3534,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Yodadkt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 256,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 180, [5] = 240 },
                 reminders = {
@@ -3576,7 +3576,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Steandk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 235,
                 phaseStarts = { [1] = 0, [2] = 57, [3] = 117, [4] = 177 },
                 reminders = {
@@ -3611,7 +3611,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 176 },
                 reminders = {
@@ -3644,7 +3644,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [251] = {
             {
                 name = "Top #1 : 태연이",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 237,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 185 },
                 reminders = {
@@ -3692,7 +3692,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Essnah",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 234,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 185 },
                 reminders = {
@@ -3738,7 +3738,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Asxa",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 249,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 187 },
                 reminders = {
@@ -3795,7 +3795,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 최졍우",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 268,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119, [4] = 177, [5] = 237 },
                 reminders = {
@@ -3841,7 +3841,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 태연쓰",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 183, [5] = 243 },
                 reminders = {
@@ -3894,7 +3894,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 259,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 181 },
                 reminders = {
@@ -3935,7 +3935,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [252] = {
             {
                 name = "Top #1 : 忙碌的海狸",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 260,
                 phaseStarts = { [1] = 0, [2] = 55, [3] = 115, [4] = 173, [5] = 233 },
                 reminders = {
@@ -3980,7 +3980,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Blahbang",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 183, [5] = 243 },
                 reminders = {
@@ -4022,7 +4022,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Altaras",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 254,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 183, [5] = 243 },
                 reminders = {
@@ -4062,7 +4062,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Ripx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124, [4] = 190 },
                 reminders = {
@@ -4100,7 +4100,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 하샐바잉크",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 264,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 180, [5] = 240 },
                 reminders = {
@@ -4139,7 +4139,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 182 },
                 reminders = {
@@ -4169,7 +4169,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [253] = {
             {
                 name = "Top #1 : Thirtyhours",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 185, [5] = 245 },
                 reminders = {
@@ -4195,7 +4195,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : 금칩",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0, [2] = 65, [3] = 125, [4] = 185 },
                 reminders = {
@@ -4221,7 +4221,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 一直很安静丨",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 266,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 183, [5] = 243 },
                 reminders = {
@@ -4251,7 +4251,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 타르탈리아",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 242,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 188 },
                 reminders = {
@@ -4280,7 +4280,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 꼬미템",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 182, [5] = 242 },
                 reminders = {
@@ -4305,7 +4305,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 268,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 182 },
                 reminders = {
@@ -4325,7 +4325,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [254] = {
             {
                 name = "Top #1 : 로저브라운",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 183, [5] = 243 },
                 reminders = {
@@ -4377,7 +4377,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : 딱지의모험",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 189, [5] = 249 },
                 reminders = {
@@ -4434,7 +4434,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Tdyipce",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 266,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 182, [5] = 242 },
                 reminders = {
@@ -4485,7 +4485,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Garnetqqtwo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 185, [5] = 245 },
                 reminders = {
@@ -4538,7 +4538,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 陈年风褛",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 288,
                 phaseStarts = { [1] = 0, [2] = 57, [3] = 117, [4] = 174, [5] = 234 },
                 reminders = {
@@ -4588,7 +4588,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 183 },
                 reminders = {
@@ -4612,7 +4612,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [255] = {
             {
                 name = "Top #1 : Odyhunt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 188 },
                 reminders = {
@@ -4651,7 +4651,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Domestic",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 250,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124, [4] = 196 },
                 reminders = {
@@ -4692,7 +4692,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 생냥",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 314,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 187, [5] = 247 },
                 reminders = {
@@ -4736,7 +4736,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Ililillil",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 268,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124, [4] = 189, [5] = 249 },
                 reminders = {
@@ -4786,7 +4786,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Helenimark",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 247,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 185 },
                 reminders = {
@@ -4825,7 +4825,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 325,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 184, [4] = 302 },
                 reminders = {
@@ -4862,7 +4862,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [256] = {
             {
                 name = "Top #1 : Relude",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 185, [5] = 245 },
                 reminders = {
@@ -4904,7 +4904,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : 여우신선",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 259,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 183, [5] = 243 },
                 reminders = {
@@ -4960,7 +4960,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Leakybhole",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 245,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124, [4] = 187 },
                 reminders = {
@@ -5008,7 +5008,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 夜雨笙煩",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 183, [5] = 243 },
                 reminders = {
@@ -5043,7 +5043,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Aski",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 242,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 189 },
                 reminders = {
@@ -5099,7 +5099,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 182 },
                 reminders = {
@@ -5124,7 +5124,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [257] = {
             {
                 name = "Top #1 : Mercy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 187, [5] = 247 },
                 reminders = {
@@ -5159,7 +5159,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Comfycozy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 254,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 179 },
                 reminders = {
@@ -5180,7 +5180,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Tobii",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 317,
                 phaseStarts = { [1] = 0, [2] = 65, [3] = 125, [4] = 193, [5] = 253, [6] = 308 },
                 reminders = {
@@ -5210,7 +5210,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 暮予",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 178, [5] = 238 },
                 reminders = {
@@ -5234,7 +5234,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 小树暖暖",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 280,
                 phaseStarts = { [1] = 0, [2] = 54, [3] = 114, [4] = 173, [5] = 233 },
                 reminders = {
@@ -5266,7 +5266,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 178 },
                 reminders = {
@@ -5289,7 +5289,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [258] = {
             {
                 name = "Top #1 : Grendini",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 256,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 187, [5] = 247 },
                 reminders = {
@@ -5316,7 +5316,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Angxl",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0, [2] = 58, [3] = 118, [4] = 182, [5] = 242 },
                 reminders = {
@@ -5353,7 +5353,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Faintpriest",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 245,
                 phaseStarts = { [1] = 0, [2] = 58, [3] = 118, [4] = 178, [5] = 238 },
                 reminders = {
@@ -5383,7 +5383,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Solyun",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 243,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 185 },
                 reminders = {
@@ -5405,7 +5405,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Gzy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 186, [5] = 246 },
                 reminders = {
@@ -5434,7 +5434,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 266,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 181 },
                 reminders = {
@@ -5458,7 +5458,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [259] = {
             {
                 name = "Top #1 : Sap",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 251,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 188 },
                 reminders = {
@@ -5495,7 +5495,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Kvá",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 185, [5] = 245 },
                 reminders = {
@@ -5539,7 +5539,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 롤캐익",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 189, [5] = 249 },
                 reminders = {
@@ -5577,7 +5577,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Therzeel",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 190, [5] = 250 },
                 reminders = {
@@ -5615,7 +5615,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 도비싸개",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 187, [5] = 247 },
                 reminders = {
@@ -5649,7 +5649,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 282,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 182 },
                 reminders = {
@@ -5675,7 +5675,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [260] = {
             {
                 name = "Top #1 : 저는싸이코입니다",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 285,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 187, [5] = 247 },
                 reminders = {
@@ -5725,7 +5725,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : 행복포포얌",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 177, [5] = 237 },
                 reminders = {
@@ -5773,7 +5773,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Loktark",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 241,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 184 },
                 reminders = {
@@ -5817,7 +5817,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Exrat",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 259,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 183, [5] = 243 },
                 reminders = {
@@ -5864,7 +5864,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Ristarte",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 344,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 184, [5] = 245, [6] = 308 },
                 reminders = {
@@ -5915,7 +5915,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 319,
                 phaseStarts = { [1] = 0, [3] = 183, [4] = 290 },
                 reminders = {
@@ -5949,7 +5949,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [261] = {
             {
                 name = "Top #1 : Messerknecht",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 256,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 180, [5] = 240 },
                 reminders = {
@@ -6027,7 +6027,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Esra",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 188 },
                 reminders = {
@@ -6085,7 +6085,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 케빈니트",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 242,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 188 },
                 reminders = {
@@ -6137,7 +6137,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 독껌",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 243,
                 phaseStarts = { [1] = 0, [2] = 56, [3] = 116, [4] = 177 },
                 reminders = {
@@ -6198,7 +6198,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Kush",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119, [4] = 183, [5] = 243 },
                 reminders = {
@@ -6279,7 +6279,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 183 },
                 reminders = {
@@ -6315,7 +6315,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [262] = {
             {
                 name = "Top #1 : Bondd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 241,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 184 },
                 reminders = {
@@ -6346,7 +6346,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Birdsetfree",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124, [4] = 188, [5] = 248 },
                 reminders = {
@@ -6384,7 +6384,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Mandur",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 260,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 180, [5] = 240 },
                 reminders = {
@@ -6418,7 +6418,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 펩시충",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 243,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 185 },
                 reminders = {
@@ -6448,7 +6448,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Desire",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 187, [5] = 247 },
                 reminders = {
@@ -6489,7 +6489,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 181 },
                 reminders = {
@@ -6511,7 +6511,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [263] = {
             {
                 name = "Top #1 : 바지칼락국수",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 280,
                 phaseStarts = { [1] = 0, [2] = 65, [3] = 125, [4] = 191, [5] = 251 },
                 reminders = {
@@ -6543,7 +6543,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Zorthar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 188 },
                 reminders = {
@@ -6561,7 +6561,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Afkgodx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 188, [5] = 248 },
                 reminders = {
@@ -6587,7 +6587,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Totemtickler",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 269,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 177, [5] = 237 },
                 reminders = {
@@ -6621,7 +6621,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Bemate",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 184, [5] = 244 },
                 reminders = {
@@ -6647,7 +6647,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 280,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 181 },
                 reminders = {
@@ -6671,7 +6671,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [264] = {
             {
                 name = "Top #1 : 저는도구입니다",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 252,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 188, [5] = 248 },
                 reminders = {
@@ -6707,7 +6707,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Crili",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0, [2] = 56, [3] = 116, [4] = 177, [5] = 237 },
                 reminders = {
@@ -6747,7 +6747,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Raindrops",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 282,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124, [4] = 188, [5] = 248 },
                 reminders = {
@@ -6805,7 +6805,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Jdotblust",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 254,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 179, [5] = 239 },
                 reminders = {
@@ -6847,7 +6847,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 아즈랗",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 286,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 186, [5] = 246 },
                 reminders = {
@@ -6887,7 +6887,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 177 },
                 reminders = {
@@ -6916,7 +6916,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [265] = {
             {
                 name = "Top #1 : Weeblock",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124, [4] = 191, [5] = 251 },
                 reminders = {
@@ -6969,7 +6969,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : 칼가는흑마",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 182, [5] = 242 },
                 reminders = {
@@ -7014,7 +7014,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Manni",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 280,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 185, [5] = 245 },
                 reminders = {
@@ -7055,7 +7055,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Zachx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 241,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 184 },
                 reminders = {
@@ -7099,7 +7099,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 채민석",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 270,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119, [4] = 179, [5] = 239 },
                 reminders = {
@@ -7144,7 +7144,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 280,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 183 },
                 reminders = {
@@ -7168,7 +7168,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [266] = {
             {
                 name = "Top #1 : 일산구흑마법사",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 261,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 185, [5] = 245 },
                 reminders = {
@@ -7232,7 +7232,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Kiralock",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 269,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 188, [5] = 248 },
                 reminders = {
@@ -7303,7 +7303,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 阿越",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 270,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119, [4] = 179, [5] = 239 },
                 reminders = {
@@ -7371,7 +7371,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Kellso",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 316,
                 phaseStarts = { [1] = 0, [2] = 58, [3] = 118, [4] = 176, [5] = 236, [6] = 304 },
                 reminders = {
@@ -7450,7 +7450,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Jxkoi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 287,
                 phaseStarts = { [1] = 0, [2] = 50, [3] = 110, [4] = 163, [5] = 223 },
                 reminders = {
@@ -7523,7 +7523,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 184 },
                 reminders = {
@@ -7555,7 +7555,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [267] = {
             {
                 name = "Top #1 : Diivil",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 234,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 185 },
                 reminders = {
@@ -7584,7 +7584,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : 죽음의강력공격맨",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 243,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 185 },
                 reminders = {
@@ -7607,7 +7607,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Jubeto",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 244,
                 phaseStarts = { [1] = 0, [2] = 58, [3] = 118, [4] = 181 },
                 reminders = {
@@ -7635,7 +7635,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Bluefoxwitch",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119, [4] = 178, [5] = 238 },
                 reminders = {
@@ -7669,7 +7669,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 肉情腥羊术",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 266,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 183, [5] = 243 },
                 reminders = {
@@ -7699,7 +7699,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 264,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 183 },
                 reminders = {
@@ -7724,7 +7724,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [268] = {
             {
                 name = "Top #1 : 妈责法磕儿",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 42, [3] = 102, [4] = 152, [5] = 212, [6] = 263 },
                 reminders = {
@@ -7803,7 +7803,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Tinarii",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 313,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 181, [5] = 241, [6] = 302 },
                 reminders = {
@@ -7873,7 +7873,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Miraclewave",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 260,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119, [4] = 179, [5] = 239 },
                 reminders = {
@@ -7919,7 +7919,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 勒凯特威斯",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 335,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 180, [5] = 240, [6] = 297 },
                 reminders = {
@@ -7964,7 +7964,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 长期素食",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124, [4] = 188, [5] = 248 },
                 reminders = {
@@ -8025,7 +8025,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 179 },
                 reminders = {
@@ -8068,7 +8068,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [269] = {
             {
                 name = "Top #1 : 완투빤찌",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 264,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124, [4] = 189, [5] = 249 },
                 reminders = {
@@ -8115,7 +8115,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : 길리두",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 182, [5] = 242 },
                 reminders = {
@@ -8158,7 +8158,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Aidan",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 231,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 182 },
                 reminders = {
@@ -8198,7 +8198,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Neyha",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 256,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 180, [5] = 240 },
                 reminders = {
@@ -8234,7 +8234,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 푸운",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 266,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 187, [5] = 247 },
                 reminders = {
@@ -8281,7 +8281,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 174 },
                 reminders = {
@@ -8313,7 +8313,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [270] = {
             {
                 name = "Top #1 : 汼頭人",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 188, [5] = 248 },
                 reminders = {
@@ -8350,7 +8350,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Wide",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 247,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 178 },
                 reminders = {
@@ -8392,7 +8392,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Эивэн",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 269,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 187, [5] = 247 },
                 reminders = {
@@ -8426,7 +8426,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 二熊和吴改花",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0, [2] = 58, [3] = 118, [4] = 176, [5] = 236, [6] = 296 },
                 reminders = {
@@ -8475,7 +8475,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Brastincelle",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 268,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 180, [5] = 240 },
                 reminders = {
@@ -8513,7 +8513,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0, [2] = 65, [3] = 182 },
                 reminders = {
@@ -8537,7 +8537,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [577] = {
             {
                 name = "Top #1 : 덥커마피삼구",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 242,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 182 },
                 reminders = {
@@ -8607,7 +8607,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Akchung",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 186, [5] = 246 },
                 reminders = {
@@ -8688,7 +8688,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Grape",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 182, [5] = 242 },
                 reminders = {
@@ -8755,7 +8755,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 보오롱",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 188, [5] = 248 },
                 reminders = {
@@ -8821,7 +8821,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Xiayumumu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 182, [5] = 242 },
                 reminders = {
@@ -8895,7 +8895,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 182 },
                 reminders = {
@@ -8934,7 +8934,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [581] = {
             {
                 name = "Top #1 : Avade",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 269,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 180, [5] = 240 },
                 reminders = {
@@ -8995,7 +8995,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : 斯威特小红手",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0, [2] = 65, [3] = 125, [4] = 190, [5] = 250 },
                 reminders = {
@@ -9046,7 +9046,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Lazelele",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119, [4] = 183, [5] = 243 },
                 reminders = {
@@ -9097,7 +9097,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Zoomy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 184, [5] = 244 },
                 reminders = {
@@ -9152,7 +9152,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Yodadhz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 255,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 184, [5] = 244 },
                 reminders = {
@@ -9193,7 +9193,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 315,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 176, [4] = 291 },
                 reminders = {
@@ -9230,7 +9230,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [1467] = {
             {
                 name = "Top #1 : Nayruwu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 178, [5] = 238 },
                 reminders = {
@@ -9297,7 +9297,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Blueprínt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 188 },
                 reminders = {
@@ -9351,7 +9351,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Gilgvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 231,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 182 },
                 reminders = {
@@ -9410,7 +9410,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Haja",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 268,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124, [4] = 189, [5] = 249 },
                 reminders = {
@@ -9472,7 +9472,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Aqrippae",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 280,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 182, [5] = 242 },
                 reminders = {
@@ -9535,7 +9535,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 268,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 183 },
                 reminders = {
@@ -9559,7 +9559,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [1468] = {
             {
                 name = "Top #1 : Ellipsism",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 251,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124, [4] = 188, [5] = 248 },
                 reminders = {
@@ -9615,7 +9615,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Mottlizard",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 260,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 182, [5] = 242 },
                 reminders = {
@@ -9660,7 +9660,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 小双爱夏天",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 187, [5] = 247 },
                 reminders = {
@@ -9712,7 +9712,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Treshpleyer",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 188, [5] = 248 },
                 reminders = {
@@ -9766,7 +9766,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Nallelufs",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 269,
                 phaseStarts = { [1] = 0, [2] = 65, [3] = 125, [4] = 185, [5] = 245 },
                 reminders = {
@@ -9823,7 +9823,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 268,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 181 },
                 reminders = {
@@ -9857,7 +9857,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [1473] = {
             {
                 name = "Top #1 : 식용드래곤",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 247,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119, [4] = 180 },
                 reminders = {
@@ -9880,7 +9880,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : 영능턴종영능",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 182, [5] = 242 },
                 reminders = {
@@ -9905,7 +9905,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 버프주는초신속",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 264,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 182, [5] = 242 },
                 reminders = {
@@ -9941,7 +9941,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 용또선",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 244,
                 phaseStarts = { [1] = 0, [2] = 58, [3] = 118, [4] = 181 },
                 reminders = {
@@ -9965,7 +9965,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 혜지코스타스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 261,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 185, [5] = 245 },
                 reminders = {
@@ -9995,7 +9995,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 259,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 182 },
                 reminders = {
@@ -10019,7 +10019,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [1480] = {
             {
                 name = "Top #1 : 이인직",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 251,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 185 },
                 reminders = {
@@ -10064,7 +10064,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Soxxs",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 235,
                 phaseStarts = { [1] = 0, [2] = 57, [3] = 117, [4] = 177 },
                 reminders = {
@@ -10115,7 +10115,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 아임레드",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 261,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 179, [5] = 239 },
                 reminders = {
@@ -10153,7 +10153,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 악찾",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 256,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 185 },
                 reminders = {
@@ -10188,7 +10188,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Hearthjackd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [2] = 54, [3] = 114, [4] = 176, [5] = 236 },
                 reminders = {
@@ -10218,7 +10218,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 180 },
                 reminders = {
@@ -10243,7 +10243,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [62] = {
             {
                 name = "Top #1 : 비전불개미",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 168,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121 },
                 reminders = {
@@ -10269,7 +10269,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : 숯불",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 148,
                 phaseStarts = { [1] = 0, [2] = 51, [3] = 111 },
                 reminders = {
@@ -10288,7 +10288,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Olomag",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 151,
                 phaseStarts = { [1] = 0, [2] = 58, [3] = 118 },
                 reminders = {
@@ -10307,7 +10307,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Lonelý",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 165,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123 },
                 reminders = {
@@ -10326,7 +10326,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Nanobun",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 148,
                 phaseStarts = { [1] = 0, [2] = 57, [3] = 117 },
                 reminders = {
@@ -10344,7 +10344,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 151,
                 phaseStarts = { [1] = 0, [2] = 59 },
                 reminders = {
@@ -10363,7 +10363,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [63] = {
             {
                 name = "Top #1 : Hrslkks",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 179,
                 phaseStarts = { [1] = 0, [2] = 56, [3] = 116 },
                 reminders = {
@@ -10385,7 +10385,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Tinghao",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 187,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124 },
                 reminders = {
@@ -10405,7 +10405,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Chillbrô",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 165,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124 },
                 reminders = {
@@ -10425,7 +10425,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Placement",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 148,
                 phaseStarts = { [1] = 0, [2] = 50, [3] = 110 },
                 reminders = {
@@ -10444,7 +10444,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Reidy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 169,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 106 },
                 reminders = {
@@ -10468,7 +10468,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 185,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 117 },
                 reminders = {
@@ -10487,7 +10487,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [64] = {
             {
                 name = "Top #1 : Kittenova",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 121,
                 phaseStarts = { [1] = 0, [2] = 59 },
                 reminders = {
@@ -10504,7 +10504,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : 丧乱絶杀",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 174,
                 phaseStarts = { [1] = 0, [2] = 51, [3] = 111 },
                 reminders = {
@@ -10522,7 +10522,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Kinaren",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 154,
                 phaseStarts = { [1] = 0, [2] = 58, [3] = 118 },
                 reminders = {
@@ -10538,7 +10538,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Fromi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 140,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119 },
                 reminders = {
@@ -10554,7 +10554,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Arrchazarr",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 159,
                 phaseStarts = { [1] = 0, [2] = 50, [3] = 110 },
                 reminders = {
@@ -10570,7 +10570,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 174,
                 phaseStarts = { [1] = 0, [2] = 62 },
                 reminders = {
@@ -10585,7 +10585,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [65] = {
             {
                 name = "Top #1 : 岁暮霄寒",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 205,
                 phaseStarts = { [1] = 0, [2] = 51, [3] = 111, [4] = 167 },
                 reminders = {
@@ -10634,7 +10634,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : 强锤",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 231,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 187 },
                 reminders = {
@@ -10676,7 +10676,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Luxorius",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 424,
                 phaseStarts = { [1] = 0, [2] = 53, [3] = 113, [4] = 176, [5] = 236, [6] = 298, [7] = 358 },
                 reminders = {
@@ -10759,7 +10759,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 야생의키위",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 159,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121 },
                 reminders = {
@@ -10789,7 +10789,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 圣光哐哐砸",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124, [4] = 188 },
                 reminders = {
@@ -10828,7 +10828,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 173 },
                 reminders = {
@@ -10850,7 +10850,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [66] = {
             {
                 name = "Top #1 : 스카이랩",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 158,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124 },
                 reminders = {
@@ -10876,7 +10876,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Phonchad",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 151,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119 },
                 reminders = {
@@ -10905,7 +10905,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Dwarfingpala",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 148,
                 phaseStarts = { [1] = 0, [2] = 56, [3] = 116 },
                 reminders = {
@@ -10935,7 +10935,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Vengrynin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 187,
                 phaseStarts = { [1] = 0, [2] = 52, [3] = 112, [4] = 173 },
                 reminders = {
@@ -10968,7 +10968,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 호진츄",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 153,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120 },
                 reminders = {
@@ -10992,7 +10992,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 164,
                 phaseStarts = { [1] = 0, [2] = 58 },
                 reminders = {
@@ -11013,7 +11013,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [70] = {
             {
                 name = "Top #1 : Babedibopi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 121,
                 phaseStarts = { [1] = 0, [2] = 59 },
                 reminders = {
@@ -11038,7 +11038,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Dawn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 151,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124 },
                 reminders = {
@@ -11065,7 +11065,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Press",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 142,
                 phaseStarts = { [1] = 0, [2] = 57, [3] = 117 },
                 reminders = {
@@ -11096,7 +11096,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 위풍댕댕",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 146,
                 phaseStarts = { [1] = 0, [2] = 53, [3] = 113 },
                 reminders = {
@@ -11127,7 +11127,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 백브로찐",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 151,
                 phaseStarts = { [1] = 0, [2] = 53, [3] = 113 },
                 reminders = {
@@ -11159,7 +11159,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 152,
                 phaseStarts = { [1] = 0, [2] = 62 },
                 reminders = {
@@ -11182,7 +11182,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [71] = {
             {
                 name = "Top #1 : Skizzik",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 121,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119 },
                 reminders = {
@@ -11221,7 +11221,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Tezcawar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 121,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119 },
                 reminders = {
@@ -11252,7 +11252,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 마스터이",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 139,
                 phaseStarts = { [1] = 0, [2] = 66, [3] = 126 },
                 reminders = {
@@ -11287,7 +11287,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Catacombkidd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 184,
                 phaseStarts = { [1] = 0, [2] = 58, [3] = 118 },
                 reminders = {
@@ -11332,7 +11332,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Rasmolish",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 121,
                 phaseStarts = { [1] = 0, [2] = 59 },
                 reminders = {
@@ -11363,7 +11363,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 160,
                 phaseStarts = { [1] = 0, [2] = 59 },
                 reminders = {
@@ -11386,7 +11386,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [72] = {
             {
                 name = "Top #1 : Aizenkira",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 121,
                 phaseStarts = { [1] = 0, [2] = 59 },
                 reminders = {
@@ -11408,7 +11408,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Justlovers",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 167,
                 phaseStarts = { [1] = 0, [2] = 56, [3] = 116 },
                 reminders = {
@@ -11445,7 +11445,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Ménelia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 179,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121 },
                 reminders = {
@@ -11481,7 +11481,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 소드아트온라인",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 150,
                 phaseStarts = { [1] = 0, [2] = 54, [3] = 114 },
                 reminders = {
@@ -11504,7 +11504,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Chestaur",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 187,
                 phaseStarts = { [1] = 0, [2] = 67, [3] = 127 },
                 reminders = {
@@ -11554,7 +11554,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 172,
                 phaseStarts = { [1] = 0, [2] = 60 },
                 reminders = {
@@ -11581,7 +11581,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [73] = {
             {
                 name = "Top #1 : Boost",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 188,
                 phaseStarts = { [1] = 0, [2] = 65, [3] = 125 },
                 reminders = {
@@ -11620,7 +11620,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Aycé",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 151,
                 phaseStarts = { [1] = 0, [2] = 65, [3] = 125 },
                 reminders = {
@@ -11669,7 +11669,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Slaintroyard",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 158,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120 },
                 reminders = {
@@ -11707,7 +11707,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 완비탄",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0, [2] = 67, [3] = 127, [4] = 195 },
                 reminders = {
@@ -11754,7 +11754,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 아서런트",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 167,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120 },
                 reminders = {
@@ -11796,7 +11796,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 186,
                 phaseStarts = { [1] = 0, [2] = 62 },
                 reminders = {
@@ -11824,7 +11824,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [102] = {
             {
                 name = "Top #1 : 밝은새벽",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 177,
                 phaseStarts = { [1] = 0, [2] = 57, [3] = 117 },
                 reminders = {
@@ -11856,7 +11856,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Polardru",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 148,
                 phaseStarts = { [1] = 0, [2] = 58, [3] = 118 },
                 reminders = {
@@ -11881,7 +11881,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Biomontex",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 144,
                 phaseStarts = { [1] = 0, [2] = 66, [3] = 126 },
                 reminders = {
@@ -11905,7 +11905,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Cnu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 165,
                 phaseStarts = { [1] = 0, [2] = 65, [3] = 125 },
                 reminders = {
@@ -11929,7 +11929,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Kadss",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 165,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123 },
                 reminders = {
@@ -11961,7 +11961,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 163,
                 phaseStarts = { [1] = 0, [2] = 63 },
                 reminders = {
@@ -11980,7 +11980,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [103] = {
             {
                 name = "Top #1 : 참치는웃음을참치",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 176,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121 },
                 reminders = {
@@ -12008,7 +12008,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : 야두루몽",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 165,
                 phaseStarts = { [1] = 0, [2] = 56, [3] = 116 },
                 reminders = {
@@ -12036,7 +12036,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 外星伴侣",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 156,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124 },
                 reminders = {
@@ -12070,7 +12070,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Skaruus",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 163,
                 phaseStarts = { [1] = 0, [2] = 54, [3] = 114 },
                 reminders = {
@@ -12095,7 +12095,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Fetzí",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 121,
                 phaseStarts = { [1] = 0, [2] = 59 },
                 reminders = {
@@ -12118,7 +12118,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 164,
                 phaseStarts = { [1] = 0, [2] = 61 },
                 reminders = {
@@ -12139,7 +12139,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [104] = {
             {
                 name = "Top #1 : 은근히귀여워놀간",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 203,
                 phaseStarts = { [1] = 0, [2] = 52, [3] = 112, [4] = 169 },
                 reminders = {
@@ -12182,7 +12182,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Vadanxd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 163,
                 phaseStarts = { [1] = 0, [2] = 57, [3] = 117 },
                 reminders = {
@@ -12215,7 +12215,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Rudnardudu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 202,
                 phaseStarts = { [1] = 0, [2] = 58, [3] = 118, [4] = 179 },
                 reminders = {
@@ -12273,7 +12273,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 흑우군",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 192,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 184 },
                 reminders = {
@@ -12319,7 +12319,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Spicybun",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 199,
                 phaseStarts = { [1] = 0, [2] = 56, [3] = 117, [4] = 175 },
                 reminders = {
@@ -12372,7 +12372,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 175,
                 phaseStarts = { [1] = 0, [2] = 59 },
                 reminders = {
@@ -12404,7 +12404,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [105] = {
             {
                 name = "Top #1 : Cuteowopaws",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 201,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121 },
                 reminders = {
@@ -12425,7 +12425,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Emololxd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 185 },
                 reminders = {
@@ -12448,7 +12448,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Fecky",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 158,
                 phaseStarts = { [1] = 0, [2] = 71 },
                 reminders = {
@@ -12473,7 +12473,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Ириана",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 215,
                 phaseStarts = { [1] = 0, [2] = 57, [3] = 117, [4] = 182 },
                 reminders = {
@@ -12498,7 +12498,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Seized",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 259,
                 phaseStarts = { [1] = 0, [2] = 77, [3] = 137, [4] = 199 },
                 reminders = {
@@ -12522,7 +12522,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 167 },
                 reminders = {
@@ -12542,7 +12542,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [250] = {
             {
                 name = "Top #3 : Yolopikdk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 197,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121, [4] = 183 },
                 reminders = {
@@ -12578,7 +12578,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Joséjalapeno",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 134,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123 },
                 reminders = {
@@ -12601,7 +12601,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Yeasiadk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 166,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122 },
                 reminders = {
@@ -12626,7 +12626,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0, [2] = 62 },
                 reminders = {
@@ -12650,7 +12650,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [251] = {
             {
                 name = "Top #1 : 태연이잉",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 153,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122 },
                 reminders = {
@@ -12684,7 +12684,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : 태연이",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 159,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121 },
                 reminders = {
@@ -12718,7 +12718,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Worstxddkk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 165,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123 },
                 reminders = {
@@ -12756,7 +12756,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Fâ",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124, [4] = 179 },
                 reminders = {
@@ -12804,7 +12804,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 수여진",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 154,
                 phaseStarts = { [1] = 0, [2] = 57, [3] = 117 },
                 reminders = {
@@ -12836,7 +12836,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 166,
                 phaseStarts = { [1] = 0, [2] = 60 },
                 reminders = {
@@ -12867,7 +12867,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [252] = {
             {
                 name = "Top #1 : Nmmdecay",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 145,
                 phaseStarts = { [1] = 0, [2] = 66, [3] = 126 },
                 reminders = {
@@ -12898,7 +12898,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Sambostyles",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 152,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124 },
                 reminders = {
@@ -12931,7 +12931,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 듀너데인",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 155,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121 },
                 reminders = {
@@ -12958,7 +12958,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 고성능식세기",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 137,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123 },
                 reminders = {
@@ -12981,7 +12981,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Fopu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 229,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 178 },
                 reminders = {
@@ -13012,7 +13012,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 155,
                 phaseStarts = { [1] = 0, [2] = 62 },
                 reminders = {
@@ -13036,7 +13036,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [253] = {
             {
                 name = "Top #1 : Lunz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 121,
                 phaseStarts = { [1] = 0, [2] = 59 },
                 reminders = {
@@ -13055,7 +13055,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : 不拉弓箭",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 156,
                 phaseStarts = { [1] = 0, [2] = 51, [3] = 111 },
                 reminders = {
@@ -13078,7 +13078,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 김뽀옹",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 150,
                 phaseStarts = { [1] = 0, [2] = 54, [3] = 114 },
                 reminders = {
@@ -13095,7 +13095,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 대몽항쟁",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 153,
                 phaseStarts = { [1] = 0, [2] = 54, [3] = 114 },
                 reminders = {
@@ -13116,7 +13116,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 크샷",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 166,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120 },
                 reminders = {
@@ -13138,7 +13138,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 155,
                 phaseStarts = { [1] = 0, [2] = 60 },
                 reminders = {
@@ -13154,7 +13154,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [254] = {
             {
                 name = "Top #1 : Taewoos",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 159,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121 },
                 reminders = {
@@ -13186,7 +13186,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : 리이비",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 149,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121 },
                 reminders = {
@@ -13219,7 +13219,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 태우스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 181,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120 },
                 reminders = {
@@ -13255,7 +13255,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 쌀술누나",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 151,
                 phaseStarts = { [1] = 0, [2] = 65, [3] = 125 },
                 reminders = {
@@ -13285,7 +13285,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Heppishunt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119, [4] = 174 },
                 reminders = {
@@ -13323,7 +13323,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 156,
                 phaseStarts = { [1] = 0, [2] = 61 },
                 reminders = {
@@ -13342,7 +13342,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [255] = {
             {
                 name = "Top #1 : 생냥",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 179 },
                 reminders = {
@@ -13372,7 +13372,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Malagor",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 145,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120 },
                 reminders = {
@@ -13401,7 +13401,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Foxisha",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 200,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 184 },
                 reminders = {
@@ -13439,7 +13439,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Vujaska",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 149,
                 phaseStarts = { [1] = 0, [2] = 58, [3] = 118 },
                 reminders = {
@@ -13469,7 +13469,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Dalkus",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 157,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120 },
                 reminders = {
@@ -13498,7 +13498,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 170,
                 phaseStarts = { [1] = 0, [3] = 62 },
                 reminders = {
@@ -13521,7 +13521,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [256] = {
             {
                 name = "Top #1 : Emircim",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124, [4] = 188 },
                 reminders = {
@@ -13552,7 +13552,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Elamine",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 181,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124 },
                 reminders = {
@@ -13581,7 +13581,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Citylights",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 175,
                 phaseStarts = { [1] = 0, [2] = 56, [3] = 116 },
                 reminders = {
@@ -13622,7 +13622,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Jcbami",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 156,
                 phaseStarts = { [1] = 0, [2] = 57, [3] = 117 },
                 reminders = {
@@ -13650,7 +13650,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Apol",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 198,
                 phaseStarts = { [1] = 0, [2] = 65, [3] = 125, [4] = 182 },
                 reminders = {
@@ -13681,7 +13681,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 202,
                 phaseStarts = { [1] = 0, [3] = 70 },
                 reminders = {
@@ -13699,7 +13699,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [257] = {
             {
                 name = "Top #2 : Lynas",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 189,
                 phaseStarts = { [1] = 0, [3] = 118 },
                 reminders = {
@@ -13714,7 +13714,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 丶荼靡",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124 },
                 reminders = {
@@ -13742,7 +13742,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Tasio",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 160,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124 },
                 reminders = {
@@ -13765,7 +13765,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Purrtykitty",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 182,
                 phaseStarts = { [1] = 0, [2] = 50, [3] = 110, [4] = 176 },
                 reminders = {
@@ -13790,7 +13790,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13805,7 +13805,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [258] = {
             {
                 name = "Top #1 : Sharnaak",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 121,
                 phaseStarts = { [1] = 0, [2] = 59 },
                 reminders = {
@@ -13824,7 +13824,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Salmer",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 165,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123 },
                 reminders = {
@@ -13844,7 +13844,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Pantslie",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 164,
                 phaseStarts = { [1] = 0, [2] = 53, [3] = 113 },
                 reminders = {
@@ -13864,7 +13864,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 노인틀니강탈",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 175,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120 },
                 reminders = {
@@ -13885,7 +13885,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Framdir",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 163,
                 phaseStarts = { [1] = 0, [2] = 66, [3] = 126 },
                 reminders = {
@@ -13910,7 +13910,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 164,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13926,7 +13926,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [259] = {
             {
                 name = "Top #1 : Sap",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 177,
                 phaseStarts = { [1] = 0, [2] = 57, [3] = 117 },
                 reminders = {
@@ -13955,7 +13955,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Killars",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 165,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123 },
                 reminders = {
@@ -13978,7 +13978,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Pumpmenace",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 157,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124 },
                 reminders = {
@@ -14003,7 +14003,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 갓째훈",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0, [2] = 57, [3] = 117, [4] = 176 },
                 reminders = {
@@ -14034,7 +14034,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 뭐임마",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 150,
                 phaseStarts = { [1] = 0, [2] = 54, [3] = 114 },
                 reminders = {
@@ -14060,7 +14060,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 165,
                 phaseStarts = { [1] = 0, [2] = 60 },
                 reminders = {
@@ -14079,7 +14079,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [260] = {
             {
                 name = "Top #1 : 저는싸이코입니다",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 179,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124 },
                 reminders = {
@@ -14109,7 +14109,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Tiibi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 152,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119 },
                 reminders = {
@@ -14139,7 +14139,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Метабрэйкер",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 147,
                 phaseStarts = { [1] = 0, [2] = 55, [3] = 115 },
                 reminders = {
@@ -14165,7 +14165,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Yamakii",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 195,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 183 },
                 reminders = {
@@ -14205,7 +14205,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Mikoshin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 195,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 176 },
                 reminders = {
@@ -14239,7 +14239,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 178,
                 phaseStarts = { [1] = 0, [2] = 63 },
                 reminders = {
@@ -14261,7 +14261,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [261] = {
             {
                 name = "Top #1 : Erruthos",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 121,
                 phaseStarts = { [1] = 0, [2] = 59 },
                 reminders = {
@@ -14297,7 +14297,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Duckguy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 164,
                 phaseStarts = { [1] = 0, [2] = 55, [3] = 115 },
                 reminders = {
@@ -14337,7 +14337,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 瓦丝琪女士",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0, [2] = 53, [3] = 113, [4] = 178 },
                 reminders = {
@@ -14400,7 +14400,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Menos",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 155,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124 },
                 reminders = {
@@ -14441,7 +14441,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 미무우",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 156,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122 },
                 reminders = {
@@ -14482,7 +14482,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 158,
                 phaseStarts = { [1] = 0, [2] = 59 },
                 reminders = {
@@ -14507,7 +14507,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [262] = {
             {
                 name = "Top #1 : Lauricio",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 121,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119 },
                 reminders = {
@@ -14526,7 +14526,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Mandur",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 150,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122 },
                 reminders = {
@@ -14551,7 +14551,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 튀동팍",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 153,
                 phaseStarts = { [1] = 0, [2] = 54, [3] = 114 },
                 reminders = {
@@ -14575,7 +14575,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Fiftixhenti",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 145,
                 phaseStarts = { [1] = 0, [2] = 66, [3] = 126 },
                 reminders = {
@@ -14601,7 +14601,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Altuhimoskva",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 179,
                 phaseStarts = { [1] = 0, [2] = 66, [3] = 126 },
                 reminders = {
@@ -14625,7 +14625,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 157,
                 phaseStarts = { [1] = 0, [2] = 63 },
                 reminders = {
@@ -14644,7 +14644,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [263] = {
             {
                 name = "Top #1 : 보리먹은미국한우",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 153,
                 phaseStarts = { [1] = 0, [2] = 54, [3] = 114 },
                 reminders = {
@@ -14661,7 +14661,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Lemonelement",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 159,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119 },
                 reminders = {
@@ -14685,7 +14685,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Bechsham",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 156,
                 phaseStarts = { [1] = 0, [2] = 52, [3] = 112 },
                 reminders = {
@@ -14705,7 +14705,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 한울천",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 148,
                 phaseStarts = { [1] = 0, [2] = 58, [3] = 118 },
                 reminders = {
@@ -14724,7 +14724,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Bemate",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 153,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120 },
                 reminders = {
@@ -14741,7 +14741,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 158,
                 phaseStarts = { [1] = 0, [2] = 60 },
                 reminders = {
@@ -14759,7 +14759,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [264] = {
             {
                 name = "Top #1 : Nargramarn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120, [4] = 184 },
                 reminders = {
@@ -14797,7 +14797,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Mangachugodx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 173,
                 phaseStarts = { [1] = 0, [2] = 57, [3] = 117 },
                 reminders = {
@@ -14831,7 +14831,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Alamari",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 163,
                 phaseStarts = { [1] = 0, [2] = 58, [3] = 118 },
                 reminders = {
@@ -14855,7 +14855,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Azrull",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 241,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119, [4] = 168, [5] = 228 },
                 reminders = {
@@ -14890,7 +14890,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Diamar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 215,
                 phaseStarts = { [1] = 0, [2] = 56, [3] = 116, [4] = 178 },
                 reminders = {
@@ -14927,7 +14927,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 203,
                 phaseStarts = { [1] = 0, [2] = 58, [3] = 175 },
                 reminders = {
@@ -14949,7 +14949,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [265] = {
             {
                 name = "Top #1 : Celeralith",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 145,
                 phaseStarts = { [1] = 0, [2] = 58, [3] = 118 },
                 reminders = {
@@ -14981,7 +14981,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Hullyuwu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 153,
                 phaseStarts = { [1] = 0, [2] = 68, [3] = 128 },
                 reminders = {
@@ -15012,7 +15012,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Thaidakar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 149,
                 phaseStarts = { [1] = 0, [2] = 54, [3] = 114 },
                 reminders = {
@@ -15045,7 +15045,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 미감수",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 167,
                 phaseStarts = { [1] = 0, [2] = 56, [3] = 116 },
                 reminders = {
@@ -15075,7 +15075,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 北笙",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 154,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124 },
                 reminders = {
@@ -15105,7 +15105,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 155,
                 phaseStarts = { [1] = 0, [2] = 59 },
                 reminders = {
@@ -15125,7 +15125,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [266] = {
             {
                 name = "Top #1 : 닭콤",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 231,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 186 },
                 reminders = {
@@ -15185,7 +15185,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : 닥꼼",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 159,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121 },
                 reminders = {
@@ -15223,7 +15223,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 치킨콜라",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 175,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122 },
                 reminders = {
@@ -15269,7 +15269,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Shóutlock",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 174,
                 phaseStarts = { [1] = 0, [2] = 56, [3] = 116 },
                 reminders = {
@@ -15320,7 +15320,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 大传送门",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 164,
                 phaseStarts = { [1] = 0, [2] = 52, [3] = 112 },
                 reminders = {
@@ -15370,7 +15370,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 164,
                 phaseStarts = { [1] = 0, [2] = 61 },
                 reminders = {
@@ -15395,7 +15395,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [267] = {
             {
                 name = "Top #1 : Shekellover",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 121,
                 phaseStarts = { [1] = 0, [2] = 59 },
                 reminders = {
@@ -15412,7 +15412,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : 극세사이불",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 159,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121 },
                 reminders = {
@@ -15431,7 +15431,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Нюдси",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 165,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121 },
                 reminders = {
@@ -15451,7 +15451,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Laanu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 145,
                 phaseStarts = { [1] = 0, [2] = 55, [3] = 115 },
                 reminders = {
@@ -15469,7 +15469,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Jayee",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 144,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123 },
                 reminders = {
@@ -15488,7 +15488,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 170,
                 phaseStarts = { [1] = 0, [2] = 61 },
                 reminders = {
@@ -15505,7 +15505,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [268] = {
             {
                 name = "Top #1 : Bäronk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 148,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119 },
                 reminders = {
@@ -15537,7 +15537,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : 에스텔브라이트",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 194,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124 },
                 reminders = {
@@ -15575,7 +15575,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Kãriná",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 183,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122 },
                 reminders = {
@@ -15609,7 +15609,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 판다리아농부",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 166,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120 },
                 reminders = {
@@ -15648,7 +15648,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Philouumonk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 152,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123 },
                 reminders = {
@@ -15682,7 +15682,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 172,
                 phaseStarts = { [1] = 0, [2] = 62 },
                 reminders = {
@@ -15708,7 +15708,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [269] = {
             {
                 name = "Top #1 : Worstwalker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 145,
                 phaseStarts = { [1] = 0, [2] = 66, [3] = 126 },
                 reminders = {
@@ -15740,7 +15740,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Leluu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 121,
                 phaseStarts = { [1] = 0, [2] = 59 },
                 reminders = {
@@ -15768,7 +15768,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Manniche",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 134,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123 },
                 reminders = {
@@ -15799,7 +15799,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 卡拉星歌",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 146,
                 phaseStarts = { [1] = 0, [2] = 56, [3] = 116 },
                 reminders = {
@@ -15828,7 +15828,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Gangam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 160,
                 phaseStarts = { [1] = 0, [2] = 52, [3] = 112 },
                 reminders = {
@@ -15858,7 +15858,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 151,
                 phaseStarts = { [1] = 0, [2] = 63 },
                 reminders = {
@@ -15884,7 +15884,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [270] = {
             {
                 name = "Top #1 : Daddy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 176,
                 phaseStarts = { [1] = 0, [2] = 53, [3] = 113 },
                 reminders = {
@@ -15912,7 +15912,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : 黄天无极",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 235,
                 phaseStarts = { [1] = 0, [2] = 73, [3] = 133, [4] = 179 },
                 reminders = {
@@ -15942,7 +15942,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Bostqt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 240,
                 phaseStarts = { [1] = 0, [2] = 55, [3] = 115, [4] = 173 },
                 reminders = {
@@ -15977,7 +15977,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Rolypolie",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 238,
                 phaseStarts = { [1] = 0, [2] = 71, [3] = 131, [4] = 201 },
                 reminders = {
@@ -16015,7 +16015,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 27)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 215,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 171 },
                 reminders = {
@@ -16035,7 +16035,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [577] = {
             {
                 name = "Top #1 : Kiimainen",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 151,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122 },
                 reminders = {
@@ -16086,7 +16086,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Formes",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 148,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 106 },
                 reminders = {
@@ -16131,7 +16131,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Stazdh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 140,
                 phaseStarts = { [1] = 0, [2] = 57, [3] = 117 },
                 reminders = {
@@ -16178,7 +16178,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Midnaj",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 144,
                 phaseStarts = { [1] = 0, [2] = 66, [3] = 126 },
                 reminders = {
@@ -16223,7 +16223,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 징정",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 201,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119, [4] = 185 },
                 reminders = {
@@ -16284,7 +16284,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 166,
                 phaseStarts = { [1] = 0, [2] = 59 },
                 reminders = {
@@ -16309,7 +16309,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [581] = {
             {
                 name = "Top #1 : Polyneices",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 165,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120 },
                 reminders = {
@@ -16342,7 +16342,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Elejuldh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 198,
                 phaseStarts = { [1] = 0, [2] = 59, [3] = 119, [4] = 177 },
                 reminders = {
@@ -16384,7 +16384,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Moonydh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 145,
                 phaseStarts = { [1] = 0, [2] = 58, [3] = 118 },
                 reminders = {
@@ -16417,7 +16417,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 성춘하",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 178,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123 },
                 reminders = {
@@ -16460,7 +16460,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Deranged",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 205,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122, [4] = 186 },
                 reminders = {
@@ -16507,7 +16507,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 203,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 167 },
                 reminders = {
@@ -16536,7 +16536,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [1467] = {
             {
                 name = "Top #1 : 브레스뿜어용",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 162,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123 },
                 reminders = {
@@ -16579,7 +16579,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Envoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 166,
                 phaseStarts = { [1] = 0, [2] = 64, [3] = 124 },
                 reminders = {
@@ -16621,7 +16621,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Gilgvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 153,
                 phaseStarts = { [1] = 0, [2] = 56, [3] = 116 },
                 reminders = {
@@ -16672,7 +16672,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Mythvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 216,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123, [4] = 186 },
                 reminders = {
@@ -16723,7 +16723,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 제발기본가",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 166,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120 },
                 reminders = {
@@ -16769,7 +16769,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 167,
                 phaseStarts = { [1] = 0, [2] = 63 },
                 reminders = {
@@ -16788,7 +16788,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [1468] = {
             {
                 name = "Top #1 : Fradug",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 165,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120 },
                 reminders = {
@@ -16825,7 +16825,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Mandragosa",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 221,
                 phaseStarts = { [1] = 0, [2] = 72, [3] = 132, [4] = 196 },
                 reminders = {
@@ -16877,7 +16877,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Decameron",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 163,
                 phaseStarts = { [1] = 0, [2] = 55, [3] = 115 },
                 reminders = {
@@ -16919,7 +16919,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Mesa",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 183,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 122 },
                 reminders = {
@@ -16960,7 +16960,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Dragonlyduck",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 153,
                 phaseStarts = { [1] = 0, [2] = 70, [3] = 130 },
                 reminders = {
@@ -16997,7 +16997,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 198,
                 phaseStarts = { [1] = 0, [2] = 62, [3] = 163 },
                 reminders = {
@@ -17025,7 +17025,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [1473] = {
             {
                 name = "Top #1 : 영능턴종영능",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 153,
                 phaseStarts = { [1] = 0, [2] = 60, [3] = 120 },
                 reminders = {
@@ -17043,7 +17043,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : Flodasza",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 145,
                 phaseStarts = { [1] = 0, [2] = 66, [3] = 126 },
                 reminders = {
@@ -17061,7 +17061,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : 몽쟝",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 150,
                 phaseStarts = { [1] = 0, [2] = 64 },
                 reminders = {
@@ -17075,7 +17075,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : 상월양파",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 153,
                 phaseStarts = { [1] = 0, [2] = 62 },
                 reminders = {
@@ -17091,7 +17091,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : Ekacyttap",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 134,
                 phaseStarts = { [1] = 0, [2] = 63, [3] = 123 },
                 reminders = {
@@ -17109,7 +17109,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 150,
                 phaseStarts = { [1] = 0, [2] = 62 },
                 reminders = {
@@ -17126,7 +17126,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
         [1480] = {
             {
                 name = "Top #1 : Nyghtdh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 186,
                 phaseStarts = { [1] = 0, [2] = 58, [3] = 118 },
                 reminders = {
@@ -17147,7 +17147,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #2 : 이인직",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 177,
                 phaseStarts = { [1] = 0, [2] = 54, [3] = 114 },
                 reminders = {
@@ -17184,7 +17184,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #3 : Lonelyfel",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 145,
                 phaseStarts = { [1] = 0, [2] = 66, [3] = 126 },
                 reminders = {
@@ -17210,7 +17210,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #4 : Hustlin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 163,
                 phaseStarts = { [1] = 0, [2] = 61, [3] = 121 },
                 reminders = {
@@ -17248,7 +17248,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Top #5 : 아임레드",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 154,
                 phaseStarts = { [1] = 0, [2] = 58, [3] = 118 },
                 reminders = {
@@ -17268,7 +17268,7 @@ EP.WowTimelinePlans[3497] = { -- The Lost Explorers
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 174,
                 phaseStarts = { [1] = 0, [3] = 62 },
                 reminders = {

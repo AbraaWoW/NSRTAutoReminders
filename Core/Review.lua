@@ -134,7 +134,7 @@ end
 local function OnEncounterStart(encID, encName, diffID)
     rec = nil
     local difficulty = DIFF_BY_ID[diffID]
-    local known = EP.WowTimelineEncounterNames and EP.WowTimelineEncounterNames[encID]
+    local known = EP.TimelineEncounterNames and EP.TimelineEncounterNames[encID]
     if not (difficulty and known) then return end
     local shared, personal = NSRTNotes()
     local specIdx = GetSpecialization and GetSpecialization()

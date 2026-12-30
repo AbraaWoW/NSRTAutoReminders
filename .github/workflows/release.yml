@@ -23,7 +23,7 @@ on:
       notes:
         description: "Nouveautes, si CHANGELOG.md n'a pas encore de section pour cette version"
         required: false
-        default: "Data update (WoW Timeline)."
+        default: "Data update (Timeline)."
 
 permissions:
   contents: write

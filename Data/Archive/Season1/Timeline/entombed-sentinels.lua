@@ -1,12 +1,12 @@
 -- Généré par NSRTAutoReminders-build.py — ne pas éditer.
 local ADDON_NAME, EP = ...
-EP.WowTimelinePlans = EP.WowTimelinePlans or {}
-EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
+EP.TimelinePlans = EP.TimelinePlans or {}
+EP.TimelinePlans[3445] = { -- Entombed Sentinels
     ["Mythic"] = {
         [62] = {
             {
                 name = "Top #1 : 미소녀음대생",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [4] = 149, [5] = 158, [7] = 260 },
                 reminders = {
@@ -42,7 +42,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Doydo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [4] = 146, [5] = 156, [6] = 247, [7] = 255 },
                 reminders = {
@@ -66,7 +66,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : 鱼鱼居贰",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 402,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [4] = 149, [5] = 158, [6] = 249, [7] = 260, [8] = 351, [9] = 361 },
                 reminders = {
@@ -107,7 +107,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Tanku",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 155, [7] = 261 },
                 reminders = {
@@ -133,7 +133,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Chimofire",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 336,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 62, [4] = 153, [5] = 164, [6] = 255, [7] = 265 },
                 reminders = {
@@ -171,7 +171,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [2] = 148 },
                 reminders = {
@@ -191,7 +191,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [63] = {
             {
                 name = "Top #1 : 小鸟游小埋",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 321,
                 phaseStarts = { [1] = 0, [3] = 58, [4] = 149, [5] = 172, [7] = 273 },
                 reminders = {
@@ -223,7 +223,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Hrslkks",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [3] = 58, [4] = 149, [5] = 165, [6] = 256, [7] = 273 },
                 reminders = {
@@ -257,7 +257,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Ashslash",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 331,
                 phaseStarts = { [1] = 0, [3] = 62, [5] = 164, [6] = 255, [7] = 262 },
                 reminders = {
@@ -294,7 +294,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Padflash",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 397,
                 phaseStarts = { [1] = 0, [3] = 55, [4] = 146, [5] = 155, [6] = 246, [7] = 258, [8] = 349, [9] = 360 },
                 reminders = {
@@ -334,7 +334,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Émptinêss",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 297,
                 phaseStarts = { [1] = 0, [3] = 60, [4] = 151, [5] = 165, [6] = 256, [7] = 268 },
                 reminders = {
@@ -368,7 +368,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 350,
                 phaseStarts = { [1] = 0, [2] = 151 },
                 reminders = {
@@ -388,7 +388,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [64] = {
             {
                 name = "Top #1 : Zhenglanxin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0, [3] = 55, [5] = 156, [6] = 247, [7] = 260 },
                 reminders = {
@@ -430,7 +430,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Choechoi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 157, [6] = 248, [7] = 255 },
                 reminders = {
@@ -465,7 +465,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : 饿德",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 352,
                 phaseStarts = { [1] = 0, [3] = 60, [4] = 151, [5] = 167, [6] = 258, [7] = 270 },
                 reminders = {
@@ -509,7 +509,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Claus",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 318,
                 phaseStarts = { [1] = 0, [3] = 58, [4] = 149, [5] = 158, [7] = 267 },
                 reminders = {
@@ -546,7 +546,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 妳媽在天上飛",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0, [3] = 54, [5] = 157, [7] = 259 },
                 reminders = {
@@ -577,7 +577,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0, [2] = 148 },
                 reminders = {
@@ -593,7 +593,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [65] = {
             {
                 name = "Top #1 : 쾅쾅성",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 65, [4] = 156, [5] = 177, [6] = 268, [7] = 278 },
                 reminders = {
@@ -649,7 +649,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Nostpala",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 60, [5] = 161, [7] = 260 },
                 reminders = {
@@ -711,7 +711,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : 风允之",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 426,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 59, [4] = 150, [5] = 161, [6] = 252, [7] = 270, [8] = 361, [9] = 378 },
                 reminders = {
@@ -788,7 +788,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 逃跑没有计划",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 342,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 62, [4] = 153, [5] = 166, [6] = 257, [7] = 269 },
                 reminders = {
@@ -862,7 +862,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Danaey",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [5] = 157, [6] = 248, [7] = 261 },
                 reminders = {
@@ -917,7 +917,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 395,
                 phaseStarts = { [1] = 0, [2] = 151 },
                 reminders = {
@@ -944,7 +944,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [66] = {
             {
                 name = "Top #1 : 분홍파프리카",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [4] = 146, [5] = 156, [6] = 247, [7] = 255 },
                 reminders = {
@@ -991,7 +991,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : 핑크파프리카",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [4] = 149, [5] = 162, [6] = 253, [7] = 264 },
                 reminders = {
@@ -1036,7 +1036,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Wooya",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 60, [4] = 151, [5] = 161, [6] = 252, [7] = 270 },
                 reminders = {
@@ -1073,7 +1073,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Domideus",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 320,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [4] = 146, [5] = 152, [6] = 243, [7] = 255 },
                 reminders = {
@@ -1123,7 +1123,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 이건뭐니",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 287,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [4] = 148, [5] = 166, [6] = 257, [7] = 271 },
                 reminders = {
@@ -1165,7 +1165,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 308,
                 phaseStarts = { [1] = 0, [2] = 149 },
                 reminders = {
@@ -1189,7 +1189,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [70] = {
             {
                 name = "Top #1 : Zygores",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [5] = 164, [6] = 255, [7] = 266 },
                 reminders = {
@@ -1243,7 +1243,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Meq",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0, [3] = 59, [4] = 150, [5] = 161, [6] = 252, [7] = 264 },
                 reminders = {
@@ -1288,7 +1288,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : 최고",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 157, [6] = 248, [7] = 255 },
                 reminders = {
@@ -1338,7 +1338,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Asylum",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [5] = 156, [6] = 247, [7] = 255 },
                 reminders = {
@@ -1388,7 +1388,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 손설향",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 60, [4] = 151, [5] = 162, [6] = 253, [7] = 262 },
                 reminders = {
@@ -1433,7 +1433,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [2] = 149 },
                 reminders = {
@@ -1457,7 +1457,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [71] = {
             {
                 name = "Top #1 : 불라방",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [4] = 146, [5] = 156, [6] = 247, [7] = 255 },
                 reminders = {
@@ -1516,7 +1516,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : 장다혜",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 155, [6] = 246 },
                 reminders = {
@@ -1563,7 +1563,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Picaresque",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [4] = 148, [5] = 167, [6] = 258, [7] = 270 },
                 reminders = {
@@ -1621,7 +1621,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Keanew",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [2] = 45, [3] = 53, [4] = 145, [5] = 154, [7] = 254 },
                 reminders = {
@@ -1676,7 +1676,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Rosew",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 155, [6] = 246, [7] = 257 },
                 reminders = {
@@ -1731,7 +1731,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0, [2] = 147 },
                 reminders = {
@@ -1755,7 +1755,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [72] = {
             {
                 name = "Top #1 : Naxxio",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [3] = 56, [4] = 147, [5] = 159, [7] = 261 },
                 reminders = {
@@ -1815,7 +1815,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : 소드아트온라인",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0, [3] = 59, [5] = 163, [6] = 254, [7] = 263 },
                 reminders = {
@@ -1871,7 +1871,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Eroka",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 331,
                 phaseStarts = { [1] = 0, [3] = 57, [4] = 148, [5] = 163, [6] = 254, [7] = 266 },
                 reminders = {
@@ -1914,7 +1914,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Rampagebonk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 261,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 159, [6] = 250 },
                 reminders = {
@@ -1972,7 +1972,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Ménelia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 322,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [4] = 148, [5] = 158, [6] = 249, [7] = 260 },
                 reminders = {
@@ -2042,7 +2042,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 342,
                 phaseStarts = { [1] = 0, [2] = 149 },
                 reminders = {
@@ -2068,7 +2068,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [73] = {
             {
                 name = "Top #1 : Boost",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 302,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 161, [6] = 252, [7] = 267 },
                 reminders = {
@@ -2122,7 +2122,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : 가로박기",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 315,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [4] = 148, [5] = 155, [6] = 246, [7] = 257 },
                 reminders = {
@@ -2199,7 +2199,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : 규딘",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 337,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [4] = 146, [5] = 156, [6] = 247, [7] = 256 },
                 reminders = {
@@ -2298,7 +2298,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Sense",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [3] = 54, [4] = 145, [5] = 156, [6] = 247, [7] = 260 },
                 reminders = {
@@ -2378,7 +2378,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Denerocww",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 155, [6] = 246, [7] = 255 },
                 reminders = {
@@ -2444,7 +2444,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 328,
                 phaseStarts = { [1] = 0, [2] = 148 },
                 reminders = {
@@ -2475,7 +2475,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [102] = {
             {
                 name = "Top #1 : Lerepam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [3] = 55, [5] = 156, [6] = 247, [7] = 255 },
                 reminders = {
@@ -2513,7 +2513,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Seventhchord",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 331,
                 phaseStarts = { [1] = 0, [3] = 56, [5] = 158, [7] = 259 },
                 reminders = {
@@ -2556,7 +2556,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Lonelylunar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 313,
                 phaseStarts = { [1] = 0, [3] = 54, [5] = 155, [7] = 256 },
                 reminders = {
@@ -2608,7 +2608,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Tapethree",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [5] = 156, [6] = 247, [7] = 257 },
                 reminders = {
@@ -2645,7 +2645,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Puzzle",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0, [3] = 57, [5] = 161, [7] = 262 },
                 reminders = {
@@ -2693,7 +2693,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2710,7 +2710,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [103] = {
             {
                 name = "Top #1 : Rior",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [3] = 59, [5] = 157, [6] = 248, [7] = 259 },
                 reminders = {
@@ -2762,7 +2762,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Torras",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 337,
                 phaseStarts = { [1] = 0, [3] = 57, [4] = 148, [5] = 159, [7] = 262 },
                 reminders = {
@@ -2811,7 +2811,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : 참치는웃음을참치",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [3] = 59, [5] = 159, [7] = 262 },
                 reminders = {
@@ -2858,7 +2858,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 丨森林莓果丨",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 344,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 60, [4] = 151, [5] = 163, [6] = 254, [7] = 264 },
                 reminders = {
@@ -2910,7 +2910,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 灬丿那年",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 333,
                 phaseStarts = { [1] = 0, [3] = 61, [4] = 152, [5] = 163, [7] = 265 },
                 reminders = {
@@ -2964,7 +2964,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 325,
                 phaseStarts = { [1] = 0, [2] = 150 },
                 reminders = {
@@ -2991,7 +2991,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [104] = {
             {
                 name = "Top #1 : Vividrd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 59, [4] = 150, [5] = 165, [6] = 256, [7] = 264 },
                 reminders = {
@@ -3064,7 +3064,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Gnomerender",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [3] = 57, [4] = 148, [5] = 161, [6] = 252, [7] = 266 },
                 reminders = {
@@ -3126,7 +3126,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : 주황양배추",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 155, [6] = 246, [7] = 254 },
                 reminders = {
@@ -3201,7 +3201,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Denerocxd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [4] = 146, [5] = 158, [6] = 249, [7] = 258 },
                 reminders = {
@@ -3263,7 +3263,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Bearbee",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 59, [4] = 150, [5] = 161, [6] = 252, [7] = 264 },
                 reminders = {
@@ -3319,7 +3319,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 308,
                 phaseStarts = { [1] = 0, [2] = 149 },
                 reminders = {
@@ -3349,7 +3349,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [105] = {
             {
                 name = "Top #1 : Rappdruid",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 285,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 60, [5] = 162, [6] = 253, [7] = 265 },
                 reminders = {
@@ -3391,7 +3391,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Alentors",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 287,
                 phaseStarts = { [1] = 0, [3] = 56, [4] = 147, [5] = 159, [6] = 250, [7] = 261 },
                 reminders = {
@@ -3430,7 +3430,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Pollbe",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 329,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 61, [4] = 152, [5] = 168, [6] = 259, [7] = 272 },
                 reminders = {
@@ -3476,7 +3476,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Justid",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 397,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [5] = 160, [7] = 259, [9] = 367 },
                 reminders = {
@@ -3521,7 +3521,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 懵比德丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 376,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 60, [5] = 161, [6] = 252, [7] = 266 },
                 reminders = {
@@ -3562,7 +3562,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 329,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3580,7 +3580,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [250] = {
             {
                 name = "Top #1 : Yodadkt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 156, [6] = 247, [7] = 265 },
                 reminders = {
@@ -3612,7 +3612,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Фэксорка",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 273,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [4] = 148, [5] = 160, [6] = 251, [7] = 257 },
                 reminders = {
@@ -3648,7 +3648,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Ratormt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 308,
                 phaseStarts = { [1] = 0, [3] = 60, [4] = 151, [5] = 167, [6] = 258, [7] = 276 },
                 reminders = {
@@ -3696,7 +3696,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Lambertdk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 59, [4] = 150, [5] = 157, [6] = 248, [7] = 259 },
                 reminders = {
@@ -3736,7 +3736,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Troyy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [5] = 156, [7] = 255 },
                 reminders = {
@@ -3762,7 +3762,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0, [2] = 149 },
                 reminders = {
@@ -3782,7 +3782,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [251] = {
             {
                 name = "Top #1 : 최졍우",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 319,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 159, [6] = 250, [7] = 266 },
                 reminders = {
@@ -3839,7 +3839,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : 艾卢死骑",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 327,
                 phaseStarts = { [1] = 0, [3] = 60, [5] = 160, [7] = 262 },
                 reminders = {
@@ -3884,7 +3884,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Mzh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 343,
                 phaseStarts = { [1] = 0, [3] = 55, [4] = 146, [5] = 165, [7] = 272 },
                 reminders = {
@@ -3949,7 +3949,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Essnah",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0, [3] = 58, [5] = 156, [7] = 263 },
                 reminders = {
@@ -3991,7 +3991,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Todlender",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 287,
                 phaseStarts = { [1] = 0, [3] = 56, [5] = 159, [7] = 261 },
                 reminders = {
@@ -4039,7 +4039,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4061,7 +4061,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [252] = {
             {
                 name = "Top #1 : 부정은장식",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 53, [4] = 144, [5] = 151, [6] = 242, [7] = 250 },
                 reminders = {
@@ -4097,7 +4097,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : 태연잉",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 152, [6] = 243, [7] = 252 },
                 reminders = {
@@ -4143,7 +4143,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Goldendk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 331,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 59, [4] = 150, [5] = 164, [6] = 255, [7] = 269 },
                 reminders = {
@@ -4194,7 +4194,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 정상화를거역해",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 322,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [4] = 148, [5] = 164, [6] = 255, [7] = 267 },
                 reminders = {
@@ -4238,7 +4238,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 游龍丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 394,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [5] = 159, [7] = 263, [8] = 354, [9] = 361 },
                 reminders = {
@@ -4295,7 +4295,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0, [2] = 148 },
                 reminders = {
@@ -4316,7 +4316,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [253] = {
             {
                 name = "Top #1 : Thirtyhours",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0, [3] = 56, [5] = 157, [7] = 257 },
                 reminders = {
@@ -4340,7 +4340,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Thorek",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 158, [7] = 258 },
                 reminders = {
@@ -4367,7 +4367,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : 쌍또끼",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 325,
                 phaseStarts = { [1] = 0, [3] = 59, [4] = 150, [5] = 165, [7] = 269 },
                 reminders = {
@@ -4405,7 +4405,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Tributroll",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 60, [5] = 160, [7] = 261 },
                 reminders = {
@@ -4430,7 +4430,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 플럼에이드",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0, [3] = 53, [5] = 156, [6] = 247, [7] = 256 },
                 reminders = {
@@ -4461,7 +4461,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4478,7 +4478,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [254] = {
             {
                 name = "Top #1 : Qenjua",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0, [3] = 55, [5] = 157, [7] = 255 },
                 reminders = {
@@ -4530,7 +4530,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : 파강마",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0, [3] = 54, [5] = 151, [7] = 251 },
                 reminders = {
@@ -4573,7 +4573,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : 파개왕태우스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [3] = 55, [4] = 146, [5] = 156, [6] = 247, [7] = 255 },
                 reminders = {
@@ -4627,7 +4627,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 알폰냥",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0, [3] = 56, [5] = 159, [7] = 263 },
                 reminders = {
@@ -4681,7 +4681,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 태우스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0, [3] = 54, [5] = 152, [6] = 243, [7] = 252 },
                 reminders = {
@@ -4735,7 +4735,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4760,7 +4760,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [255] = {
             {
                 name = "Top #1 : Imnotanorc",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0, [3] = 57, [5] = 159, [7] = 259 },
                 reminders = {
@@ -4807,7 +4807,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Helenimark",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [3] = 53, [5] = 154, [6] = 245, [7] = 254 },
                 reminders = {
@@ -4852,7 +4852,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : 安德猎",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 329,
                 phaseStarts = { [1] = 0, [3] = 57, [5] = 166, [7] = 268 },
                 reminders = {
@@ -4886,7 +4886,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Helenihunt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 285,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [4] = 149, [5] = 160, [7] = 267 },
                 reminders = {
@@ -4926,7 +4926,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Ililillil",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0, [3] = 56, [5] = 158, [7] = 258 },
                 reminders = {
@@ -4971,7 +4971,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 332,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4992,7 +4992,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [256] = {
             {
                 name = "Top #1 : Jennerpriest",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 331,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 156, [6] = 247, [7] = 254 },
                 reminders = {
@@ -5051,7 +5051,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Лфгэнджойер",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 333,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 60, [4] = 151, [5] = 168, [6] = 259, [7] = 269 },
                 reminders = {
@@ -5113,7 +5113,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : 여우사도",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [4] = 146, [5] = 161, [6] = 252, [7] = 262 },
                 reminders = {
@@ -5179,7 +5179,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Превозмогая",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 318,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 60, [4] = 151, [5] = 163, [6] = 254, [7] = 283 },
                 reminders = {
@@ -5235,7 +5235,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 여우신선",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [4] = 146, [5] = 156, [6] = 247, [7] = 258 },
                 reminders = {
@@ -5298,7 +5298,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 319,
                 phaseStarts = { [1] = 0, [2] = 150 },
                 reminders = {
@@ -5322,7 +5322,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [257] = {
             {
                 name = "Top #1 : Djßlyatman",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [5] = 157, [6] = 248 },
                 reminders = {
@@ -5351,7 +5351,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Neems",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 62, [4] = 153, [5] = 162, [6] = 253, [7] = 263 },
                 reminders = {
@@ -5393,7 +5393,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Sini",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 299,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [5] = 156, [6] = 247, [7] = 256 },
                 reminders = {
@@ -5446,7 +5446,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Silverstar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 390,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [4] = 148, [5] = 164, [6] = 255, [7] = 284 },
                 reminders = {
@@ -5484,7 +5484,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Pastorcola",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 287,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [5] = 159, [6] = 250 },
                 reminders = {
@@ -5511,7 +5511,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 328,
                 phaseStarts = { [1] = 0, [2] = 150 },
                 reminders = {
@@ -5532,7 +5532,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [258] = {
             {
                 name = "Top #1 : Snowgigarat",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0, [3] = 57, [4] = 148, [5] = 159, [6] = 250, [7] = 259 },
                 reminders = {
@@ -5569,7 +5569,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Burritok",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 161, [6] = 252, [7] = 263 },
                 reminders = {
@@ -5611,7 +5611,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Claime",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 326,
                 phaseStarts = { [1] = 0, [3] = 55, [4] = 146, [5] = 160, [7] = 262 },
                 reminders = {
@@ -5651,7 +5651,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 박근수",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [4] = 146, [5] = 156, [6] = 247 },
                 reminders = {
@@ -5679,7 +5679,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Liaisa",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [5] = 156, [6] = 247, [7] = 265 },
                 reminders = {
@@ -5707,7 +5707,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0, [2] = 147 },
                 reminders = {
@@ -5730,7 +5730,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [259] = {
             {
                 name = "Top #1 : Baboomer",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0, [3] = 58, [5] = 158, [6] = 249, [7] = 260 },
                 reminders = {
@@ -5763,7 +5763,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : 롤캐익",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 157, [7] = 258 },
                 reminders = {
@@ -5796,7 +5796,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : 도비싸개",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [5] = 157, [6] = 248, [7] = 258 },
                 reminders = {
@@ -5826,7 +5826,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Lokistar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 161, [6] = 252, [7] = 262 },
                 reminders = {
@@ -5868,7 +5868,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Essnak",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 327,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [5] = 159, [6] = 250, [7] = 259 },
                 reminders = {
@@ -5910,7 +5910,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [2] = 148 },
                 reminders = {
@@ -5940,7 +5940,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [260] = {
             {
                 name = "Top #1 : 边缘之锋",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 302,
                 phaseStarts = { [1] = 0, [3] = 57, [4] = 148, [5] = 157, [7] = 260 },
                 reminders = {
@@ -5986,7 +5986,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : 저는싸이코입니다",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 302,
                 phaseStarts = { [1] = 0, [3] = 61, [5] = 161, [6] = 252, [7] = 263 },
                 reminders = {
@@ -6036,7 +6036,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Loke",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 407,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 61, [5] = 165, [7] = 266, [9] = 366 },
                 reminders = {
@@ -6095,7 +6095,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 로그륑",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 333,
                 phaseStarts = { [1] = 0, [3] = 55, [5] = 164, [6] = 255, [7] = 265 },
                 reminders = {
@@ -6140,7 +6140,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 云梦默",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 331,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 61, [4] = 152, [5] = 166, [6] = 257, [7] = 271 },
                 reminders = {
@@ -6203,7 +6203,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 349,
                 phaseStarts = { [1] = 0, [2] = 152 },
                 reminders = {
@@ -6225,7 +6225,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [261] = {
             {
                 name = "Top #1 : Messerknecht",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 156, [7] = 265 },
                 reminders = {
@@ -6312,7 +6312,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : 로셀리니",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 308,
                 phaseStarts = { [1] = 0, [3] = 56, [5] = 155, [6] = 246, [7] = 253 },
                 reminders = {
@@ -6378,7 +6378,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : 垃圾的职业",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 321,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 162, [6] = 253, [7] = 268 },
                 reminders = {
@@ -6454,7 +6454,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Përkz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 318,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 157, [6] = 248, [7] = 260 },
                 reminders = {
@@ -6532,7 +6532,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 독껌",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 274,
                 phaseStarts = { [1] = 0, [3] = 55, [4] = 146, [5] = 161, [6] = 252, [7] = 262 },
                 reminders = {
@@ -6589,7 +6589,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 303,
                 phaseStarts = { [1] = 0, [2] = 147 },
                 reminders = {
@@ -6613,7 +6613,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [262] = {
             {
                 name = "Top #1 : Gfoo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 376,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [4] = 149, [5] = 158, [7] = 260, [8] = 351, [9] = 363 },
                 reminders = {
@@ -6657,7 +6657,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Mandur",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 287,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [4] = 148, [5] = 161, [6] = 252, [7] = 266 },
                 reminders = {
@@ -6696,7 +6696,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Bondd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 63, [5] = 163, [7] = 270 },
                 reminders = {
@@ -6730,7 +6730,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 呱呱萨",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 312,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 60, [4] = 151, [5] = 162, [6] = 253, [7] = 268 },
                 reminders = {
@@ -6766,7 +6766,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 알트갤러리",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [5] = 158, [7] = 263 },
                 reminders = {
@@ -6806,7 +6806,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 149 },
                 reminders = {
@@ -6826,7 +6826,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [263] = {
             {
                 name = "Top #1 : 호박머가리",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [5] = 156, [7] = 257 },
                 reminders = {
@@ -6847,7 +6847,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Boags",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [4] = 148, [5] = 158, [6] = 249, [7] = 260 },
                 reminders = {
@@ -6871,7 +6871,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Vx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [3] = 60, [5] = 160, [6] = 251, [7] = 261 },
                 reminders = {
@@ -6892,7 +6892,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Bemate",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [5] = 160, [7] = 261 },
                 reminders = {
@@ -6921,7 +6921,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Afkgodx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 349,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [4] = 146, [5] = 161, [6] = 252, [7] = 262 },
                 reminders = {
@@ -6948,7 +6948,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 335,
                 phaseStarts = { [1] = 0, [2] = 150 },
                 reminders = {
@@ -6966,7 +6966,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [264] = {
             {
                 name = "Top #1 : Kåma",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 417,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [4] = 146, [5] = 158, [6] = 249, [7] = 261, [8] = 352, [9] = 362 },
                 reminders = {
@@ -7023,7 +7023,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : 柒丶柒",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 384,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 66, [4] = 157, [5] = 175, [6] = 266, [7] = 281, [8] = 372 },
                 reminders = {
@@ -7076,7 +7076,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Butts",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [3] = 61, [4] = 152, [5] = 163, [6] = 254, [7] = 271 },
                 reminders = {
@@ -7126,7 +7126,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Meowtide",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [4] = 146, [5] = 157, [6] = 248, [7] = 255 },
                 reminders = {
@@ -7186,7 +7186,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Trophyqt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 313,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 156, [6] = 247, [7] = 255 },
                 reminders = {
@@ -7241,7 +7241,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 353,
                 phaseStarts = { [1] = 0, [2] = 152 },
                 reminders = {
@@ -7266,7 +7266,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [265] = {
             {
                 name = "Top #1 : 칼가는흑마",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 59, [5] = 159, [7] = 263 },
                 reminders = {
@@ -7313,7 +7313,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Zachx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 63, [5] = 163, [7] = 270 },
                 reminders = {
@@ -7358,7 +7358,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Darkenedlife",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 269,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [5] = 163, [6] = 254, [7] = 267 },
                 reminders = {
@@ -7401,7 +7401,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Benafflíc",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0, [3] = 55, [5] = 156, [7] = 261 },
                 reminders = {
@@ -7442,7 +7442,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Chikapu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [5] = 163, [7] = 263 },
                 reminders = {
@@ -7488,7 +7488,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 312,
                 phaseStarts = { [1] = 0, [2] = 149 },
                 reminders = {
@@ -7510,7 +7510,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [266] = {
             {
                 name = "Top #1 : 埃索达尔",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 318,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 62, [4] = 153, [5] = 162, [6] = 253, [7] = 267 },
                 reminders = {
@@ -7598,7 +7598,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : 小树可是真菜",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 324,
                 phaseStarts = { [1] = 0, [3] = 55, [4] = 146, [5] = 158, [6] = 249, [7] = 263 },
                 reminders = {
@@ -7678,7 +7678,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Zevwl",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 313,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 163, [7] = 264 },
                 reminders = {
@@ -7752,7 +7752,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Shóutlock",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 287,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 59, [4] = 150, [5] = 165, [6] = 256, [7] = 264 },
                 reminders = {
@@ -7829,7 +7829,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 닭콤",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0, [3] = 54, [4] = 145, [5] = 155, [6] = 246, [7] = 251 },
                 reminders = {
@@ -7894,7 +7894,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 313,
                 phaseStarts = { [1] = 0, [2] = 150 },
                 reminders = {
@@ -7923,7 +7923,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [267] = {
             {
                 name = "Top #1 : 일산구흑마법사",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [4] = 146, [5] = 156, [6] = 247, [7] = 255 },
                 reminders = {
@@ -7958,7 +7958,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : 흑마하늘이",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 53, [4] = 144, [5] = 151, [7] = 250 },
                 reminders = {
@@ -7995,7 +7995,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Fuitclaudit",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0, [3] = 56, [4] = 147, [5] = 155, [6] = 246 },
                 reminders = {
@@ -8036,7 +8036,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 극세사이불",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 155, [7] = 251 },
                 reminders = {
@@ -8069,7 +8069,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 기린목베개",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 52, [4] = 143, [5] = 153, [7] = 255 },
                 reminders = {
@@ -8109,7 +8109,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [2] = 147 },
                 reminders = {
@@ -8130,7 +8130,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [268] = {
             {
                 name = "Top #1 : Gwfm",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 338,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 59, [4] = 150, [5] = 167, [6] = 258, [7] = 271 },
                 reminders = {
@@ -8195,7 +8195,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Miraclewave",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 308,
                 phaseStarts = { [1] = 0, [3] = 57, [4] = 148, [5] = 160, [6] = 251, [7] = 260 },
                 reminders = {
@@ -8243,7 +8243,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : 小太阳尬住了",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 338,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [4] = 148, [5] = 163, [6] = 254, [7] = 265 },
                 reminders = {
@@ -8300,7 +8300,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 만둥",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 61, [4] = 152, [5] = 169, [6] = 260, [7] = 272 },
                 reminders = {
@@ -8373,7 +8373,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 슬레인트로이어드",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 53, [5] = 151, [6] = 242, [7] = 250 },
                 reminders = {
@@ -8417,7 +8417,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 323,
                 phaseStarts = { [1] = 0, [2] = 149 },
                 reminders = {
@@ -8443,7 +8443,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [269] = {
             {
                 name = "Top #1 : Neyha",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [3] = 54, [5] = 156, [7] = 265 },
                 reminders = {
@@ -8491,7 +8491,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : 완투빤찌",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0, [3] = 59, [5] = 161, [7] = 262 },
                 reminders = {
@@ -8539,7 +8539,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Lây",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 155, [6] = 246 },
                 reminders = {
@@ -8585,7 +8585,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 푸운",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0, [3] = 55, [5] = 156, [7] = 257 },
                 reminders = {
@@ -8629,7 +8629,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 길리두",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [3] = 56, [5] = 157, [7] = 255 },
                 reminders = {
@@ -8676,7 +8676,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0, [2] = 147 },
                 reminders = {
@@ -8697,7 +8697,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [270] = {
             {
                 name = "Top #1 : 汼頭人",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 53, [5] = 159, [6] = 250, [7] = 259 },
                 reminders = {
@@ -8738,7 +8738,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Эивэн",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 303,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 59, [4] = 150, [5] = 159, [6] = 250, [7] = 262 },
                 reminders = {
@@ -8797,7 +8797,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : 二熊和吴改花",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 328,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 62, [5] = 165, [6] = 256, [7] = 272 },
                 reminders = {
@@ -8864,7 +8864,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Qiandouwsw",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 330,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 53, [4] = 144, [5] = 155, [6] = 246, [7] = 257 },
                 reminders = {
@@ -8915,7 +8915,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Pharafox",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 286,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 59, [4] = 150, [5] = 160, [6] = 251, [7] = 263 },
                 reminders = {
@@ -8957,7 +8957,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 350,
                 phaseStarts = { [1] = 0, [2] = 150 },
                 reminders = {
@@ -8981,7 +8981,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [577] = {
             {
                 name = "Top #1 : 雨中漫步呗",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 288,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [4] = 148, [5] = 160, [6] = 251, [7] = 261 },
                 reminders = {
@@ -9052,7 +9052,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Zxd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 313,
                 phaseStarts = { [1] = 0, [3] = 56, [4] = 147, [5] = 157, [6] = 248, [7] = 257 },
                 reminders = {
@@ -9125,7 +9125,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Emre",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 335,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [4] = 149, [5] = 156, [6] = 247, [7] = 262 },
                 reminders = {
@@ -9217,7 +9217,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 无糖薄荷糖",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 340,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [4] = 149, [5] = 165, [6] = 256, [7] = 269 },
                 reminders = {
@@ -9296,7 +9296,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Hawkerton",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [5] = 159, [6] = 250, [7] = 259 },
                 reminders = {
@@ -9382,7 +9382,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0, [2] = 148 },
                 reminders = {
@@ -9408,7 +9408,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [581] = {
             {
                 name = "Top #1 : Avade",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 308,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 60, [4] = 151, [5] = 159, [6] = 250, [7] = 262 },
                 reminders = {
@@ -9470,7 +9470,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Yodadhz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 269,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [4] = 149, [5] = 163, [6] = 254 },
                 reminders = {
@@ -9515,7 +9515,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Zoomy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 345,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 160, [6] = 251, [7] = 270 },
                 reminders = {
@@ -9583,7 +9583,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Xkito",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 155, [7] = 251 },
                 reminders = {
@@ -9636,7 +9636,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 326,
                 phaseStarts = { [1] = 0, [2] = 150 },
                 reminders = {
@@ -9661,7 +9661,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [1467] = {
             {
                 name = "Top #1 : 星火龙",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [5] = 156, [6] = 247, [7] = 256 },
                 reminders = {
@@ -9733,7 +9733,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Gilgvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [4] = 148, [5] = 159, [6] = 250, [7] = 259 },
                 reminders = {
@@ -9816,7 +9816,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Mythvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 333,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 61, [4] = 152, [5] = 166, [6] = 257, [7] = 264 },
                 reminders = {
@@ -9903,7 +9903,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Fistlad",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 63, [4] = 154, [5] = 163, [6] = 254, [7] = 270 },
                 reminders = {
@@ -9974,7 +9974,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Nymazuris",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 332,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [4] = 148, [5] = 161, [6] = 252, [7] = 269 },
                 reminders = {
@@ -10086,7 +10086,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0, [2] = 149 },
                 reminders = {
@@ -10114,7 +10114,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [1468] = {
             {
                 name = "Top #1 : Dragoslava",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 331,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [4] = 149, [5] = 162, [6] = 253, [7] = 261 },
                 reminders = {
@@ -10165,7 +10165,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Blamdrake",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 302,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 160, [6] = 251, [7] = 265 },
                 reminders = {
@@ -10227,7 +10227,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : 国雲",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 342,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [5] = 158, [6] = 249, [7] = 259 },
                 reminders = {
@@ -10302,7 +10302,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Mikao",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 279,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [4] = 148, [5] = 161, [6] = 252, [7] = 265 },
                 reminders = {
@@ -10359,7 +10359,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Wynds",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 381,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [4] = 148, [5] = 161, [6] = 252, [7] = 265, [8] = 356, [9] = 369 },
                 reminders = {
@@ -10436,7 +10436,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 333,
                 phaseStarts = { [1] = 0, [2] = 148 },
                 reminders = {
@@ -10464,7 +10464,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [1473] = {
             {
                 name = "Top #1 : 영능턴종영능",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [3] = 56, [5] = 157, [7] = 255 },
                 reminders = {
@@ -10498,7 +10498,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : 파란용군단기원사",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 279,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [4] = 146, [5] = 156, [6] = 247, [7] = 256 },
                 reminders = {
@@ -10537,7 +10537,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Augmentfluup",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [5] = 157, [6] = 248, [7] = 255 },
                 reminders = {
@@ -10580,7 +10580,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 식용드래곤",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0, [3] = 54, [4] = 145, [5] = 155, [7] = 251 },
                 reminders = {
@@ -10608,7 +10608,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 고향김치만두",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 259,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 159, [6] = 250 },
                 reminders = {
@@ -10648,7 +10648,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 288,
                 phaseStarts = { [1] = 0, [2] = 147 },
                 reminders = {
@@ -10672,7 +10672,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [1480] = {
             {
                 name = "Top #1 : 风恋月光",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0, [3] = 57, [5] = 156, [6] = 247, [7] = 256 },
                 reminders = {
@@ -10714,7 +10714,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : 七景终落",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0, [3] = 58, [4] = 149, [5] = 161, [7] = 261 },
                 reminders = {
@@ -10751,7 +10751,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Yodai",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [3] = 54, [5] = 159, [7] = 262 },
                 reminders = {
@@ -10795,7 +10795,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 卡布奇诺丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0, [3] = 58, [5] = 162, [7] = 258 },
                 reminders = {
@@ -10838,7 +10838,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Xonic",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0, [3] = 54, [5] = 155, [7] = 255 },
                 reminders = {
@@ -10882,7 +10882,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0, [2] = 148 },
                 reminders = {
@@ -10903,7 +10903,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [62] = {
             {
                 name = "Top #1 : Maribou",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 159,
                 phaseStarts = { [1] = 0, [3] = 53, [4] = 144, [5] = 151 },
                 reminders = {
@@ -10922,7 +10922,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Harung",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 215,
                 phaseStarts = { [1] = 0, [3] = 55, [5] = 157 },
                 reminders = {
@@ -10950,7 +10950,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Goodyy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [5] = 158 },
                 reminders = {
@@ -10970,7 +10970,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Sãrdine",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 228,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 152 },
                 reminders = {
@@ -10992,7 +10992,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Sãrdîne",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 190,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 52, [4] = 143, [5] = 150 },
                 reminders = {
@@ -11017,7 +11017,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 224,
                 phaseStarts = { [1] = 0, [2] = 145 },
                 reminders = {
@@ -11036,7 +11036,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [63] = {
             {
                 name = "Top #1 : Chillbrô",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 202,
                 phaseStarts = { [1] = 0, [3] = 59, [5] = 163 },
                 reminders = {
@@ -11061,7 +11061,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Criix",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [5] = 155 },
                 reminders = {
@@ -11086,7 +11086,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Hrslkks",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0, [3] = 57, [5] = 160 },
                 reminders = {
@@ -11110,7 +11110,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 周大漂亮",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 217,
                 phaseStarts = { [1] = 0, [3] = 57, [4] = 148, [5] = 161 },
                 reminders = {
@@ -11135,7 +11135,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Rüsh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 270,
                 phaseStarts = { [1] = 0, [3] = 56, [4] = 147, [5] = 158, [7] = 258 },
                 reminders = {
@@ -11163,7 +11163,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 226,
                 phaseStarts = { [1] = 0, [2] = 143 },
                 reminders = {
@@ -11181,7 +11181,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [64] = {
             {
                 name = "Top #1 : 丧乱絶杀",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 59, [5] = 158 },
                 reminders = {
@@ -11211,7 +11211,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Yarikblast",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 299,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 59, [4] = 150, [5] = 161, [6] = 252, [7] = 258 },
                 reminders = {
@@ -11252,7 +11252,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Teisen",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 535,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [4] = 149, [5] = 155, [6] = 246, [7] = 255, [8] = 346, [9] = 354, [10] = 445, [11] = 453 },
                 reminders = {
@@ -11322,7 +11322,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Richasw",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 154 },
                 reminders = {
@@ -11350,7 +11350,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Arkandrial",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 174,
                 phaseStarts = { [1] = 0, [3] = 52, [5] = 152 },
                 reminders = {
@@ -11373,7 +11373,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0, [2] = 146 },
                 reminders = {
@@ -11389,7 +11389,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [65] = {
             {
                 name = "Top #1 : 야생의키위",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 59, [4] = 150, [5] = 161 },
                 reminders = {
@@ -11430,7 +11430,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Misakura",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 203,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [4] = 149, [5] = 159 },
                 reminders = {
@@ -11468,7 +11468,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Seet",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 244,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 59, [5] = 161 },
                 reminders = {
@@ -11512,7 +11512,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 强锤",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 235,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [5] = 159 },
                 reminders = {
@@ -11560,7 +11560,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Silliee",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 200,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [5] = 152 },
                 reminders = {
@@ -11599,7 +11599,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0, [2] = 147 },
                 reminders = {
@@ -11623,7 +11623,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [66] = {
             {
                 name = "Top #1 : Paninidin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 197,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 153 },
                 reminders = {
@@ -11653,7 +11653,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Kabbernicus",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 191,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 52, [4] = 143, [5] = 151 },
                 reminders = {
@@ -11684,7 +11684,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Tubble",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 186,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 156 },
                 reminders = {
@@ -11719,7 +11719,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 양보양",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 246,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 59, [4] = 150, [5] = 162 },
                 reminders = {
@@ -11755,7 +11755,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Treckie",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 234,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [4] = 146, [5] = 157 },
                 reminders = {
@@ -11793,7 +11793,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0, [2] = 143 },
                 reminders = {
@@ -11818,7 +11818,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [70] = {
             {
                 name = "Top #1 : Jaypldn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0, [3] = 55, [5] = 156 },
                 reminders = {
@@ -11854,7 +11854,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Batinix",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 209,
                 phaseStarts = { [1] = 0, [3] = 55, [5] = 154 },
                 reminders = {
@@ -11890,7 +11890,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Пинкпавэр",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 189,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [5] = 157 },
                 reminders = {
@@ -11927,7 +11927,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Buffret",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0, [3] = 53, [5] = 156 },
                 reminders = {
@@ -11962,7 +11962,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Septå",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 212,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [5] = 157 },
                 reminders = {
@@ -11999,7 +11999,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0, [2] = 144 },
                 reminders = {
@@ -12022,7 +12022,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [71] = {
             {
                 name = "Top #1 : Shexdow",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 393,
                 phaseStarts = { [1] = 0, [2] = 45, [3] = 54, [4] = 145, [5] = 154, [7] = 255, [8] = 345, [9] = 356 },
                 reminders = {
@@ -12109,7 +12109,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Mjtwarrior",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 59, [5] = 160 },
                 reminders = {
@@ -12147,7 +12147,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Ezlx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 201,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 155 },
                 reminders = {
@@ -12193,7 +12193,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Likasad",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 344,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 59, [4] = 150, [5] = 161, [6] = 252, [7] = 258 },
                 reminders = {
@@ -12299,7 +12299,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Dokran",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 317,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 53, [4] = 144, [5] = 150, [6] = 241, [7] = 253 },
                 reminders = {
@@ -12374,7 +12374,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 238,
                 phaseStarts = { [1] = 0, [2] = 145 },
                 reminders = {
@@ -12400,7 +12400,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [72] = {
             {
                 name = "Top #1 : Kratos",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 225,
                 phaseStarts = { [1] = 0, [3] = 56, [4] = 147, [5] = 161 },
                 reminders = {
@@ -12441,7 +12441,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Vitaminn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 227,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 155 },
                 reminders = {
@@ -12480,7 +12480,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Roldas",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 254,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 62, [4] = 153, [5] = 166 },
                 reminders = {
@@ -12533,7 +12533,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 이야기속으로",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 282,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 52, [4] = 143, [5] = 152, [6] = 243, [7] = 254 },
                 reminders = {
@@ -12592,7 +12592,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 소드아트온라인",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 185,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 60, [4] = 151, [5] = 160 },
                 reminders = {
@@ -12630,7 +12630,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0, [2] = 143 },
                 reminders = {
@@ -12652,7 +12652,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [73] = {
             {
                 name = "Top #1 : Gingsgar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 154 },
                 reminders = {
@@ -12709,7 +12709,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Xyrdam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 206,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 155 },
                 reminders = {
@@ -12756,7 +12756,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Boost",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 224,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [4] = 149, [5] = 159 },
                 reminders = {
@@ -12798,7 +12798,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Hoori",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 59, [4] = 150, [5] = 159 },
                 reminders = {
@@ -12840,7 +12840,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 규딘",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [4] = 149, [5] = 159, [6] = 250, [7] = 259 },
                 reminders = {
@@ -12909,7 +12909,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 216,
                 phaseStarts = { [1] = 0, [2] = 145 },
                 reminders = {
@@ -12937,7 +12937,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [102] = {
             {
                 name = "Top #1 : Polardru",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 200,
                 phaseStarts = { [1] = 0, [3] = 57, [5] = 157 },
                 reminders = {
@@ -12966,7 +12966,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Оверпоха",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 209,
                 phaseStarts = { [1] = 0, [3] = 56, [5] = 159 },
                 reminders = {
@@ -12998,7 +12998,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Allvaldi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 200,
                 phaseStarts = { [1] = 0, [3] = 55, [5] = 155 },
                 reminders = {
@@ -13027,7 +13027,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Lerepam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 278,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [5] = 155, [6] = 246, [7] = 257 },
                 reminders = {
@@ -13068,7 +13068,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Noctuss",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0, [3] = 55, [5] = 155 },
                 reminders = {
@@ -13099,7 +13099,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 206,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13117,7 +13117,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [103] = {
             {
                 name = "Top #1 : Когтезавр",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 199,
                 phaseStarts = { [1] = 0, [3] = 58, [4] = 149, [5] = 160 },
                 reminders = {
@@ -13151,7 +13151,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Scaricat",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 186,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 59, [4] = 150, [5] = 159 },
                 reminders = {
@@ -13185,7 +13185,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Twistingcat",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 200,
                 phaseStarts = { [1] = 0, [3] = 54, [5] = 156 },
                 reminders = {
@@ -13226,7 +13226,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Neks",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 195,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 61, [4] = 152, [5] = 162 },
                 reminders = {
@@ -13268,7 +13268,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 灬丿那年",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 198,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 156 },
                 reminders = {
@@ -13304,7 +13304,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13327,7 +13327,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [104] = {
             {
                 name = "Top #1 : Башня",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 268,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 162 },
                 reminders = {
@@ -13376,7 +13376,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Spicybun",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [4] = 146, [5] = 154 },
                 reminders = {
@@ -13418,7 +13418,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : 복끼리곰탱이",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 240,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [4] = 146, [5] = 154 },
                 reminders = {
@@ -13466,7 +13466,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Lexicat",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 221,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [4] = 146, [5] = 155 },
                 reminders = {
@@ -13519,7 +13519,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Buildábear",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 198,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 60, [4] = 151, [5] = 160 },
                 reminders = {
@@ -13565,7 +13565,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 221,
                 phaseStarts = { [1] = 0, [2] = 145 },
                 reminders = {
@@ -13593,7 +13593,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [105] = {
             {
                 name = "Top #1 : Juanansal",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 229,
                 phaseStarts = { [1] = 0, [3] = 61, [4] = 152, [5] = 164 },
                 reminders = {
@@ -13622,7 +13622,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Emololxd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 342,
                 phaseStarts = { [1] = 0, [3] = 55, [4] = 146, [5] = 151, [7] = 253 },
                 reminders = {
@@ -13668,7 +13668,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Tormd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 286,
                 phaseStarts = { [1] = 0, [3] = 55, [5] = 155, [6] = 246, [7] = 257 },
                 reminders = {
@@ -13693,7 +13693,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Nalgustqt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 62, [5] = 162, [7] = 259 },
                 reminders = {
@@ -13724,7 +13724,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Mittwo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 316,
                 phaseStarts = { [1] = 0, [3] = 51, [4] = 142, [5] = 152, [7] = 251 },
                 reminders = {
@@ -13760,7 +13760,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0, [2] = 146 },
                 reminders = {
@@ -13779,7 +13779,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [250] = {
             {
                 name = "Top #3 : Troyy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 159 },
                 reminders = {
@@ -13799,7 +13799,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 不屈之傲",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 242,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 156 },
                 reminders = {
@@ -13837,7 +13837,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Lierua",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 196,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [4] = 149, [5] = 159 },
                 reminders = {
@@ -13867,7 +13867,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 219,
                 phaseStarts = { [1] = 0, [2] = 146 },
                 reminders = {
@@ -13888,7 +13888,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [251] = {
             {
                 name = "Top #1 : Goosedekay",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 232,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [5] = 159 },
                 reminders = {
@@ -13932,7 +13932,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Necrofear",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [4] = 146, [5] = 154, [6] = 245, [7] = 254 },
                 reminders = {
@@ -13977,7 +13977,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Ajura",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 219,
                 phaseStarts = { [1] = 0, [3] = 54, [5] = 156 },
                 reminders = {
@@ -14014,7 +14014,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Ursulastahl",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0, [3] = 52, [5] = 150, [7] = 249 },
                 reminders = {
@@ -14061,7 +14061,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Noviko",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0, [3] = 55, [5] = 155 },
                 reminders = {
@@ -14100,7 +14100,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 232,
                 phaseStarts = { [1] = 0, [2] = 145 },
                 reminders = {
@@ -14122,7 +14122,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [252] = {
             {
                 name = "Top #1 : 죽기루저팍",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 232,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [5] = 155 },
                 reminders = {
@@ -14155,7 +14155,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : 오리지놀",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [5] = 159 },
                 reminders = {
@@ -14186,7 +14186,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : 램발디",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 243,
                 phaseStarts = { [1] = 0, [3] = 57, [4] = 148, [5] = 158 },
                 reminders = {
@@ -14216,7 +14216,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Mîndi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 239,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [4] = 149, [5] = 156 },
                 reminders = {
@@ -14251,7 +14251,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 김한영",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 201,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [5] = 162 },
                 reminders = {
@@ -14282,7 +14282,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 219,
                 phaseStarts = { [1] = 0, [2] = 144 },
                 reminders = {
@@ -14304,7 +14304,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [253] = {
             {
                 name = "Top #1 : Tolshot",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 154 },
                 reminders = {
@@ -14324,7 +14324,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Lyrai",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 200,
                 phaseStarts = { [1] = 0, [3] = 55, [5] = 155 },
                 reminders = {
@@ -14346,7 +14346,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Tributroll",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 217,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 155 },
                 reminders = {
@@ -14371,7 +14371,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 키츠네냥꾼",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 238,
                 phaseStarts = { [1] = 0, [3] = 58, [5] = 157 },
                 reminders = {
@@ -14397,7 +14397,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Zilsar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 215,
                 phaseStarts = { [1] = 0, [3] = 59, [5] = 162 },
                 reminders = {
@@ -14422,7 +14422,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 215,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14438,7 +14438,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [254] = {
             {
                 name = "Top #1 : Celance",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 197,
                 phaseStarts = { [1] = 0, [3] = 57, [5] = 159 },
                 reminders = {
@@ -14473,7 +14473,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Kimtaewoo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0, [3] = 57, [5] = 156, [6] = 247, [7] = 253 },
                 reminders = {
@@ -14520,7 +14520,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Taewoos",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0, [3] = 56, [4] = 147, [5] = 159 },
                 reminders = {
@@ -14562,7 +14562,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 파개왕태우스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 336,
                 phaseStarts = { [1] = 0, [3] = 60, [4] = 151, [5] = 163, [7] = 264 },
                 reminders = {
@@ -14616,7 +14616,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 깐땅콩안깐땅콩",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0, [3] = 57, [5] = 156, [6] = 247, [7] = 253 },
                 reminders = {
@@ -14663,7 +14663,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 220,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14686,7 +14686,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [255] = {
             {
                 name = "Top #1 : Thyminde",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [5] = 156 },
                 reminders = {
@@ -14722,7 +14722,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Tozbek",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 174,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [5] = 155 },
                 reminders = {
@@ -14755,7 +14755,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Хикази",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [5] = 158 },
                 reminders = {
@@ -14788,7 +14788,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Dalkus",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 225,
                 phaseStarts = { [1] = 0, [3] = 54, [5] = 152 },
                 reminders = {
@@ -14819,7 +14819,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 생냥",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [3] = 55, [5] = 156, [7] = 257 },
                 reminders = {
@@ -14851,7 +14851,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14872,7 +14872,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [256] = {
             {
                 name = "Top #1 : Pookypi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 229,
                 phaseStarts = { [1] = 0, [3] = 58, [4] = 149, [5] = 161 },
                 reminders = {
@@ -14912,7 +14912,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Xephiroze",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 224,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [4] = 148, [5] = 159 },
                 reminders = {
@@ -14950,7 +14950,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Emircim",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 297,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 53, [4] = 144, [5] = 152, [7] = 254 },
                 reminders = {
@@ -14996,7 +14996,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Draobwýn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 269,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [4] = 149, [5] = 159, [6] = 250 },
                 reminders = {
@@ -15042,7 +15042,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Brownpriest",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 191,
                 phaseStarts = { [1] = 0, [3] = 54, [4] = 145, [5] = 156 },
                 reminders = {
@@ -15076,7 +15076,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0, [2] = 146 },
                 reminders = {
@@ -15098,7 +15098,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [257] = {
             {
                 name = "Top #2 : Kyrnae",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 225,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [5] = 157 },
                 reminders = {
@@ -15120,7 +15120,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Wollker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 278,
                 phaseStarts = { [1] = 0, [3] = 58, [5] = 164 },
                 reminders = {
@@ -15139,7 +15139,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 丫鬟",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 261,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [4] = 149, [5] = 157 },
                 reminders = {
@@ -15167,7 +15167,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Purrtykitty",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 197,
                 phaseStarts = { [1] = 0, [3] = 54, [5] = 152 },
                 reminders = {
@@ -15197,7 +15197,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 26)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 248,
                 phaseStarts = { [1] = 0, [2] = 146 },
                 reminders = {
@@ -15217,7 +15217,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [258] = {
             {
                 name = "Top #1 : Lonelyshadow",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 190,
                 phaseStarts = { [1] = 0, [3] = 57, [4] = 148, [5] = 157 },
                 reminders = {
@@ -15237,7 +15237,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Slicecrisps",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 203,
                 phaseStarts = { [1] = 0, [3] = 54, [4] = 145, [5] = 161 },
                 reminders = {
@@ -15259,7 +15259,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : 봉발",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0, [3] = 54, [5] = 155 },
                 reminders = {
@@ -15276,7 +15276,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Grendini",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 200,
                 phaseStarts = { [1] = 0, [3] = 53, [4] = 144, [5] = 151 },
                 reminders = {
@@ -15299,7 +15299,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Framdir",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 197,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 159 },
                 reminders = {
@@ -15326,7 +15326,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 216,
                 phaseStarts = { [1] = 0, [2] = 143 },
                 reminders = {
@@ -15347,7 +15347,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [259] = {
             {
                 name = "Top #1 : Benyolcr",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0, [3] = 54, [4] = 145, [5] = 155 },
                 reminders = {
@@ -15373,7 +15373,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Killars",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 227,
                 phaseStarts = { [1] = 0, [3] = 60, [5] = 159 },
                 reminders = {
@@ -15405,7 +15405,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Blorgin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 197,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 159 },
                 reminders = {
@@ -15427,7 +15427,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Jøkër",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 195,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [4] = 148, [5] = 159 },
                 reminders = {
@@ -15456,7 +15456,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Sÿlee",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 209,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [4] = 146, [5] = 157 },
                 reminders = {
@@ -15484,7 +15484,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0, [2] = 145 },
                 reminders = {
@@ -15509,7 +15509,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [260] = {
             {
                 name = "Top #1 : Awangawangaw",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 209,
                 phaseStarts = { [1] = 0, [3] = 55, [4] = 146, [5] = 157 },
                 reminders = {
@@ -15549,7 +15549,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Nueki",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 319,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 59, [4] = 150, [5] = 160, [6] = 251, [7] = 259 },
                 reminders = {
@@ -15607,7 +15607,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Tiibi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 197,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [5] = 159 },
                 reminders = {
@@ -15642,7 +15642,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Lauterwürfel",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 234,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 159 },
                 reminders = {
@@ -15680,7 +15680,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Vapor",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 217,
                 phaseStarts = { [1] = 0, [3] = 54, [5] = 153 },
                 reminders = {
@@ -15715,7 +15715,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 234,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15734,7 +15734,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [261] = {
             {
                 name = "Top #1 : Bingusguppy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 229,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 59, [4] = 150, [5] = 164 },
                 reminders = {
@@ -15803,7 +15803,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Nphr",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 206,
                 phaseStarts = { [1] = 0, [3] = 56, [4] = 147, [5] = 159 },
                 reminders = {
@@ -15851,7 +15851,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Anythng",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [5] = 160 },
                 reminders = {
@@ -15910,7 +15910,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 厚多士",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 158 },
                 reminders = {
@@ -15963,7 +15963,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Speedamn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0, [3] = 57, [4] = 148, [5] = 160 },
                 reminders = {
@@ -16022,7 +16022,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 220,
                 phaseStarts = { [1] = 0, [2] = 143 },
                 reminders = {
@@ -16046,7 +16046,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [262] = {
             {
                 name = "Top #1 : Chmini",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 176,
                 phaseStarts = { [1] = 0, [3] = 56, [4] = 147, [5] = 157 },
                 reminders = {
@@ -16072,7 +16072,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Magabronkel",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 200,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [4] = 146, [5] = 156 },
                 reminders = {
@@ -16104,7 +16104,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Петко",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0, [3] = 57, [4] = 148, [5] = 156 },
                 reminders = {
@@ -16131,7 +16131,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Spongêbob",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 197,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 158 },
                 reminders = {
@@ -16161,7 +16161,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Krowsation",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 194,
                 phaseStarts = { [1] = 0, [3] = 56, [4] = 147, [5] = 156 },
                 reminders = {
@@ -16191,7 +16191,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0, [2] = 144 },
                 reminders = {
@@ -16211,7 +16211,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [263] = {
             {
                 name = "Top #1 : Idiotboy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 194,
                 phaseStarts = { [1] = 0, [3] = 60, [4] = 151, [5] = 161 },
                 reminders = {
@@ -16227,7 +16227,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Burstempest",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 412,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [5] = 157, [6] = 248, [7] = 257, [9] = 354 },
                 reminders = {
@@ -16251,7 +16251,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Stràhd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0, [3] = 54, [5] = 151 },
                 reminders = {
@@ -16269,7 +16269,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 우레천둥",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 243,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 154 },
                 reminders = {
@@ -16300,7 +16300,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Slyfastorm",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 187,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [4] = 148 },
                 reminders = {
@@ -16317,7 +16317,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 209,
                 phaseStarts = { [1] = 0, [2] = 145 },
                 reminders = {
@@ -16335,7 +16335,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [264] = {
             {
                 name = "Top #1 : Balkaneros",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0, [2] = 45, [3] = 55, [4] = 146, [5] = 157 },
                 reminders = {
@@ -16373,7 +16373,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Hexa",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 319,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 59, [5] = 160, [6] = 251, [7] = 269 },
                 reminders = {
@@ -16413,7 +16413,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : 劳力士金表",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [4] = 148, [5] = 160, [7] = 265 },
                 reminders = {
@@ -16464,7 +16464,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Frfrfr",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 209,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 157 },
                 reminders = {
@@ -16494,7 +16494,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 친절한송팡",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 228,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 53, [4] = 144, [5] = 158 },
                 reminders = {
@@ -16538,7 +16538,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0, [2] = 146 },
                 reminders = {
@@ -16561,7 +16561,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [265] = {
             {
                 name = "Top #1 : Snoret",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 181,
                 phaseStarts = { [1] = 0, [3] = 56, [5] = 155 },
                 reminders = {
@@ -16599,7 +16599,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Angysh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0, [3] = 56, [5] = 158 },
                 reminders = {
@@ -16635,7 +16635,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Mackelock",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 200,
                 phaseStarts = { [1] = 0, [3] = 57, [4] = 148, [5] = 158 },
                 reminders = {
@@ -16667,7 +16667,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Wardou",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0, [3] = 53, [4] = 144, [5] = 154 },
                 reminders = {
@@ -16704,7 +16704,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Fridewl",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 195,
                 phaseStarts = { [1] = 0, [3] = 56, [5] = 157 },
                 reminders = {
@@ -16738,7 +16738,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 203,
                 phaseStarts = { [1] = 0, [2] = 144 },
                 reminders = {
@@ -16760,7 +16760,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [266] = {
             {
                 name = "Top #2 : 猫窝里的狐狸",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [4] = 149, [5] = 163 },
                 reminders = {
@@ -16813,7 +16813,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : 超級泡泡的夢",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0, [3] = 53, [4] = 144, [5] = 161, [6] = 252, [7] = 260 },
                 reminders = {
@@ -16879,7 +16879,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 小树可是真菜",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 153 },
                 reminders = {
@@ -16932,7 +16932,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 플라톤",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [5] = 157, [7] = 255 },
                 reminders = {
@@ -17007,7 +17007,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0, [2] = 146 },
                 reminders = {
@@ -17033,7 +17033,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [267] = {
             {
                 name = "Top #1 : 일산구흑마법사",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 186,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 156 },
                 reminders = {
@@ -17060,7 +17060,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Нюдси",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0, [3] = 60, [5] = 159 },
                 reminders = {
@@ -17095,7 +17095,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Надс",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 202,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [5] = 158 },
                 reminders = {
@@ -17126,7 +17126,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 치킨콜라",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 216,
                 phaseStarts = { [1] = 0, [3] = 61, [5] = 162 },
                 reminders = {
@@ -17153,7 +17153,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Mannimarco",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 197,
                 phaseStarts = { [1] = 0, [3] = 56, [5] = 155 },
                 reminders = {
@@ -17188,7 +17188,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 205,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17208,7 +17208,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [268] = {
             {
                 name = "Top #1 : 张雨琦",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 328,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [4] = 149, [5] = 158, [6] = 249, [7] = 261 },
                 reminders = {
@@ -17270,7 +17270,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : 천신의행운",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 240,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 59, [5] = 158 },
                 reminders = {
@@ -17314,7 +17314,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Tinarii",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 251,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [4] = 149, [5] = 159 },
                 reminders = {
@@ -17368,7 +17368,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 만둥",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [4] = 148, [5] = 157, [6] = 248, [7] = 258 },
                 reminders = {
@@ -17429,7 +17429,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 판다리아농부",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 228,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [4] = 149, [5] = 158 },
                 reminders = {
@@ -17473,7 +17473,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 240,
                 phaseStarts = { [1] = 0, [2] = 146 },
                 reminders = {
@@ -17498,7 +17498,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [269] = {
             {
                 name = "Top #1 : Gangam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 156 },
                 reminders = {
@@ -17538,7 +17538,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Cak",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 201,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [4] = 148, [5] = 159 },
                 reminders = {
@@ -17574,7 +17574,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Xiaobaoo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [5] = 160 },
                 reminders = {
@@ -17613,7 +17613,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Worstwalker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 200,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [5] = 155 },
                 reminders = {
@@ -17653,7 +17653,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Jabbaren",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 194,
                 phaseStarts = { [1] = 0, [3] = 59, [5] = 159 },
                 reminders = {
@@ -17690,7 +17690,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0, [2] = 95 },
                 reminders = {
@@ -17712,7 +17712,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [270] = {
             {
                 name = "Top #1 : Эивэн",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 260,
                 phaseStarts = { [1] = 0, [2] = 43, [3] = 51, [4] = 142, [5] = 153, [6] = 244, [7] = 254 },
                 reminders = {
@@ -17757,7 +17757,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Øbsessed",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 373,
                 phaseStarts = { [1] = 0, [3] = 57, [4] = 148, [5] = 159, [7] = 259, [9] = 359 },
                 reminders = {
@@ -17819,7 +17819,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Rolypolie",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 273,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [4] = 148, [5] = 157, [7] = 258 },
                 reminders = {
@@ -17866,7 +17866,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Daddy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [5] = 156, [7] = 260 },
                 reminders = {
@@ -17907,7 +17907,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 27)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0, [2] = 148 },
                 reminders = {
@@ -17926,7 +17926,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [577] = {
             {
                 name = "Top #1 : Playboicarti",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [4] = 147, [5] = 157 },
                 reminders = {
@@ -17981,7 +17981,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Slew",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [4] = 146, [5] = 156 },
                 reminders = {
@@ -18040,7 +18040,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Bagnik",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 242,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 152 },
                 reminders = {
@@ -18100,7 +18100,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Kiimainen",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 193,
                 phaseStarts = { [1] = 0, [3] = 53, [4] = 144, [5] = 155 },
                 reminders = {
@@ -18163,7 +18163,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Jyt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 189,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [5] = 156 },
                 reminders = {
@@ -18217,7 +18217,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0, [2] = 144 },
                 reminders = {
@@ -18242,7 +18242,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [581] = {
             {
                 name = "Top #1 : Elejuldh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 51, [4] = 142, [5] = 150, [7] = 249 },
                 reminders = {
@@ -18295,7 +18295,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Avade",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 214,
                 phaseStarts = { [1] = 0, [3] = 58, [4] = 149, [5] = 161 },
                 reminders = {
@@ -18340,7 +18340,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Bloddh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 226,
                 phaseStarts = { [1] = 0, [3] = 53, [5] = 152 },
                 reminders = {
@@ -18388,7 +18388,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Deranged",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 231,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 58, [5] = 160 },
                 reminders = {
@@ -18432,7 +18432,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Toyhazard",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 286,
                 phaseStarts = { [1] = 0, [3] = 58, [5] = 159, [6] = 250, [7] = 263 },
                 reminders = {
@@ -18485,7 +18485,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 227,
                 phaseStarts = { [1] = 0, [2] = 143 },
                 reminders = {
@@ -18507,7 +18507,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [1467] = {
             {
                 name = "Top #1 : 보소밍",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 225,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 53, [4] = 144, [5] = 157 },
                 reminders = {
@@ -18563,7 +18563,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Gilgvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 229,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 155 },
                 reminders = {
@@ -18626,7 +18626,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Flamevoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 197,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [4] = 146, [5] = 159 },
                 reminders = {
@@ -18678,7 +18678,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Felcivoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 203,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [4] = 146, [5] = 156 },
                 reminders = {
@@ -18735,7 +18735,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Dfyzgblfhfc",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 387,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 53, [4] = 144, [5] = 152, [6] = 243, [7] = 250, [9] = 348 },
                 reminders = {
@@ -18826,7 +18826,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 226,
                 phaseStarts = { [1] = 0, [2] = 145 },
                 reminders = {
@@ -18847,7 +18847,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [1468] = {
             {
                 name = "Top #1 : 능아룡",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 244,
                 phaseStarts = { [1] = 0, [3] = 56, [4] = 147, [5] = 157 },
                 reminders = {
@@ -18893,7 +18893,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Cynefin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 246,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [4] = 148, [5] = 166 },
                 reminders = {
@@ -18936,7 +18936,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Stændhall",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 243,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 157 },
                 reminders = {
@@ -18994,7 +18994,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : Macoydra",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 54, [4] = 145, [5] = 155, [6] = 246, [7] = 255 },
                 reminders = {
@@ -19076,7 +19076,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : Dracofe",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 206,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [5] = 158 },
                 reminders = {
@@ -19128,7 +19128,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 245,
                 phaseStarts = { [1] = 0, [2] = 146 },
                 reminders = {
@@ -19153,7 +19153,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [1473] = {
             {
                 name = "Top #1 : Flairevoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 216,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 65, [4] = 156, [5] = 166 },
                 reminders = {
@@ -19180,7 +19180,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : Dragí",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 196,
                 phaseStarts = { [1] = 0, [3] = 54, [4] = 145, [5] = 156 },
                 reminders = {
@@ -19201,7 +19201,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : 이걸미무가",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 205,
                 phaseStarts = { [1] = 0, [3] = 59, [4] = 150, [5] = 161 },
                 reminders = {
@@ -19220,7 +19220,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 고향김치만두",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0, [3] = 58, [4] = 149, [5] = 160 },
                 reminders = {
@@ -19245,7 +19245,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 영능턴종영능",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 214,
                 phaseStarts = { [1] = 0, [3] = 63, [5] = 163 },
                 reminders = {
@@ -19274,7 +19274,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 206,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19290,7 +19290,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
         [1480] = {
             {
                 name = "Top #1 : Lycandh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0, [3] = 55, [5] = 156 },
                 reminders = {
@@ -19334,7 +19334,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #2 : 花秋月落",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 232,
                 phaseStarts = { [1] = 0, [3] = 54, [5] = 153 },
                 reminders = {
@@ -19382,7 +19382,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #3 : Meyame",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 198,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 55, [5] = 154 },
                 reminders = {
@@ -19411,7 +19411,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #4 : 채별",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 57, [5] = 156, [7] = 253 },
                 reminders = {
@@ -19464,7 +19464,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Top #5 : 아임레드",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 184,
                 phaseStarts = { [1] = 0, [2] = 46, [3] = 56, [5] = 155 },
                 reminders = {
@@ -19504,7 +19504,7 @@ EP.WowTimelinePlans[3445] = { -- Entombed Sentinels
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 214,
                 phaseStarts = { [1] = 0 },
                 reminders = {

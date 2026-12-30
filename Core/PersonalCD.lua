@@ -47,7 +47,7 @@ end
   def  : defensif personnel, ou CD actif de tank ;
   heal : gros CD de soin d'un healer ;
   raid : CD de groupe qui reduit ou soigne les degats de tout le raid.
-  Releve sur les sorts reellement presents dans Data/WowTimeline (saison 2).
+  Releve sur les sorts reellement presents dans Data/Timeline (saison 2).
   Un sort absent de la table est demande a LibOpenRaid (fournie par
   Details!) s'il est la ; sinon il ne compte pour rien (rotation,
   utilitaire, controle...).

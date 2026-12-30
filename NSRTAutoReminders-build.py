@@ -9,14 +9,14 @@ UNE SEULE COMMANDE, AUCUN ARGUMENT NÉCESSAIRE :
 
 UNE SEULE SOURCE DE DONNEES :
 
-  WoW Timeline (https://wowtools.fr/timeline/api) — les top logs Warcraft Logs.
+  Timeline (https://wowtools.fr/timeline/api) — les top logs Warcraft Logs.
   Les cooldowns joueurs, les bornes de phase (`fight.phases`) et le
   déroulement des capacités du boss (`fight.boss.casts`) viennent tous de là,
   mesurés sur des pulls réels.
 
 Les plans Raid CD (Data/RaidCD/<boss>.lua), les courbes Personal CD
 (Data/PersonalCD/<boss>.lua) et la liste des saisons et raids viennent aussi
-de WoW Timeline (routes /api/v1/export/<boss>/<diff>/raidcd et /curves,
+de Timeline (routes /api/v1/export/<boss>/<diff>/raidcd et /curves,
 /api/v1/seasons). Depuis la 7.0.0, le script ne contacte plus JAMAIS
 Warcraft Logs directement : c'est le service qui le lit pour nous.
 
@@ -39,8 +39,8 @@ sur UN pull de référence, que la médiane des top logs remplace avantageusemen
 Dépendance : requests  (pip install requests)
 
 Fichier .env local (optionnel) :
-    WOWTIMELINE_API=...   autre adresse du service (defaut : le site public)
-    WOWTIMELINE_CA=...    certificat racine de Caddy pour son HTTPS
+    TIMELINE_API=...   autre adresse du service (defaut : https://wowtools.fr/timeline/api)
+    TIMELINE_CA=...    certificat racine de Caddy pour son HTTPS
 Les routes /api/v1/export/* sont reservees aux IP de la liste blanche du
 service (RATE_LIMIT_ALLOW) : sans elles, ni Raid CD ni Personal CD.
 """
@@ -165,20 +165,20 @@ ENCOUNTER_SEASONS = {
 
 CURRENT_SEASON = 2
 
-# La saison courante et ses raids sont confirmés par WoW Timeline
+# La saison courante et ses raids sont confirmés par Timeline
 # (/api/v1/seasons), sans état persistant : une nouvelle zone/raid doit être
 # ajoutée à la main dans SEASONS et RAID_NAMES ci-dessus (voir
 # sync_seasons_from_site et le cross-check avec NSRT plus bas, qui signalent
 # clairement quand quelque chose d'inconnu apparaît).
 #
 # Depuis la 7.0.0, le script ne contacte JAMAIS Warcraft Logs directement :
-# tout passe par WoW Timeline, qui lit Warcraft Logs pour nous (un seul accès,
+# tout passe par Timeline, qui lit Warcraft Logs pour nous (un seul accès,
 # un seul quota, et des rapports lus tant qu'ils sont encore publics). Aucun
 # identifiant Warcraft Logs n'est plus nécessaire dans le .env.
 
 
 class SourceBuildAborted(RuntimeError):
-    """La source (WoW Timeline) n'a rien eu à générer.
+    """La source (Timeline) n'a rien eu à générer.
 
     Utilisée à la place de sys.exit() À L'INTÉRIEUR de build_toplogs() :
     un sys.exit() y lève SystemExit, qui remonte direct
@@ -630,7 +630,7 @@ def log_phase_transitions(fight):
     """Normalise le champ `phases` d'un fight en une liste triee de
     transitions (ts_ms, phase_id).
 
-    Format renvoye par l'API (confirme sur wowtools.fr/timeline) :
+    Format renvoye par l'API (confirme sur Timeline) :
         "phases": [ {"ts":165232,"phase_id":2}, {"ts":276147,"phase_id":3} ]
     - `ts` est en MILLISECONDES depuis le debut du combat ;
     - `phase_id` est la phase qui COMMENCE a cet instant ;
@@ -745,7 +745,7 @@ def boss_sort_key(enc_id):
 
 def canonical_boss_name(enc_id, fallback):
     """Nom de boss stable pour un enc_id donné, utilisé pour nommer les
-    fichiers Data/WowTimeline/<Boss>.lua.
+    fichiers Data/Timeline/<Boss>.lua.
 
     Les sources peuvent renvoyer des libellés différents pour le
     même boss (ex. "Chimaerus, the Undreamt God" vs le nom court
@@ -788,44 +788,44 @@ RAID_NAMES = {
 }
 
 
-# --- Source unique des top logs : WoW Timeline -------------------------------
-# WoW Timeline lit Warcraft Logs et sert /zones, /specs, /spells et
+# --- Source unique des top logs : Timeline -------------------------------
+# Timeline lit Warcraft Logs et sert /zones, /specs, /spells et
 # /spec_ranking. Lorrgs a ete entierement retire : il publiait avec plusieurs
 # jours de retard (pas de Kith'ix deux jours apres la sortie du raid) et sa
 # journalisation des capacites de boss repetait une meme incantation une fois
 # par cible, ce qui noyait le deroulement affiche dans l'addon.
 #
-# Adresse : WOWTIMELINE_DEFAULT ci-dessous, remplacable par --wowtimeline-api
-# ou par WOWTIMELINE_API dans le .env.
+# Adresse : TIMELINE_DEFAULT ci-dessous, remplacable par --timeline-api
+# ou par TIMELINE_API dans le .env.
 #
 # Certificat : le serveur est en HTTPS avec un certificat cree par Caddy
 # (« tls internal »), que Python ne connait pas. Le script utilise la racine de
-# Caddy UNIQUEMENT pour les requetes vers WoW Timeline (Warcraft Logs garde la
-# verification normale). Elle est cherchee dans cet ordre : --wowtimeline-ca,
-# WOWTIMELINE_CA dans le .env, puis caddy-root.crt a cote du script.
+# Caddy UNIQUEMENT pour les requetes vers Timeline (Warcraft Logs garde la
+# verification normale). Elle est cherchee dans cet ordre : --timeline-ca,
+# TIMELINE_CA dans le .env, puis caddy-root.crt a cote du script.
 #
 # Au demarrage, /health est teste. S'il ne repond pas, l'etape des top logs
 # est abandonnee proprement : il n'y a plus de source de secours, et mieux
 # vaut conserver les donnees du run precedent que d'en ecrire des fausses.
-WOWTIMELINE_DEFAULT = "https://wowtools.fr/timeline/api"
-WOWTIMELINE_API = None          # renseigne dans main() si le service repond
-WOWTIMELINE_BASE = None         # adresse configuree (meme si injoignable)
-WOWTIMELINE_CA = None           # certificat racine de Caddy, ou None
-SOURCE_LABELS = {"wowtimeline": "Warcraft Logs via WoW Timeline"}
+TIMELINE_DEFAULT = "https://wowtools.fr/timeline/api"
+TIMELINE_API = None          # renseigne dans main() si le service repond
+TIMELINE_BASE = None         # adresse configuree (meme si injoignable)
+TIMELINE_CA = None           # certificat racine de Caddy, ou None
+SOURCE_LABELS = {"timeline": "Warcraft Logs via Timeline"}
 SOURCE_COUNTS = defaultdict(int)  # timelines retenues par source
 
 
 def tls_verify_for(url):
-    """Verification TLS d'une URL : racine de Caddy pour WoW Timeline seulement."""
-    if WOWTIMELINE_CA and WOWTIMELINE_BASE:
-        root = WOWTIMELINE_BASE[:-4] if WOWTIMELINE_BASE.endswith("/api") else WOWTIMELINE_BASE
+    """Verification TLS d'une URL : racine de Caddy pour Timeline seulement."""
+    if TIMELINE_CA and TIMELINE_BASE:
+        root = TIMELINE_BASE[:-4] if TIMELINE_BASE.endswith("/api") else TIMELINE_BASE
         if url.startswith(root):
-            return WOWTIMELINE_CA
+            return TIMELINE_CA
     return True
 
 
-def wowtimeline_alive(base):
-    """(True, "") si WoW Timeline repond sur /health, sinon (False, raison)."""
+def timeline_alive(base):
+    """(True, "") si Timeline repond sur /health, sinon (False, raison)."""
     root = base[:-4] if base.endswith("/api") else base
     try:
         r = requests.get(root + "/health", timeout=5, headers=UA,
@@ -834,8 +834,8 @@ def wowtimeline_alive(base):
             return True, ""
         return False, f"HTTP {r.status_code}"
     except requests.exceptions.SSLError:
-        if WOWTIMELINE_CA:
-            return False, (f"certificat refuse, meme avec {WOWTIMELINE_CA} "
+        if TIMELINE_CA:
+            return False, (f"certificat refuse, meme avec {TIMELINE_CA} "
                            f"(est-ce bien la racine de CE serveur Caddy ?)")
         return False, ("certificat HTTPS non reconnu. Recupere la racine de Caddy sur "
                        "le serveur (docker compose cp caddy:/data/caddy/pki/authorities/"
@@ -845,18 +845,18 @@ def wowtimeline_alive(base):
         return False, f"injoignable ({exc.__class__.__name__})"
 
 
-# Apres ce nombre d'echecs CONSECUTIFS de WoW Timeline, on cesse de
+# Apres ce nombre d'echecs CONSECUTIFS de Timeline, on cesse de
 # l'interroger pour le reste du run : sur ~800 requetes, continuer a attendre
 # son delai a chaque appel couterait des dizaines de minutes.
 def source_get(path, cache_hours):
-    """GET d'une route WoW Timeline. Renvoie (donnees, "wowtimeline").
+    """GET d'une route Timeline. Renvoie (donnees, "timeline").
 
     Source unique : plus aucun repli. Une reponse vide est une reponse, et
     une panne est une panne — l'appelant decide quoi en faire.
     """
-    if not WOWTIMELINE_API:
-        return None, "wowtimeline"
-    return api_fetch(WOWTIMELINE_API + path, cache_hours)[0], "wowtimeline"
+    if not TIMELINE_API:
+        return None, "timeline"
+    return api_fetch(TIMELINE_API + path, cache_hours)[0], "timeline"
 
 
 # ---------------------------------------------------------------------------
@@ -881,8 +881,8 @@ def source_get(path, cache_hours):
 # alors que tout le reste du script consomme le schema de /spec_ranking
 # (reports -> fights -> players, phases en {"ts", "phase_id"}). On convertit
 # donc vers CE schema : la suite du pipeline ne voit aucune difference.
-WOWTIMELINE_EXPORT = False        # True si /api/v1/export repond a cette IP
-WOWTIMELINE_EXPORT_INDEX = set()  # (encounterID, difficulte) exportables
+TIMELINE_EXPORT = False        # True si /api/v1/export repond a cette IP
+TIMELINE_EXPORT_INDEX = set()  # (encounterID, difficulte) exportables
 EXPORT_CONSENSUS = True           # ajouter la variante « Plan consensus »
 EXPORT_CONSENSUS_SHARE = 0.4      # cf. consensus_min_share dans config.yaml
 EXPORT_DIFFICULTY_IDS = {"normal": 3, "heroic": 4, "mythic": 5}
@@ -1055,7 +1055,7 @@ def _export_spec_to_reports(spec_data, consensus=True):
     return out
 
 
-def wowtimeline_export_ready(base):
+def timeline_export_ready(base):
     """(True, raison) si /api/v1/export repond a cette IP. Remplit l'index."""
     url = base + "/v1/export"
     try:
@@ -1075,11 +1075,11 @@ def wowtimeline_export_ready(base):
         return False, "schema inattendu (liste attendue)"
     for row in rows:
         try:
-            WOWTIMELINE_EXPORT_INDEX.add(
+            TIMELINE_EXPORT_INDEX.add(
                 (int(row["encounter_id"]), int(row["difficulty"])))
         except (KeyError, TypeError, ValueError):
             continue
-    return True, f"{len(WOWTIMELINE_EXPORT_INDEX)} couple(s) boss/difficulte"
+    return True, f"{len(TIMELINE_EXPORT_INDEX)} couple(s) boss/difficulte"
 
 
 def fetch_boss_export(enc, difficulty, cache_hours):
@@ -1090,17 +1090,17 @@ def fetch_boss_export(enc, difficulty, cache_hours):
     alors, et seulement alors, que l'appelant repart sur /spec_ranking.
     """
     diff_id = EXPORT_DIFFICULTY_IDS.get(str(difficulty).lower())
-    if not (WOWTIMELINE_EXPORT and WOWTIMELINE_API) or diff_id is None:
+    if not (TIMELINE_EXPORT and TIMELINE_API) or diff_id is None:
         return None
     key = (enc, diff_id)
     if key in _EXPORT_CACHE:
         return _EXPORT_CACHE[key]
     # L'index dit deja quels couples existent : inutile d'aller chercher un
     # 404 pour chaque boss sans log dans cette difficulte.
-    if WOWTIMELINE_EXPORT_INDEX and key not in WOWTIMELINE_EXPORT_INDEX:
+    if TIMELINE_EXPORT_INDEX and key not in TIMELINE_EXPORT_INDEX:
         _EXPORT_CACHE[key] = {}
         return {}
-    data, ok = api_fetch(f"{WOWTIMELINE_API}/v1/export/{enc}/{diff_id}", cache_hours)
+    data, ok = api_fetch(f"{TIMELINE_API}/v1/export/{enc}/{diff_id}", cache_hours)
     if not ok:
         return None
     specs = (data or {}).get("specs")
@@ -1115,7 +1115,7 @@ def fetch_boss_export(enc, difficulty, cache_hours):
     # trop ancien ignore `kind` et renverrait les top logs : sa reponse doit
     # porter kind = "standard", sinon rien n'est ajoute.
     if EXPORT_STANDARD:
-        std, ok = api_fetch(f"{WOWTIMELINE_API}/v1/export/{enc}/{diff_id}?kind=standard",
+        std, ok = api_fetch(f"{TIMELINE_API}/v1/export/{enc}/{diff_id}?kind=standard",
                             cache_hours)
         if ok and isinstance(std, dict) and std.get("kind") == "standard":
             for name, spec in (std.get("specs") or {}).items():
@@ -1128,7 +1128,7 @@ def fetch_boss_export(enc, difficulty, cache_hours):
                         "standard_reports"] = reports
         elif ok and std:
             print(f"[WARN] Export {enc}/{diff_id} : logs standard absents (service "
-                  "WoW Timeline antérieur à la v0.17 ?)")
+                  "Timeline antérieur à la v0.17 ?)")
     _EXPORT_CACHE[key] = out
     return out
 
@@ -1139,15 +1139,15 @@ def fetch_spec_ranking(sslug, bslug, enc, difficulty, metric, cache_hours):
     Passe par l'export du boss quand il est autorise (une requete pour toutes
     les spes), sinon par /spec_ranking (une requete par spe).
     """
-    if not WOWTIMELINE_API:
-        return {}, "wowtimeline"
+    if not TIMELINE_API:
+        return {}, "timeline"
     exported = fetch_boss_export(enc, difficulty, cache_hours)
     if exported is not None:
-        return exported.get(sslug) or {}, "wowtimeline"
+        return exported.get(sslug) or {}, "timeline"
     query = f"?difficulty={difficulty}&metric={metric}"
     data, _ok = api_fetch(
-        f"{WOWTIMELINE_API}/spec_ranking/{sslug}/{bslug}{query}", cache_hours)
-    return data or {}, "wowtimeline"
+        f"{TIMELINE_API}/spec_ranking/{sslug}/{bslug}{query}", cache_hours)
+    return data or {}, "timeline"
 
 
 NSRT_BOSSDATA_URL = ("https://raw.githubusercontent.com/Reloe/"
@@ -1201,7 +1201,7 @@ def known_season_for_raid(raid_name):
     return max(matches) if matches else None
 
 
-# Rencontres telles que WoW Timeline les sert (/api/v1/seasons), remplies a
+# Rencontres telles que Timeline les sert (/api/v1/seasons), remplies a
 # l'execution par sync_seasons_from_site. Source d'identite du script : id,
 # nom, raid, saison. SITE_CURRENT_ENCOUNTER_IDS : boss de la saison courante
 # du service (verification croisee avec NSRT).
@@ -1228,7 +1228,7 @@ RAID_BY_ENCOUNTER = {
 
 
 def sync_seasons_from_site(args):
-    """Saisons et raids selon WoW Timeline ; renvoie la saison courante.
+    """Saisons et raids selon Timeline ; renvoie la saison courante.
 
     /api/v1/seasons donne les saisons du service (son config.yaml), la
     courante marquee `current`, chacune avec ses raids et leurs boss. Le
@@ -1244,14 +1244,14 @@ def sync_seasons_from_site(args):
     fallback = CURRENT_SEASON
     if args.no_seasons_check:
         return args.current_season or fallback
-    if not WOWTIMELINE_API:
-        print("[INFO] WoW Timeline injoignable : saisons locales utilisées.")
+    if not TIMELINE_API:
+        print("[INFO] Timeline injoignable : saisons locales utilisées.")
         return args.current_season or fallback
 
-    print("\n=== Raids et saisons (WoW Timeline) ===")
-    seasons, ok = api_fetch(f"{WOWTIMELINE_API}/v1/seasons", args.cache_hours)
+    print("\n=== Raids et saisons (Timeline) ===")
+    seasons, ok = api_fetch(f"{TIMELINE_API}/v1/seasons", args.cache_hours)
     if not ok or not isinstance(seasons, list) or not seasons:
-        print("[WARN] WoW Timeline : liste des saisons illisible — saisons "
+        print("[WARN] Timeline : liste des saisons illisible — saisons "
               "locales utilisées.")
         return args.current_season or fallback
 
@@ -1300,7 +1300,7 @@ def sync_seasons_from_site(args):
         print("       -> ses boss sont rangés dans la saison courante ; ajoute "
               "son nom dans SEASONS et RAID_NAMES, puis relance.")
     if not SITE_CURRENT_ENCOUNTER_IDS:
-        print("[WARN] WoW Timeline n'annonce aucun boss en saison courante.")
+        print("[WARN] Timeline n'annonce aucun boss en saison courante.")
 
     # CHANGEMENT DE SAISON : uniquement par les raids CONNUS de SEASONS.
     # Un raid inconnu (un raid ajoute en cours de saison, comme Kith'ix le
@@ -1325,19 +1325,19 @@ def sync_seasons_from_site(args):
                       f"inconnu : rangé dans la saison courante ({current}).")
     if discovered:
         print(f"  {discovered} rencontre(s) de la saison courante découverte(s) "
-              f"sur WoW Timeline et absente(s) de la table locale — ajoutées "
+              f"sur Timeline et absente(s) de la table locale — ajoutées "
               f"automatiquement.")
     if old_season_skipped:
         print(f"  {old_season_skipped} rencontre(s) d'anciennes saisons ignorée(s).")
 
     # Raids repérés par le service chez Warcraft Logs, pas encore collectés.
-    new_raids, ok = api_fetch(f"{WOWTIMELINE_API}/v1/new-raids", args.cache_hours)
+    new_raids, ok = api_fetch(f"{TIMELINE_API}/v1/new-raids", args.cache_hours)
     for zone in (new_raids if ok and isinstance(new_raids, list) else []):
         if not isinstance(zone, dict):
             continue
         print(f"  [NOUVEAU RAID] {zone.get('name')} (zone Warcraft Logs "
               f"{zone.get('id')}, {len(zone.get('encounters') or [])} boss) : "
-              f"repéré par WoW Timeline mais pas encore collecté — l'ajouter à "
+              f"repéré par Timeline mais pas encore collecté — l'ajouter à "
               f"une saison dans le config.yaml du service.")
     return current
 
@@ -1707,7 +1707,7 @@ def write_file_atomic(path, content):
 # ---------------------------------------------------------------------------
 
 # ---------------------------------------------------------------------------
-# Source WoW Timeline : top parses Warcraft Logs par spé et par boss
+# Source Timeline : top parses Warcraft Logs par spé et par boss
 # ---------------------------------------------------------------------------
 
 # Nombre d'observations en dessous duquel on ne tire aucune conclusion
@@ -1763,7 +1763,7 @@ def spell_meta_table(cache_hours):
             "name": entry.get("name") or "",
             "spell_type": entry.get("spell_type") or "",
         }
-    print(f"  {len(_SPELL_META)} sorts connus de WoW Timeline (cooldowns)")
+    print(f"  {len(_SPELL_META)} sorts connus de Timeline (cooldowns)")
     return _SPELL_META
 
 
@@ -1797,7 +1797,7 @@ def api_fetch(url, cache_hours):
     """
     # cache_hours <= 0 (defaut) : pas de cache DU TOUT — ni lecture, ni
     # ecriture, ni meme creation du dossier de cache.
-    cache_dir = ".cache_wowtimeline"
+    cache_dir = ".cache_timeline"
     cache_file = None
     if cache_hours > 0:
         os.makedirs(cache_dir, exist_ok=True)
@@ -1859,7 +1859,7 @@ def api_fetch(url, cache_hours):
 
 
 def _write_toplogs_boss_file(data_root, enc_id, plans, encounter_names):
-    """Écrit le fichier Data/WowTimeline/<Boss>.lua d'UN SEUL boss (extrait de
+    """Écrit le fichier Data/Timeline/<Boss>.lua d'UN SEUL boss (extrait de
     write_toplogs_boss_files pour pouvoir être appelé boss par boss, au fil
     de l'eau, plutôt qu'une seule fois à la toute fin — voir build_toplogs.
     Retourne le nom de fichier écrit."""
@@ -1868,8 +1868,8 @@ def _write_toplogs_boss_file(data_root, enc_id, plans, encounter_names):
     lines = [
         "-- Généré par NSRTAutoReminders-build.py — ne pas éditer.",
         "local ADDON_NAME, EP = ...",
-        "EP.WowTimelinePlans = EP.WowTimelinePlans or {}",
-        f"EP.WowTimelinePlans[{enc_id}] = {{ -- {lua_comment(encounter_names.get(enc_id, ''))}",
+        "EP.TimelinePlans = EP.TimelinePlans or {}",
+        f"EP.TimelinePlans[{enc_id}] = {{ -- {lua_comment(encounter_names.get(enc_id, ''))}",
     ]
     # Mythic avant Heroic dans les données générées (et donc dans l'ordre
     # d'affichage du menu déroulant de l'addon) — un tri alphabétique brut
@@ -1930,11 +1930,11 @@ def write_toplogs_boss_files(output_hint, plans, raids_order, current_season,
                              plans_raid_map, encounter_names, raid_metadata,
                              addon_dir=None):
     """Écrit les données des top logs : un fichier Lua par boss
-    (Data/WowTimeline/<Boss>.lua), regroupant toutes les spés et difficultés de
+    (Data/Timeline/<Boss>.lua), regroupant toutes les spés et difficultés de
     ce boss. Régénère systématiquement tous les fichiers de boss présents dans
     plans et supprime les fichiers orphelins (boss retiré). Le bloc
     « # BEGIN TOPLOGS DATA » du .toc est reconstruit à partir de
-    Data/WowTimeline/*.lua. (Les restes de l'ancienne source Lorrgs sont
+    Data/Timeline/*.lua. (Les restes de l'ancienne source Lorrgs sont
     retirés au début du run par migrate_lorrgs_layout.)
 
     Les fichiers par boss ont déjà été écrits au fil de l'eau par
@@ -1945,14 +1945,14 @@ def write_toplogs_boss_files(output_hint, plans, raids_order, current_season,
     Register.lua et du .toc, qui n'ont de sens qu'une fois TOUS les boss
     connus (pas boss par boss)."""
     hint_dir = os.path.abspath(addon_dir) if addon_dir else os.path.dirname(os.path.abspath(output_hint))
-    data_root = os.path.join(hint_dir, "Data", "WowTimeline")
+    data_root = os.path.join(hint_dir, "Data", "Timeline")
     os.makedirs(data_root, exist_ok=True)
 
     index = [
         "-- Généré par NSRTAutoReminders-build.py — ne pas éditer.",
-        "-- Source : WoW Timeline (Top Logs)",
+        "-- Source : Timeline (Top Logs)",
         "local ADDON_NAME, EP = ...",
-        "EP.WowTimelineRaid = {",
+        "EP.TimelineRaid = {",
     ]
     ordered = (
         [r for r in raids_order
@@ -1970,7 +1970,7 @@ def write_toplogs_boss_files(output_hint, plans, raids_order, current_season,
             f'season = {meta.get("season") or 0}, '
             f'current = {"true" if meta.get("season") == current_season else "false"}, '
             f'encounters = {{ {", ".join(map(str, encs))} }} }},')
-    index.extend(("}", "EP.WowTimelineEncounterNames = {"))
+    index.extend(("}", "EP.TimelineEncounterNames = {"))
     for enc_id in sorted(encounter_names):
         index.append(f'    [{enc_id}] = "{lua_escape(encounter_names[enc_id])}",')
     index.extend(("}", ""))
@@ -1988,7 +1988,7 @@ def write_toplogs_boss_files(output_hint, plans, raids_order, current_season,
         # Sinon (boss amorcé depuis un Index.lua précédent mais pas encore
         # retraité par CETTE exécution) : le fichier existant est déjà
         # correct — on le laisse tel quel plutôt que de l'écraser avec un
-        # bloc EP.WowTimelinePlans[enc_id] vide, ce qui perdrait ses données.
+        # bloc EP.TimelinePlans[enc_id] vide, ce qui perdrait ses données.
 
     for existing in os.listdir(data_root):
         if existing in ("Index.lua", "Register.lua"):
@@ -1998,21 +1998,21 @@ def write_toplogs_boss_files(output_hint, plans, raids_order, current_season,
 
     register = f"""local ADDON_NAME, EP = ...
 EP.RegisterSource({{
-    id = "wowtimeline",
+    id = "timeline",
     label = "Personal CD",
     GeneratedAt = "{datetime.date.today().isoformat()}",
     CurrentSeason = {current_season},
-    Raid = EP.WowTimelineRaid,
-    EncounterNames = EP.WowTimelineEncounterNames,
-    Plans = EP.WowTimelinePlans,
+    Raid = EP.TimelineRaid,
+    EncounterNames = EP.TimelineEncounterNames,
+    Plans = EP.TimelinePlans,
 }})
 """
     write_file_atomic(os.path.join(data_root, "Register.lua"), register)
 
-    toc_entries = [r"Data\WowTimeline\Index.lua"]
+    toc_entries = [r"Data\Timeline\Index.lua"]
     for filename in sorted(kept_filenames):
-        toc_entries.append(os.path.join("Data", "WowTimeline", filename).replace(os.sep, "\\"))
-    toc_entries.append(r"Data\WowTimeline\Register.lua")
+        toc_entries.append(os.path.join("Data", "Timeline", filename).replace(os.sep, "\\"))
+    toc_entries.append(r"Data\Timeline\Register.lua")
 
     toc_path = os.path.join(hint_dir, "NSRTAutoReminders.toc")
     if os.path.isfile(toc_path):
@@ -2067,14 +2067,14 @@ def build_toplogs(args):
     # qui ne référençait donc jamais les boss fraîchement traités tant que
     # le run entier n'avait pas fini.
     hint_dir = addon_root(args, out_file)
-    data_root = os.path.join(hint_dir, "Data", "WowTimeline")
+    data_root = os.path.join(hint_dir, "Data", "Timeline")
 
     # Les phases d'une timeline viennent du log lui-meme (phase_id + ts).
     # Les bornes servies aux notes importees (Data/Phases.lua) en sont la
     # mediane, relevee ici dans OBSERVED_PHASE_STARTS — voir
     # write_phase_table. Aucune table de reference n'intervient.
 
-    print("\n=== Étape 1/3 : boss et raids (WoW Timeline) ===")
+    print("\n=== Étape 1/3 : boss et raids (Timeline) ===")
     zones, _ = source_get("/zones", args.cache_hours)
     zones = zones or []
     zone_list = zones.get("zones", []) if isinstance(zones, dict) else zones
@@ -2097,7 +2097,7 @@ def build_toplogs(args):
                 # Nom de zone inconnu : on rattache par ID de rencontre
                 # plutot que de laisser la saison a 0 (voir ENCOUNTER_SEASONS).
                 boss_season = season or ENCOUNTER_SEASONS.get(enc, 0)
-                # Toujours inconnu : les saisons de WoW Timeline tranchent.
+                # Toujours inconnu : les saisons de Timeline tranchent.
                 # Raid connu de nos tables -> sa saison ; raid inconnu de la
                 # saison courante du site -> contenu ajoute en cours de
                 # saison, donc saison COURANTE (jamais la suivante). Absent
@@ -2117,7 +2117,7 @@ def build_toplogs(args):
                 boss_info[slug] = (enc, name, boss_raid, boss_season)
     if not boss_info:
         raise SourceBuildAborted(
-            "WoW Timeline : aucune donnée de zones. Copie ce message à Claude.")
+            "Timeline : aucune donnée de zones. Copie ce message à Claude.")
     print(f"  {len(boss_info)} boss connus, {len(zone_list)} raids")
 
     dropped = sum(1 for v in boss_info.values() if v[3] == 0)
@@ -2261,10 +2261,10 @@ def build_toplogs(args):
                 else:
                     top_n = PERSONAL_LOGS.get(used_difficulty, 3)
                 selected = ranked[:top_n]
-                # WoW Timeline ajoute un « Plan consensus » : les moments communs
+                # Timeline ajoute un « Plan consensus » : les moments communs
                 # a la majorite du top, plus fiables que le plan d'un seul joueur.
                 # Il vient en plus des --top logs, sans en prendre la place.
-                if source == "wowtimeline" and not args.no_consensus:
+                if source == "timeline" and not args.no_consensus:
                     selected += [(None, r) for r in (data or {}).get("extra_reports") or []]
                 # Logs STANDARD : joueurs de la spe dans les kills classes a
                 # partir du 500e rang en vitesse (fetch_boss_export), les
@@ -2462,7 +2462,7 @@ def build_toplogs(args):
 
         # Écriture incrémentale COMPLETE : dès que ce boss est entièrement
         # traité (toutes ses spés interrogées), son fichier
-        # Data/WowTimeline/<boss>.lua ET Index.lua/Register.lua/.toc sont mis à
+        # Data/Timeline/<boss>.lua ET Index.lua/Register.lua/.toc sont mis à
         # jour tout de suite plutôt que d'attendre les 8 autres boss. Si le
         # script est interrompu juste après, ce boss garde ses nouvelles
         # données ET reste bien référencé dans le .toc — il est donc
@@ -2473,14 +2473,14 @@ def build_toplogs(args):
         write_toplogs_boss_files(
             out_file, plans, raids_order, current, plans_raid, enc_names,
             raids_meta, addon_dir=args.addon_dir)
-        print(f"       -> Data/WowTimeline/ et NSRTAutoReminders.toc mis à jour "
+        print(f"       -> Data/Timeline/ et NSRTAutoReminders.toc mis à jour "
               f"({bname})")
 
     if not plans:
         raise SourceBuildAborted("Rien à générer (API vide ?).")
 
-    top_label = (f"WoW Timeline top {args.top}" if args.top and args.top > 0
-                 else "WoW Timeline top logs")
+    top_label = (f"Timeline top {args.top}" if args.top and args.top > 0
+                 else "Timeline top logs")
     validate_plans(plans, enc_names, top_label)
     data_root, file_count = write_toplogs_boss_files(
         out_file, plans, raids_order, current, plans_raid, enc_names, raids_meta,
@@ -2519,8 +2519,8 @@ def build_toplogs(args):
 def migrate_lorrgs_layout(hint_dir):
     """Retire les traces de l'ancienne source Lorrgs dans une installation.
 
-    Lorrgs a ete remplace par WoW Timeline : les donnees s'ecrivent desormais
-    sous Data/WowTimeline/. Sans ce nettoyage, l'ancien dossier resterait sur
+    Lorrgs a ete remplace par Timeline : les donnees s'ecrivent desormais
+    sous Data/Timeline/. Sans ce nettoyage, l'ancien dossier resterait sur
     le disque ET resterait declare dans le .toc, donc CHARGE par le jeu — on
     aurait deux sources enregistrees, l'ancienne figee a la date de son
     dernier run. Les fichiers concernes sont entierement generes : les
@@ -2530,8 +2530,15 @@ def migrate_lorrgs_layout(hint_dir):
     MigrateSourceIds dans Core/Core.lua), pour que la bascule soit invisible.
     """
     removed_files, removed_block = 0, False
-    old_dir = os.path.join(hint_dir, "Data", "Lorrgs")
-    if os.path.isdir(old_dir):
+    # Anciens dossiers : Lorrgs, puis l'ancien nom de Timeline (avant son
+    # renommage en Data/Timeline), avec son cache local.
+    legacy = "Wow" + "Timeline"
+    old_dirs = [os.path.join(hint_dir, "Data", "Lorrgs"),
+                os.path.join(hint_dir, "Data", legacy),
+                os.path.join(hint_dir, ".cache_" + legacy.lower())]
+    for old_dir in old_dirs:
+        if not os.path.isdir(old_dir):
+            continue
         for root, _dirs, files in os.walk(old_dir, topdown=False):
             for name in files:
                 os.remove(os.path.join(root, name))
@@ -2551,7 +2558,8 @@ def migrate_lorrgs_layout(hint_dir):
         toc = re.sub(r"# BEGIN LORRGS DATA.*?# END LORRGS DATA\n?", "", toc, flags=re.S)
         # Lignes isolees laissees par une version anterieure aux marqueurs.
         toc = "\n".join(l for l in toc.splitlines()
-                         if "Data\\Lorrgs\\" not in l and l.strip() != "Data_Lorrgs.lua")
+                         if "Data\\Lorrgs\\" not in l and l.strip() != "Data_Lorrgs.lua"
+                         and f"Data\\{legacy}\\" not in l)
         if not toc.endswith("\n"):
             toc += "\n"
         if toc != before:
@@ -2559,7 +2567,7 @@ def migrate_lorrgs_layout(hint_dir):
             write_file_atomic(toc_path, toc)
 
     if removed_files or removed_block:
-        print(f"  [MIGRATION] Ancienne source Lorrgs retiree : "
+        print(f"  [MIGRATION] Anciennes sources retirees : "
               f"{removed_files} fichier(s) supprime(s)"
               f"{', bloc .toc retire' if removed_block else ''}.")
     return removed_files, removed_block
@@ -2568,16 +2576,16 @@ def migrate_lorrgs_layout(hint_dir):
 def archive_previous_season_if_needed(args):
     """Si la saison qu'on s'apprête à générer est plus récente que celle
     actuellement enregistrée dans Register.lua, archive tout le contenu
-    existant de Data/WowTimeline (au lieu de le laisser se faire
+    existant de Data/Timeline (au lieu de le laisser se faire
     silencieusement écraser/supprimer par le nettoyage normal des fichiers
     orphelins) dans Data/Archive/Season<ancienne>/, puis vide les dossiers
-    Data/WowTimeline pour que la génération reparte sur une base
+    Data/Timeline pour que la génération reparte sur une base
     propre, saison courante uniquement.
     """
     hint_dir = addon_root(args)
 
     old_season = None
-    register_path = os.path.join(hint_dir, "Data", "WowTimeline", "Register.lua")
+    register_path = os.path.join(hint_dir, "Data", "Timeline", "Register.lua")
     if os.path.isfile(register_path):
         with open(register_path, encoding="utf-8") as f:
             m = re.search(r"CurrentSeason\s*=\s*(\d+)", f.read())
@@ -2591,7 +2599,7 @@ def archive_previous_season_if_needed(args):
     print(f"\n=== Nouvelle saison détectée ({old_season} -> {new_season}) : "
           f"archivage de la saison {old_season} ===")
     archive_root = os.path.join(hint_dir, "Data", "Archive", f"Season{old_season}")
-    for sub in ("WowTimeline", "Lorrgs"):
+    for sub in ("Timeline", "Lorrgs"):
         src = os.path.join(hint_dir, "Data", sub)
         if not os.path.isdir(src):
             continue
@@ -2608,10 +2616,10 @@ def archive_previous_season_if_needed(args):
 
 
 def cross_check_site_nsrt(args):
-    """Compare tot la saison courante selon WoW Timeline et selon NSRT."""
-    print("\n=== Vérification croisée WoW Timeline <-> NSRT ===")
+    """Compare tot la saison courante selon Timeline et selon NSRT."""
+    print("\n=== Vérification croisée Timeline <-> NSRT ===")
     if not SITE_CURRENT_ENCOUNTER_IDS:
-        print("  Saisons de WoW Timeline non lues : vérification ignorée.")
+        print("  Saisons de Timeline non lues : vérification ignorée.")
         return
     if not NSRT_CURRENT_ENCOUNTER_IDS:
         print("  Liste « saison courante » de NSRT non lue : vérification ignorée.")
@@ -2621,16 +2629,16 @@ def cross_check_site_nsrt(args):
     missing_in_nsrt = sorted(SITE_CURRENT_ENCOUNTER_IDS - NSRT_CURRENT_ENCOUNTER_IDS)
     missing_on_site = sorted(NSRT_CURRENT_ENCOUNTER_IDS - SITE_CURRENT_ENCOUNTER_IDS)
     if not missing_in_nsrt and not missing_on_site:
-        print("  [OK] NSRT est d'accord avec WoW Timeline sur la composition "
+        print("  [OK] NSRT est d'accord avec Timeline sur la composition "
               "de la saison courante.")
         return
     if missing_in_nsrt:
-        print(f"  [WARN] WoW Timeline collecte ces rencontres en saison courante, "
+        print(f"  [WARN] Timeline collecte ces rencontres en saison courante, "
               f"mais NSRT ne les a pas (encore) dans sa liste \"saison "
               f"courante\" : {missing_in_nsrt}")
     if missing_on_site:
         print(f"  [WARN] NSRT classe ces rencontres comme \"saison courante\", "
-              f"mais WoW Timeline ne les collecte pas : {missing_on_site} — "
+              f"mais Timeline ne les collecte pas : {missing_on_site} — "
               f"les ajouter à la saison courante du config.yaml du service.")
 
 
@@ -2758,7 +2766,7 @@ def check_addon_version(hint_dir):
 # ---------------------------------------------------------------------------
 # Raid CD : plan de cooldowns de raid par boss (Data/RaidCD/<boss>.lua)
 # ---------------------------------------------------------------------------
-# Source : WoW Timeline, /api/v1/export/<boss>/<diff>/raidcd. Les top logs
+# Source : Timeline, /api/v1/export/<boss>/<diff>/raidcd. Les top logs
 # par spe ne suffisent pas ici (un log n'y montre qu'UN joueur, donc jamais
 # tous les CD d'un meme kill) : le service collecte a part quelques kills
 # entiers par boss (section `raidcd` de son config.yaml).
@@ -2796,7 +2804,7 @@ RAIDCD_WINDOW_MS = 10_000
 # n°1 tel quel (meme chose quand un seul kill est lisible).
 RAIDCD_FALLBACK_SHARE = 0.5
 # Plans « Standard » : ceux d'un raid MOYEN, a cote des plans des meilleurs.
-# WoW Timeline sert les kills classes a partir du 500e rang en vitesse
+# Timeline sert les kills classes a partir du 500e rang en vitesse
 # (`?kind=standard`, 10 kills, rangs 500 a 509). Un CD est garde s'il tombe au meme moment
 # dans au moins RAIDCD_STANDARD_SHARE des kills lus (40 % : 4 kills sur 10),
 # puis RAIDCD_STANDARD_RETRY_SHARE si cela en garde trop peu : des raids
@@ -2843,9 +2851,9 @@ def raidcd_spell_ids(hint_dir):
 
 
 def raidcd_encounters(hint_dir):
-    """{encID: nom} : les boss de l'addon, tels que Data/WowTimeline/Index.lua
+    """{encID: nom} : les boss de l'addon, tels que Data/Timeline/Index.lua
     les declare. Raid CD propose exactement ces boss-la (Core/RaidCD.lua)."""
-    path = os.path.join(hint_dir, "Data", "WowTimeline", "Index.lua")
+    path = os.path.join(hint_dir, "Data", "Timeline", "Index.lua")
     try:
         with open(path, encoding="utf-8") as f:
             text = f.read()
@@ -2932,7 +2940,7 @@ def raidcd_damage_profile(kills, label="Raid CD"):
     packed = "".join(str(min(9, round(9 * v / top))) for v in avg)
     if packed.count("0") > len(packed) / 2:
         print(f"[WARN] {label} : plus de la moitié des tranches de dégâts sont à 0, "
-              "courbe sans doute mal lue par WoW Timeline (voir les lignes "
+              "courbe sans doute mal lue par Timeline (voir les lignes "
               "« Forme du graph » des journaux de son collecteur).")
     return RAIDCD_DAMAGE_STEP, packed
 
@@ -2951,16 +2959,16 @@ def raidcd_fetch_site(enc, diff_id, spells, cache_hours, kind="top"):
     pas repondu."""
     global _RAIDCD_SPELLS_WARNED
     standard = kind == "standard"
-    url = f"{WOWTIMELINE_API}/v1/export/{enc}/{diff_id}/raidcd"
+    url = f"{TIMELINE_API}/v1/export/{enc}/{diff_id}/raidcd"
     data, ok = api_fetch(url + ("?kind=standard" if standard else ""), cache_hours)
     if not ok:
-        raise RuntimeError("WoW Timeline n'a pas répondu")
+        raise RuntimeError("Timeline n'a pas répondu")
     if not data:
-        return [], "aucun kill collecté par WoW Timeline", None
+        return [], "aucun kill collecté par Timeline", None
     # Un service anterieur a la v0.17 ignore `kind` et renverrait les kills
     # les plus rapides : ils ne doivent pas devenir le plan standard.
     if standard and data.get("kind") != "standard":
-        return [], "kills standard non servis (WoW Timeline antérieur à la v0.17)", None
+        return [], "kills standard non servis (Timeline antérieur à la v0.17)", None
     collected = set()
     for s in data.get("spells") or []:
         if isinstance(s, int):
@@ -2969,7 +2977,7 @@ def raidcd_fetch_site(enc, diff_id, spells, cache_hours, kind="top"):
     if missing and not _RAIDCD_SPELLS_WARNED:
         _RAIDCD_SPELLS_WARNED = True
         print(f"[WARN] Raid CD : {len(missing)} sort(s) de Core/RaidCD.lua non "
-              f"collecté(s) par WoW Timeline : {', '.join(map(str, missing))} — "
+              f"collecté(s) par Timeline : {', '.join(map(str, missing))} — "
               "les ajouter à raidcd.spells dans le config.yaml du service.")
     kills = []
     for k in data.get("kills") or []:
@@ -3063,21 +3071,21 @@ def write_raidcd_files(args, hint_dir):
     """Ecrit Data/RaidCD/<boss>.lua (Heroic et Mythic dans le meme fichier)
     et le bloc « # BEGIN RAIDCD DATA » du .toc.
 
-    Rien n'est ecrase sans donnees : sans l'export de WoW Timeline, ou si un
+    Rien n'est ecrase sans donnees : sans l'export de Timeline, ou si un
     boss ne renvoie aucun kill dans AUCUNE difficulte, son fichier reste tel
     quel. Si UNE seule difficulte n'a rien de neuf (panne, aucun kill, aucun
     CD), son ancien bloc est recopie tel quel (raidcd_previous_blocks).
     """
     data_root = os.path.join(hint_dir, "Data", "RaidCD")
-    if not (WOWTIMELINE_API and WOWTIMELINE_EXPORT):
-        print("\n[INFO] Raid CD : export WoW Timeline indisponible — Data/RaidCD/ conservé.")
+    if not (TIMELINE_API and TIMELINE_EXPORT):
+        print("\n[INFO] Raid CD : export Timeline indisponible — Data/RaidCD/ conservé.")
         return
     spells = raidcd_spell_ids(hint_dir)
     encounters = raidcd_encounters(hint_dir)
     if not (spells and encounters):
         print("\n[WARN] Raid CD : liste de sorts ou de boss vide — Data/RaidCD/ conservé.")
         return
-    print(f"\n=== Raid CD (WoW Timeline, {RAIDCD_TOP_KILLS} kills les plus rapides, "
+    print(f"\n=== Raid CD (Timeline, {RAIDCD_TOP_KILLS} kills les plus rapides, "
           f"accord {RAIDCD_MIN_AGREE}/{RAIDCD_TOP_KILLS} ; Standard : "
           f"{RAIDCD_STANDARD_KILLS} kills d'un raid moyen, accord "
           f"{int(RAIDCD_STANDARD_SHARE * 100)} % ; ±{RAIDCD_TOLERANCE_MS // 1000} s) ===")
@@ -3281,7 +3289,7 @@ def write_raidcd_files(args, hint_dir):
 # raid de Data/RaidCD. Meme normalisation que la bande Raid CD
 # (raidcd_damage_profile) : moyenne des logs, calee sur les phases, 0 a 9.
 #
-# Les courbes sont collectees par WoW Timeline juste apres les logs, quand
+# Les courbes sont collectees par Timeline juste apres les logs, quand
 # le rapport est encore public (/api/v1/export/<boss>/<diff>/curves) : une
 # requete par boss et difficulte ici, rien sur Warcraft Logs. Le service
 # decide du type de courbe (tank_specs de son config.yaml).
@@ -3316,21 +3324,21 @@ def personal_previous_entries(path):
 
 def write_personal_curves(args, hint_dir):
     """Ecrit Data/PersonalCD/<boss>.lua et le bloc « # BEGIN PERSONALCD
-    DATA » du .toc, depuis les courbes collectees par WoW Timeline. Rien
+    DATA » du .toc, depuis les courbes collectees par Timeline. Rien
     n'est perdu sans donnees neuves : une spe sans nouvelle courbe ce run
     garde sa ligne precedente."""
     data_root = os.path.join(hint_dir, "Data", "PersonalCD")
     if getattr(args, "no_personal_curves", False):
         return
-    if not (WOWTIMELINE_API and WOWTIMELINE_EXPORT):
-        print("\n[INFO] Personal CD : export WoW Timeline indisponible — "
+    if not (TIMELINE_API and TIMELINE_EXPORT):
+        print("\n[INFO] Personal CD : export Timeline indisponible — "
               "Data/PersonalCD/ conservé.")
         return
     encounters = raidcd_encounters(hint_dir)
     if not encounters:
         print("\n[WARN] Personal CD : liste de boss vide — Data/PersonalCD/ conservé.")
         return
-    print(f"\n=== Personal CD : courbes par spé (WoW Timeline, {PERSONAL_CURVE_LOGS} "
+    print(f"\n=== Personal CD : courbes par spé (Timeline, {PERSONAL_CURVE_LOGS} "
           f"top logs, DPS = dégâts infligés, tanks = dégâts subis) ===")
     os.makedirs(data_root, exist_ok=True)
     total = failed = 0
@@ -3347,7 +3355,7 @@ def write_personal_curves(args, hint_dir):
             if standard and not EXPORT_STANDARD:
                 continue
             data, ok = api_fetch(
-                f"{WOWTIMELINE_API}/v1/export/{enc}/{diff_id}/curves?top=5"
+                f"{TIMELINE_API}/v1/export/{enc}/{diff_id}/curves?top=5"
                 + ("&kind=standard" if standard else ""),
                 args.cache_hours)
             if not ok:
@@ -3412,10 +3420,10 @@ def write_personal_curves(args, hint_dir):
               f"{len(entries)} au total")
 
     if failed:
-        print(f"[WARN] Personal CD : WoW Timeline n'a pas répondu pour {failed} "
+        print(f"[WARN] Personal CD : Timeline n'a pas répondu pour {failed} "
               "couple(s) boss/difficulté — leurs courbes gardent leur version "
               "précédente.")
-    print(f"  {total} courbe(s) reçue(s) de WoW Timeline.")
+    print(f"  {total} courbe(s) reçue(s) de Timeline.")
 
     entries_toc = sorted(
         os.path.join("Data", "PersonalCD", n).replace(os.sep, "\\")
@@ -3476,7 +3484,7 @@ def write_boss_timelines(hint_dir):
                   "Data/BossTimelines.lua n'existe pas.")
             print("       L'addon n'affichera donc aucune ligne de capacite "
                   "de boss dans la timeline.")
-        print("       Ces donnees ne viennent que de WoW Timeline : verifier "
+        print("       Ces donnees ne viennent que de Timeline : verifier "
               "que le service repond.")
         return
 
@@ -3661,7 +3669,7 @@ def write_phase_table(hint_dir):
 
     lines = [
         "-- Généré automatiquement par NSRTAutoReminders-build.py — NE PAS ÉDITER.",
-        "-- Source : médiane des top logs (wowtools.fr/timeline), filtrée par le",
+        "-- Source : médiane des top logs (Timeline), filtrée par le",
         "-- modèle de phases runtime de NSRT (EncounterAlerts).",
         "-- Bornes de phase NSRT, en secondes absolues depuis le début du combat.",
         "local _, EP = ...",
@@ -3689,7 +3697,7 @@ def write_phase_table(hint_dir):
 def write_spell_table(hint_dir, meta):
     """Ecrit Data/Spells.lua : recharge et duree d'effet de chaque sort suivi.
 
-    Source unique : /api/spells de WoW Timeline, le meme catalogue que le site
+    Source unique : /api/spells de Timeline, le meme catalogue que le site
     utilise pour dessiner ses barres. Rien n'est deduit ici — un sort dont le
     catalogue ne donne ni recharge ni duree n'est pas ecrit, et l'addon se
     contente alors de la marque, sans barre.
@@ -3718,7 +3726,7 @@ def write_spell_table(hint_dir, meta):
     lines = [
         "-- Généré automatiquement par NSRTAutoReminders-build.py — NE PAS ÉDITER.",
         "-- Recharge (cd) et durée d'effet (dur) en secondes, depuis",
-        "-- /api/spells de WoW Timeline. Sert aux barres de la timeline.",
+        "-- /api/spells de Timeline. Sert aux barres de la timeline.",
         "local _, EP = ...",
         "EP.SpellTable = {",
     ]
@@ -3747,7 +3755,7 @@ def prune_stale_toc_entries(hint_dir):
     du .toc contre ce qui existe réellement sur le disque, et retire ce qui
     n'existe plus — plutôt que de laisser un bloc entier figé (jamais
     retouché) dès qu'un lancement ne couvre qu'une seule source. C'est
-    exactement le genre de résidu ("Data\\WowTimeline\\vaelgor-and-ezzorak.lua"
+    exactement le genre de résidu ("Data\\Timeline\\vaelgor-and-ezzorak.lua"
     provoquant une LUA_WARNING en jeu) que cette fonction élimine.
     """
     toc_path = os.path.join(hint_dir, "NSRTAutoReminders.toc")
@@ -3799,7 +3807,7 @@ def print_phase_check():
     rows = [(enc, c) for enc, c in sorted(PHASE_CHECK.items()) if c[1] or c[2]]
     if not rows:
         return
-    print("\nControle des phases (logs WoW Timeline) :")
+    print("\nControle des phases (logs Timeline) :")
     for enc, (seen, refused, bad) in rows:
         phases = ", ".join(format_lua_phase(b) for b in sorted(bad)) or "-"
         if refused:
@@ -3813,8 +3821,8 @@ def print_phase_check():
 def main():
     # Declarees ici, avant tout usage : argparse lit certains de ces
     # reglages comme valeur par defaut d'option plus bas.
-    global WOWTIMELINE_API, WOWTIMELINE_BASE, WOWTIMELINE_CA
-    global WOWTIMELINE_EXPORT, EXPORT_CONSENSUS, EXPORT_CONSENSUS_SHARE, EXPORT_STANDARD
+    global TIMELINE_API, TIMELINE_BASE, TIMELINE_CA
+    global TIMELINE_EXPORT, EXPORT_CONSENSUS, EXPORT_CONSENSUS_SHARE, EXPORT_STANDARD
     # argparse(action="version") quitte déjà normalement. Ce chemin explicite
     # garantit aussi qu'un lanceur Python inhabituel ne poursuive jamais la
     # génération après une simple demande de version.
@@ -3826,7 +3834,7 @@ def main():
         prog="NSRTAutoReminders-build.py",
         description=(
             "Construit les fichiers de donnees Lua de NSRT AutoReminders "
-            "depuis WoW Timeline (https://wowtools.fr/timeline/), seule source : "
+            "depuis Timeline (https://wowtools.fr/timeline/), seule source : "
             "top logs, plans Raid CD, courbes Personal CD, raids et saisons. "
             "Le script ne contacte jamais Warcraft Logs directement."
         ),
@@ -3834,7 +3842,7 @@ def main():
   Afficher cette aide :
     python3 NSRTAutoReminders-build.py --help
 
-  Verifier uniquement les raids et saisons de WoW Timeline :
+  Verifier uniquement les raids et saisons de Timeline :
     python3 NSRTAutoReminders-build.py --seasons-only
 
   Generer les donnees avec les reglages recommandes :
@@ -3867,8 +3875,8 @@ GESTION DES TIMELINES INVALIDES
   demande.
 
 FICHIERS LOCAUX
-  .env                 optionnel : WOWTIMELINE_API, WOWTIMELINE_CA
-  .cache_wowtimeline/  cree seulement si --cache-hours > 0 (voir plus haut)
+  .env                 optionnel : TIMELINE_API, TIMELINE_CA
+  .cache_timeline/  cree seulement si --cache-hours > 0 (voir plus haut)
 
 SECURITE
   Ne publie jamais le fichier .env. Le script n'a plus besoin d'identifiants
@@ -3890,21 +3898,21 @@ SECURITE
 
     generation = ap.add_argument_group("Generation des donnees")
     generation.add_argument(
-        "--source", choices=["wowtimeline", "lorrgs", "both"],
-        default="wowtimeline",
+        "--source", choices=["timeline", "lorrgs", "both"],
+        default="timeline",
         help=(
-            "Source a generer. Seule 'wowtimeline' existe depuis la 14.0.0 "
+            "Source a generer. Seule 'timeline' existe depuis la 14.0.0 "
             "; 'both' et 'lorrgs' restent "
             "acceptes comme synonymes pour ne pas casser les scripts."
         ),
     )
     generation.add_argument(
-        "--out", default="Data_WowTimeline.lua", metavar="FICHIER",
+        "--out", default="Data_Timeline.lua", metavar="FICHIER",
         help=(
             "Chemin indicatif (utilise seulement pour retrouver le dossier "
             "de l'addon si --addon-dir n'est pas fourni). Les donnees sont "
-            "ecrites sous Data/WowTimeline/<Boss>.lua et le .toc est mis a "
-            "jour automatiquement. Defaut : Data_WowTimeline.lua."
+            "ecrites sous Data/Timeline/<Boss>.lua et le .toc est mis a "
+            "jour automatiquement. Defaut : Data_Timeline.lua."
         ),
     )
     generation.add_argument(
@@ -3957,21 +3965,21 @@ SECURITE
         ),
     )
     generation.add_argument(
-        "--wowtimeline-api", default=None, metavar="URL",
+        "--timeline-api", default=None, metavar="URL",
         help=(
-            "Adresse de WoW Timeline, interroge en priorite pour les top "
+            "Adresse de Timeline, interroge en priorite pour les top "
             "logs (ex. http://serveur:8000/api). Peut aussi venir de "
-            "WOWTIMELINE_API dans le .env. Si le service ne repond pas, "
+            "TIMELINE_API dans le .env. Si le service ne repond pas, "
             "l'etape des top logs est abandonnee et les donnees existantes "
             "sont conservees. "
-            f"Defaut : {WOWTIMELINE_DEFAULT}."
+            f"Defaut : {TIMELINE_DEFAULT}."
         ),
     )
     generation.add_argument(
-        "--wowtimeline-ca", default=None, metavar="FICHIER",
+        "--timeline-ca", default=None, metavar="FICHIER",
         help=(
-            "Certificat racine de Caddy pour le HTTPS de WoW Timeline. Defaut : "
-            "WOWTIMELINE_CA dans le .env, sinon caddy-root.crt a cote du script."
+            "Certificat racine de Caddy pour le HTTPS de Timeline. Defaut : "
+            "TIMELINE_CA dans le .env, sinon caddy-root.crt a cote du script."
         ),
     )
     generation.add_argument(
@@ -4045,7 +4053,7 @@ SECURITE
     seasons.add_argument(
         "--no-seasons-check", "--no-wcl", dest="no_seasons_check", action="store_true",
         help=(
-            "Ne pas lire les raids/saisons sur WoW Timeline : le script s'en "
+            "Ne pas lire les raids/saisons sur Timeline : le script s'en "
             "tient a ses tables (SEASONS, RAID_NAMES). (--no-wcl : ancien nom.)"
         ),
     )
@@ -4053,7 +4061,7 @@ SECURITE
         "--no-personal-curves", action="store_true",
         help=(
             "Ne pas lire les courbes Personal CD (degats infliges des DPS, "
-            "subis des tanks) sur WoW Timeline : Data/PersonalCD/ reste tel "
+            "subis des tanks) sur Timeline : Data/PersonalCD/ reste tel "
             "quel."
         ),
     )
@@ -4062,13 +4070,13 @@ SECURITE
         help=(
             "Forcer la saison courante. A utiliser pour corriger ou imposer "
             "un choix; sinon le script utilise ses tables internes et les "
-            "saisons de WoW Timeline."
+            "saisons de Timeline."
         ),
     )
     seasons.add_argument(
         "--env-file", default=".env", metavar="FICHIER",
         help=(
-            "Fichier .env (WOWTIMELINE_API, WOWTIMELINE_CA). Defaut : .env."
+            "Fichier .env (TIMELINE_API, TIMELINE_CA). Defaut : .env."
         ),
     )
     # Anciennes options Warcraft Logs : acceptees pour ne pas casser les
@@ -4083,9 +4091,9 @@ SECURITE
         "--cache-hours", type=float, default=DEFAULT_CACHE_HOURS,
         metavar="HEURES",
         help=(
-            "Duree de validite du cache WoW Timeline. Par defaut (0), "
+            "Duree de validite du cache Timeline. Par defaut (0), "
             "le cache est entierement desactive : rien n'est lu ni ecrit, "
-            "le dossier .cache_wowtimeline n'est meme "
+            "le dossier .cache_timeline n'est meme "
             "crees, chaque execution retelecharge tout. Mets une valeur "
             "positive (ex. 24) pour reactiver le cache et eviter de "
             "retelecharger a chaque run."
@@ -4093,35 +4101,35 @@ SECURITE
     )
     args = ap.parse_args()
 
-    # Source des top logs : WoW Timeline si configure et joignable, sinon Lorrgs.
+    # Source des top logs : Timeline si configure et joignable, sinon Lorrgs.
     load_dotenv(args.env_file)
-    wt_api = (args.wowtimeline_api or os.environ.get("WOWTIMELINE_API", "")
-              or WOWTIMELINE_DEFAULT).strip().rstrip("/")
-    ca = args.wowtimeline_ca or os.environ.get("WOWTIMELINE_CA", "").strip()
+    wt_api = (args.timeline_api or os.environ.get("TIMELINE_API", "")
+              or TIMELINE_DEFAULT).strip().rstrip("/")
+    ca = args.timeline_ca or os.environ.get("TIMELINE_CA", "").strip()
     if not ca:
         beside = os.path.join(os.path.dirname(os.path.abspath(__file__)), "caddy-root.crt")
         ca = beside if os.path.isfile(beside) else ""
     if ca and not os.path.isfile(ca):
-        print(f"[WARN] Certificat WoW Timeline introuvable : {ca} (ignore).")
+        print(f"[WARN] Certificat Timeline introuvable : {ca} (ignore).")
         ca = ""
-    WOWTIMELINE_CA = ca or None
+    TIMELINE_CA = ca or None
     EXPORT_CONSENSUS = not args.no_consensus
     EXPORT_CONSENSUS_SHARE = args.consensus_share
     EXPORT_STANDARD = not args.no_standard
     PERSONAL_LOGS["Mythic"] = max(1, args.mythic_logs)
     PERSONAL_LOGS["Heroic"] = max(1, args.heroic_logs)
     if wt_api:
-        WOWTIMELINE_BASE = wt_api
-        ok, why = wowtimeline_alive(wt_api)
+        TIMELINE_BASE = wt_api
+        ok, why = timeline_alive(wt_api)
         if ok:
-            WOWTIMELINE_API = wt_api
-            print(f"[OK  ] WoW Timeline joignable ({wt_api}) : source des top logs.")
+            TIMELINE_API = wt_api
+            print(f"[OK  ] Timeline joignable ({wt_api}) : source des top logs.")
             # Export complet : une requete par boss et difficulte au lieu
             # d'une par spe. Teste une seule fois ; un refus (403 : IP hors
             # liste blanche) n'est pas une panne, juste l'ancien mode.
             if not args.no_export:
-                ready, why_export = wowtimeline_export_ready(wt_api)
-                WOWTIMELINE_EXPORT = ready
+                ready, why_export = timeline_export_ready(wt_api)
+                TIMELINE_EXPORT = ready
                 if ready:
                     print(f"[OK  ] Export complet autorise ({why_export}) : "
                           f"1 requete par boss et difficulte, toutes spes "
@@ -4135,9 +4143,12 @@ SECURITE
             # L'etape des top logs est donc abandonnee, et les donnees du run
             # precedent sont conservees telles quelles : mieux vaut une
             # timeline datee qu'une timeline fausse ou absente.
-            print(f"[ERR ] WoW Timeline indisponible ({wt_api}) : {why}.")
+            print(f"[ERR ] Timeline indisponible ({wt_api}) : {why}.")
             print("       L'etape des top logs est abandonnee ; les fichiers "
                   "existants sont conserves.")
+    else:
+        print("[ERR ] Adresse de Timeline non configuree : renseigner "
+              "TIMELINE_API dans le .env ou --timeline-api.")
 
     if requests is None:
         ap.error(
@@ -4150,7 +4161,7 @@ SECURITE
     # "lorrgs" reste accepte comme ancien nom de la source des top logs, pour
     # ne pas casser les scripts et les habitudes. Un seul nom circule ensuite.
     if args.source in ("lorrgs", "both"):
-        args.source = "wowtimeline"
+        args.source = "timeline"
     if args.difficulty:
         print("[INFO] --difficulty : sans effet depuis la 14.0.0, ignoree.")
     if args.current_season is not None and args.current_season <= 0:
@@ -4179,19 +4190,19 @@ SECURITE
         return
     archive_previous_season_if_needed(args)
     aborted_sources = []
-    if not WOWTIMELINE_API:
+    if not TIMELINE_API:
         # Service injoignable : signale comme un abandon, pour que
         # l'incrementation de version en tienne compte et que le
         # nettoyage du .toc ne retire pas les fichiers existants.
-        aborted_sources.append("WoW Timeline")
-        print("[ABANDON] WoW Timeline : service injoignable, "
+        aborted_sources.append("Timeline")
+        print("[ABANDON] Timeline : service injoignable, "
               "donnees existantes conservees.")
     else:
         try:
             build_toplogs(args)
         except SourceBuildAborted as exc:
-            aborted_sources.append("WoW Timeline")
-            print(f"[ABANDON] WoW Timeline : {exc}")
+            aborted_sources.append("Timeline")
+            print(f"[ABANDON] Timeline : {exc}")
 
     # Le nettoyage doit tourner meme si une (ou les deux) source(s) ci-dessus
     # n'a rien eu a generer : sinon le .toc garde des lignes fantomes vers

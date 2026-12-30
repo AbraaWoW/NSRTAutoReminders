@@ -112,7 +112,7 @@ do
     L["HEALERS"] = "GUARITORI"
     L["DPS"] = "DPS"
     L["Consensus plan (top %d)"] = "Piano di consenso (top %d)"
-    -- Tag des notes WoW Timeline (spe ou nom du personnage).
+    -- Tag des notes Timeline (spe ou nom du personnage).
     L["Tag: specialization"] = "Tag: specializzazione"
     L["Tag: character name"] = "Tag: nome del personaggio"
     L["Tag of your reminders in the NSRT note. Specialization: the note works on every character of that spec. Character name: NSRT's timeline lists the reminders on your line, so you can edit them there — but the note only works for this character."] = "Tag dei tuoi promemoria nella nota NSRT. Specializzazione: la nota vale per tutti i tuoi personaggi di quella specializzazione. Nome del personaggio: la timeline di NSRT mostra i promemoria sulla tua riga e puoi modificarli lì, ma la nota vale solo per questo personaggio."

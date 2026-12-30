@@ -1,12 +1,12 @@
 -- Généré par NSRTAutoReminders-build.py — ne pas éditer.
--- Source : WoW Timeline (Top Logs)
+-- Source : Timeline (Top Logs)
 local ADDON_NAME, EP = ...
-EP.WowTimelineRaid = {
+EP.TimelineRaid = {
     { name = "The Tidebound Grotto", season = 2, current = true, encounters = { 3379 } },
     { name = "The Venomous Abyss", season = 2, current = true, encounters = { 3470, 3445, 3497, 3455, 3420, 3421, 3429, 3492 } },
     { name = "The Unbinding of Kith'ix", season = 2, current = true, encounters = { 3513 } },
 }
-EP.WowTimelineEncounterNames = {
+EP.TimelineEncounterNames = {
     [3379] = "Nymrissa Wavecaller",
     [3420] = "Sszorak",
     [3421] = "The Twin Fangs",

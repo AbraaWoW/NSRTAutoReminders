@@ -2,23 +2,23 @@
 
 ## v15.0.8 (2026-12-20)
 
-- Data update (WoW Timeline) - 2026-12-20 17:07 UTC
+- Data update (Timeline) - 2026-12-20 17:07 UTC
 
 ## v15.0.7 (2026-12-19)
 
-- Data update (WoW Timeline) - 2026-12-19 12:48 UTC
+- Data update (Timeline) - 2026-12-19 12:48 UTC
 
 ## v15.0.6 (2026-12-18)
 
-- Data update (WoW Timeline) - 2026-12-18 21:47 UTC
+- Data update (Timeline) - 2026-12-18 21:47 UTC
 
 ## v15.0.5 (2026-12-18)
 
-- Data update (WoW Timeline) - 2026-12-18 17:39 UTC
+- Data update (Timeline) - 2026-12-18 17:39 UTC
 
 ## v15.0.4
 
-- Data update (WoW Timeline) - 2026-12-15 08:51 UTC
+- Data update (Timeline) - 2026-12-15 08:51 UTC
 ### Added
 - **Raid CD — danger moments**: the raid damage chart now highlights the moments where the
   raid takes heavy damage. Each one is tinted green (enough raid cooldowns), orange (not
@@ -70,7 +70,7 @@
   Roar, Wind Rush Totem) are no longer placed in the suggested plan, but you can still add
   them by hand.
 - Personal CD does not change.
-- The **WoW Timeline (Top Logs)** source is now called **Personal CD**, next to **Raid CD**.
+- The **Timeline (Top Logs)** source is now called **Personal CD**, next to **Raid CD**.
   Only the name changes: same data, and your settings are kept.
 - **Raid CD**: the Mythic plan now comes first, before Heroic.
 - **Raid damage**: a bar chart replaces the thin red strip. Bar height and color (yellow,
@@ -137,7 +137,7 @@
   Roar, Wind Rush Totem) ne sont plus placés dans le plan proposé, mais restent ajoutables
   à la main.
 - Personal CD ne change pas.
-- La source **WoW Timeline (Top Logs)** s'appelle maintenant **Personal CD**, à côté de
+- La source **Timeline (Top Logs)** s'appelle maintenant **Personal CD**, à côté de
   **Raid CD**. Seul le nom change : mêmes données, et vos réglages sont conservés.
 - **Raid CD** : le plan Mythique passe en premier, avant l'Héroïque.
 - **Dégâts du raid** : des barres remplacent la fine bande rouge. Leur hauteur et leur
@@ -152,8 +152,8 @@
 
 ## v15.0.3 (2026-12-14)
 
-- Data update (WoW Timeline) - 2026-12-14 23:29 UTC
-- Data update (WoW Timeline) - 2026-12-14 23:21 UTC
+- Data update (Timeline) - 2026-12-14 23:29 UTC
+- Data update (Timeline) - 2026-12-14 23:21 UTC
 
 ## v15.0.2 (2026-12-14)
 
@@ -161,14 +161,14 @@
 
 ## v15.0.1 (2026-12-14)
 
-- Data update (WoW Timeline) - 2026-12-14 22:41 UTC
+- Data update (Timeline) - 2026-12-14 22:41 UTC
 
 ## v15.0.0 (2026-12-14)
 
-- Data update (WoW Timeline) - 2026-12-14 22:29 UTC
+- Data update (Timeline) - 2026-12-14 22:29 UTC
 ### Added
 - **Raid CD**: a new source with one raid cooldown plan per boss, in **Heroic** and
-  **Mythic**, for every boss of the WoW Timeline source.
+  **Mythic**, for every boss of the Timeline source.
   - Built from Warcraft Logs: 3 kills of each boss are compared, and a cooldown is
     kept when it lands at the same moment (±10 s) in at least 2 of them. Mythic uses
     the **3 fastest kills**; Heroic uses **3 kills of typical length**, because the
@@ -187,7 +187,7 @@
 
 #### Ajouts
 - **Raid CD** : une nouvelle source avec un plan de CD de raid par boss, en
-  **Héroïque** et en **Mythique**, pour tous les boss de la source WoW Timeline.
+  **Héroïque** et en **Mythique**, pour tous les boss de la source Timeline.
   - Construit à partir de Warcraft Logs : 3 kills de chaque boss sont comparés, et un
     CD est gardé s'il tombe au même moment (±10 s) dans au moins 2 d'entre eux. Le
     Mythique utilise les **3 kills les plus rapides** ; l'Héroïque, **3 kills de durée
@@ -205,7 +205,7 @@
 
 ## v14.0.1 (2026-12-14)
 
-- Data update (WoW Timeline) - 2026-12-14 20:37 UTC
+- Data update (Timeline) - 2026-12-14 20:37 UTC
 
 ## v14.0.0
 
@@ -224,7 +224,7 @@
 > >
 > > We're not asking you to discontinue the addon or remove independently sourced data. We'd prefer to resolve this directly, but if we can't, we'll pursue the appropriate platform reporting and legal
 >
-> **WoW Timeline (Warcraft Logs top logs) is not affected.**
+> **Timeline (Warcraft Logs top logs) is not affected.**
 
 ### Added
 - **Import note**: paste any NSRT note. It appears under the new **Imported notes**
@@ -244,7 +244,7 @@
 > Nous avons reçu le message ci-dessus (en anglais), qui nous impose de les retirer de
 > l'addon, du dépôt et des versions publiées.
 >
-> **WoW Timeline (top logs Warcraft Logs) n'est pas concerné.**
+> **Timeline (top logs Warcraft Logs) n'est pas concerné.**
 
 #### Ajouts
 - **Importer une note** : collez n'importe quelle note NSRT. Elle apparaît dans la

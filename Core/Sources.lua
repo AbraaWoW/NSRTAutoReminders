@@ -13,9 +13,9 @@ local ADDON_NAME, EP = ...
 
   Deux modèles de données possibles selon la source :
 
-  1. Spé-filtrée (WoW Timeline) : `Plans` contient une variante par spé du joueur.
+  1. Spé-filtrée (Timeline) : `Plans` contient une variante par spé du joueur.
      EP.RegisterSource({
-         id = "wowtimeline",
+         id = "timeline",
          label = "Personal CD",
          GeneratedAt = "2026-07-23",
          CurrentSeason = 1,

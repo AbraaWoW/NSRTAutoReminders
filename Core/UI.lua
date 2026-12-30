@@ -229,7 +229,7 @@ end
 -- nombre de rappels a droite. Une source absente de cette table retombe sur
 -- P.source ; `def.color` d'une source l'emporte si elle en declare une.
 local SOURCE_COLORS = {
-    wowtimeline = Hex("a78bfa"),   -- violet
+    timeline = Hex("a78bfa"),   -- violet
     raidcd = Hex("f472b6"),        -- rose
 }
 local MIN_SCALE, MAX_SCALE, SCALE_STEP = 0.60, 1.60, 0.05
@@ -3069,7 +3069,7 @@ local function CreateMainWindow()
     f.details.toolbar:SetPoint("TOPRIGHT", f.details.head, "BOTTOMRIGHT", 0, -GAP.cardBody)
     f.details.toolbar:SetHeight(CTRL_SIZE)
     -- La rangee se replie quand elle n'a rien a montrer : sur une note
-    -- WoW Timeline le bouton « Ajouter un rappel » est cache, et 30 px de vide
+    -- Timeline le bouton « Ajouter un rappel » est cache, et 30 px de vide
     -- restaient sous le bandeau.
     function f.details.toolbar:Reflow()
         self:SetHeight((self.addLine and self.addLine:IsShown()) and CTRL_SIZE or 1)
@@ -3288,7 +3288,7 @@ local function CreateMainWindow()
     f.removeNotes:SetPoint("LEFT", PAD, 0)
     Tooltip(f.removeNotes, "Remove only notes created by AutoReminders from NSRT — both Personal Notes and Shared Notes.")
 
-    -- Tag des rappels WoW Timeline : spe (defaut) ou nom du personnage.
+    -- Tag des rappels Timeline : spe (defaut) ou nom du personnage.
     -- Un clic bascule ; la note change donc et se reimporte (« mise a jour
     -- disponible »). Masque sur les notes completes, ou chaque ligne a deja sa cible.
     f.tagMode = Button(f.actionBar, "", 150, CTRL_SIZE, false)
@@ -3428,7 +3428,7 @@ local function CreateMainWindow()
     end
 
     -- Top logs : meilleurs logs ; Standard logs : kills classes a partir du
-    -- 500e rang en vitesse (WoW Timeline). Changer de mode repart sur la
+    -- 500e rang en vitesse (Timeline). Changer de mode repart sur la
     -- premiere timeline du boss, la liste n'etant plus la meme.
     function f:RefreshLogMode()
         local mode = EP.GetLogMode()
@@ -3725,7 +3725,7 @@ local function CreateMainWindow()
         self.selectedEntry = entry
 
         -- Certaines timelines (notes complètes) intègrent déjà "M "/"HC " en clair
-        -- dans leur nom ; d'autres (WoW Timeline) ne l'ont pas. Dans les deux
+        -- dans leur nom ; d'autres (Timeline) ne l'ont pas. Dans les deux
         -- cas on retire un éventuel préfixe brut existant puis on remet un
         -- préfixe COLORÉ uniforme (mêmes couleurs que les badges :
         -- P.mythic/P.heroic), pour repérer la difficulté d'un coup
@@ -3850,7 +3850,7 @@ local function CreateMainWindow()
         local reminders, difficulty, titleText, authorText
         -- Duree REELLE du combat : la piste va jusqu'a la fin du pull, pas
         -- jusqu'au dernier rappel. `bounds` ne sert qu'a recoller les donnees
-        -- WoW Timeline (stockees par phase) en temps absolu.
+        -- Timeline (stockees par phase) en temps absolu.
         local noteDuration, bounds
         if fullRaid then
             local note = entry.note
@@ -3913,7 +3913,7 @@ local function CreateMainWindow()
             bounds = EP.PhaseBoundaries(encID, difficulty, entry.variant)
             -- Même mécanisme que la branche des notes completes ci-dessus (lineKey +
             -- EP.GetLineTime/IsLineDeleted). Seule différence : pas de
-            -- notion de spé par ligne — une variante WoW Timeline est déjà
+            -- notion de spé par ligne — une variante Timeline est déjà
             -- mono-spé — donc pas de remap vers un joueur précis, qui n'a
             -- de sens que sur une note partagée au raid.
             reminders = {}
@@ -3951,13 +3951,13 @@ local function CreateMainWindow()
         -- note envoyee a NSRT (voir BuildNoteString / BuildFullNoteString, qui
         -- n'iterent que sur les rappels).
         --
-        -- SOURCES SPE-FILTREES UNIQUEMENT (WoW Timeline). Sur une note complete, le
+        -- SOURCES SPE-FILTREES UNIQUEMENT (Timeline). Sur une note complete, le
         -- deroulement n'a rien a quoi se raccrocher : les rappels n'y portent
         -- pas de champ bossSpell (ce n'est pas un log), et
         -- on a decide de ne pas le deduire. Les lignes de boss n'y etaient
         -- donc qu'un deuxieme jeu de lignes melange au plan, sans lien avec
         -- lui — sur Nek'zali, 169 rappels auxquels s'ajoutaient les capacites.
-        -- Le deroulement reste affiche sur WoW Timeline, ou il vient du meme log que
+        -- Le deroulement reste affiche sur Timeline, ou il vient du meme log que
         -- les rappels et se lit donc avec eux.
         local bossRows = 0
         local lanes, laneView = {}, false
@@ -4013,7 +4013,7 @@ local function CreateMainWindow()
         -- sur le MEME axe : c'est ce qui montre d'un coup d'oeil qu'un sort
         -- reste en recharge pendant trois minutes.
         -- Mise en page compacte de la liste (colonnes, menu fusionne, bouton
-        -- dans la carte) : WoW Timeline seulement. Une ligne de note complete porte un
+        -- dans la carte) : Timeline seulement. Une ligne de note complete porte un
         -- menu de cible en plus et garde sa mise en page.
         local listView = laneView and not fullRaid
 
@@ -4102,7 +4102,7 @@ local function CreateMainWindow()
             { difficulty == "Mythic" and L["Mythic"] or L["Heroic"],
               difficulty == "Mythic" and P.mythic or P.heroic },
             -- Note complete : la pastille porte l'auteur, dont on ignore la
-            -- classe, donc teinte neutre. Note WoW Timeline : c'est NOTRE spe, on
+            -- classe, donc teinte neutre. Note Timeline : c'est NOTRE spe, on
             -- la peint a la couleur de classe.
             fullRaid and { authorText or "?", P.spec }
                 or { EP.GetSpecLabel(), EP.GetClassColor() or P.spec },
@@ -4273,7 +4273,7 @@ local function CreateMainWindow()
             -- pour un DPS, gros coups pour un tank...) : Core/PersonalCD.lua.
             -- Une liste, car l'Augmentation en a deux.
             local damage = EP.GetTimelineBands and EP.GetTimelineBands(encID, difficulty,
-                raidCD, (not fullRaid) and entry.sourceId == "wowtimeline" and specID or nil,
+                raidCD, (not fullRaid) and entry.sourceId == "timeline" and specID or nil,
                 EP.IsStandardEntry(entry)) or {}
             local blockH = #damage * (LANE.BAND + LANE.GAP)
                 + (bossCount > 0 and (LANE.HEAD + bossCount * LANE.H + LANE.PAD + LANE.GAP) or 0)
@@ -4487,7 +4487,7 @@ local function CreateMainWindow()
                 Tint(lane.count, P.textFaint)
 
                 -- Recharge et duree d'effet du sort, telles que le catalogue
-                -- de WoW Timeline les donne (Data/Spells.lua). Absentes : on
+                -- de Timeline les donne (Data/Spells.lua). Absentes : on
                 -- s'en tient a l'icone, sans barre — rien n'est devine.
                 local info = group.mine and EP.SpellTable
                     and EP.SpellTable[group.spellid] or nil
@@ -4932,7 +4932,7 @@ local function CreateMainWindow()
         -- Titre de la carte des rappels. La carte etant maintenant separee,
         -- il tient lieu d'en-tete et dit combien de lignes partiront dans la
         -- note.
-        -- SELECTION (vue liste WoW Timeline) : des lignes cochees, a
+        -- SELECTION (vue liste Timeline) : des lignes cochees, a
         -- supprimer d'un coup. Propre a la note affichee : changer de note
         -- vide la selection. On ne garde que des lignes encore presentes.
         local sel = self.details.selection
@@ -5408,9 +5408,9 @@ local function CreateMainWindow()
             line.text:SetPoint("LEFT", line.icon:IsShown() and line.icon or line.timeButton, "RIGHT", 8, 0)
 
             -- Édition du sort : dispo dès qu'il y a un lineKey (notes completes ET
-            -- WoW Timeline désormais). Le remap vers un joueur précis reste
+            -- Timeline désormais). Le remap vers un joueur précis reste
             -- notes completes seulement (origSpecID par ligne n'existe pas pour une
-            -- variante WoW Timeline, déjà mono-spé — voir plus haut).
+            -- variante Timeline, déjà mono-spé — voir plus haut).
             local canEditSpell = lineKey ~= nil and not reminder.isBoss
             local canEditTarget = fullRaid and lineKey ~= nil and not reminder.isBoss
 
@@ -5422,7 +5422,7 @@ local function CreateMainWindow()
             -- en tete de colonne, le bouton de suppression juste apres, et le
             -- libelle en double disparait.
             --
-            -- Seulement en mode deux colonnes (source WoW Timeline). Une note
+            -- Seulement en mode deux colonnes (source Timeline). Une note
             -- complete garde sa mise en page : son libelle n'est pas un doublon,
             -- il n'y a pas de colonne de boss pour l'adosser, et son menu de
             -- cible occupe la droite de la ligne.
@@ -5670,7 +5670,7 @@ local function CreateMainWindow()
 
         -- Les lignes sont des widgets réutilisés d'un rafraîchissement à
         -- l'autre : sans ça, passer d'une note à 116 rappels (notes complètes) à
-        -- une note à 8 rappels (WoW Timeline) laissait les lignes 9 à 116
+        -- une note à 8 rappels (Timeline) laissait les lignes 9 à 116
         -- affichées avec leur ancien contenu (spé, sort, contrôles...).
         for j = #reminders + 1, #self.details.lines do
             self.details.lines[j]:Hide()

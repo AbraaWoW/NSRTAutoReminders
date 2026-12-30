@@ -1,6 +1,6 @@
 -- Généré automatiquement par NSRTAutoReminders-build.py — NE PAS ÉDITER.
 -- Recharge (cd) et durée d'effet (dur) en secondes, depuis
--- /api/spells de WoW Timeline. Sert aux barres de la timeline.
+-- /api/spells de Timeline. Sert aux barres de la timeline.
 local _, EP = ...
 EP.SpellTable = {
     [498] = { cd = 60, dur = 8 },  -- Divine Protection

@@ -112,7 +112,7 @@ do
     L["HEALERS"] = "治疗"
     L["DPS"] = "输出"
     L["Consensus plan (top %d)"] = "共识计划（前 %d）"
-    -- Tag des notes WoW Timeline (spe ou nom du personnage).
+    -- Tag des notes Timeline (spe ou nom du personnage).
     L["Tag: specialization"] = "标签：专精"
     L["Tag: character name"] = "标签：角色名"
     L["Tag of your reminders in the NSRT note. Specialization: the note works on every character of that spec. Character name: NSRT's timeline lists the reminders on your line, so you can edit them there — but the note only works for this character."] = "NSRT 笔记中提醒的标签。专精：笔记对该专精的所有角色生效。角色名：NSRT 时间轴会把提醒放在你的行上，可在那里编辑——但笔记只对当前角色生效。"

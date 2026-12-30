@@ -1,12 +1,12 @@
 -- Généré par NSRTAutoReminders-build.py — ne pas éditer.
 local ADDON_NAME, EP = ...
-EP.WowTimelinePlans = EP.WowTimelinePlans or {}
-EP.WowTimelinePlans[3429] = { -- The Coiled Altar
+EP.TimelinePlans = EP.TimelinePlans or {}
+EP.TimelinePlans[3429] = { -- The Coiled Altar
     ["Mythic"] = {
         [62] = {
             {
                 name = "Top #1 : Lunym",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 508,
                 phaseStarts = { [1] = 0, [2] = 137, [2.5] = 319, [3] = 357 },
                 reminders = {
@@ -61,7 +61,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : 鱼鱼居贰",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 609,
                 phaseStarts = { [1] = 0, [2] = 154, [2.5] = 373, [3] = 411 },
                 reminders = {
@@ -120,7 +120,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Dofire",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 535,
                 phaseStarts = { [1] = 0, [2] = 149, [2.5] = 330, [3] = 368 },
                 reminders = {
@@ -168,7 +168,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Rathuxmage",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 503,
                 phaseStarts = { [1] = 0, [2] = 129, [2.5] = 290, [3] = 327 },
                 reminders = {
@@ -231,7 +231,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : 灬古手梨花",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 553,
                 phaseStarts = { [1] = 0, [2] = 146, [2.5] = 332, [3] = 370 },
                 reminders = {
@@ -292,7 +292,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 532,
                 phaseStarts = { [1] = 0, [2] = 142, [2.5] = 321, [3] = 359 },
                 reminders = {
@@ -339,7 +339,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [63] = {
             {
                 name = "Top #1 : 小鸟游小埋",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 554,
                 phaseStarts = { [1] = 0, [2] = 161, [2.5] = 345, [3] = 383 },
                 reminders = {
@@ -397,7 +397,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Padflash",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 584,
                 phaseStarts = { [1] = 0, [2] = 147, [2.5] = 365, [3] = 403 },
                 reminders = {
@@ -461,7 +461,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Ashslash",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 510,
                 phaseStarts = { [1] = 0, [2] = 140, [2.5] = 303, [3] = 341 },
                 reminders = {
@@ -518,7 +518,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Shimon",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 623,
                 phaseStarts = { [1] = 0, [2] = 162, [2.5] = 380, [3] = 418 },
                 reminders = {
@@ -589,7 +589,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Âefka",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 628,
                 phaseStarts = { [1] = 0, [2] = 168, [2.5] = 388, [3] = 426 },
                 reminders = {
@@ -666,7 +666,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 9)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 596,
                 phaseStarts = { [1] = 0, [2] = 161, [2.5] = 372, [3] = 411 },
                 reminders = {
@@ -713,7 +713,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [64] = {
             {
                 name = "Top #1 : Choechoi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 531,
                 phaseStarts = { [1] = 0, [2] = 146, [2.5] = 329, [3] = 367 },
                 reminders = {
@@ -774,7 +774,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Bs",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 521,
                 phaseStarts = { [1] = 0, [2] = 138, [2.5] = 288, [3] = 326 },
                 reminders = {
@@ -847,7 +847,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Zhenglanxin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 609,
                 phaseStarts = { [1] = 0, [2] = 165, [2.5] = 385, [3] = 422 },
                 reminders = {
@@ -924,7 +924,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Konfuzed",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 526,
                 phaseStarts = { [1] = 0, [2] = 140, [2.5] = 323, [3] = 362 },
                 reminders = {
@@ -986,7 +986,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Cyrbuzz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 566,
                 phaseStarts = { [1] = 0, [2] = 137, [2.5] = 354, [3] = 392 },
                 reminders = {
@@ -1051,7 +1051,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 584,
                 phaseStarts = { [1] = 0, [2] = 160, [2.5] = 370, [3] = 409 },
                 reminders = {
@@ -1084,7 +1084,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [65] = {
             {
                 name = "Top #1 : 神圣七煌宝树",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 597,
                 phaseStarts = { [1] = 0, [2] = 167, [2.5] = 386, [3] = 424 },
                 reminders = {
@@ -1181,7 +1181,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : 五路通宝",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 608,
                 phaseStarts = { [1] = 0, [2] = 170, [2.5] = 388, [3] = 427 },
                 reminders = {
@@ -1296,7 +1296,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : 妱媪梓瑜",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 633,
                 phaseStarts = { [1] = 0, [2] = 168, [2.5] = 389, [3] = 428 },
                 reminders = {
@@ -1397,7 +1397,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Emojuice",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0, [2] = 166, [2.5] = 386, [3] = 424 },
                 reminders = {
@@ -1500,7 +1500,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Yggproa",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 606,
                 phaseStarts = { [1] = 0, [2] = 168, [2.5] = 385, [3] = 423 },
                 reminders = {
@@ -1602,7 +1602,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 614,
                 phaseStarts = { [1] = 0, [2] = 168, [2.5] = 387, [3] = 425 },
                 reminders = {
@@ -1651,7 +1651,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [66] = {
             {
                 name = "Top #1 : Eila",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 591,
                 phaseStarts = { [1] = 0, [2] = 150, [2.5] = 369, [3] = 408 },
                 reminders = {
@@ -1731,7 +1731,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Skylän",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 618,
                 phaseStarts = { [1] = 0, [2] = 166, [2.5] = 384, [3] = 422 },
                 reminders = {
@@ -1807,7 +1807,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Denerocx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 514,
                 phaseStarts = { [1] = 0, [2] = 138, [2.5] = 315, [3] = 354 },
                 reminders = {
@@ -1884,7 +1884,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Domideus",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 605,
                 phaseStarts = { [1] = 0, [2] = 148, [2.5] = 368, [3] = 407 },
                 reminders = {
@@ -1981,7 +1981,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Shantwe",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 500,
                 phaseStarts = { [1] = 0, [2] = 141, [2.5] = 301, [3] = 339 },
                 reminders = {
@@ -2069,7 +2069,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 591,
                 phaseStarts = { [1] = 0, [2] = 157, [2.5] = 372, [3] = 410 },
                 reminders = {
@@ -2148,7 +2148,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [70] = {
             {
                 name = "Top #1 : Skilletto",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 512,
                 phaseStarts = { [1] = 0, [2] = 143, [2.5] = 298, [3] = 336 },
                 reminders = {
@@ -2235,7 +2235,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Erxicn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 515,
                 phaseStarts = { [1] = 0, [2] = 139, [2.5] = 298, [3] = 336 },
                 reminders = {
@@ -2313,7 +2313,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Tracer",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 591,
                 phaseStarts = { [1] = 0, [2] = 150, [2.5] = 356, [3] = 394 },
                 reminders = {
@@ -2402,7 +2402,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Âra",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 500,
                 phaseStarts = { [1] = 0, [2] = 126, [2.5] = 311, [3] = 349 },
                 reminders = {
@@ -2471,7 +2471,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Uuhuub",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 504,
                 phaseStarts = { [1] = 0, [2] = 130, [2.5] = 311, [3] = 349 },
                 reminders = {
@@ -2535,7 +2535,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 567,
                 phaseStarts = { [1] = 0, [2] = 149, [2.5] = 348, [3] = 386 },
                 reminders = {
@@ -2609,7 +2609,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [71] = {
             {
                 name = "Top #1 : Mjtwarrior",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 466,
                 phaseStarts = { [1] = 0, [2] = 138, [2.5] = 299, [3] = 338 },
                 reminders = {
@@ -2707,7 +2707,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Rizixi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 516,
                 phaseStarts = { [1] = 0, [2] = 125, [2.5] = 274, [3] = 312 },
                 reminders = {
@@ -2815,7 +2815,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Keanew",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 514,
                 phaseStarts = { [1] = 0, [2] = 131, [2.5] = 282, [3] = 320 },
                 reminders = {
@@ -2925,7 +2925,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : 센블",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 495,
                 phaseStarts = { [1] = 0, [2] = 144, [2.5] = 303, [3] = 341 },
                 reminders = {
@@ -3042,7 +3042,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Shobiwar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 507,
                 phaseStarts = { [1] = 0, [2] = 137, [2.5] = 319, [3] = 357 },
                 reminders = {
@@ -3149,7 +3149,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 511,
                 phaseStarts = { [1] = 0, [2] = 138, [2.5] = 300, [3] = 338 },
                 reminders = {
@@ -3228,7 +3228,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [72] = {
             {
                 name = "Top #1 : Eroka",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 510,
                 phaseStarts = { [1] = 0, [2] = 140, [2.5] = 303, [3] = 341 },
                 reminders = {
@@ -3321,7 +3321,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Garenhehe",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 570,
                 phaseStarts = { [1] = 0, [2] = 156, [2.5] = 340, [3] = 377 },
                 reminders = {
@@ -3433,7 +3433,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Naxxio",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 529,
                 phaseStarts = { [1] = 0, [2] = 146, [2.5] = 294, [3] = 332 },
                 reminders = {
@@ -3552,7 +3552,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Roundtwo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 566,
                 phaseStarts = { [1] = 0, [2] = 157, [2.5] = 343, [3] = 380 },
                 reminders = {
@@ -3665,7 +3665,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Zuo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 535,
                 phaseStarts = { [1] = 0, [2] = 140, [2.5] = 298, [3] = 336 },
                 reminders = {
@@ -3780,7 +3780,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 16)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 607,
                 phaseStarts = { [1] = 0, [2] = 162, [2.5] = 376, [3] = 414 },
                 reminders = {
@@ -3859,7 +3859,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [73] = {
             {
                 name = "Top #1 : Brownpaprika",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 503,
                 phaseStarts = { [1] = 0, [2] = 145, [2.5] = 302, [3] = 340 },
                 reminders = {
@@ -3982,7 +3982,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Bingwar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 607,
                 phaseStarts = { [1] = 0, [2] = 166, [2.5] = 388, [3] = 425 },
                 reminders = {
@@ -4117,7 +4117,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Angyaras",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 565,
                 phaseStarts = { [1] = 0, [2] = 146, [2.5] = 335, [3] = 373 },
                 reminders = {
@@ -4219,7 +4219,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Gistwar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 629,
                 phaseStarts = { [1] = 0, [2] = 166, [2.5] = 387, [3] = 425 },
                 reminders = {
@@ -4367,7 +4367,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Drakuron",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 530,
                 phaseStarts = { [1] = 0, [2] = 129, [2.5] = 311, [3] = 349 },
                 reminders = {
@@ -4486,7 +4486,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0, [2] = 164, [2.5] = 370, [3] = 408 },
                 reminders = {
@@ -4573,7 +4573,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [102] = {
             {
                 name = "Top #1 : 默斯肯",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 506,
                 phaseStarts = { [1] = 0, [2] = 128, [2.5] = 313, [3] = 350 },
                 reminders = {
@@ -4643,7 +4643,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Tapethree",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 532,
                 phaseStarts = { [1] = 0, [2] = 143, [2.5] = 327, [3] = 365 },
                 reminders = {
@@ -4723,7 +4723,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Rakkaw",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 528,
                 phaseStarts = { [1] = 0, [2] = 137, [2.5] = 322, [3] = 360 },
                 reminders = {
@@ -4810,7 +4810,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Clecia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 567,
                 phaseStarts = { [1] = 0, [2] = 144, [2.5] = 367, [3] = 406 },
                 reminders = {
@@ -4890,7 +4890,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Lerepam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 543,
                 phaseStarts = { [1] = 0, [2] = 150, [2.5] = 339, [3] = 378 },
                 reminders = {
@@ -4974,7 +4974,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 528,
                 phaseStarts = { [1] = 0, [2] = 142, [2.5] = 316, [3] = 354 },
                 reminders = {
@@ -5015,7 +5015,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [103] = {
             {
                 name = "Top #1 : Rior",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 522,
                 phaseStarts = { [1] = 0, [2] = 149, [2.5] = 307, [3] = 345 },
                 reminders = {
@@ -5094,7 +5094,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : 一般不吃人",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 559,
                 phaseStarts = { [1] = 0, [2] = 144, [2.5] = 325, [3] = 362 },
                 reminders = {
@@ -5199,7 +5199,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : 참치는웃음을참치",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0, [2] = 166, [2.5] = 384, [3] = 422 },
                 reminders = {
@@ -5285,7 +5285,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Aleasamna",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0, [2] = 169, [2.5] = 385, [3] = 423 },
                 reminders = {
@@ -5375,7 +5375,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Turbogronil",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 513,
                 phaseStarts = { [1] = 0, [2] = 139, [2.5] = 292, [3] = 331 },
                 reminders = {
@@ -5451,7 +5451,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 617,
                 phaseStarts = { [1] = 0, [2] = 168, [2.5] = 386, [3] = 424 },
                 reminders = {
@@ -5508,7 +5508,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [104] = {
             {
                 name = "Top #1 : Barnagoly",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 550,
                 phaseStarts = { [1] = 0, [2] = 151, [2.5] = 335, [3] = 372 },
                 reminders = {
@@ -5622,7 +5622,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Baradhas",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 544,
                 phaseStarts = { [1] = 0, [2] = 146, [2.5] = 330, [3] = 368 },
                 reminders = {
@@ -5734,7 +5734,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Sol",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 592,
                 phaseStarts = { [1] = 0, [2] = 165, [2.5] = 386, [3] = 423 },
                 reminders = {
@@ -5850,7 +5850,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Ludicator",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 612,
                 phaseStarts = { [1] = 0, [2] = 167, [2.5] = 382, [3] = 420 },
                 reminders = {
@@ -5972,7 +5972,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Druidione",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 633,
                 phaseStarts = { [1] = 0, [2] = 169, [2.5] = 388, [3] = 426 },
                 reminders = {
@@ -6127,7 +6127,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 579,
                 phaseStarts = { [1] = 0, [2] = 147, [2.5] = 360, [3] = 399 },
                 reminders = {
@@ -6220,7 +6220,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [105] = {
             {
                 name = "Top #1 : Bdsishiyi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 605,
                 phaseStarts = { [1] = 0, [2] = 170, [2.5] = 392, [3] = 431 },
                 reminders = {
@@ -6282,7 +6282,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Pyrró",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 513,
                 phaseStarts = { [1] = 0, [2] = 139, [2.5] = 292, [3] = 331 },
                 reminders = {
@@ -6337,7 +6337,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Greenashen",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 494,
                 phaseStarts = { [1] = 0, [2] = 130, [2.5] = 282, [3] = 320 },
                 reminders = {
@@ -6401,7 +6401,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : 鹰德",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 601,
                 phaseStarts = { [1] = 0, [2] = 168, [2.5] = 386, [3] = 424 },
                 reminders = {
@@ -6459,7 +6459,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : 呼牛作马",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 637,
                 phaseStarts = { [1] = 0, [2] = 168, [2.5] = 388, [3] = 427 },
                 reminders = {
@@ -6532,7 +6532,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 611,
                 phaseStarts = { [1] = 0, [2] = 168, [2.5] = 387, [3] = 425 },
                 reminders = {
@@ -6579,7 +6579,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [250] = {
             {
                 name = "Top #1 : 海肆梦沉",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 486,
                 phaseStarts = { [1] = 0, [2] = 128, [2.5] = 282, [3] = 320 },
                 reminders = {
@@ -6653,7 +6653,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Фэксорка",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 586,
                 phaseStarts = { [1] = 0, [2] = 165, [2.5] = 385, [3] = 423 },
                 reminders = {
@@ -6719,7 +6719,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Devbezos",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 516,
                 phaseStarts = { [1] = 0, [2] = 141, [2.5] = 296, [3] = 335 },
                 reminders = {
@@ -6782,7 +6782,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Buffwalk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 602,
                 phaseStarts = { [1] = 0, [2] = 170, [2.5] = 385, [3] = 422 },
                 reminders = {
@@ -6862,7 +6862,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : 波浪形态萧瑟",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 623,
                 phaseStarts = { [1] = 0, [2] = 169, [2.5] = 388, [3] = 427 },
                 reminders = {
@@ -6947,7 +6947,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 557,
                 phaseStarts = { [1] = 0, [2] = 144, [2.5] = 329, [3] = 367 },
                 reminders = {
@@ -7012,7 +7012,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [251] = {
             {
                 name = "Top #1 : 최졍우",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 506,
                 phaseStarts = { [1] = 0, [2] = 128, [2.5] = 279, [3] = 316 },
                 reminders = {
@@ -7090,7 +7090,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Vildk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 520,
                 phaseStarts = { [1] = 0, [2] = 134, [2.5] = 319, [3] = 357 },
                 reminders = {
@@ -7176,7 +7176,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Langbong",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 523,
                 phaseStarts = { [1] = 0, [2] = 129, [2.5] = 308, [3] = 346 },
                 reminders = {
@@ -7264,7 +7264,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : 米丶米",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 493,
                 phaseStarts = { [1] = 0, [2] = 142, [2.5] = 304, [3] = 343 },
                 reminders = {
@@ -7344,7 +7344,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Submit",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 505,
                 phaseStarts = { [1] = 0, [2] = 128, [2.5] = 307, [3] = 345 },
                 reminders = {
@@ -7428,7 +7428,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 526,
                 phaseStarts = { [1] = 0, [2] = 142, [2.5] = 320, [3] = 358 },
                 reminders = {
@@ -7497,7 +7497,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [252] = {
             {
                 name = "Top #1 : 紅袖添香灬",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 582,
                 phaseStarts = { [1] = 0, [2] = 161, [2.5] = 379, [3] = 417 },
                 reminders = {
@@ -7565,7 +7565,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Emoray",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 518,
                 phaseStarts = { [1] = 0, [2] = 140, [2.5] = 302, [3] = 341 },
                 reminders = {
@@ -7649,7 +7649,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : 꿀꿀멍멍꿀꿀멍멍",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 508,
                 phaseStarts = { [1] = 0, [2] = 140, [2.5] = 291, [3] = 328 },
                 reminders = {
@@ -7729,7 +7729,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Swagded",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 509,
                 phaseStarts = { [1] = 0, [2] = 137, [2.5] = 296, [3] = 334 },
                 reminders = {
@@ -7804,7 +7804,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : 忙碌的海狸",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 506,
                 phaseStarts = { [1] = 0, [2] = 145, [2.5] = 301, [3] = 339 },
                 reminders = {
@@ -7871,7 +7871,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 519,
                 phaseStarts = { [1] = 0, [2] = 144, [2.5] = 311, [3] = 349 },
                 reminders = {
@@ -7929,7 +7929,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [253] = {
             {
                 name = "Top #1 : Jwag",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 512,
                 phaseStarts = { [1] = 0, [2] = 142, [2.5] = 303, [3] = 341 },
                 reminders = {
@@ -7988,7 +7988,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : 元宵丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 515,
                 phaseStarts = { [1] = 0, [2] = 139, [2.5] = 298, [3] = 336 },
                 reminders = {
@@ -8052,7 +8052,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : 毒酒丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 546,
                 phaseStarts = { [1] = 0, [2] = 144, [2.5] = 322, [3] = 360 },
                 reminders = {
@@ -8109,7 +8109,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : 一直很安静丨",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 565,
                 phaseStarts = { [1] = 0, [2] = 139, [2.5] = 357, [3] = 395 },
                 reminders = {
@@ -8162,7 +8162,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : 초록오리너구리",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 521,
                 phaseStarts = { [1] = 0, [2] = 138, [2.5] = 296, [3] = 334 },
                 reminders = {
@@ -8226,7 +8226,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 547,
                 phaseStarts = { [1] = 0, [2] = 143, [2.5] = 328, [3] = 365 },
                 reminders = {
@@ -8275,7 +8275,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [254] = {
             {
                 name = "Top #1 : 弧光丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 466,
                 phaseStarts = { [1] = 0, [2] = 138, [2.5] = 299, [3] = 338 },
                 reminders = {
@@ -8350,7 +8350,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Skullton",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 505,
                 phaseStarts = { [1] = 0, [2] = 137, [2.5] = 299, [3] = 337 },
                 reminders = {
@@ -8429,7 +8429,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : 파개왕태우스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 543,
                 phaseStarts = { [1] = 0, [2] = 150, [2.5] = 339, [3] = 378 },
                 reminders = {
@@ -8519,7 +8519,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Azortharion",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 549,
                 phaseStarts = { [1] = 0, [2] = 141, [2.5] = 292, [3] = 331 },
                 reminders = {
@@ -8620,7 +8620,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Delohuntas",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 492,
                 phaseStarts = { [1] = 0, [2] = 140, [2.5] = 326, [3] = 363 },
                 reminders = {
@@ -8700,7 +8700,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 508,
                 phaseStarts = { [1] = 0, [2] = 140, [2.5] = 308, [3] = 346 },
                 reminders = {
@@ -8763,7 +8763,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [255] = {
             {
                 name = "Top #1 : Tayu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 610,
                 phaseStarts = { [1] = 0, [2] = 166, [2.5] = 382, [3] = 420 },
                 reminders = {
@@ -8872,7 +8872,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Imnotanorc",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 538,
                 phaseStarts = { [1] = 0, [2] = 147, [2.5] = 327, [3] = 365 },
                 reminders = {
@@ -8951,7 +8951,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Хикази",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 612,
                 phaseStarts = { [1] = 0, [2] = 170, [2.5] = 385, [3] = 422 },
                 reminders = {
@@ -9041,7 +9041,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Beastball",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 620,
                 phaseStarts = { [1] = 0, [2] = 164, [2.5] = 380, [3] = 418 },
                 reminders = {
@@ -9135,7 +9135,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Tozbek",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 565,
                 phaseStarts = { [1] = 0, [2] = 146, [2.5] = 335, [3] = 373 },
                 reminders = {
@@ -9231,7 +9231,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 15)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 602,
                 phaseStarts = { [1] = 0, [2] = 162, [2.5] = 380, [3] = 418 },
                 reminders = {
@@ -9315,7 +9315,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [256] = {
             {
                 name = "Top #1 : Wspriest",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 590,
                 phaseStarts = { [1] = 0, [2] = 167, [2.5] = 385, [3] = 423 },
                 reminders = {
@@ -9378,7 +9378,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : 티에카",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 579,
                 phaseStarts = { [1] = 0, [2] = 148, [2.5] = 340, [3] = 378 },
                 reminders = {
@@ -9447,7 +9447,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Wspriestone",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 605,
                 phaseStarts = { [1] = 0, [2] = 168, [2.5] = 389, [3] = 428 },
                 reminders = {
@@ -9517,7 +9517,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : 马玲",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 591,
                 phaseStarts = { [1] = 0, [2] = 150, [2.5] = 369, [3] = 408 },
                 reminders = {
@@ -9632,7 +9632,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Gleameye",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 571,
                 phaseStarts = { [1] = 0, [2] = 146, [2.5] = 367, [3] = 405 },
                 reminders = {
@@ -9724,7 +9724,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 596,
                 phaseStarts = { [1] = 0, [2] = 165, [2.5] = 384, [3] = 423 },
                 reminders = {
@@ -9760,7 +9760,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [257] = {
             {
                 name = "Top #1 : Chai",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 583,
                 phaseStarts = { [1] = 0, [2] = 154, [2.5] = 336, [3] = 374 },
                 reminders = {
@@ -9802,7 +9802,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Perttiina",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 581,
                 phaseStarts = { [1] = 0, [2] = 143, [2.5] = 361, [3] = 399 },
                 reminders = {
@@ -9846,7 +9846,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Aihua",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 547,
                 phaseStarts = { [1] = 0, [2] = 143, [2.5] = 329, [3] = 367 },
                 reminders = {
@@ -9875,7 +9875,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Saberinad",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 623,
                 phaseStarts = { [1] = 0, [2] = 170, [2.5] = 393, [3] = 430 },
                 reminders = {
@@ -9911,7 +9911,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Saberinam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 624,
                 phaseStarts = { [1] = 0, [2] = 167, [2.5] = 387, [3] = 425 },
                 reminders = {
@@ -9954,7 +9954,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 607,
                 phaseStarts = { [1] = 0, [2] = 169, [2.5] = 388, [3] = 426 },
                 reminders = {
@@ -9992,7 +9992,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [258] = {
             {
                 name = "Top #1 : Wolverknight",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 537,
                 phaseStarts = { [1] = 0, [2] = 139, [2.5] = 296, [3] = 335 },
                 reminders = {
@@ -10043,7 +10043,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Snadepræst",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 507,
                 phaseStarts = { [1] = 0, [2] = 139, [2.5] = 298, [3] = 336 },
                 reminders = {
@@ -10103,7 +10103,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : 박근수",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 543,
                 phaseStarts = { [1] = 0, [2] = 150, [2.5] = 339, [3] = 378 },
                 reminders = {
@@ -10147,7 +10147,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Seraphous",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 522,
                 phaseStarts = { [1] = 0, [2] = 149, [2.5] = 307, [3] = 345 },
                 reminders = {
@@ -10202,7 +10202,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Warklaw",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 510,
                 phaseStarts = { [1] = 0, [2] = 140, [2.5] = 303, [3] = 341 },
                 reminders = {
@@ -10262,7 +10262,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 510,
                 phaseStarts = { [1] = 0, [2] = 141, [2.5] = 306, [3] = 344 },
                 reminders = {
@@ -10309,7 +10309,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [259] = {
             {
                 name = "Top #1 : 晚桐",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 628,
                 phaseStarts = { [1] = 0, [2] = 170, [2.5] = 390, [3] = 428 },
                 reminders = {
@@ -10402,7 +10402,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Preparedr",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 594,
                 phaseStarts = { [1] = 0, [2] = 150, [2.5] = 371, [3] = 409 },
                 reminders = {
@@ -10485,7 +10485,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Sap",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 533,
                 phaseStarts = { [1] = 0, [2] = 145, [2.5] = 324, [3] = 362 },
                 reminders = {
@@ -10546,7 +10546,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : 抠脚贼",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 567,
                 phaseStarts = { [1] = 0, [2] = 169, [2.5] = 360, [3] = 397 },
                 reminders = {
@@ -10628,7 +10628,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Baboomer",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 527,
                 phaseStarts = { [1] = 0, [2] = 141, [2.5] = 323, [3] = 361 },
                 reminders = {
@@ -10686,7 +10686,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 595,
                 phaseStarts = { [1] = 0, [2] = 164, [2.5] = 379, [3] = 417 },
                 reminders = {
@@ -10752,7 +10752,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [260] = {
             {
                 name = "Top #1 : Mkflurry",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 625,
                 phaseStarts = { [1] = 0, [2] = 160, [2.5] = 379, [3] = 417 },
                 reminders = {
@@ -10837,7 +10837,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : 边缘之锋",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 556,
                 phaseStarts = { [1] = 0, [2] = 142, [2.5] = 358, [3] = 396 },
                 reminders = {
@@ -10918,7 +10918,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Шевч",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 569,
                 phaseStarts = { [1] = 0, [2] = 170, [2.5] = 351, [3] = 388 },
                 reminders = {
@@ -11012,7 +11012,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : 저는싸이코입니다",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 643,
                 phaseStarts = { [1] = 0, [2] = 170, [2.5] = 391, [3] = 429 },
                 reminders = {
@@ -11099,7 +11099,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Måc",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 622,
                 phaseStarts = { [1] = 0, [2] = 169, [2.5] = 390, [3] = 428 },
                 reminders = {
@@ -11182,7 +11182,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 18)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 611,
                 phaseStarts = { [1] = 0, [2] = 167, [2.5] = 385, [3] = 423 },
                 reminders = {
@@ -11237,7 +11237,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [261] = {
             {
                 name = "Top #1 : Esra",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 510,
                 phaseStarts = { [1] = 0, [2] = 140, [2.5] = 303, [3] = 341 },
                 reminders = {
@@ -11357,7 +11357,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Anythng",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 500,
                 phaseStarts = { [1] = 0, [2] = 126, [2.5] = 311, [3] = 349 },
                 reminders = {
@@ -11484,7 +11484,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : 志命韓吉",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 574,
                 phaseStarts = { [1] = 0, [2] = 145, [2.5] = 328, [3] = 365 },
                 reminders = {
@@ -11617,7 +11617,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Casualaddict",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 514,
                 phaseStarts = { [1] = 0, [2] = 131, [2.5] = 282, [3] = 320 },
                 reminders = {
@@ -11757,7 +11757,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : 冬瓜瓜丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 505,
                 phaseStarts = { [1] = 0, [2] = 141, [2.5] = 300, [3] = 339 },
                 reminders = {
@@ -11872,7 +11872,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 508,
                 phaseStarts = { [1] = 0, [2] = 131, [2.5] = 308, [3] = 346 },
                 reminders = {
@@ -11936,7 +11936,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [262] = {
             {
                 name = "Top #1 : Mandur",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 514,
                 phaseStarts = { [1] = 0, [2] = 139, [2.5] = 319, [3] = 357 },
                 reminders = {
@@ -11996,7 +11996,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Bondd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 510,
                 phaseStarts = { [1] = 0, [2] = 139, [2.5] = 318, [3] = 356 },
                 reminders = {
@@ -12062,7 +12062,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Gfoo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 619,
                 phaseStarts = { [1] = 0, [2] = 167, [2.5] = 385, [3] = 423 },
                 reminders = {
@@ -12143,7 +12143,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Tunaken",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 526,
                 phaseStarts = { [1] = 0, [2] = 142, [2.5] = 327, [3] = 364 },
                 reminders = {
@@ -12217,7 +12217,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : 聚光灯往这打",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 556,
                 phaseStarts = { [1] = 0, [2] = 142, [2.5] = 358, [3] = 396 },
                 reminders = {
@@ -12293,7 +12293,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 594,
                 phaseStarts = { [1] = 0, [2] = 155, [2.5] = 375, [3] = 413 },
                 reminders = {
@@ -12337,7 +12337,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [263] = {
             {
                 name = "Top #1 : 고양은장식",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 496,
                 phaseStarts = { [1] = 0, [2] = 145, [2.5] = 296, [3] = 334 },
                 reminders = {
@@ -12386,7 +12386,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Totemtickler",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 569,
                 phaseStarts = { [1] = 0, [2] = 143, [2.5] = 363, [3] = 401 },
                 reminders = {
@@ -12434,7 +12434,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Boags",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 528,
                 phaseStarts = { [1] = 0, [2] = 146, [2.5] = 307, [3] = 346 },
                 reminders = {
@@ -12481,7 +12481,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Zorthar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 510,
                 phaseStarts = { [1] = 0, [2] = 140, [2.5] = 303, [3] = 341 },
                 reminders = {
@@ -12532,7 +12532,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Decoyy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 535,
                 phaseStarts = { [1] = 0, [2] = 141, [2.5] = 300, [3] = 338 },
                 reminders = {
@@ -12590,7 +12590,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 612,
                 phaseStarts = { [1] = 0, [2] = 166, [2.5] = 382, [3] = 421 },
                 reminders = {
@@ -12630,7 +12630,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [264] = {
             {
                 name = "Top #1 : Филдан",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 537,
                 phaseStarts = { [1] = 0, [2] = 142, [2.5] = 300, [3] = 338 },
                 reminders = {
@@ -12711,7 +12711,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Peterdinklaj",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 548,
                 phaseStarts = { [1] = 0, [2] = 141, [2.5] = 323, [3] = 362 },
                 reminders = {
@@ -12779,7 +12779,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Ryngar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 614,
                 phaseStarts = { [1] = 0, [2] = 170, [2.5] = 387, [3] = 426 },
                 reminders = {
@@ -12863,7 +12863,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Stormgoose",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 592,
                 phaseStarts = { [1] = 0, [2] = 162, [2.5] = 380, [3] = 418 },
                 reminders = {
@@ -12941,7 +12941,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Wennix",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 512,
                 phaseStarts = { [1] = 0, [2] = 145, [2.5] = 304, [3] = 342 },
                 reminders = {
@@ -13024,7 +13024,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 573,
                 phaseStarts = { [1] = 0, [2] = 148, [2.5] = 351, [3] = 389 },
                 reminders = {
@@ -13071,7 +13071,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [265] = {
             {
                 name = "Top #1 : Afflictionko",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 519,
                 phaseStarts = { [1] = 0, [2] = 144, [2.5] = 305, [3] = 343 },
                 reminders = {
@@ -13154,7 +13154,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Qiaoqi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 596,
                 phaseStarts = { [1] = 0, [2] = 167, [2.5] = 387, [3] = 425 },
                 reminders = {
@@ -13253,7 +13253,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Lausen",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 514,
                 phaseStarts = { [1] = 0, [2] = 138, [2.5] = 315, [3] = 354 },
                 reminders = {
@@ -13338,7 +13338,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Cephtwo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 535,
                 phaseStarts = { [1] = 0, [2] = 152, [2.5] = 335, [3] = 372 },
                 reminders = {
@@ -13420,7 +13420,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Zachx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 510,
                 phaseStarts = { [1] = 0, [2] = 139, [2.5] = 318, [3] = 356 },
                 reminders = {
@@ -13492,7 +13492,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 524,
                 phaseStarts = { [1] = 0, [2] = 143, [2.5] = 322, [3] = 360 },
                 reminders = {
@@ -13549,7 +13549,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [266] = {
             {
                 name = "Top #1 : Kellso",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 602,
                 phaseStarts = { [1] = 0, [2] = 168, [2.5] = 386, [3] = 424 },
                 reminders = {
@@ -13711,7 +13711,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : 銀色飛行船",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 486,
                 phaseStarts = { [1] = 0, [2] = 128, [2.5] = 282, [3] = 320 },
                 reminders = {
@@ -13839,7 +13839,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : 施法中勿扰",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 494,
                 phaseStarts = { [1] = 0, [2] = 119, [2.5] = 298, [3] = 336 },
                 reminders = {
@@ -13964,7 +13964,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : 埃索达尔",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 602,
                 phaseStarts = { [1] = 0, [2] = 170, [2.5] = 392, [3] = 429 },
                 reminders = {
@@ -14112,7 +14112,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : 球道长的呱",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 594,
                 phaseStarts = { [1] = 0, [2] = 170, [2.5] = 389, [3] = 427 },
                 reminders = {
@@ -14273,7 +14273,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 592,
                 phaseStarts = { [1] = 0, [2] = 162, [2.5] = 375, [3] = 413 },
                 reminders = {
@@ -14340,7 +14340,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [267] = {
             {
                 name = "Top #1 : Jtp",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 512,
                 phaseStarts = { [1] = 0, [2] = 143, [2.5] = 298, [3] = 336 },
                 reminders = {
@@ -14404,7 +14404,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : 肉情腥羊术",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 565,
                 phaseStarts = { [1] = 0, [2] = 139, [2.5] = 357, [3] = 395 },
                 reminders = {
@@ -14483,7 +14483,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Jubeto",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0, [2] = 164, [2.5] = 380, [3] = 419 },
                 reminders = {
@@ -14569,7 +14569,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Bloise",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 603,
                 phaseStarts = { [1] = 0, [2] = 165, [2.5] = 384, [3] = 422 },
                 reminders = {
@@ -14647,7 +14647,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Diivil",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0, [2] = 169, [2.5] = 388, [3] = 427 },
                 reminders = {
@@ -14730,7 +14730,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 17)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0, [2] = 157, [2.5] = 374, [3] = 412 },
                 reminders = {
@@ -14797,7 +14797,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [268] = {
             {
                 name = "Top #1 : Philouumonk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 630,
                 phaseStarts = { [1] = 0, [2] = 168, [2.5] = 388, [3] = 427 },
                 reminders = {
@@ -14924,7 +14924,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Swampage",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 620,
                 phaseStarts = { [1] = 0, [2] = 165, [2.5] = 384, [3] = 423 },
                 reminders = {
@@ -15031,7 +15031,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Amobrew",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 609,
                 phaseStarts = { [1] = 0, [2] = 167, [2.5] = 389, [3] = 427 },
                 reminders = {
@@ -15134,7 +15134,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Timmybrew",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 523,
                 phaseStarts = { [1] = 0, [2] = 144, [2.5] = 323, [3] = 361 },
                 reminders = {
@@ -15241,7 +15241,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Slurpass",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 621,
                 phaseStarts = { [1] = 0, [2] = 170, [2.5] = 390, [3] = 428 },
                 reminders = {
@@ -15347,7 +15347,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 617,
                 phaseStarts = { [1] = 0, [2] = 167, [2.5] = 386, [3] = 424 },
                 reminders = {
@@ -15421,7 +15421,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [269] = {
             {
                 name = "Top #1 : 길리두",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 495,
                 phaseStarts = { [1] = 0, [2] = 144, [2.5] = 303, [3] = 341 },
                 reminders = {
@@ -15487,7 +15487,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Nerfbebop",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 522,
                 phaseStarts = { [1] = 0, [2] = 149, [2.5] = 307, [3] = 345 },
                 reminders = {
@@ -15571,7 +15571,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Gerlox",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 555,
                 phaseStarts = { [1] = 0, [2] = 129, [2.5] = 334, [3] = 372 },
                 reminders = {
@@ -15663,7 +15663,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : 迅疾閃光",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 504,
                 phaseStarts = { [1] = 0, [2] = 131, [2.5] = 313, [3] = 351 },
                 reminders = {
@@ -15738,7 +15738,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : 푸운",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 483,
                 phaseStarts = { [1] = 0, [2] = 126, [2.5] = 284, [3] = 322 },
                 reminders = {
@@ -15815,7 +15815,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 528,
                 phaseStarts = { [1] = 0, [2] = 144, [2.5] = 314, [3] = 352 },
                 reminders = {
@@ -15874,7 +15874,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [270] = {
             {
                 name = "Top #1 : 武僧嗄",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 629,
                 phaseStarts = { [1] = 0, [2] = 167, [2.5] = 384, [3] = 422 },
                 reminders = {
@@ -15970,7 +15970,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Qiandouwsq",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 581,
                 phaseStarts = { [1] = 0, [2] = 155, [2.5] = 376, [3] = 414 },
                 reminders = {
@@ -16049,7 +16049,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Qiandouwsc",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 617,
                 phaseStarts = { [1] = 0, [2] = 168, [2.5] = 389, [3] = 427 },
                 reminders = {
@@ -16129,7 +16129,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Qiandou",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 602,
                 phaseStarts = { [1] = 0, [2] = 166, [2.5] = 383, [3] = 420 },
                 reminders = {
@@ -16216,7 +16216,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : 汼頭人",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 581,
                 phaseStarts = { [1] = 0, [2] = 171, [2.5] = 390, [3] = 428 },
                 reminders = {
@@ -16286,7 +16286,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 604,
                 phaseStarts = { [1] = 0, [2] = 166, [2.5] = 386, [3] = 424 },
                 reminders = {
@@ -16332,7 +16332,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [577] = {
             {
                 name = "Top #1 : Jmý",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 499,
                 phaseStarts = { [1] = 0, [2] = 142, [2.5] = 328, [3] = 366 },
                 reminders = {
@@ -16451,7 +16451,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Revatha",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 521,
                 phaseStarts = { [1] = 0, [2] = 138, [2.5] = 288, [3] = 326 },
                 reminders = {
@@ -16583,7 +16583,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Influca",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 483,
                 phaseStarts = { [1] = 0, [2] = 126, [2.5] = 284, [3] = 322 },
                 reminders = {
@@ -16713,7 +16713,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Maevbeam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 549,
                 phaseStarts = { [1] = 0, [2] = 141, [2.5] = 292, [3] = 331 },
                 reminders = {
@@ -16839,7 +16839,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Farch",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 522,
                 phaseStarts = { [1] = 0, [2] = 149, [2.5] = 307, [3] = 345 },
                 reminders = {
@@ -16967,7 +16967,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 517,
                 phaseStarts = { [1] = 0, [2] = 141, [2.5] = 304, [3] = 343 },
                 reminders = {
@@ -17038,7 +17038,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [581] = {
             {
                 name = "Top #1 : Зефиреоса",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 619,
                 phaseStarts = { [1] = 0, [2] = 169, [2.5] = 391, [3] = 430 },
                 reminders = {
@@ -17127,7 +17127,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Avade",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 523,
                 phaseStarts = { [1] = 0, [2] = 128, [2.5] = 313, [3] = 351 },
                 reminders = {
@@ -17230,7 +17230,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Yacubs",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 501,
                 phaseStarts = { [1] = 0, [2] = 142, [2.5] = 299, [3] = 338 },
                 reminders = {
@@ -17298,7 +17298,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Riemi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 632,
                 phaseStarts = { [1] = 0, [2] = 170, [2.5] = 391, [3] = 429 },
                 reminders = {
@@ -17373,7 +17373,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Hamtoos",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 584,
                 phaseStarts = { [1] = 0, [2] = 150, [2.5] = 370, [3] = 408 },
                 reminders = {
@@ -17487,7 +17487,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 594,
                 phaseStarts = { [1] = 0, [2] = 156, [2.5] = 372, [3] = 410 },
                 reminders = {
@@ -17543,7 +17543,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [1467] = {
             {
                 name = "Top #1 : Blueprínt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 510,
                 phaseStarts = { [1] = 0, [2] = 140, [2.5] = 303, [3] = 341 },
                 reminders = {
@@ -17657,7 +17657,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Gilgvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 538,
                 phaseStarts = { [1] = 0, [2] = 147, [2.5] = 327, [3] = 365 },
                 reminders = {
@@ -17781,7 +17781,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Mythvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 549,
                 phaseStarts = { [1] = 0, [2] = 141, [2.5] = 292, [3] = 331 },
                 reminders = {
@@ -17913,7 +17913,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Zørix",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 513,
                 phaseStarts = { [1] = 0, [2] = 139, [2.5] = 292, [3] = 331 },
                 reminders = {
@@ -18028,7 +18028,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Azalth",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 526,
                 phaseStarts = { [1] = 0, [2] = 142, [2.5] = 327, [3] = 364 },
                 reminders = {
@@ -18147,7 +18147,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 586,
                 phaseStarts = { [1] = 0, [2] = 150, [2.5] = 363, [3] = 401 },
                 reminders = {
@@ -18195,7 +18195,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [1468] = {
             {
                 name = "Top #1 : Ellipsism",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 567,
                 phaseStarts = { [1] = 0, [2] = 145, [2.5] = 327, [3] = 364 },
                 reminders = {
@@ -18310,7 +18310,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : 九一王耀宇",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 610,
                 phaseStarts = { [1] = 0, [2] = 167, [2.5] = 387, [3] = 425 },
                 reminders = {
@@ -18389,7 +18389,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : 八狐桃",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 589,
                 phaseStarts = { [1] = 0, [2] = 170, [2.5] = 382, [3] = 420 },
                 reminders = {
@@ -18473,7 +18473,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Alistrasza",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 538,
                 phaseStarts = { [1] = 0, [2] = 148, [2.5] = 330, [3] = 368 },
                 reminders = {
@@ -18578,7 +18578,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : 九一朱宇涵",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 605,
                 phaseStarts = { [1] = 0, [2] = 167, [2.5] = 386, [3] = 424 },
                 reminders = {
@@ -18683,7 +18683,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0, [2] = 167, [2.5] = 385, [3] = 423 },
                 reminders = {
@@ -18747,7 +18747,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [1473] = {
             {
                 name = "Top #1 : 고향김치만두",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 505,
                 phaseStarts = { [1] = 0, [2] = 142, [2.5] = 325, [3] = 363 },
                 reminders = {
@@ -18810,7 +18810,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : 영능턴종영능",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 495,
                 phaseStarts = { [1] = 0, [2] = 144, [2.5] = 303, [3] = 341 },
                 reminders = {
@@ -18871,7 +18871,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Ænziexe",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 519,
                 phaseStarts = { [1] = 0, [2] = 125, [2.5] = 308, [3] = 345 },
                 reminders = {
@@ -18915,7 +18915,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : 이안혜지코스타스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 503,
                 phaseStarts = { [1] = 0, [2] = 145, [2.5] = 302, [3] = 340 },
                 reminders = {
@@ -18968,7 +18968,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Leredra",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 513,
                 phaseStarts = { [1] = 0, [2] = 142, [2.5] = 296, [3] = 334 },
                 reminders = {
@@ -19031,7 +19031,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 529,
                 phaseStarts = { [1] = 0, [2] = 144, [2.5] = 319, [3] = 358 },
                 reminders = {
@@ -19074,7 +19074,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [1480] = {
             {
                 name = "Top #1 : 아임레드",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 612,
                 phaseStarts = { [1] = 0, [2] = 165, [2.5] = 386, [3] = 424 },
                 reminders = {
@@ -19149,7 +19149,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : 이인직",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 550,
                 phaseStarts = { [1] = 0, [2] = 148, [2.5] = 327, [3] = 365 },
                 reminders = {
@@ -19231,7 +19231,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Lonelyfel",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 522,
                 phaseStarts = { [1] = 0, [2] = 137, [2.5] = 321, [3] = 359 },
                 reminders = {
@@ -19284,7 +19284,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : 风恋月光",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 515,
                 phaseStarts = { [1] = 0, [2] = 139, [2.5] = 298, [3] = 336 },
                 reminders = {
@@ -19349,7 +19349,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Outvecklad",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 506,
                 phaseStarts = { [1] = 0, [2] = 129, [2.5] = 308, [3] = 347 },
                 reminders = {
@@ -19407,7 +19407,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 551,
                 phaseStarts = { [1] = 0, [2] = 149, [2.5] = 331, [3] = 369 },
                 reminders = {
@@ -19451,7 +19451,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [62] = {
             {
                 name = "Top #1 : Søurx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0, [2] = 92, [2.5] = 157, [3] = 195 },
                 reminders = {
@@ -19481,7 +19481,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : 那丶夜",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 237,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19506,7 +19506,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : 玉玉",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 320,
                 phaseStarts = { [1] = 0, [2] = 85, [2.5] = 151, [3] = 190 },
                 reminders = {
@@ -19537,7 +19537,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : 晨光搁浅",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 237,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19559,7 +19559,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : White",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 272,
                 phaseStarts = { [1] = 0, [2] = 80, [2.5] = 149, [3] = 188 },
                 reminders = {
@@ -19583,7 +19583,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 320,
                 phaseStarts = { [1] = 0, [2] = 92, [2.5] = 174, [3] = 212 },
                 reminders = {
@@ -19614,7 +19614,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [63] = {
             {
                 name = "Top #1 : Placement",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0, [2] = 80, [2.5] = 148, [3] = 187 },
                 reminders = {
@@ -19643,7 +19643,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Hrslkks",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 327,
                 phaseStarts = { [1] = 0, [2] = 97, [2.5] = 174, [3] = 212 },
                 reminders = {
@@ -19675,7 +19675,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Hinamonet",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0, [2] = 82, [2.5] = 157, [3] = 195 },
                 reminders = {
@@ -19706,7 +19706,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Chillbrô",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0, [2] = 78, [2.5] = 149, [3] = 187 },
                 reminders = {
@@ -19742,7 +19742,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Nkob",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 353,
                 phaseStarts = { [1] = 0, [2] = 104, [2.5] = 198, [3] = 237 },
                 reminders = {
@@ -19778,7 +19778,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 325,
                 phaseStarts = { [1] = 0, [2] = 91, [2.5] = 174, [3] = 212 },
                 reminders = {
@@ -19803,7 +19803,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [64] = {
             {
                 name = "Top #1 : Yarikblast",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 414,
                 phaseStarts = { [1] = 0, [2] = 105, [2.5] = 204, [3] = 243 },
                 reminders = {
@@ -19850,7 +19850,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Teisen",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 410,
                 phaseStarts = { [1] = 0, [2] = 112, [2.5] = 211, [3] = 248 },
                 reminders = {
@@ -19900,7 +19900,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Richasw",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 321,
                 phaseStarts = { [1] = 0, [2] = 85, [2.5] = 154, [3] = 193 },
                 reminders = {
@@ -19934,7 +19934,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Loucille",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0, [2] = 84, [2.5] = 156, [3] = 194 },
                 reminders = {
@@ -19966,7 +19966,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : 未语愁眸丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 319,
                 phaseStarts = { [1] = 0, [2] = 96, [2.5] = 163, [3] = 202 },
                 reminders = {
@@ -19988,7 +19988,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 318,
                 phaseStarts = { [1] = 0, [2] = 87, [2.5] = 159, [3] = 197 },
                 reminders = {
@@ -20010,7 +20010,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [65] = {
             {
                 name = "Top #1 : Silliee",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0, [2] = 80, [2.5] = 150, [3] = 187 },
                 reminders = {
@@ -20057,7 +20057,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : 画弦听雪",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 458,
                 phaseStarts = { [1] = 0, [2] = 128, [2.5] = 263, [3] = 301 },
                 reminders = {
@@ -20135,7 +20135,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Danaey",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 317,
                 phaseStarts = { [1] = 0, [2] = 92, [2.5] = 189, [3] = 228 },
                 reminders = {
@@ -20201,7 +20201,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Arespal",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 415,
                 phaseStarts = { [1] = 0, [2] = 120, [2.5] = 218, [3] = 256 },
                 reminders = {
@@ -20258,7 +20258,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : 丿咖啡丿",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 387,
                 phaseStarts = { [1] = 0, [2] = 123, [2.5] = 220, [3] = 258 },
                 reminders = {
@@ -20320,7 +20320,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 362,
                 phaseStarts = { [1] = 0, [2] = 92, [2.5] = 192, [3] = 230 },
                 reminders = {
@@ -20357,7 +20357,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [66] = {
             {
                 name = "Top #1 : 살사인",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 330,
                 phaseStarts = { [1] = 0, [2] = 96, [2.5] = 189, [3] = 227 },
                 reminders = {
@@ -20399,7 +20399,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Alarrin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 342,
                 phaseStarts = { [1] = 0, [2] = 98, [2.5] = 191, [3] = 229 },
                 reminders = {
@@ -20446,7 +20446,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Toninpaladin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 325,
                 phaseStarts = { [1] = 0, [2] = 89, [2.5] = 166, [3] = 203 },
                 reminders = {
@@ -20495,7 +20495,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Lipp",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 319,
                 phaseStarts = { [1] = 0, [2] = 95, [2.5] = 186, [3] = 224 },
                 reminders = {
@@ -20535,7 +20535,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : 喜欢吃面凛",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 345,
                 phaseStarts = { [1] = 0, [2] = 98, [2.5] = 192, [3] = 230 },
                 reminders = {
@@ -20578,7 +20578,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 330,
                 phaseStarts = { [1] = 0, [2] = 91, [2.5] = 182, [3] = 220 },
                 reminders = {
@@ -20623,7 +20623,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [70] = {
             {
                 name = "Top #1 : 坐窗观风",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 461,
                 phaseStarts = { [1] = 0, [2] = 118, [2.5] = 254, [3] = 292 },
                 reminders = {
@@ -20686,7 +20686,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Alarrin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 340,
                 phaseStarts = { [1] = 0, [2] = 95, [2.5] = 189, [3] = 226 },
                 reminders = {
@@ -20736,7 +20736,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Infipal",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 366,
                 phaseStarts = { [1] = 0, [2] = 102, [2.5] = 200, [3] = 238 },
                 reminders = {
@@ -20784,7 +20784,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : 末丶洛",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 369,
                 phaseStarts = { [1] = 0, [2] = 109, [2.5] = 202, [3] = 240 },
                 reminders = {
@@ -20840,7 +20840,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Arhontas",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 339,
                 phaseStarts = { [1] = 0, [2] = 106, [2.5] = 200, [3] = 239 },
                 reminders = {
@@ -20889,7 +20889,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 364,
                 phaseStarts = { [1] = 0, [2] = 102, [2.5] = 200, [3] = 238 },
                 reminders = {
@@ -20936,7 +20936,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [71] = {
             {
                 name = "Top #1 : 울다만",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 286,
                 phaseStarts = { [1] = 0, [2] = 87, [2.5] = 157, [3] = 195 },
                 reminders = {
@@ -20987,7 +20987,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Dokran",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 96, [2.5] = 166, [3] = 204 },
                 reminders = {
@@ -21054,7 +21054,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Ezlx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 323,
                 phaseStarts = { [1] = 0, [2] = 78, [2.5] = 150, [3] = 188 },
                 reminders = {
@@ -21128,7 +21128,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Murtag",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [2] = 82, [2.5] = 149, [3] = 187 },
                 reminders = {
@@ -21183,7 +21183,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Zitee",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0, [2] = 87, [2.5] = 155, [3] = 192 },
                 reminders = {
@@ -21243,7 +21243,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 26)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 329,
                 phaseStarts = { [1] = 0, [2] = 95, [2.5] = 176, [3] = 214 },
                 reminders = {
@@ -21285,7 +21285,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [72] = {
             {
                 name = "Top #1 : Cosaint",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 302,
                 phaseStarts = { [1] = 0, [2] = 81, [2.5] = 154, [3] = 192 },
                 reminders = {
@@ -21351,7 +21351,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Justlovers",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 303,
                 phaseStarts = { [1] = 0, [2] = 91, [2.5] = 165, [3] = 203 },
                 reminders = {
@@ -21404,7 +21404,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Köhryu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0, [2] = 90, [2.5] = 156, [3] = 195 },
                 reminders = {
@@ -21466,7 +21466,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Eroka",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0, [2] = 83, [2.5] = 153, [3] = 191 },
                 reminders = {
@@ -21524,7 +21524,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Vyethol",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 430,
                 phaseStarts = { [1] = 0, [2] = 109, [2.5] = 214, [3] = 252 },
                 reminders = {
@@ -21615,7 +21615,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 326,
                 phaseStarts = { [1] = 0, [2] = 92, [2.5] = 169, [3] = 207 },
                 reminders = {
@@ -21663,7 +21663,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [73] = {
             {
                 name = "Top #2 : Scabbardslam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 374,
                 phaseStarts = { [1] = 0, [2] = 101, [2.5] = 203, [3] = 241 },
                 reminders = {
@@ -21738,7 +21738,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Khawarr",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 363,
                 phaseStarts = { [1] = 0, [2] = 118, [2.5] = 222, [3] = 260 },
                 reminders = {
@@ -21816,7 +21816,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : 완비탄",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 331,
                 phaseStarts = { [1] = 0, [2] = 99, [2.5] = 190, [3] = 228 },
                 reminders = {
@@ -21880,7 +21880,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 25)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 338,
                 phaseStarts = { [1] = 0, [2] = 98, [2.5] = 188, [3] = 226 },
                 reminders = {
@@ -21934,7 +21934,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [102] = {
             {
                 name = "Top #1 : Dwilkz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 249,
                 phaseStarts = { [1] = 0, [2] = 77, [2.5] = 142, [3] = 180 },
                 reminders = {
@@ -21975,7 +21975,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Dtxdruid",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0, [2] = 79, [2.5] = 140, [3] = 178 },
                 reminders = {
@@ -22028,7 +22028,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Noctuss",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0, [2] = 84, [2.5] = 157, [3] = 195 },
                 reminders = {
@@ -22071,7 +22071,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Piete",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 274,
                 phaseStarts = { [1] = 0, [2] = 82, [2.5] = 154, [3] = 193 },
                 reminders = {
@@ -22114,7 +22114,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Porlix",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0, [2] = 92, [2.5] = 159, [3] = 197 },
                 reminders = {
@@ -22153,7 +22153,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 287,
                 phaseStarts = { [1] = 0, [2] = 86, [2.5] = 157, [3] = 195 },
                 reminders = {
@@ -22180,7 +22180,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [103] = {
             {
                 name = "Top #1 : Scaricat",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0, [2] = 72, [2.5] = 138, [3] = 176 },
                 reminders = {
@@ -22219,7 +22219,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Bushicat",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0, [2] = 89, [2.5] = 162, [3] = 199 },
                 reminders = {
@@ -22262,7 +22262,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : 참치는웃음을참치",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 326,
                 phaseStarts = { [1] = 0, [2] = 94, [2.5] = 170, [3] = 208 },
                 reminders = {
@@ -22305,7 +22305,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Jarekin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0, [2] = 77, [2.5] = 139, [3] = 177 },
                 reminders = {
@@ -22349,7 +22349,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 312,
                 phaseStarts = { [1] = 0, [2] = 88, [2.5] = 162, [3] = 200 },
                 reminders = {
@@ -22388,7 +22388,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [104] = {
             {
                 name = "Top #1 : 은근히귀여워놀간",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 382,
                 phaseStarts = { [1] = 0, [2] = 108, [2.5] = 207, [3] = 246 },
                 reminders = {
@@ -22460,7 +22460,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : 복끼리곰탱이",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 319,
                 phaseStarts = { [1] = 0, [2] = 95, [2.5] = 170, [3] = 209 },
                 reminders = {
@@ -22532,7 +22532,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Papamoony",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 282,
                 phaseStarts = { [1] = 0, [2] = 73, [2.5] = 144, [3] = 182 },
                 reminders = {
@@ -22593,7 +22593,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Baradhas",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 287,
                 phaseStarts = { [1] = 0, [2] = 85, [2.5] = 156, [3] = 195 },
                 reminders = {
@@ -22646,7 +22646,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Palbear",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 287,
                 phaseStarts = { [1] = 0, [2] = 83, [2.5] = 156, [3] = 194 },
                 reminders = {
@@ -22700,7 +22700,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [2] = 85, [2.5] = 156, [3] = 195 },
                 reminders = {
@@ -22747,7 +22747,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [105] = {
             {
                 name = "Top #1 : Gâîa",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [2] = 74, [2.5] = 147, [3] = 185 },
                 reminders = {
@@ -22782,7 +22782,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Unstðp",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 435,
                 phaseStarts = { [1] = 0, [2] = 97, [2.5] = 170, [3] = 209 },
                 reminders = {
@@ -22818,7 +22818,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Evilcait",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 441,
                 phaseStarts = { [1] = 0, [2] = 102, [2.5] = 237, [3] = 275 },
                 reminders = {
@@ -22856,7 +22856,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Parsataji",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 450,
                 phaseStarts = { [1] = 0, [2] = 124, [2.5] = 229, [3] = 267 },
                 reminders = {
@@ -22899,7 +22899,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 26)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 390,
                 phaseStarts = { [1] = 0, [2] = 102, [2.5] = 202, [3] = 240 },
                 reminders = {
@@ -22923,7 +22923,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [250] = {
             {
                 name = "Top #2 : Dwarfndecay",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0, [2] = 89, [2.5] = 160, [3] = 198 },
                 reminders = {
@@ -22970,7 +22970,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Alinasosèt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 319,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23008,7 +23008,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Gripussyrat",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 285,
                 phaseStarts = { [1] = 0, [2] = 83, [2.5] = 150, [3] = 189 },
                 reminders = {
@@ -23040,7 +23040,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 26)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 344,
                 phaseStarts = { [1] = 0, [2] = 102, [2.5] = 197, [3] = 235 },
                 reminders = {
@@ -23072,7 +23072,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [251] = {
             {
                 name = "Top #1 : 최졍우",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 347,
                 phaseStarts = { [1] = 0, [2] = 92, [2.5] = 193, [3] = 231 },
                 reminders = {
@@ -23126,7 +23126,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : 星海光来",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 414,
                 phaseStarts = { [1] = 0, [2] = 108, [2.5] = 215, [3] = 253 },
                 reminders = {
@@ -23197,7 +23197,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : 硬梆梆的我",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 338,
                 phaseStarts = { [1] = 0, [2] = 84, [2.5] = 159, [3] = 197 },
                 reminders = {
@@ -23253,7 +23253,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Lilgub",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0, [2] = 80, [2.5] = 147, [3] = 185 },
                 reminders = {
@@ -23297,7 +23297,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : 不可聆",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 353,
                 phaseStarts = { [1] = 0, [2] = 106, [2.5] = 202, [3] = 239 },
                 reminders = {
@@ -23354,7 +23354,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 326,
                 phaseStarts = { [1] = 0, [2] = 92, [2.5] = 172, [3] = 210 },
                 reminders = {
@@ -23403,7 +23403,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [252] = {
             {
                 name = "Top #1 : Thàne",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0, [2] = 78, [2.5] = 143, [3] = 182 },
                 reminders = {
@@ -23444,7 +23444,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : David",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0, [2] = 75, [2.5] = 144, [3] = 183 },
                 reminders = {
@@ -23486,7 +23486,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : 대마지심슨",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 266,
                 phaseStarts = { [1] = 0, [2] = 78, [2.5] = 148, [3] = 185 },
                 reminders = {
@@ -23520,7 +23520,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Vvdk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0, [2] = 88, [2.5] = 159, [3] = 197 },
                 reminders = {
@@ -23562,7 +23562,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : 레촌",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0, [2] = 88, [2.5] = 180, [3] = 218 },
                 reminders = {
@@ -23602,7 +23602,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0, [2] = 85, [2.5] = 153, [3] = 191 },
                 reminders = {
@@ -23638,7 +23638,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [253] = {
             {
                 name = "Top #1 : Tributroll",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 268,
                 phaseStarts = { [1] = 0, [2] = 80, [2.5] = 150, [3] = 188 },
                 reminders = {
@@ -23666,7 +23666,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Rosyuwu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0, [2] = 80, [2.5] = 147, [3] = 185 },
                 reminders = {
@@ -23697,7 +23697,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : 스쿠피",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 371,
                 phaseStarts = { [1] = 0, [2] = 109, [2.5] = 216, [3] = 254 },
                 reminders = {
@@ -23742,7 +23742,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Traltixx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 249,
                 phaseStarts = { [1] = 0, [2] = 76, [2.5] = 134, [3] = 172 },
                 reminders = {
@@ -23772,7 +23772,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : 히야냥",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 288,
                 phaseStarts = { [1] = 0, [2] = 84, [2.5] = 151, [3] = 190 },
                 reminders = {
@@ -23798,7 +23798,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0, [2] = 83, [2.5] = 153, [3] = 191 },
                 reminders = {
@@ -23826,7 +23826,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [254] = {
             {
                 name = "Top #1 : Zoobie",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 278,
                 phaseStarts = { [1] = 0, [2] = 83, [2.5] = 150, [3] = 188 },
                 reminders = {
@@ -23875,7 +23875,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Smalark",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 357,
                 phaseStarts = { [1] = 0, [2] = 105, [2.5] = 206, [3] = 244 },
                 reminders = {
@@ -23929,7 +23929,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : 쵸신속",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 286,
                 phaseStarts = { [1] = 0, [2] = 87, [2.5] = 157, [3] = 195 },
                 reminders = {
@@ -23977,7 +23977,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Qenjua",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0, [2] = 68, [2.5] = 159, [3] = 197 },
                 reminders = {
@@ -24032,7 +24032,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Azortharion",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 297,
                 phaseStarts = { [1] = 0, [2] = 87, [2.5] = 157, [3] = 195 },
                 reminders = {
@@ -24084,7 +24084,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0, [2] = 88, [2.5] = 161, [3] = 199 },
                 reminders = {
@@ -24122,7 +24122,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [255] = {
             {
                 name = "Top #1 : Warlockjoe",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 264,
                 phaseStarts = { [1] = 0, [2] = 59, [2.5] = 126, [3] = 164 },
                 reminders = {
@@ -24156,7 +24156,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Tozbek",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 242,
                 phaseStarts = { [1] = 0, [2] = 53, [2.5] = 115, [3] = 153 },
                 reminders = {
@@ -24199,7 +24199,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Conjor",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0, [2] = 83, [2.5] = 152, [3] = 190 },
                 reminders = {
@@ -24238,7 +24238,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : 생냥",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 397,
                 phaseStarts = { [1] = 0, [2] = 114, [2.5] = 213, [3] = 251 },
                 reminders = {
@@ -24284,7 +24284,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : 毛毛丶上",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 269,
                 phaseStarts = { [1] = 0, [2] = 77, [2.5] = 144, [3] = 182 },
                 reminders = {
@@ -24327,7 +24327,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 313,
                 phaseStarts = { [1] = 0, [2] = 86, [2.5] = 157, [3] = 195 },
                 reminders = {
@@ -24368,7 +24368,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [256] = {
             {
                 name = "Top #1 : Lavènt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 318,
                 phaseStarts = { [1] = 0, [2] = 83, [2.5] = 176, [3] = 214 },
                 reminders = {
@@ -24430,7 +24430,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Фейтяомон",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 408,
                 phaseStarts = { [1] = 0, [2] = 105, [2.5] = 198, [3] = 236 },
                 reminders = {
@@ -24490,7 +24490,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Ichithevikar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 396,
                 phaseStarts = { [1] = 0, [2] = 84, [2.5] = 180, [3] = 217 },
                 reminders = {
@@ -24545,7 +24545,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Wordglow",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 326,
                 phaseStarts = { [1] = 0, [2] = 99, [2.5] = 193, [3] = 232 },
                 reminders = {
@@ -24622,7 +24622,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Brownpriest",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0, [2] = 79, [2.5] = 151, [3] = 190 },
                 reminders = {
@@ -24658,7 +24658,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 332,
                 phaseStarts = { [1] = 0, [2] = 93, [2.5] = 181, [3] = 219 },
                 reminders = {
@@ -24687,7 +24687,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [257] = {
             {
                 name = "Top #1 : Feanoria",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 373,
                 phaseStarts = { [1] = 0, [2] = 107, [2.5] = 200, [3] = 239 },
                 reminders = {
@@ -24730,7 +24730,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Kupító",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0, [2] = 91, [2.5] = 181, [3] = 220 },
                 reminders = {
@@ -24762,7 +24762,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Concu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 337,
                 phaseStarts = { [1] = 0, [2] = 102, [2.5] = 194, [3] = 232 },
                 reminders = {
@@ -24795,7 +24795,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Niyas",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0, [2] = 81, [2.5] = 152, [3] = 190 },
                 reminders = {
@@ -24816,7 +24816,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Хёртбрейк",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 361,
                 phaseStarts = { [1] = 0, [2] = 85, [2.5] = 185, [3] = 222 },
                 reminders = {
@@ -24849,7 +24849,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 26)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 332,
                 phaseStarts = { [1] = 0, [2] = 85, [2.5] = 183, [3] = 221 },
                 reminders = {
@@ -24872,7 +24872,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [258] = {
             {
                 name = "Top #1 : 박근수",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 404,
                 phaseStarts = { [1] = 0, [2] = 111, [2.5] = 225, [3] = 263 },
                 reminders = {
@@ -24902,7 +24902,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Salmer",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0, [2] = 86, [2.5] = 160, [3] = 197 },
                 reminders = {
@@ -24936,7 +24936,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Kaldiria",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 259,
                 phaseStarts = { [1] = 0, [2] = 81, [2.5] = 145, [3] = 184 },
                 reminders = {
@@ -24968,7 +24968,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Infliktp",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 248,
                 phaseStarts = { [1] = 0, [2] = 76, [2.5] = 138, [3] = 177 },
                 reminders = {
@@ -24995,7 +24995,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Warklaw",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 297,
                 phaseStarts = { [1] = 0, [2] = 76, [2.5] = 148, [3] = 186 },
                 reminders = {
@@ -25031,7 +25031,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 314,
                 phaseStarts = { [1] = 0, [2] = 86, [2.5] = 161, [3] = 198 },
                 reminders = {
@@ -25063,7 +25063,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [259] = {
             {
                 name = "Top #2 : Killars",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0, [2] = 98, [2.5] = 174, [3] = 212 },
                 reminders = {
@@ -25091,7 +25091,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Oyst",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 252,
                 phaseStarts = { [1] = 0, [2] = 76, [2.5] = 144, [3] = 182 },
                 reminders = {
@@ -25131,7 +25131,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Maluna",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 302,
                 phaseStarts = { [1] = 0, [2] = 95, [2.5] = 184, [3] = 222 },
                 reminders = {
@@ -25164,7 +25164,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 23)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0, [2] = 86, [2.5] = 160, [3] = 198 },
                 reminders = {
@@ -25196,7 +25196,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [260] = {
             {
                 name = "Top #1 : Awangawangaw",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 82, [2.5] = 144, [3] = 183 },
                 reminders = {
@@ -25243,7 +25243,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Atealgoblin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 333,
                 phaseStarts = { [1] = 0, [2] = 94, [2.5] = 183, [3] = 221 },
                 reminders = {
@@ -25288,7 +25288,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Nueki",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 350,
                 phaseStarts = { [1] = 0, [2] = 95, [2.5] = 193, [3] = 231 },
                 reminders = {
@@ -25347,7 +25347,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Caffmo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 324,
                 phaseStarts = { [1] = 0, [2] = 85, [2.5] = 158, [3] = 196 },
                 reminders = {
@@ -25392,7 +25392,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Loke",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 320,
                 phaseStarts = { [1] = 0, [2] = 88, [2.5] = 163, [3] = 201 },
                 reminders = {
@@ -25441,7 +25441,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 328,
                 phaseStarts = { [1] = 0, [2] = 88, [2.5] = 167, [3] = 205 },
                 reminders = {
@@ -25481,7 +25481,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [261] = {
             {
                 name = "Top #1 : Messerknecht",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0, [2] = 80, [2.5] = 156, [3] = 194 },
                 reminders = {
@@ -25554,7 +25554,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Mvw",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 266,
                 phaseStarts = { [1] = 0, [2] = 85, [2.5] = 154, [3] = 193 },
                 reminders = {
@@ -25612,7 +25612,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Lokistar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [2] = 81, [2.5] = 155, [3] = 192 },
                 reminders = {
@@ -25668,7 +25668,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Codyfour",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 319,
                 phaseStarts = { [1] = 0, [2] = 95, [2.5] = 186, [3] = 224 },
                 reminders = {
@@ -25735,7 +25735,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Nekropsy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 254,
                 phaseStarts = { [1] = 0, [2] = 79, [2.5] = 142, [3] = 181 },
                 reminders = {
@@ -25790,7 +25790,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [2] = 85, [2.5] = 156, [3] = 194 },
                 reminders = {
@@ -25827,7 +25827,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [262] = {
             {
                 name = "Top #1 : Rayarc",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 278,
                 phaseStarts = { [1] = 0, [2] = 86, [2.5] = 160, [3] = 199 },
                 reminders = {
@@ -25861,7 +25861,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Donksmom",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0, [2] = 80, [2.5] = 150, [3] = 188 },
                 reminders = {
@@ -25907,7 +25907,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Beefytauren",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 365,
                 phaseStarts = { [1] = 0, [2] = 106, [2.5] = 203, [3] = 240 },
                 reminders = {
@@ -25951,7 +25951,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Beidl",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [2] = 79, [2.5] = 144, [3] = 182 },
                 reminders = {
@@ -25985,7 +25985,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Tjsalce",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 280,
                 phaseStarts = { [1] = 0, [2] = 77, [2.5] = 171, [3] = 210 },
                 reminders = {
@@ -26027,7 +26027,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 297,
                 phaseStarts = { [1] = 0, [2] = 86, [2.5] = 160, [3] = 198 },
                 reminders = {
@@ -26058,7 +26058,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [263] = {
             {
                 name = "Top #1 : Idiotboy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0, [2] = 76, [2.5] = 149, [3] = 186 },
                 reminders = {
@@ -26077,7 +26077,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Kaynoss",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 335,
                 phaseStarts = { [1] = 0, [2] = 94, [2.5] = 173, [3] = 211 },
                 reminders = {
@@ -26100,7 +26100,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Letsrockbaby",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 328,
                 phaseStarts = { [1] = 0, [2] = 101, [2.5] = 177, [3] = 215 },
                 reminders = {
@@ -26121,7 +26121,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Stormspanda",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [2] = 80, [2.5] = 149, [3] = 187 },
                 reminders = {
@@ -26144,7 +26144,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Chiio",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0, [2] = 79, [2.5] = 141, [3] = 179 },
                 reminders = {
@@ -26172,7 +26172,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 308,
                 phaseStarts = { [1] = 0, [2.5] = 159, [3] = 197 },
                 reminders = {
@@ -26192,7 +26192,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [264] = {
             {
                 name = "Top #1 : Gratâ",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0, [2] = 78, [2.5] = 148, [3] = 187 },
                 reminders = {
@@ -26241,7 +26241,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Nargramarn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 342,
                 phaseStarts = { [1] = 0, [2] = 98, [2.5] = 192, [3] = 230 },
                 reminders = {
@@ -26293,7 +26293,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Sethm",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 249,
                 phaseStarts = { [1] = 0, [2] = 76, [2.5] = 134, [3] = 172 },
                 reminders = {
@@ -26324,7 +26324,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Alonehealer",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0, [2] = 80, [2.5] = 149, [3] = 188 },
                 reminders = {
@@ -26366,7 +26366,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Сашатралл",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 282,
                 phaseStarts = { [1] = 0, [2] = 78, [2.5] = 139, [3] = 177 },
                 reminders = {
@@ -26408,7 +26408,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 25)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 336,
                 phaseStarts = { [1] = 0, [2] = 88, [2.5] = 171, [3] = 209 },
                 reminders = {
@@ -26438,7 +26438,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [265] = {
             {
                 name = "Top #1 : Woozyface",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0, [2] = 81, [2.5] = 152, [3] = 190 },
                 reminders = {
@@ -26477,7 +26477,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Varlake",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 248,
                 phaseStarts = { [1] = 0, [2] = 74, [2.5] = 141, [3] = 179 },
                 reminders = {
@@ -26522,7 +26522,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Dornar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 347,
                 phaseStarts = { [1] = 0, [2] = 97, [2.5] = 195, [3] = 234 },
                 reminders = {
@@ -26580,7 +26580,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Espidn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 286,
                 phaseStarts = { [1] = 0, [2] = 90, [2.5] = 158, [3] = 196 },
                 reminders = {
@@ -26620,7 +26620,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Cimexfel",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 248,
                 phaseStarts = { [1] = 0, [2] = 77, [2.5] = 142, [3] = 181 },
                 reminders = {
@@ -26660,7 +26660,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [2] = 86, [2.5] = 155, [3] = 193 },
                 reminders = {
@@ -26695,7 +26695,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [266] = {
             {
                 name = "Top #1 : 豪豬吉列姆",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 345,
                 phaseStarts = { [1] = 0, [2] = 99, [2.5] = 177, [3] = 215 },
                 reminders = {
@@ -26782,7 +26782,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Sarthwl",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 353,
                 phaseStarts = { [1] = 0, [2] = 105, [2.5] = 200, [3] = 239 },
                 reminders = {
@@ -26871,7 +26871,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Yukandax",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 302,
                 phaseStarts = { [1] = 0, [2] = 74, [2.5] = 147, [3] = 185 },
                 reminders = {
@@ -26942,7 +26942,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Azerostar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 457,
                 phaseStarts = { [1] = 0, [2] = 115, [2.5] = 250, [3] = 289 },
                 reminders = {
@@ -27057,7 +27057,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 26)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 344,
                 phaseStarts = { [1] = 0, [2] = 100, [2.5] = 177, [3] = 215 },
                 reminders = {
@@ -27101,7 +27101,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [267] = {
             {
                 name = "Top #1 : Нюдси",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0, [2] = 87, [2.5] = 155, [3] = 193 },
                 reminders = {
@@ -27127,7 +27127,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Akigrim",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0, [2] = 83, [2.5] = 152, [3] = 190 },
                 reminders = {
@@ -27154,7 +27154,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Diivil",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 340,
                 phaseStarts = { [1] = 0, [2] = 100, [2.5] = 194, [3] = 232 },
                 reminders = {
@@ -27194,7 +27194,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : 오나의원영님",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0, [2] = 80, [2.5] = 152, [3] = 190 },
                 reminders = {
@@ -27223,7 +27223,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : 흑마팍이",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 352,
                 phaseStarts = { [1] = 0, [2] = 101, [2.5] = 201, [3] = 238 },
                 reminders = {
@@ -27259,7 +27259,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 27)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 319,
                 phaseStarts = { [1] = 0, [2] = 94, [2.5] = 183, [3] = 221 },
                 reminders = {
@@ -27290,7 +27290,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [268] = {
             {
                 name = "Top #1 : 천신의행운",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 333,
                 phaseStarts = { [1] = 0, [2] = 96, [2.5] = 173, [3] = 211 },
                 reminders = {
@@ -27354,7 +27354,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Kãriná",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 352,
                 phaseStarts = { [1] = 0, [2] = 104, [2.5] = 198, [3] = 235 },
                 reminders = {
@@ -27408,7 +27408,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Tinarii",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 385,
                 phaseStarts = { [1] = 0, [2] = 101, [2.5] = 195, [3] = 233 },
                 reminders = {
@@ -27480,7 +27480,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : 판다리아농부",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 372,
                 phaseStarts = { [1] = 0, [2] = 99, [2.5] = 172, [3] = 210 },
                 reminders = {
@@ -27550,7 +27550,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : 沧流",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 385,
                 phaseStarts = { [1] = 0, [2] = 111, [2.5] = 213, [3] = 252 },
                 reminders = {
@@ -27629,7 +27629,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 353,
                 phaseStarts = { [1] = 0, [2] = 99, [2.5] = 189, [3] = 227 },
                 reminders = {
@@ -27686,7 +27686,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [269] = {
             {
                 name = "Top #2 : Gangam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0, [2] = 93, [2.5] = 163, [3] = 201 },
                 reminders = {
@@ -27726,7 +27726,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Xaehyun",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0, [2] = 88, [2.5] = 162, [3] = 200 },
                 reminders = {
@@ -27773,7 +27773,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Lavendon",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 215,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -27812,7 +27812,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Oakleys",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 315,
                 phaseStarts = { [1] = 0, [2] = 81, [2.5] = 141, [3] = 179 },
                 reminders = {
@@ -27853,7 +27853,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 308,
                 phaseStarts = { [1] = 0, [2] = 91, [2.5] = 164, [3] = 202 },
                 reminders = {
@@ -27891,7 +27891,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [270] = {
             {
                 name = "Top #1 : Daddy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 356,
                 phaseStarts = { [1] = 0, [2] = 87, [2.5] = 154, [3] = 192 },
                 reminders = {
@@ -27945,7 +27945,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Møuntain",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 386,
                 phaseStarts = { [1] = 0, [2] = 104, [2.5] = 204, [3] = 241 },
                 reminders = {
@@ -27997,7 +27997,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : 二熊和吴改花",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 419,
                 phaseStarts = { [1] = 0, [2] = 110, [2.5] = 247, [3] = 286 },
                 reminders = {
@@ -28060,7 +28060,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : 雇佣兵二号",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 370,
                 phaseStarts = { [1] = 0, [2] = 120, [2.5] = 210, [3] = 248 },
                 reminders = {
@@ -28108,7 +28108,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Obeyyourma",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 326,
                 phaseStarts = { [1] = 0, [2] = 98, [2.5] = 189, [3] = 227 },
                 reminders = {
@@ -28150,7 +28150,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 362,
                 phaseStarts = { [1] = 0, [2] = 100, [2.5] = 194, [3] = 232 },
                 reminders = {
@@ -28179,7 +28179,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [577] = {
             {
                 name = "Top #1 : Kryhd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 279,
                 phaseStarts = { [1] = 0, [2] = 81, [2.5] = 147, [3] = 185 },
                 reminders = {
@@ -28257,7 +28257,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Kiimainen",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0, [2] = 80, [2.5] = 150, [3] = 189 },
                 reminders = {
@@ -28332,7 +28332,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Jyt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0, [2] = 80, [2.5] = 141, [3] = 180 },
                 reminders = {
@@ -28402,7 +28402,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : 꿍꼬또",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0, [2] = 85, [2.5] = 158, [3] = 196 },
                 reminders = {
@@ -28474,7 +28474,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Demånpogger",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 83, [2.5] = 152, [3] = 190 },
                 reminders = {
@@ -28551,7 +28551,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 27)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [2] = 87, [2.5] = 161, [3] = 199 },
                 reminders = {
@@ -28602,7 +28602,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [581] = {
             {
                 name = "Top #1 : Bloddh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 350,
                 phaseStarts = { [1] = 0, [2] = 95, [2.5] = 194, [3] = 232 },
                 reminders = {
@@ -28674,7 +28674,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Diedh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 366,
                 phaseStarts = { [1] = 0, [2] = 113, [2.5] = 209, [3] = 247 },
                 reminders = {
@@ -28733,7 +28733,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Deranged",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 345,
                 phaseStarts = { [1] = 0, [2] = 97, [2.5] = 194, [3] = 232 },
                 reminders = {
@@ -28797,7 +28797,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Avade",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 368,
                 phaseStarts = { [1] = 0, [2] = 83, [2.5] = 159, [3] = 197 },
                 reminders = {
@@ -28873,7 +28873,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Xkito",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 333,
                 phaseStarts = { [1] = 0, [2] = 105, [2.5] = 199, [3] = 237 },
                 reminders = {
@@ -28923,7 +28923,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 343,
                 phaseStarts = { [1] = 0, [2] = 96, [2.5] = 182, [3] = 220 },
                 reminders = {
@@ -28963,7 +28963,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [1467] = {
             {
                 name = "Top #1 : Gilgvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 285,
                 phaseStarts = { [1] = 0, [2] = 89, [2.5] = 163, [3] = 201 },
                 reminders = {
@@ -29032,7 +29032,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Mythvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 387,
                 phaseStarts = { [1] = 0, [2] = 120, [2.5] = 220, [3] = 258 },
                 reminders = {
@@ -29126,7 +29126,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Netanyadormu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 321,
                 phaseStarts = { [1] = 0, [2] = 84, [2.5] = 148, [3] = 187 },
                 reminders = {
@@ -29200,7 +29200,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Jorvik",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 297,
                 phaseStarts = { [1] = 0, [2] = 89, [2.5] = 150, [3] = 189 },
                 reminders = {
@@ -29275,7 +29275,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Uwunia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 308,
                 phaseStarts = { [1] = 0, [2] = 82, [2.5] = 151, [3] = 189 },
                 reminders = {
@@ -29355,7 +29355,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0, [2] = 84, [2.5] = 155, [3] = 193 },
                 reminders = {
@@ -29390,7 +29390,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [1468] = {
             {
                 name = "Top #1 : Ralfdieter",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 272,
                 phaseStarts = { [1] = 0, [2] = 77, [2.5] = 142, [3] = 180 },
                 reminders = {
@@ -29451,7 +29451,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : 增的奶不动鸭",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 349,
                 phaseStarts = { [1] = 0, [2] = 101, [2.5] = 192, [3] = 230 },
                 reminders = {
@@ -29509,7 +29509,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : 鸽龙六子",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 394,
                 phaseStarts = { [1] = 0, [2] = 122, [2.5] = 222, [3] = 260 },
                 reminders = {
@@ -29574,7 +29574,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : 恶灵叁龙",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 384,
                 phaseStarts = { [1] = 0, [2] = 121, [2.5] = 218, [3] = 256 },
                 reminders = {
@@ -29630,7 +29630,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Fradug",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 323,
                 phaseStarts = { [1] = 0, [2] = 82, [2.5] = 177, [3] = 215 },
                 reminders = {
@@ -29713,7 +29713,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 364,
                 phaseStarts = { [1] = 0, [2] = 101, [2.5] = 193, [3] = 231 },
                 reminders = {
@@ -29751,7 +29751,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [1473] = {
             {
                 name = "Top #1 : Flairevoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 332,
                 phaseStarts = { [1] = 0, [2] = 86, [2.5] = 160, [3] = 198 },
                 reminders = {
@@ -29781,7 +29781,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : Okayshush",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0, [2] = 91, [2.5] = 166, [3] = 205 },
                 reminders = {
@@ -29816,7 +29816,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : Flodasza",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0, [2] = 64, [2.5] = 133, [3] = 172 },
                 reminders = {
@@ -29843,7 +29843,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Køncha",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 282,
                 phaseStarts = { [1] = 0, [2] = 87, [2.5] = 160, [3] = 197 },
                 reminders = {
@@ -29879,7 +29879,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : Ekacyttap",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 274,
                 phaseStarts = { [1] = 0, [2] = 82, [2.5] = 154, [3] = 193 },
                 reminders = {
@@ -29901,7 +29901,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 286,
                 phaseStarts = { [1] = 0, [2.5] = 156, [3] = 194 },
                 reminders = {
@@ -29926,7 +29926,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
         [1480] = {
             {
                 name = "Top #1 : 안태환",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0, [2] = 67, [2.5] = 158, [3] = 196 },
                 reminders = {
@@ -29978,7 +29978,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #2 : 앙마나비",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0, [2] = 87, [2.5] = 157, [3] = 195 },
                 reminders = {
@@ -30010,7 +30010,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #3 : 아임레드",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 252,
                 phaseStarts = { [1] = 0, [2] = 77, [2.5] = 145, [3] = 183 },
                 reminders = {
@@ -30053,7 +30053,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #4 : Castorice",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 396,
                 phaseStarts = { [1] = 0, [2] = 106, [2.5] = 199, [3] = 238 },
                 reminders = {
@@ -30114,7 +30114,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Top #5 : 도베르만",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 331,
                 phaseStarts = { [1] = 0, [2] = 105, [2.5] = 201, [3] = 239 },
                 reminders = {
@@ -30161,7 +30161,7 @@ EP.WowTimelinePlans[3429] = { -- The Coiled Altar
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0, [2] = 88, [2.5] = 161, [3] = 199 },
                 reminders = {

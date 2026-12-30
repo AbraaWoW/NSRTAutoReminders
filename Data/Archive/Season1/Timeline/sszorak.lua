@@ -1,12 +1,12 @@
 -- Généré par NSRTAutoReminders-build.py — ne pas éditer.
 local ADDON_NAME, EP = ...
-EP.WowTimelinePlans = EP.WowTimelinePlans or {}
-EP.WowTimelinePlans[3420] = { -- Sszorak
+EP.TimelinePlans = EP.TimelinePlans or {}
+EP.TimelinePlans[3420] = { -- Sszorak
     ["Mythic"] = {
         [62] = {
             {
                 name = "Top #1 : Blinkladen",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -39,7 +39,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Yasury",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -77,7 +77,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 萌萌滴香菜",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 355,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -122,7 +122,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 凜冽寒风",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -164,7 +164,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Khaelt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 315,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -203,7 +203,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 315,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -228,7 +228,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [63] = {
             {
                 name = "Top #1 : Ashslash",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -265,7 +265,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : 小鸟游小埋",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -296,7 +296,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Padflash",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 312,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -335,7 +335,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 饿虎扑羊",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 363,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -377,7 +377,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Asthenia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 319,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -426,7 +426,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 359,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -449,7 +449,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [64] = {
             {
                 name = "Top #1 : Choechoi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -482,7 +482,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : 大福崽丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 373,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -528,7 +528,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 丧乱絶杀",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 316,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -571,7 +571,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 部落炮艇火炮",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 328,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -614,7 +614,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : 미소녀",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -654,7 +654,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 327,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -678,7 +678,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [65] = {
             {
                 name = "Top #1 : Mythmaster",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -750,7 +750,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : 트위스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -800,7 +800,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Зандпал",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 372,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -875,7 +875,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 蕉小蛙",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 327,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -952,7 +952,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Kalzopaladin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 368,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1016,7 +1016,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 344,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1046,7 +1046,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [66] = {
             {
                 name = "Top #1 : 분홍파프리카",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 325,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1108,7 +1108,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : 규빈",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 320,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1158,7 +1158,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Theheart",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 357,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1212,7 +1212,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Bus",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1258,7 +1258,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Ninomae",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 327,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1302,7 +1302,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 320,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1332,7 +1332,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [70] = {
             {
                 name = "Top #1 : Tracer",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 317,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1385,7 +1385,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : 최고",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 332,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1447,7 +1447,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Meq",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 352,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1508,7 +1508,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Horizon",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 332,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1572,7 +1572,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Yenvenger",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 347,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1634,7 +1634,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 337,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1666,7 +1666,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [71] = {
             {
                 name = "Top #1 : 불라방",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 299,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1736,7 +1736,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Pházéd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 312,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1821,7 +1821,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Jrbaj",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1897,7 +1897,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Picaresque",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 331,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1967,7 +1967,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : 센블",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2035,7 +2035,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2070,7 +2070,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [72] = {
             {
                 name = "Top #1 : Eroka",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2117,7 +2117,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Ménelia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 330,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2189,7 +2189,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 将王丶将至",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 323,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2265,7 +2265,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Kratos",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 344,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2333,7 +2333,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Rampagebonk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2387,7 +2387,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 330,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2421,7 +2421,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [73] = {
             {
                 name = "Top #1 : 가로박기",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 336,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2505,7 +2505,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Brownpaprika",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 287,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2582,7 +2582,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 규딘",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2661,7 +2661,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 决死",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 375,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2753,7 +2753,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Akrusw",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 332,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2836,7 +2836,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 340,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2872,7 +2872,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [102] = {
             {
                 name = "Top #1 : Hawked",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2925,7 +2925,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Memoryforest",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2970,7 +2970,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Porlix",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3019,7 +3019,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Lonelylunar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3064,7 +3064,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : 힘으동생",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 316,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3122,7 +3122,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3152,7 +3152,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [103] = {
             {
                 name = "Top #1 : Aleasamna",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 337,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3218,7 +3218,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Demonkingsam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 285,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3278,7 +3278,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 참치는웃음을참치",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 316,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3331,7 +3331,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 行运豹子",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 333,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3381,7 +3381,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Ibitekids",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 352,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3441,7 +3441,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 342,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3475,7 +3475,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [104] = {
             {
                 name = "Top #1 : Vegevi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3549,7 +3549,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : 大玥玥",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3603,7 +3603,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Vismarck",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 315,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3665,7 +3665,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 주황양배추",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 333,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3755,7 +3755,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Jumbobear",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3819,7 +3819,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 324,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3856,7 +3856,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [105] = {
             {
                 name = "Top #1 : 夏冷灬秋殇",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 340,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3901,7 +3901,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Neton",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3934,7 +3934,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 우리동네힐러대장",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 331,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3977,7 +3977,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Rappdruid",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 329,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4010,7 +4010,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Ninjaristic",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 312,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4052,7 +4052,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 347,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4072,7 +4072,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [250] = {
             {
                 name = "Top #1 : 천사혜오니",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 286,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4121,7 +4121,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Tankydk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 334,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4178,7 +4178,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 艾莲丶乔",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 327,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4235,7 +4235,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Yeedora",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4289,7 +4289,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Tzjjzt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 391,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4356,7 +4356,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 320,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4384,7 +4384,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [251] = {
             {
                 name = "Top #1 : 쿠와아아앙",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 286,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4440,7 +4440,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Essnah",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4496,7 +4496,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 艾卢死骑",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 323,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4547,7 +4547,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 올리브유",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 351,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4612,7 +4612,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : 비글미",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4671,7 +4671,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4712,7 +4712,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [252] = {
             {
                 name = "Top #1 : 태연잉",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 344,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4765,7 +4765,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : 부정은장식",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 313,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4812,7 +4812,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 紅袖添香灬",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4859,7 +4859,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Zzdk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 319,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4913,7 +4913,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : 미구현",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 336,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4960,7 +4960,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 317,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4988,7 +4988,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [253] = {
             {
                 name = "Top #1 : Bngo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5028,7 +5028,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Блессито",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 330,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5060,7 +5060,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Stilldre",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 363,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5106,7 +5106,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Johnwicks",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5143,7 +5143,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : 一直很安静丨",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 323,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5185,7 +5185,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5207,7 +5207,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [254] = {
             {
                 name = "Top #1 : Beastsong",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 313,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5264,7 +5264,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Merelyenda",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5320,7 +5320,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 파개왕태우스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 299,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5381,7 +5381,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Ginomvp",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 285,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5437,7 +5437,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Traviexx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 320,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5498,7 +5498,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 302,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5528,7 +5528,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [255] = {
             {
                 name = "Top #1 : Imnotanorc",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 326,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5575,7 +5575,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Domestic",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 314,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5621,7 +5621,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Planckhunt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 351,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5678,7 +5678,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 白砂糖戰士",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 326,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5730,7 +5730,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Odyhunt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5770,7 +5770,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 350,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5801,7 +5801,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [256] = {
             {
                 name = "Top #1 : Looqp",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5864,7 +5864,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : 여우신선",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5934,7 +5934,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Fadda",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 355,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5996,7 +5996,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Xephiroze",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 339,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6048,7 +6048,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Wennixp",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 376,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6130,7 +6130,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 333,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6154,7 +6154,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [257] = {
             {
                 name = "Top #1 : Tobii",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 342,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6184,7 +6184,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : 一可樂一",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 335,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6210,7 +6210,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Dalladalla",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 331,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6229,7 +6229,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 兀芯枂",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 346,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6269,7 +6269,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : 我也射手座",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 344,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6299,7 +6299,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 339,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6320,7 +6320,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [258] = {
             {
                 name = "Top #1 : 박근수",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 325,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6354,7 +6354,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Slicecrisps",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 285,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6400,7 +6400,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Grendini",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6437,7 +6437,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 於素秋",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 302,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6462,7 +6462,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : 비땡수",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 299,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6498,7 +6498,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6518,7 +6518,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [259] = {
             {
                 name = "Top #1 : Lajena",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6560,7 +6560,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : 晚桐",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 374,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6624,7 +6624,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Essnak",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 324,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6678,7 +6678,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 抠脚贼",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 325,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6735,7 +6735,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Rasengone",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 331,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6783,7 +6783,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 330,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6814,7 +6814,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [260] = {
             {
                 name = "Top #1 : 边缘之锋",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 340,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6880,7 +6880,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Ristarte",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 377,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6958,7 +6958,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Decapre",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 370,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7018,7 +7018,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Tomelvis",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 316,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7087,7 +7087,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Dentge",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 358,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7152,7 +7152,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 360,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7182,7 +7182,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [261] = {
             {
                 name = "Top #1 : Esra",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7257,7 +7257,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Lassitude",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 302,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7352,7 +7352,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Parse",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 326,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7431,7 +7431,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Treezr",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 353,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7518,7 +7518,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : 독껌",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7590,7 +7590,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 315,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7625,7 +7625,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [262] = {
             {
                 name = "Top #1 : Gfoo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 379,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7677,7 +7677,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : 污橙萨",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7725,7 +7725,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Mandur",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7776,7 +7776,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 立秋的鸣蝉",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 299,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7820,7 +7820,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Inmyblue",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 317,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7869,7 +7869,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 322,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7893,7 +7893,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [263] = {
             {
                 name = "Top #1 : Zorthar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7917,7 +7917,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Totemtickler",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 341,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7955,7 +7955,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Drstpeterson",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 381,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7993,7 +7993,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 호박머가리",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8016,7 +8016,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Boags",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8048,7 +8048,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 339,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8070,7 +8070,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [264] = {
             {
                 name = "Top #1 : Мрачныйхил",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 364,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8129,7 +8129,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Deideideidei",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 375,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8188,7 +8188,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Uwucas",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 387,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8257,7 +8257,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Meowtide",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 282,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8302,7 +8302,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Wennix",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 326,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8361,7 +8361,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 342,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8389,7 +8389,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [265] = {
             {
                 name = "Top #1 : Shaklock",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8443,7 +8443,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : 갓종기",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8509,7 +8509,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Rngrlock",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8577,7 +8577,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Wärløck",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8634,7 +8634,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : 肉情腥羊术",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8688,7 +8688,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 324,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8719,7 +8719,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [266] = {
             {
                 name = "Top #1 : 일산구흑마법사",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 325,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8805,7 +8805,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Kellso",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 338,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8897,7 +8897,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Darkenedlife",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8981,7 +8981,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 埃索达尔",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 308,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9068,7 +9068,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Dealcut",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9156,7 +9156,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 315,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9190,7 +9190,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [267] = {
             {
                 name = "Top #1 : Diivil",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9232,7 +9232,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Jubeto",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9276,7 +9276,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 肉情腥羊术",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 323,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9316,7 +9316,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Kellslocks",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 312,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9371,7 +9371,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Makhaiwl",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9413,7 +9413,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 323,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9449,7 +9449,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [268] = {
             {
                 name = "Top #1 : 판다리아농부",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 313,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9515,7 +9515,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Öknasix",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 362,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9583,7 +9583,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 勒凯特威斯",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 372,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9637,7 +9637,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Wakandariana",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 374,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9706,7 +9706,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Fortyhands",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 361,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9768,7 +9768,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 349,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9803,7 +9803,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [269] = {
             {
                 name = "Top #1 : 푸운",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9853,7 +9853,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Aidan",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 326,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9903,7 +9903,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 완투빤찌",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9953,7 +9953,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Gerlox",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 315,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10007,7 +10007,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Raschedmonk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10058,7 +10058,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 313,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10097,7 +10097,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [270] = {
             {
                 name = "Top #1 : 二熊和吴改花",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 343,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10160,7 +10160,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Poipoipio",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 359,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10209,7 +10209,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Midani",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 376,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10266,7 +10266,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Wide",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 342,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10321,7 +10321,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Seeneenee",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 338,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10378,7 +10378,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 354,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10407,7 +10407,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [577] = {
             {
                 name = "Top #1 : Raúul",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 285,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10484,7 +10484,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : 징정",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10557,7 +10557,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Bobybigplays",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10632,7 +10632,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Bevv",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 337,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10719,7 +10719,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Grape",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10799,7 +10799,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10833,7 +10833,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [581] = {
             {
                 name = "Top #1 : Avade",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10896,7 +10896,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Yodadhz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10936,7 +10936,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Xkito",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10988,7 +10988,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 호의",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11037,7 +11037,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Barrikayd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 389,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11110,7 +11110,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 334,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11144,7 +11144,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [1467] = {
             {
                 name = "Top #1 : Blueprínt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11175,7 +11175,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Fistlad",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11216,7 +11216,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 星火龙",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11250,7 +11250,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Mythvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 321,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11288,7 +11288,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : 某某人乀",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 373,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11383,7 +11383,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 318,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11411,7 +11411,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [1468] = {
             {
                 name = "Top #1 : 大招群里群里",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 414,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11484,7 +11484,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : 赤鬼伯伯",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 333,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11543,7 +11543,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Ellipsism",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11615,7 +11615,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 魔法少女小圆",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 404,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11695,7 +11695,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : 轰鸣月",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 358,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11763,7 +11763,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 351,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11795,7 +11795,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [1473] = {
             {
                 name = "Top #1 : 고향김치만두",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11828,7 +11828,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Dajo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11851,7 +11851,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 용술학",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11886,7 +11886,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Robsne",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 323,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11923,7 +11923,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Cherrybad",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11982,7 +11982,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 302,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12009,7 +12009,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [1480] = {
             {
                 name = "Top #1 : 아임레드",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 325,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12056,7 +12056,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : 风恋月光",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12098,7 +12098,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 可爱鸭鸭",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12142,7 +12142,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 몸땡이",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 324,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12192,7 +12192,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Influka",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 353,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12248,7 +12248,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 319,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12271,7 +12271,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [62] = {
             {
                 name = "Top #1 : 법사은상",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12297,7 +12297,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : 비법이만만해",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12321,7 +12321,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Deniro",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 193,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12349,7 +12349,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Aparecium",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12379,7 +12379,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Ashely",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 221,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12406,7 +12406,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 212,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12430,7 +12430,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [63] = {
             {
                 name = "Top #1 : Hrslkks",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12455,7 +12455,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Chillbrô",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12488,7 +12488,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Nightgloom",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12511,7 +12511,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Placement",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 195,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12540,7 +12540,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Nkob",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 314,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12579,7 +12579,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 229,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12600,7 +12600,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [64] = {
             {
                 name = "Top #1 : Crissea",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 195,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12626,7 +12626,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Richasw",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12652,7 +12652,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Teisen",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12694,7 +12694,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Arrchazarr",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 171,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12724,7 +12724,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Kinaren",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 200,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12750,7 +12750,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 219,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12771,7 +12771,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [65] = {
             {
                 name = "Top #1 : Silliee",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 185,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12809,7 +12809,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Misakura",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12857,7 +12857,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Haruhito",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 257,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12909,7 +12909,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Seet",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 234,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12962,7 +12962,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Sabimpala",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 194,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13004,7 +13004,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 231,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13028,7 +13028,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [66] = {
             {
                 name = "Top #1 : Tatteredpall",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 192,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13055,7 +13055,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Phonchad",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 196,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13088,7 +13088,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Tubble",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13127,7 +13127,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Menribka",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 332,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13167,7 +13167,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Bus",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 269,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13204,7 +13204,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13229,7 +13229,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [70] = {
             {
                 name = "Top #1 : Andrestus",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13277,7 +13277,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Vikk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 205,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13317,7 +13317,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Judgeykev",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 203,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13349,7 +13349,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Tracer",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 241,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13392,7 +13392,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Jiajin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 232,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13428,7 +13428,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13454,7 +13454,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [71] = {
             {
                 name = "Top #1 : Gigakel",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 200,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13490,7 +13490,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Dreass",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 166,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13533,7 +13533,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 엠통",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13573,7 +13573,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Silccu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 209,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13614,7 +13614,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Ragequits",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13658,7 +13658,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13683,7 +13683,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [72] = {
             {
                 name = "Top #2 : 소드아트온라인",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 182,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13717,7 +13717,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Kratos",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13766,7 +13766,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Eroka",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 192,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13810,7 +13810,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Saltebacon",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 209,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13860,7 +13860,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 209,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13885,7 +13885,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [73] = {
             {
                 name = "Top #1 : Xyrdam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13929,7 +13929,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Hoori",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13967,7 +13967,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Warrinym",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14015,7 +14015,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Kotago",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 188,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14053,7 +14053,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Gingsgar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 241,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14100,7 +14100,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 216,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14129,7 +14129,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [102] = {
             {
                 name = "Top #1 : Nokomanida",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 185,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14160,7 +14160,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Нехилятут",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 171,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14186,7 +14186,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Tapethree",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 260,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14224,7 +14224,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 밝은새벽",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 270,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14272,7 +14272,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Junkheadx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 198,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14301,7 +14301,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 195,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14329,7 +14329,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [103] = {
             {
                 name = "Top #1 : Bushicat",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 177,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14366,7 +14366,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Scaricat",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 171,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14405,7 +14405,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Cantrelle",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14449,7 +14449,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Ibitekids",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 236,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14485,7 +14485,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : 호덕맨",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 227,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14524,7 +14524,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 217,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14548,7 +14548,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [104] = {
             {
                 name = "Top #1 : 흑우군",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14599,7 +14599,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Vanela",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 193,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14651,7 +14651,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Kelebrindal",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 200,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14695,7 +14695,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Ahrilia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 199,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14746,7 +14746,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Tankierzdru",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14810,7 +14810,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14844,7 +14844,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [105] = {
             {
                 name = "Top #1 : Wakhanalia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 330,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14879,7 +14879,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Tormd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14904,7 +14904,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Lightblooms",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 255,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14935,7 +14935,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Neton",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 194,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14961,7 +14961,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : 여우소집",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 261,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14982,7 +14982,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 253,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15000,7 +15000,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [250] = {
             {
                 name = "Top #1 : Woahh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15032,7 +15032,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Checkoliandk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15078,7 +15078,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Troyy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 240,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15110,7 +15110,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Elapse",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15158,7 +15158,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Giffelknäckt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 176,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15185,7 +15185,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15209,7 +15209,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [251] = {
             {
                 name = "Top #1 : Festerbloom",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 209,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15250,7 +15250,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : 최졍우",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 224,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15291,7 +15291,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Thänatosx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15335,7 +15335,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Ttavo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 227,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15371,7 +15371,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Paddecay",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 187,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15412,7 +15412,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15448,7 +15448,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [252] = {
             {
                 name = "Top #1 : Ксетр",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15478,7 +15478,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Prplgiant",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 216,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15511,7 +15511,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 김한영",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15546,7 +15546,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Timehunter",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 234,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15582,7 +15582,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Alistra",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 215,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15619,7 +15619,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 212,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15646,7 +15646,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [253] = {
             {
                 name = "Top #1 : 히야냥",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 219,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15671,7 +15671,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Trapsohn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 200,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15694,7 +15694,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Tributroll",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 206,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15712,7 +15712,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Zilsar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 197,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15737,7 +15737,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Toshihunt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 176,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15754,7 +15754,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 212,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15771,7 +15771,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [254] = {
             {
                 name = "Top #1 : Azortharion",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 209,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15808,7 +15808,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : 부평헌팅왕",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15858,7 +15858,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Rozenalynx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 272,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15903,7 +15903,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 태우스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 254,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15951,7 +15951,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : 파개왕태우스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 323,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16011,7 +16011,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16034,7 +16034,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [255] = {
             {
                 name = "Top #1 : Tozbek",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 171,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16066,7 +16066,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Thyminde",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16105,7 +16105,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Noyie",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 254,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16143,7 +16143,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Хикази",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 205,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16178,7 +16178,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Broyar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 201,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16209,7 +16209,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16236,7 +16236,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [256] = {
             {
                 name = "Top #1 : Phiso",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 250,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16283,7 +16283,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Brownpriest",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 214,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16316,7 +16316,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Lavènt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 231,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16366,7 +16366,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Xephiroze",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 212,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16398,7 +16398,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Sunnypp",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 189,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16433,7 +16433,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 229,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16455,7 +16455,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [257] = {
             {
                 name = "Top #1 : Mïndî",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 217,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16477,7 +16477,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Kyrnae",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 227,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16498,7 +16498,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Kupító",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 220,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16522,7 +16522,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Drtowati",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 198,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16549,7 +16549,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : 트이스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 219,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16565,7 +16565,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 214,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16584,7 +16584,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [258] = {
             {
                 name = "Top #1 : Pandesall",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 175,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16613,7 +16613,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : 봉발",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 202,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16629,7 +16629,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Salmer",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 269,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16656,7 +16656,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Indigoth",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16677,7 +16677,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Ristarte",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16702,7 +16702,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16725,7 +16725,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [259] = {
             {
                 name = "Top #1 : Sap",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 270,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16761,7 +16761,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : 소매치기",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16796,7 +16796,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Shadir",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 201,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16823,7 +16823,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Zeilyn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 212,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16852,7 +16852,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Jawattdenn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 206,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16884,7 +16884,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16910,7 +16910,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [260] = {
             {
                 name = "Top #1 : Vapor",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 197,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16942,7 +16942,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Tomelvis",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 209,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16984,7 +16984,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 중국산단무지",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 195,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17014,7 +17014,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 云梦默",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 216,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17058,7 +17058,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Caffmo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17098,7 +17098,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 214,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17123,7 +17123,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [261] = {
             {
                 name = "Top #2 : Chain",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17179,7 +17179,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 厚多士",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 227,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17229,7 +17229,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 謎団丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 228,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17279,7 +17279,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Treezy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 230,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17328,7 +17328,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 219,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17357,7 +17357,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [262] = {
             {
                 name = "Top #1 : Kaellach",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17398,7 +17398,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Beidl",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 187,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17424,7 +17424,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Letalgenital",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 178,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17450,7 +17450,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Scruffs",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 191,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17483,7 +17483,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Sheitanaxo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17512,7 +17512,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17535,7 +17535,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [263] = {
             {
                 name = "Top #1 : Langni",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 174,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17553,7 +17553,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Burstempest",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 418,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17574,7 +17574,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 바지칼락국수",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17591,7 +17591,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 주주동물원",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 272,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17611,7 +17611,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Blueschism",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17629,7 +17629,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17644,7 +17644,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [264] = {
             {
                 name = "Top #1 : Waldmöwe",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17682,7 +17682,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Nargramarn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 321,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17728,7 +17728,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Spânul",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 250,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17774,7 +17774,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Nàrko",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 246,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17810,7 +17810,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Gøt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 189,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17845,7 +17845,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 225,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17870,7 +17870,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [265] = {
             {
                 name = "Top #1 : 닭느님",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17906,7 +17906,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Furquana",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 171,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17940,7 +17940,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Makhaiwl",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 206,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17979,7 +17979,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Edolion",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 216,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18017,7 +18017,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : 土豆小狗",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 203,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18050,7 +18050,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 202,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18072,7 +18072,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [266] = {
             {
                 name = "Top #1 : 트롤여캐성기사",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 266,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18137,7 +18137,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Redsama",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 178,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18184,7 +18184,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Декрусх",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18244,7 +18244,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 皇轩",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 215,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18302,7 +18302,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Katori",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18366,7 +18366,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18395,7 +18395,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [267] = {
             {
                 name = "Top #1 : Bloise",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 203,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18420,7 +18420,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Akigrim",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 199,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18445,7 +18445,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Mørkhuda",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18477,7 +18477,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Bluefoxwitch",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 282,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18515,7 +18515,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : 오나의윈터님",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 203,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18536,7 +18536,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 229,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18561,7 +18561,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [268] = {
             {
                 name = "Top #1 : Gwfm",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18607,7 +18607,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : 에스텔브라이트",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18658,7 +18658,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 천신의행운",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 236,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18703,7 +18703,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Ghomykoochak",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 356,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18755,7 +18755,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Kãriná",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18802,7 +18802,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 236,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18830,7 +18830,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [269] = {
             {
                 name = "Top #1 : Xiaobaoo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 198,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18863,7 +18863,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Gangam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 231,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18902,7 +18902,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 대한",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 234,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18949,7 +18949,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 翻滚的熊猫人",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 244,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18987,7 +18987,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Rykouu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 205,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19024,7 +19024,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19055,7 +19055,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [270] = {
             {
                 name = "Top #1 : Rolypolie",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19107,7 +19107,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Grape",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19146,7 +19146,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Daddy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 246,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19189,7 +19189,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Ferrarienzo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 246,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19227,7 +19227,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : 二熊和吴改花",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19277,7 +19277,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19302,7 +19302,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [577] = {
             {
                 name = "Top #1 : Jenevieve",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 200,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19356,7 +19356,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Stazdh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 179,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19405,7 +19405,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Formes",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 188,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19459,7 +19459,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Gorkysvk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19518,7 +19518,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Tsuyuki",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 272,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19586,7 +19586,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19618,7 +19618,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [581] = {
             {
                 name = "Top #1 : Bloddh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 254,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19664,7 +19664,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Avade",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 224,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19712,7 +19712,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Jennynorman",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19756,7 +19756,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Deranged",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 227,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19803,7 +19803,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Alphacrush",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 205,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19840,7 +19840,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 226,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19865,7 +19865,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [1467] = {
             {
                 name = "Top #1 : 보소밍",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 212,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19916,7 +19916,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Gilgvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19973,7 +19973,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Blueprínt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19999,7 +19999,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Brandodragon",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20049,7 +20049,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Wnipeg",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20102,7 +20102,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 212,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20126,7 +20126,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [1468] = {
             {
                 name = "Top #1 : Fradug",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20186,7 +20186,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Ralfdieter",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 182,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20226,7 +20226,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : Dragonlyduck",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 206,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20270,7 +20270,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : 奶不到就放生",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20325,7 +20325,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Decameron",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 237,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20385,7 +20385,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 234,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20416,7 +20416,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [1473] = {
             {
                 name = "Top #1 : 고향김치만두",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 191,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20439,7 +20439,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Wõofy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 188,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20458,7 +20458,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 펄갸",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 200,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20479,7 +20479,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Fortitude",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 181,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20498,7 +20498,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Rebelhion",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 178,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20516,7 +20516,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 198,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20537,7 +20537,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
         [1480] = {
             {
                 name = "Top #1 : 앙마나비",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 217,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20564,7 +20564,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #2 : Hews",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 193,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20595,7 +20595,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #3 : 天气预报丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 221,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20630,7 +20630,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #4 : Dray",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20665,7 +20665,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Top #5 : Comixdh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 391,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20730,7 +20730,7 @@ EP.WowTimelinePlans[3420] = { -- Sszorak
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 215,
                 phaseStarts = { [1] = 0 },
                 reminders = {

@@ -1,12 +1,12 @@
 -- Généré par NSRTAutoReminders-build.py — ne pas éditer.
 local ADDON_NAME, EP = ...
-EP.WowTimelinePlans = EP.WowTimelinePlans or {}
-EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
+EP.TimelinePlans = EP.TimelinePlans or {}
+EP.TimelinePlans[3379] = { -- Nymrissa Wavecaller
     ["Mythic"] = {
         [62] = {
             {
                 name = "Top #1 : 夏夜椿湫",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 413,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -61,7 +61,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 狂忙之法丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 367,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -100,7 +100,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 追光的火柴",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 331,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -141,7 +141,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 英伟达丨",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 410,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -182,7 +182,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 绫小路清隆",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 391,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -236,7 +236,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 367,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -273,7 +273,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [63] = {
             {
                 name = "Top #1 : Padflash",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -312,7 +312,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Eliöt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 319,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -354,7 +354,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Ashslash",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 272,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -393,7 +393,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Ajmd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -428,7 +428,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 小鸟游小埋",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -462,7 +462,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 359,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -491,7 +491,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [64] = {
             {
                 name = "Top #1 : 大福崽丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 394,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -542,7 +542,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 居仔",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 385,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -574,7 +574,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Choechoi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 356,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -630,7 +630,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 饿德",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 401,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -695,7 +695,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Zhenglanxin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 402,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -749,7 +749,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 380,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -776,7 +776,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [65] = {
             {
                 name = "Top #1 : 佳小骑",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 320,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -824,7 +824,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Толяхирург",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 340,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -892,7 +892,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Fayelia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 395,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -978,7 +978,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Jennie",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 441,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1062,7 +1062,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Kirbslav",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1122,7 +1122,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 404,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1159,7 +1159,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [66] = {
             {
                 name = "Top #1 : 토키타오마",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1198,7 +1198,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Aloveon",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 341,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1247,7 +1247,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 분홍파프리카",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 256,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1292,7 +1292,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Phonchad",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 387,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1361,7 +1361,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 핑크파프리카",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 266,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1404,7 +1404,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 320,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1446,7 +1446,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [70] = {
             {
                 name = "Top #1 : Lfegirls",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 282,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1495,7 +1495,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Xatihr",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 297,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1550,7 +1550,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 최고",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1601,7 +1601,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Bolas",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 272,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1643,7 +1643,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Zygores",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 286,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1689,7 +1689,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 319,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1740,7 +1740,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [71] = {
             {
                 name = "Top #2 : Chuprage",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 323,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1805,7 +1805,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Shobiwar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1858,7 +1858,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Zitee",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1931,7 +1931,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Sotaxwar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1979,7 +1979,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 282,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2017,7 +2017,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [72] = {
             {
                 name = "Top #1 : Eroka",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 272,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2070,7 +2070,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Critcake",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 299,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2125,7 +2125,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Mellerup",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 324,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2199,7 +2199,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Шейлиисама",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 423,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2283,7 +2283,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 소드아트온라인",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 324,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2351,7 +2351,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 363,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2387,7 +2387,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [73] = {
             {
                 name = "Top #1 : 규딘",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2479,7 +2479,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Липонниха",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2566,7 +2566,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Brownpaprika",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 269,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2662,7 +2662,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 완비탄",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 326,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2755,7 +2755,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 秩序始源",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 382,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2842,7 +2842,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 321,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2886,7 +2886,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [102] = {
             {
                 name = "Top #1 : Porlix",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 308,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2941,7 +2941,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Banjidruid",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2983,7 +2983,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Scalyskin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 266,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3028,7 +3028,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Spakle",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 303,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3080,7 +3080,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Clecia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3124,7 +3124,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3156,7 +3156,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [103] = {
             {
                 name = "Top #1 : Strubbeli",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3204,7 +3204,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Twistingcat",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 338,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3268,7 +3268,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Ina",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 312,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3318,7 +3318,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Rior",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 331,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3385,7 +3385,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 참치는웃음을참치",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3436,7 +3436,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 314,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3472,7 +3472,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [104] = {
             {
                 name = "Top #1 : Vegevi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 272,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3547,7 +3547,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Papamoony",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 266,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3617,7 +3617,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 오렌지파프리카",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3692,7 +3692,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Vismarck",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3755,7 +3755,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Thwash",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3836,7 +3836,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3891,7 +3891,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [105] = {
             {
                 name = "Top #1 : Penguindruid",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 217,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3912,7 +3912,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Kermix",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 297,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3936,7 +3936,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Мохнатаярора",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 435,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3981,7 +3981,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Rappdruid",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 251,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4007,7 +4007,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Depresstor",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4048,7 +4048,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 335,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4076,7 +4076,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [250] = {
             {
                 name = "Top #1 : Fallenme",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 321,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4133,7 +4133,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Hïna",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 351,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4179,7 +4179,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Фэксорка",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 325,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4229,7 +4229,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 艾莲丶乔",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 384,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4303,7 +4303,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Topopapa",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 417,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4376,7 +4376,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 333,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4417,7 +4417,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [251] = {
             {
                 name = "Top #1 : 태연이",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4473,7 +4473,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 沼蟹是天赋",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 378,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4545,7 +4545,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 태연쓰",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4601,7 +4601,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 태연이잉",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 266,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4648,7 +4648,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Asxa",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 279,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4709,7 +4709,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 327,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4765,7 +4765,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [252] = {
             {
                 name = "Top #1 : Darkhallow",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 399,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4860,7 +4860,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Kròów",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4899,7 +4899,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Santaklaus",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 404,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4968,7 +4968,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Moolzz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 373,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5021,7 +5021,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Blahbang",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5065,7 +5065,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 326,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5113,7 +5113,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [253] = {
             {
                 name = "Top #1 : 曲意风华",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 405,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5159,7 +5159,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 段小野",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 446,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5204,7 +5204,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 卡蜜拉",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 367,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5238,7 +5238,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 月如风",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 316,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5281,7 +5281,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 白屿",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 424,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5324,7 +5324,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 390,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5350,7 +5350,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [254] = {
             {
                 name = "Top #1 : 파개왕태우스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5405,7 +5405,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 陈年风褛",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 279,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5454,7 +5454,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Drunkshot",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 266,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5509,7 +5509,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Stilldre",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5560,7 +5560,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Beefpatty",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 285,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5609,7 +5609,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5647,7 +5647,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [255] = {
             {
                 name = "Top #1 : Izze",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 335,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5701,7 +5701,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Odyhunt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5752,7 +5752,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Edmundson",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 396,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5809,7 +5809,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Beastball",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 319,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5856,7 +5856,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Alexxar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 336,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5918,7 +5918,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 378,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5966,7 +5966,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [256] = {
             {
                 name = "Top #1 : Wewy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 391,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6018,7 +6018,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Relude",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6066,7 +6066,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Althyk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 389,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6121,7 +6121,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Dakatà",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 336,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6197,7 +6197,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Shirokoo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 433,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6275,7 +6275,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 334,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6301,7 +6301,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [257] = {
             {
                 name = "Top #1 : 来生",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 447,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6358,7 +6358,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Дащка",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 340,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6396,7 +6396,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Agnès",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 391,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6429,7 +6429,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Sqûall",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 432,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6458,7 +6458,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 小心坏人",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 297,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6484,7 +6484,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 389,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6510,7 +6510,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [258] = {
             {
                 name = "Top #1 : Burritok",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 297,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6551,7 +6551,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Rea",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6600,7 +6600,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Yanagi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 392,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6663,7 +6663,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 最終受種狂魔",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6699,7 +6699,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Malvenea",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 403,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6766,7 +6766,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 313,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6802,7 +6802,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [259] = {
             {
                 name = "Top #1 : Arraskian",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 264,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6835,7 +6835,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Jimkarry",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 299,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6880,7 +6880,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 혼절",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6917,7 +6917,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 抠脚贼",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6960,7 +6960,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 귀천마객",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 337,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6988,7 +6988,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7022,7 +7022,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [260] = {
             {
                 name = "Top #1 : Scoreboard",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 388,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7099,7 +7099,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Bluurg",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 350,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7153,7 +7153,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 행복포포얌",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 333,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7207,7 +7207,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Kameloz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 327,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7269,7 +7269,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Amayrah",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 331,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7320,7 +7320,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 363,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7348,7 +7348,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [261] = {
             {
                 name = "Top #1 : Messerknecht",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 312,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7439,7 +7439,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Spacee",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 231,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7503,7 +7503,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 氵有苏可卿",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 399,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7600,7 +7600,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 眯丶眯眼",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 393,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7705,7 +7705,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Alwayslucky",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 313,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7790,7 +7790,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 316,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7823,7 +7823,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [262] = {
             {
                 name = "Top #1 : 小龙龙堡",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 413,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7885,7 +7885,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 苦昼短丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 390,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7939,7 +7939,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Gfoo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 327,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7980,7 +7980,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Skamion",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 319,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8027,7 +8027,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Tunaken",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8070,7 +8070,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 384,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8105,7 +8105,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [263] = {
             {
                 name = "Top #1 : Totemtickler",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8132,7 +8132,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Langni",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8166,7 +8166,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Whorcrocs",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 348,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8216,7 +8216,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Hungnuts",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8251,7 +8251,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Toorup",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 315,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8280,7 +8280,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 327,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8308,7 +8308,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [264] = {
             {
                 name = "Top #1 : Meowtide",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 396,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8376,7 +8376,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 珂雪灬",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 320,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8420,7 +8420,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Girthshield",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 327,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8473,7 +8473,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Chezza",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 440,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8541,7 +8541,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 仙丹",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8582,7 +8582,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 342,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8616,7 +8616,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [265] = {
             {
                 name = "Top #1 : Simplosion",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 330,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8664,7 +8664,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Gisx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8714,7 +8714,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 일산구흑마법사",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 256,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8767,7 +8767,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 十言丶一妄",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 366,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8821,7 +8821,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 죽음의강력공걱맨",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 356,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8887,7 +8887,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 369,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8917,7 +8917,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [266] = {
             {
                 name = "Top #1 : 銀色飛行船",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 330,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9013,7 +9013,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Paithy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9096,7 +9096,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Tapoison",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9181,7 +9181,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Kellso",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9260,7 +9260,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 球道长的呱",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9342,7 +9342,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 287,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9386,7 +9386,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [267] = {
             {
                 name = "Top #1 : Falkeron",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 312,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9451,7 +9451,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 흑마쏘스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9507,7 +9507,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Diivil",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 264,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9552,7 +9552,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Jubeto",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9610,7 +9610,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Sitomey",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 410,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9675,7 +9675,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 345,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9726,7 +9726,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [268] = {
             {
                 name = "Top #1 : Miraclewave",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9777,7 +9777,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 小太阳尬住了",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 384,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9840,7 +9840,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Philouumonk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9897,7 +9897,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Yohamon",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9966,7 +9966,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 妈责法磕儿",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 319,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10047,7 +10047,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 324,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10090,7 +10090,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [269] = {
             {
                 name = "Top #1 : Monczkes",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10146,7 +10146,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Meevspin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10192,7 +10192,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Varis",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 332,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10249,7 +10249,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Medwarfsmorc",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 320,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10302,7 +10302,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 气凌彭泽",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 308,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10358,7 +10358,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10398,7 +10398,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [270] = {
             {
                 name = "Top #1 : Daddy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 445,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10460,7 +10460,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Grape",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 452,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10536,7 +10536,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 墨小风丨武僧",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 345,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10587,7 +10587,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Arwenia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 323,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10640,7 +10640,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 汼頭人",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 303,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10683,7 +10683,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 382,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10709,7 +10709,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [577] = {
             {
                 name = "Top #1 : Akchung",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10788,7 +10788,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Hawwkdh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 266,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10862,7 +10862,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Dzokdh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10949,7 +10949,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Yòshidh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 280,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11028,7 +11028,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Neymartwo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 319,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11115,7 +11115,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11159,7 +11159,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [581] = {
             {
                 name = "Top #2 : Avade",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 279,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11214,7 +11214,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Toxiccønt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11260,7 +11260,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Табакошка",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 319,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11309,7 +11309,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 보라파프리카",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11365,7 +11365,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 318,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11392,7 +11392,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [1467] = {
             {
                 name = "Top #1 : 飞行雪绒肆",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 327,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11465,7 +11465,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Bombardmad",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 391,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11580,7 +11580,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Mythvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11662,7 +11662,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Dethrakdva",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11746,7 +11746,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 恩护小龙六",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 394,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11838,7 +11838,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 322,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11867,7 +11867,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [1468] = {
             {
                 name = "Top #1 : Ellipsism",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 330,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11936,7 +11936,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Decameron",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 425,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12020,7 +12020,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Santamina",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 354,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12089,7 +12089,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Mikao",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 260,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12137,7 +12137,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 奶不到就放生",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 382,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12218,7 +12218,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 373,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12259,7 +12259,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [1473] = {
             {
                 name = "Top #1 : Robsne",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 228,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12286,7 +12286,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 영능턴종영능",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12318,7 +12318,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 최황폐용딜",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 266,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12350,7 +12350,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 고향김치만두",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 279,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12379,7 +12379,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Juravoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 259,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12405,7 +12405,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 274,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12434,7 +12434,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [1480] = {
             {
                 name = "Top #1 : Domidomdom",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 440,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12477,7 +12477,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Vynnar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12513,7 +12513,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Fatedh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12570,7 +12570,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Pve",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12603,7 +12603,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Lourkendh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 333,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12643,7 +12643,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 313,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12661,7 +12661,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [62] = {
             {
                 name = "Top #1 : Calamitý",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 244,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12699,7 +12699,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 琪琪",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12728,7 +12728,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Холадильник",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 228,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12752,7 +12752,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 생꿀비",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12777,7 +12777,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 翠小仙",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12809,7 +12809,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 229,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12837,7 +12837,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [63] = {
             {
                 name = "Top #1 : 뿌따씻",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 206,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12862,7 +12862,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Hrslkks",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12886,7 +12886,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Экседо",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12910,7 +12910,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Pyrosaint",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12941,7 +12941,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Chillbrô",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 195,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12968,7 +12968,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 264,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12990,7 +12990,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [64] = {
             {
                 name = "Top #1 : 试图模仿鸡神",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 372,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13029,7 +13029,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Zhenglanxin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13064,7 +13064,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 鸡哥水友",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13094,7 +13094,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 玄幻冰激凌",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13115,7 +13115,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 藤原蘑菇碳",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13145,7 +13145,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 244,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13165,7 +13165,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [65] = {
             {
                 name = "Top #1 : 玖久丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 247,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13221,7 +13221,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 芷兮丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 261,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13291,7 +13291,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 야삐딘",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 175,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13329,7 +13329,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 大老笨",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 327,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13396,7 +13396,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Ивандулин",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 233,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13442,7 +13442,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13469,7 +13469,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [66] = {
             {
                 name = "Top #1 : Cassia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 260,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13508,7 +13508,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Hyperìen",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 165,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13532,7 +13532,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Vengrynin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 177,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13566,7 +13566,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Wooya",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 187,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13593,7 +13593,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Nafiy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13624,7 +13624,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 205,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13653,7 +13653,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [70] = {
             {
                 name = "Top #1 : Lfegirls",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 161,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13684,7 +13684,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 鲸贰叁",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13721,7 +13721,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 리루리루리루",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 214,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13757,7 +13757,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 絕對寵妳",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13796,7 +13796,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Vikk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 167,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13830,7 +13830,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 198,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13864,7 +13864,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [71] = {
             {
                 name = "Top #1 : Dokran",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 216,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13916,7 +13916,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 碎灬锋",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13971,7 +13971,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Ichovy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 387,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14050,7 +14050,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Karash",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14087,7 +14087,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 불라방",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14145,7 +14145,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 205,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14172,7 +14172,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [72] = {
             {
                 name = "Top #1 : 똘주",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14214,7 +14214,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Ménelia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 215,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14269,7 +14269,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Zuchtkalb",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 239,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14320,7 +14320,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 斩誓",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14371,7 +14371,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Solignis",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 172,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14406,7 +14406,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 216,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14447,7 +14447,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [73] = {
             {
                 name = "Top #2 : Gradde",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 219,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14500,7 +14500,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 규딘",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14569,7 +14569,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Zê",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 269,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14638,7 +14638,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Boost",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 224,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14702,7 +14702,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 220,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14734,7 +14734,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [102] = {
             {
                 name = "Top #1 : Полунночь",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14773,7 +14773,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 阿揪揪",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 189,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14808,7 +14808,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Boggyy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 163,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14832,7 +14832,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Zorkincore",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 157,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14856,7 +14856,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Pepegamike",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 171,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14881,7 +14881,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 186,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14902,7 +14902,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [103] = {
             {
                 name = "Top #1 : Scaricat",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 142,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14935,7 +14935,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Jarekin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 163,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14963,7 +14963,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Biteful",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 170,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14999,7 +14999,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 온더콘크리투",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 175,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15031,7 +15031,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Kechswipes",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 172,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15064,7 +15064,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 188,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15087,7 +15087,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [104] = {
             {
                 name = "Top #1 : 은근히귀여워놀간",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 236,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15138,7 +15138,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 흑우군",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 260,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15197,7 +15197,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Rezeak",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 189,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15236,7 +15236,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Ludicator",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 178,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15277,7 +15277,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Barnagoly",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 184,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15317,7 +15317,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 194,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15357,7 +15357,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [105] = {
             {
                 name = "Top #1 : Neton",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15380,7 +15380,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Nerdfotm",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 185,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15411,7 +15411,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 星間飞行",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 232,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15435,7 +15435,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Rottavaari",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 193,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15456,7 +15456,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Legitleaf",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 288,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15487,7 +15487,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 242,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15509,7 +15509,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [250] = {
             {
                 name = "Top #1 : 혹한의냉기",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 187,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15544,7 +15544,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 화장실다녀올게요",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15576,7 +15576,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Dock",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 180,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15611,7 +15611,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 古手川千纱丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 192,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15645,7 +15645,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 203,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15680,7 +15680,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [251] = {
             {
                 name = "Top #1 : 최졍우",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 199,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15718,7 +15718,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 风暴灬八",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15760,7 +15760,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 구울맘",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 217,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15799,7 +15799,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Todlender",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 234,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15842,7 +15842,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 安乐椅",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 192,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15888,7 +15888,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15925,7 +15925,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [252] = {
             {
                 name = "Top #1 : 살내음",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 166,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15949,7 +15949,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 미구현",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 205,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15981,7 +15981,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 죽음의기사마그",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 264,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16016,7 +16016,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Titandk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16044,7 +16044,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Nadriethiël",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 154,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16070,7 +16070,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 206,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16100,7 +16100,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [253] = {
             {
                 name = "Top #1 : 我在等你呢",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 243,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16120,7 +16120,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 咸丶大宝",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16151,7 +16151,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 티모냥꾼",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 178,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16170,7 +16170,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 老丶叁",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16198,7 +16198,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Arhu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 181,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16223,7 +16223,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16242,7 +16242,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [254] = {
             {
                 name = "Top #1 : Frispikh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 170,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16273,7 +16273,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 파개왕태우스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16325,7 +16325,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Darlendex",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16370,7 +16370,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Charlie",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 194,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16403,7 +16403,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Delohuntas",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 164,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16435,7 +16435,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 196,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16462,7 +16462,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [255] = {
             {
                 name = "Top #1 : 생냥",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 226,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16495,7 +16495,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Likmask",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 209,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16529,7 +16529,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 단우니",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 197,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16559,7 +16559,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Хикази",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 180,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16593,7 +16593,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Adveshan",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 242,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16635,7 +16635,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16670,7 +16670,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [256] = {
             {
                 name = "Top #1 : Emircim",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16700,7 +16700,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Lavènt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 191,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16743,7 +16743,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 夏末秋未来",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16814,7 +16814,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Funnyname",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 183,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16840,7 +16840,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Shirokoo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 387,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16894,7 +16894,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 243,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16914,7 +16914,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [257] = {
             {
                 name = "Top #2 : Monkäs",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 185,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16935,7 +16935,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 蒙太奇丷熵能",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 219,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16951,7 +16951,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 丶荼靡",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 246,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16983,7 +16983,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Инайса",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17017,7 +17017,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 26)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17038,7 +17038,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [258] = {
             {
                 name = "Top #1 : Pristo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17074,7 +17074,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Fish",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 174,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17099,7 +17099,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Grippysocks",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 286,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17132,7 +17132,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Pandesall",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 154,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17174,7 +17174,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 스렉이",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17196,7 +17196,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17222,7 +17222,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [259] = {
             {
                 name = "Top #1 : Jawattdenn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 168,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17249,7 +17249,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Zikli",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 191,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17273,7 +17273,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Dagger",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 199,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17302,7 +17302,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Killars",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 279,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17335,7 +17335,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Yajhu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 216,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17365,7 +17365,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 184,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17387,7 +17387,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [260] = {
             {
                 name = "Top #1 : Tiibi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 167,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17417,7 +17417,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 저는싸이코입니다",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 200,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17448,7 +17448,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 타짜",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 205,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17482,7 +17482,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 행복포포얌",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 198,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17513,7 +17513,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Absénta",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 264,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17552,7 +17552,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17575,7 +17575,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [261] = {
             {
                 name = "Top #1 : 王莹",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17642,7 +17642,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 静森",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 171,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17686,7 +17686,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Sungminn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 248,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17741,7 +17741,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 게임",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17792,7 +17792,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 잠비야",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17843,7 +17843,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17873,7 +17873,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [262] = {
             {
                 name = "Top #1 : Shambalyle",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 282,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17920,7 +17920,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Ruckiz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 162,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17944,7 +17944,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 打地震不烧心",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 287,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17989,7 +17989,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 可爱哲哲",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18025,7 +18025,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 우회하라아이피",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 169,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18056,7 +18056,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 212,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18086,7 +18086,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [263] = {
             {
                 name = "Top #1 : Terk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 165,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18106,7 +18106,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Chiio",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 187,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18124,7 +18124,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Acyy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 153,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18140,7 +18140,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 타우렌고술",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 188,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18158,7 +18158,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Jorshizap",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 231,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18191,7 +18191,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 195,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18209,7 +18209,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [264] = {
             {
                 name = "Top #1 : Mangachugodx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 224,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18246,7 +18246,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Chaosknight",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 220,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18279,7 +18279,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Benkh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 187,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18306,7 +18306,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 墨岚丶清欢",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 246,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18334,7 +18334,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Hexa",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 244,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18369,7 +18369,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 243,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18393,7 +18393,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [265] = {
             {
                 name = "Top #1 : Gypo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18432,7 +18432,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Xaliamoutris",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 236,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18473,7 +18473,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Moland",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18512,7 +18512,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 瓜皮辣鸽",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 221,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18553,7 +18553,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Horstnimpz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 197,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18591,7 +18591,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18615,7 +18615,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [266] = {
             {
                 name = "Top #2 : Sóulgrim",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18676,7 +18676,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Voldemort",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 266,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18754,7 +18754,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 游荡小鬼",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 215,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18810,7 +18810,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 班普莱奥斯",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 264,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18885,7 +18885,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18915,7 +18915,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [267] = {
             {
                 name = "Top #1 : Jubeto",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 255,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18956,7 +18956,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 흑마팍이",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 227,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18993,7 +18993,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Greenpeas",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 227,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19025,7 +19025,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 먼싱이",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 180,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19052,7 +19052,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 오나의윈터님",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 170,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19077,7 +19077,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 220,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19111,7 +19111,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [268] = {
             {
                 name = "Top #1 : Wakandariana",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 170,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19146,7 +19146,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 판다리아농부",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 221,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19195,7 +19195,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Horikyu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19223,7 +19223,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 천신의행운",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 216,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19268,7 +19268,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Supercrisp",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 409,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19369,7 +19369,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19403,7 +19403,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [269] = {
             {
                 name = "Top #1 : Placidium",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 236,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19449,7 +19449,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Gogotek",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 192,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19491,7 +19491,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Gangam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19531,7 +19531,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 提瓦特的星星",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 232,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19572,7 +19572,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 杜踏岚",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19615,7 +19615,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19642,7 +19642,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [270] = {
             {
                 name = "Top #1 : 玖兒丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 274,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19690,7 +19690,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Øbsessed",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 255,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19739,7 +19739,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Møuntain",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 240,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19774,7 +19774,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Tepy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 158,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19804,7 +19804,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 逢田梨香子",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 330,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19844,7 +19844,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 270,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19865,7 +19865,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [577] = {
             {
                 name = "Top #1 : Bagnik",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 192,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19925,7 +19925,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Slew",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 203,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19986,7 +19986,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Influca",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20066,7 +20066,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Juliaette",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 167,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20118,7 +20118,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 205,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20151,7 +20151,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [581] = {
             {
                 name = "Top #1 : Hypocrîsy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 238,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20198,7 +20198,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Avade",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20242,7 +20242,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Félicia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 244,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20299,7 +20299,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : 최후의수단",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 169,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20337,7 +20337,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Elejuldh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 260,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20404,7 +20404,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 232,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20433,7 +20433,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [1467] = {
             {
                 name = "Top #1 : 딸깍해용",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 180,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20482,7 +20482,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 학원팟훈수대마왕",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 217,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20545,7 +20545,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 보소밍",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 195,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20605,7 +20605,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Bombardmad",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20697,7 +20697,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Тераланис",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 253,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20743,7 +20743,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 209,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20764,7 +20764,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [1468] = {
             {
                 name = "Top #1 : Cynefin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 174,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20795,7 +20795,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 莪都不走位丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 350,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20891,7 +20891,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : Nerzevok",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 163,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20919,7 +20919,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Natur",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 166,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20959,7 +20959,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : 枫丶可怜",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 252,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21016,7 +21016,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 239,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21045,7 +21045,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [1473] = {
             {
                 name = "Top #1 : Caraxas",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 159,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21067,7 +21067,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : Riques",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 170,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21086,7 +21086,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 용걔륑",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21110,7 +21110,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Rayvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 163,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21132,7 +21132,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Velievo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 153,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21156,7 +21156,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 175,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21178,7 +21178,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
         [1480] = {
             {
                 name = "Top #1 : Quankk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 184,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21197,7 +21197,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #2 : 잠탱이",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21225,7 +21225,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #3 : 포도제티",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 231,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21250,7 +21250,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #4 : Darkfel",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21274,7 +21274,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Top #5 : Ninomiya",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21295,7 +21295,7 @@ EP.WowTimelinePlans[3379] = { -- Nymrissa Wavecaller
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 205,
                 phaseStarts = { [1] = 0 },
                 reminders = {

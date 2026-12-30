@@ -1,12 +1,12 @@
 -- Généré par NSRTAutoReminders-build.py — ne pas éditer.
 local ADDON_NAME, EP = ...
-EP.WowTimelinePlans = EP.WowTimelinePlans or {}
-EP.WowTimelinePlans[3421] = { -- The Twin Fangs
+EP.TimelinePlans = EP.TimelinePlans or {}
+EP.TimelinePlans[3421] = { -- The Twin Fangs
     ["Mythic"] = {
         [62] = {
             {
                 name = "Top #1 : Solyoung",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 367,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -49,7 +49,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Neverr",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 365,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -100,7 +100,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Azunazx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 377,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -154,7 +154,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : 灬古手梨花",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 349,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -205,7 +205,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Archmageyty",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 372,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -243,7 +243,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 362,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -294,7 +294,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [63] = {
             {
                 name = "Top #1 : Padflash",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 351,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -337,7 +337,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Ashslash",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 406,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -387,7 +387,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Hrslkks",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 388,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -430,7 +430,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : 小鸟游小埋",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 415,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -484,7 +484,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Shimon",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 383,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -527,7 +527,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 14)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 387,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -565,7 +565,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [64] = {
             {
                 name = "Top #1 : 쓰바하기싫어",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 339,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -589,7 +589,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 理想舆祢想",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 355,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -611,7 +611,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : 大福崽丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 378,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -656,7 +656,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : 丶陌上傾寒",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 388,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -694,7 +694,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 是我同学",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 393,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -737,7 +737,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 372,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -779,7 +779,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [65] = {
             {
                 name = "Top #1 : Kiyirra",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 385,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -849,7 +849,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 圣陶陶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 389,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -927,7 +927,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Mythmaster",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 368,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1017,7 +1017,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : 쾅쾅성",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 341,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1082,7 +1082,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 草莓芬达子",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 385,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1164,7 +1164,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 396,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1197,7 +1197,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [66] = {
             {
                 name = "Top #1 : Denerocx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 332,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1244,7 +1244,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Athomyk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 383,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1303,7 +1303,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Pedretti",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 349,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1358,7 +1358,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Liarapaladin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 385,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1423,7 +1423,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 킬광분",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 346,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1484,7 +1484,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 379,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1543,7 +1543,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [70] = {
             {
                 name = "Top #1 : Bodenaggro",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 343,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1604,7 +1604,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Braúm",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 384,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1681,7 +1681,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : 최고",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 327,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1746,7 +1746,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Lyssiira",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 388,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1823,7 +1823,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Kickonspace",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 389,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1890,7 +1890,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 359,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1938,7 +1938,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [71] = {
             {
                 name = "Top #1 : 센블",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 327,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2017,7 +2017,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Kmyzy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 365,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2101,7 +2101,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Settsuwar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 340,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2163,7 +2163,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Cleverfit",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 334,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2223,7 +2223,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 巃丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 397,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2310,7 +2310,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 352,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2360,7 +2360,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [72] = {
             {
                 name = "Top #1 : Kratos",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 363,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2450,7 +2450,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Eroka",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 322,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2514,7 +2514,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Solignis",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 394,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2592,7 +2592,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Vitaminn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 369,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2662,7 +2662,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Theoahieu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 344,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2724,7 +2724,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 387,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2791,7 +2791,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [73] = {
             {
                 name = "Top #1 : 가로박기",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 390,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2877,7 +2877,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 규딘",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 340,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2966,7 +2966,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Irashara",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 375,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3049,7 +3049,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Sense",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 349,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3143,7 +3143,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Akrusw",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 358,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3224,7 +3224,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 386,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3297,7 +3297,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [102] = {
             {
                 name = "Top #1 : Lerepam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 350,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3351,7 +3351,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Seventhchord",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 391,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3415,7 +3415,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Yasa",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 389,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3484,7 +3484,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Rakkaw",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 342,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3552,7 +3552,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 힘으동생",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 352,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3610,7 +3610,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 368,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3648,7 +3648,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [103] = {
             {
                 name = "Top #1 : 호덕맨",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 386,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3713,7 +3713,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 动容",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 356,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3771,7 +3771,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : 一般不吃人",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 357,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3847,7 +3847,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : 참치는웃음을참치",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 352,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3910,7 +3910,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Scaricat",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 383,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3986,7 +3986,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 391,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4036,7 +4036,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [104] = {
             {
                 name = "Top #1 : Vividrd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 372,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4133,7 +4133,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 주황양배추",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 359,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4241,7 +4241,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Denerocxd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 346,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4327,7 +4327,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Sol",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 349,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4403,7 +4403,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Gnomerender",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 365,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4500,7 +4500,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 378,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4577,7 +4577,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [105] = {
             {
                 name = "Top #1 : 夏冷灬秋殇",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 403,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4616,7 +4616,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 卧槽萌猫",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 391,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4655,7 +4655,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Neton",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 323,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4692,7 +4692,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : 灰啊灰啊",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 381,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4722,7 +4722,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 晚风二十五",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 438,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4772,7 +4772,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 393,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4810,7 +4810,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [250] = {
             {
                 name = "Top #1 : Фэксорка",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 340,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4853,7 +4853,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Troyy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 324,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4900,7 +4900,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Megogrip",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 382,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4963,7 +4963,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Yodadkt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 341,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5015,7 +5015,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 潺潺霜林挽丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 369,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5062,7 +5062,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 373,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5116,7 +5116,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [251] = {
             {
                 name = "Top #1 : Asxa",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 353,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5186,7 +5186,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 최졍우",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 347,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5244,7 +5244,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Cosmickaguya",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 348,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5304,7 +5304,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : 쿠와아아앙",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 342,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5374,7 +5374,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Essnah",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 345,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5435,7 +5435,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 365,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5502,7 +5502,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [252] = {
             {
                 name = "Top #1 : Goldendk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 348,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5562,7 +5562,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 부정은장식",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 338,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5605,7 +5605,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : 버춘",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 396,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5663,7 +5663,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : 紅袖添香灬",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 370,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5714,7 +5714,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Mulgar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 394,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5772,7 +5772,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 382,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5828,7 +5828,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [253] = {
             {
                 name = "Top #1 : 금칩",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 346,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5871,7 +5871,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 고작이거냐",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 347,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5909,7 +5909,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Crippa",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 332,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5968,7 +5968,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : 叫啥都要打",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 380,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6005,7 +6005,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Peterphials",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 391,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6050,7 +6050,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 367,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6086,7 +6086,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [254] = {
             {
                 name = "Top #1 : 파개왕태우스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 324,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6152,7 +6152,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Qenjua",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 360,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6222,7 +6222,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Azortharion",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 363,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6288,7 +6288,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Johnwicks",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 340,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6359,7 +6359,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Mintwo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 341,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6425,7 +6425,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 346,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6483,7 +6483,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [255] = {
             {
                 name = "Top #1 : 残锋猎影",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 378,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6532,7 +6532,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Odyhunt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 322,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6577,7 +6577,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Imnotanorc",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 337,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6638,7 +6638,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : 白砂糖戰士",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 378,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6693,7 +6693,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Rühesmaci",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 389,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6742,7 +6742,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 388,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6796,7 +6796,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [256] = {
             {
                 name = "Top #1 : 여우신선",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 337,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6856,7 +6856,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Lavènt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 405,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6940,7 +6940,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Chadmommy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 400,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7022,7 +7022,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Hustle",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 396,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7081,7 +7081,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 御坂零三二号",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 369,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7148,7 +7148,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 381,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7179,7 +7179,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [257] = {
             {
                 name = "Top #1 : Tobii",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 381,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7210,7 +7210,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 暮予",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 413,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7241,7 +7241,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Likenarisa",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 404,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7265,7 +7265,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Dalladalla",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 358,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7291,7 +7291,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Aihua",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 349,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7321,7 +7321,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 405,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7351,7 +7351,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [258] = {
             {
                 name = "Top #1 : Gpotp",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 357,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7393,7 +7393,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Liasia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 336,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7429,7 +7429,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Snadepræst",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 351,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7469,7 +7469,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Liaisa",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 341,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7508,7 +7508,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 박근수",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 350,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7553,7 +7553,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 354,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7601,7 +7601,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [259] = {
             {
                 name = "Top #1 : 귀천마객",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 342,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7638,7 +7638,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Sap",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 329,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7681,7 +7681,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : 晚桐",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 411,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7750,7 +7750,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : 抠脚贼",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 354,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7806,7 +7806,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Potatodigger",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 394,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7858,7 +7858,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 384,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7900,7 +7900,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [260] = {
             {
                 name = "Top #1 : 행복포포얌",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 355,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7957,7 +7957,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 苏格呢",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 391,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8030,7 +8030,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Nøwyouseemee",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 389,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8099,7 +8099,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Tomelvis",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 372,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8177,7 +8177,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 逍遥啊",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 381,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8252,7 +8252,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 385,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8280,7 +8280,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [261] = {
             {
                 name = "Top #1 : 花匠丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 339,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8369,7 +8369,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 이모네손칼국수",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 341,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8452,7 +8452,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : 綾瀬沙季",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 365,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8530,7 +8530,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Esra",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 322,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8618,7 +8618,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 这下坏了",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 385,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8711,7 +8711,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 349,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8755,7 +8755,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [262] = {
             {
                 name = "Top #1 : Gfoo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 420,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8813,7 +8813,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Gfcx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 399,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8871,7 +8871,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : 仙儿",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 382,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8927,7 +8927,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Bondd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 336,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8968,7 +8968,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Fiftixhenti",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 358,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9017,7 +9017,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 382,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9059,7 +9059,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [263] = {
             {
                 name = "Top #1 : Izpanda",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 373,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9093,7 +9093,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Decoyy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 376,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9134,7 +9134,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Zorthar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 322,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9171,7 +9171,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Tavaari",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 396,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9211,7 +9211,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Totemtickler",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 370,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9245,7 +9245,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 382,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9284,7 +9284,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [264] = {
             {
                 name = "Top #1 : Revaewtsim",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 412,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9345,7 +9345,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Deideideidei",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 396,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9405,7 +9405,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : 상큼한서른살",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 367,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9450,7 +9450,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : 지영이",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 374,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9505,7 +9505,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 版本陷阱",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 405,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9561,7 +9561,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 391,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9601,7 +9601,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [265] = {
             {
                 name = "Top #1 : Zachx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 336,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9671,7 +9671,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Sõrrÿ",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 384,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9752,7 +9752,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : 宇佐见莲子",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 388,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9824,7 +9824,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Handlerone",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 393,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9897,7 +9897,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Wärløck",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 375,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9968,7 +9968,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 378,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10013,7 +10013,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [266] = {
             {
                 name = "Top #1 : 일산구흑마법사",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 350,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10112,7 +10112,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 小树可是真菜",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 348,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10202,7 +10202,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : 埃索达尔",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 368,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10305,7 +10305,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Paithy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 380,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10410,7 +10410,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 닭콤",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 359,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10505,7 +10505,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 370,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10558,7 +10558,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [267] = {
             {
                 name = "Top #1 : Jtp",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 364,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10600,7 +10600,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 肉情腥羊术",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 358,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10647,7 +10647,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Pêntex",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 343,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10697,7 +10697,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Felnomenal",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 391,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10747,7 +10747,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Rol",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 371,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10802,7 +10802,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 371,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10848,7 +10848,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [268] = {
             {
                 name = "Top #1 : 尼尔多龙爸",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 384,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10937,7 +10937,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Betøng",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 389,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11006,7 +11006,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Wakandariana",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 405,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11089,7 +11089,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : 火焰摸鼠师",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 432,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11202,7 +11202,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 판다리아농부",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 369,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11275,7 +11275,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 384,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11329,7 +11329,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [269] = {
             {
                 name = "Top #1 : 완투빤찌",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 356,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11389,7 +11389,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 길리두",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 327,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11443,7 +11443,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Chijing",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 384,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11506,7 +11506,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Gerlox",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 381,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11573,7 +11573,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Lebonpseudal",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 347,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11640,7 +11640,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 349,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11686,7 +11686,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [270] = {
             {
                 name = "Top #1 : 武僧嗄",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 400,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11741,7 +11741,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 么么狸",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 417,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11801,7 +11801,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : 二熊和吴改花",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 394,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11868,7 +11868,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Midani",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 434,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11923,7 +11923,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Sharkfish",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 389,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11984,7 +11984,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 398,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12019,7 +12019,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [577] = {
             {
                 name = "Top #1 : Bevv",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 357,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12120,7 +12120,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Poetry",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 377,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12218,7 +12218,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Xiayumumu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 343,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12303,7 +12303,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Zest",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 338,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12389,7 +12389,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Jmý",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 344,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12489,7 +12489,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 354,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12542,7 +12542,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [581] = {
             {
                 name = "Top #1 : Avade",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 353,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12622,7 +12622,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Xkito",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 359,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12688,7 +12688,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Yodadhz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 342,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12745,7 +12745,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Alfamyscars",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 346,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12807,7 +12807,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Congerdh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 397,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12885,7 +12885,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 378,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12926,7 +12926,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [1467] = {
             {
                 name = "Top #1 : Blueprínt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 322,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13005,7 +13005,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 星火龙",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 352,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13081,7 +13081,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Gilgvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 337,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13168,7 +13168,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Fistlad",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 336,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13249,7 +13249,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Mythvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 334,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13329,7 +13329,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 368,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13358,7 +13358,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [1468] = {
             {
                 name = "Top #1 : Fradug",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 377,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13439,7 +13439,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Vizdargon",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 408,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13511,7 +13511,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : 루제기원",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 356,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13571,7 +13571,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Drwve",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 380,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13652,7 +13652,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 灵丶珑",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 397,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13740,7 +13740,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 395,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13781,7 +13781,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [1473] = {
             {
                 name = "Top #1 : Juravoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 359,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13816,7 +13816,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 영능턴종영능",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 327,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13861,7 +13861,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : 고향김치만두",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 340,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13898,7 +13898,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Always",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 332,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13953,7 +13953,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Batchester",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 368,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13992,7 +13992,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 346,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14028,7 +14028,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [1480] = {
             {
                 name = "Top #1 : 可爱鸭鸭",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 375,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14070,7 +14070,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Pve",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 330,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14106,7 +14106,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : 風靡万千少女",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 372,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14154,7 +14154,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : 포도제티",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 344,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14192,7 +14192,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Sinxoxo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 356,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14230,7 +14230,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 353,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14253,7 +14253,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [62] = {
             {
                 name = "Top #1 : Magistrafe",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 231,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14282,7 +14282,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 躲丶猫猫",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 261,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14306,7 +14306,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Harung",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 249,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14341,7 +14341,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Poochmage",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 236,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14368,7 +14368,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Десфрост",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 269,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14394,7 +14394,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 259,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14422,7 +14422,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [63] = {
             {
                 name = "Top #1 : Chillbrô",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 255,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14458,7 +14458,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Hrslkks",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14487,7 +14487,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Criix",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 237,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14513,7 +14513,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Ajmd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 253,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14542,7 +14542,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 뿌따씻",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 288,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14574,7 +14574,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14593,7 +14593,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [64] = {
             {
                 name = "Top #1 : Richasw",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14615,7 +14615,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Teisen",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 345,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14640,7 +14640,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Baesuzy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 323,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14660,7 +14660,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Kamki",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 288,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14684,7 +14684,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Rickido",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 264,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14697,7 +14697,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14715,7 +14715,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [65] = {
             {
                 name = "Top #1 : 야생의키위",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14762,7 +14762,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Fumio",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 269,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14813,7 +14813,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Silliee",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 236,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14850,7 +14850,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Titiq",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 235,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14914,7 +14914,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Sabimpala",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 260,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14967,7 +14967,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 282,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14993,7 +14993,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [66] = {
             {
                 name = "Top #1 : Tubble",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 249,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15030,7 +15030,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Aloveon",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15071,7 +15071,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Bolencia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 279,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15115,7 +15115,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : 헬로혜오니",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 316,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15154,7 +15154,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Vengrynin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15188,7 +15188,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 269,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15228,7 +15228,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [70] = {
             {
                 name = "Top #1 : Phungus",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 316,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15278,7 +15278,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Пинкпавэр",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 249,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15323,7 +15323,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Exits",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 268,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15363,7 +15363,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Golgel",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15412,7 +15412,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Missmarianna",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 272,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15454,7 +15454,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15497,7 +15497,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [71] = {
             {
                 name = "Top #1 : Ezlx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15562,7 +15562,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Nosaoo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 216,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15619,7 +15619,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : 方正一",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 255,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15669,7 +15669,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : 울다만",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15718,7 +15718,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 티새님",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 245,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15764,7 +15764,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 259,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15799,7 +15799,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [72] = {
             {
                 name = "Top #1 : Eroka",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 238,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15848,7 +15848,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Ménelia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 251,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15890,7 +15890,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Starmv",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 336,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15950,7 +15950,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Kratos",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16011,7 +16011,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 소드아트온라인",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 236,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16043,7 +16043,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 273,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16097,7 +16097,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [73] = {
             {
                 name = "Top #1 : Hoori",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 257,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16143,7 +16143,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Boost",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16200,7 +16200,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Warrinym",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 313,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16256,7 +16256,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Dratak",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 232,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16298,7 +16298,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16335,7 +16335,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [102] = {
             {
                 name = "Top #1 : Dwilkz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 231,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16378,7 +16378,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Lerepam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 287,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16424,7 +16424,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Kadss",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 268,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16463,7 +16463,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Lazslodudu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 269,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16501,7 +16501,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 포니타",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16537,7 +16537,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 269,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16560,7 +16560,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [103] = {
             {
                 name = "Top #1 : 온더콘크리투",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 255,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16600,7 +16600,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 참치는웃음을참치",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16641,7 +16641,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Jarekin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 239,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16678,7 +16678,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Cantrelle",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16723,7 +16723,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Montecristø",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16766,7 +16766,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 273,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16804,7 +16804,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [104] = {
             {
                 name = "Top #1 : Ahrilia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 255,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16858,7 +16858,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Spicybun",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16923,7 +16923,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : 복끼리곰탱이",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16980,7 +16980,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Tankierzdru",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 287,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17039,7 +17039,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 투실토실",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 264,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17096,7 +17096,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17147,7 +17147,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [105] = {
             {
                 name = "Top #1 : Neton",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 260,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17179,7 +17179,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Cuteowopaws",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 324,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17207,7 +17207,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Tormd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17232,7 +17232,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Kampfbock",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17262,7 +17262,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Quasår",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17287,7 +17287,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17310,7 +17310,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [250] = {
             {
                 name = "Top #1 : Megogrip",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 244,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17340,7 +17340,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : 不是很贤",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17386,7 +17386,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Hubdk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 225,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17415,7 +17415,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 撕袜骑士",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 389,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17467,7 +17467,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 27)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17505,7 +17505,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [251] = {
             {
                 name = "Top #1 : 최졍우",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 278,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17552,7 +17552,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Goosedekay",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17601,7 +17601,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : 태연이",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 251,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17641,7 +17641,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Indieqtkfu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 259,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17685,7 +17685,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Shutterlore",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 230,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17723,7 +17723,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 254,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17768,7 +17768,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [252] = {
             {
                 name = "Top #1 : 하샐바잉크",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 261,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17806,7 +17806,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 창살머리",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 260,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17840,7 +17840,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Aumacher",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 233,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17874,7 +17874,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Nmmdecay",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 250,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17909,7 +17909,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 배코새기",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17951,7 +17951,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 256,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17985,7 +17985,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [253] = {
             {
                 name = "Top #1 : 三只小凶许",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 255,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18011,7 +18011,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 瓶中妖姬",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 337,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18043,7 +18043,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : 레제",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18071,7 +18071,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : 만터리",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 259,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18094,7 +18094,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Delió",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 237,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18117,7 +18117,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18141,7 +18141,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [254] = {
             {
                 name = "Top #1 : 파개왕태우스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 402,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18213,7 +18213,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Charlie",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 280,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18262,7 +18262,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Qenjua",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18307,7 +18307,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Paraleldazu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 268,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18354,7 +18354,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 태우스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18406,7 +18406,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 280,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18438,7 +18438,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [255] = {
             {
                 name = "Top #1 : Valilichhunt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 257,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18470,7 +18470,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 단우니",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 264,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18504,7 +18504,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Tozbek",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18541,7 +18541,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Thyminde",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 270,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18589,7 +18589,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Хикази",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 279,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18626,7 +18626,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18662,7 +18662,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [256] = {
             {
                 name = "Top #1 : Citylights",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18718,7 +18718,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Chodeboy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 249,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18754,7 +18754,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Wordglow",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 315,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18814,7 +18814,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Emircim",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 371,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18871,7 +18871,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Nightglow",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 409,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18954,7 +18954,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18976,7 +18976,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [257] = {
             {
                 name = "Top #1 : 面包妹白霄雲",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 371,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18998,7 +18998,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Kiralhudo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19041,7 +19041,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Dienetta",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 274,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19062,7 +19062,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Ejsenso",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19079,7 +19079,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Mollykatana",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 358,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19101,7 +19101,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 274,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19121,7 +19121,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [258] = {
             {
                 name = "Top #1 : 风度丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 285,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19150,7 +19150,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Pantslie",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19179,7 +19179,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : 너구리잠복중",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19205,7 +19205,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Decopräst",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19238,7 +19238,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Slacki",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 279,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19261,7 +19261,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 278,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19289,7 +19289,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [259] = {
             {
                 name = "Top #1 : Dagger",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 274,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19318,7 +19318,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Killars",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 268,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19345,7 +19345,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Sap",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 330,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19388,7 +19388,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Jabka",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 381,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19437,7 +19437,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 27)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19470,7 +19470,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [260] = {
             {
                 name = "Top #1 : Yohanz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 234,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19507,7 +19507,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Awangawangaw",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 259,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19558,7 +19558,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Caffmo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19613,7 +19613,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Jhons",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 250,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19655,7 +19655,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 행복포포얌",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 273,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19699,7 +19699,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19724,7 +19724,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [261] = {
             {
                 name = "Top #1 : Yãto",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 257,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19781,7 +19781,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 小红手戰殇",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 314,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19860,7 +19860,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : 왕도둑민우",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 251,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19915,7 +19915,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Опровержение",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 299,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19992,7 +19992,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Uwucutegirl",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 236,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20051,7 +20051,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20086,7 +20086,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [262] = {
             {
                 name = "Top #1 : Петко",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 248,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20115,7 +20115,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Beefytauren",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 358,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20160,7 +20160,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Fauni",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 244,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20192,7 +20192,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Krowsation",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 246,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20220,7 +20220,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 雏草鸡",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 342,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20261,7 +20261,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 252,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20289,7 +20289,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [263] = {
             {
                 name = "Top #1 : Shamyrage",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20312,7 +20312,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Idiotboy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 250,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20328,7 +20328,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : 羊宫妃那丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20345,7 +20345,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Shrekenjøyer",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20370,7 +20370,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Bechsham",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20388,7 +20388,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20409,7 +20409,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [264] = {
             {
                 name = "Top #1 : Quâsãr",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 313,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20451,7 +20451,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Nargramarn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 337,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20511,7 +20511,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Elisiah",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 280,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20552,7 +20552,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Nàrko",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 334,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20595,7 +20595,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 赵唯爱尧",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20642,7 +20642,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20671,7 +20671,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [265] = {
             {
                 name = "Top #1 : Xikydrática",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20719,7 +20719,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Skellies",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20752,7 +20752,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Implody",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 278,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20793,7 +20793,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : 老板要糖嗎",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20839,7 +20839,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Qvazar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20886,7 +20886,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20915,7 +20915,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [266] = {
             {
                 name = "Top #1 : 복리의마법사",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20984,7 +20984,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 치킨콜라",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21055,7 +21055,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Kellso",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21119,7 +21119,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : 超級泡泡的夢",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21188,7 +21188,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 皇轩",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 274,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21256,7 +21256,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21287,7 +21287,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [267] = {
             {
                 name = "Top #1 : Fakí",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 238,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21311,7 +21311,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 버스카드",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 240,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21340,7 +21340,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Mannimarco",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 242,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21369,7 +21369,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Zhocksy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21406,7 +21406,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Diivil",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 341,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21447,7 +21447,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 278,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21475,7 +21475,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [268] = {
             {
                 name = "Top #1 : 尼尔多龙爸",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21536,7 +21536,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Taxxmonk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21582,7 +21582,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : 천신의행운",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 297,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21639,7 +21639,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Kãriná",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 334,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21680,7 +21680,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 에스텔브라이트",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 367,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21744,7 +21744,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21781,7 +21781,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [269] = {
             {
                 name = "Top #1 : 卡拉星歌",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 212,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21819,7 +21819,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 蝶蝶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 260,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21862,7 +21862,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Worstwalker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 250,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21901,7 +21901,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : 딸꾹이",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 312,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21949,7 +21949,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Xiaobaoo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 249,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21987,7 +21987,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 248,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22020,7 +22020,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [270] = {
             {
                 name = "Top #1 : 二熊和吴改花",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 359,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22080,7 +22080,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Jadeaux",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 411,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22131,7 +22131,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Daddy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 286,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22178,7 +22178,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Brastincelle",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22216,7 +22216,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 27)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 341,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22240,7 +22240,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [577] = {
             {
                 name = "Top #1 : 악탱맨",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 240,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22304,7 +22304,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Formes",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22380,7 +22380,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Midnaj",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 230,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22435,7 +22435,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Mksdh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 308,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22519,7 +22519,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Vairuh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22589,7 +22589,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22626,7 +22626,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [581] = {
             {
                 name = "Top #1 : Avade",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22681,7 +22681,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Bloddh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 394,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22751,7 +22751,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Deranged",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22807,7 +22807,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Xkito",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22860,7 +22860,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Yodadhz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 268,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22906,7 +22906,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22931,7 +22931,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [1467] = {
             {
                 name = "Top #1 : Blueprínt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 273,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22996,7 +22996,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Mythvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 308,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23073,7 +23073,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Gilgvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 248,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23134,7 +23134,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Cxker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23205,7 +23205,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Wnipeg",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 236,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23260,7 +23260,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23286,7 +23286,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [1468] = {
             {
                 name = "Top #1 : Fradug",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23354,7 +23354,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Ralfdieter",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 241,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23401,7 +23401,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : 노르미르",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23450,7 +23450,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Parables",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 280,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23508,7 +23508,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 섬구",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23569,7 +23569,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 278,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23599,7 +23599,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [1473] = {
             {
                 name = "Top #1 : 상월양파",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 249,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23622,7 +23622,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : Dragí",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 247,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23644,7 +23644,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Lebeak",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 228,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23666,7 +23666,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : Goffee",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 236,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23690,7 +23690,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : Fortitude",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 219,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23710,7 +23710,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 238,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23736,7 +23736,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
         [1480] = {
             {
                 name = "Top #1 : 逍遙子",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 312,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23768,7 +23768,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #2 : 아임레드",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 229,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23808,7 +23808,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #3 : Vendyr",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 255,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23835,7 +23835,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #4 : 花秋月落",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23862,7 +23862,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Top #5 : 風靡万千少女",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 255,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23889,7 +23889,7 @@ EP.WowTimelinePlans[3421] = { -- The Twin Fangs
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 274,
                 phaseStarts = { [1] = 0 },
                 reminders = {

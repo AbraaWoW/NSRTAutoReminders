@@ -1,12 +1,12 @@
 -- Généré par NSRTAutoReminders-build.py — ne pas éditer.
 local ADDON_NAME, EP = ...
-EP.WowTimelinePlans = EP.WowTimelinePlans or {}
-EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
+EP.TimelinePlans = EP.TimelinePlans or {}
+EP.TimelinePlans[3470] = { -- Nek'zali the Soulcoiler
     ["Mythic"] = {
         [62] = {
             {
                 name = "Top #1 : Shádow",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 334,
                 phaseStarts = { [1] = 0, [1.5] = 144, [2] = 238 },
                 reminders = {
@@ -32,7 +32,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : 皓月当空",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 371,
                 phaseStarts = { [1] = 0, [1.5] = 134, [2] = 221 },
                 reminders = {
@@ -68,7 +68,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 周周不周",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 331,
                 phaseStarts = { [1] = 0, [1.5] = 141, [2] = 219 },
                 reminders = {
@@ -98,7 +98,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 白惟一",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 317,
                 phaseStarts = { [1] = 0, [1.5] = 135, [2] = 219 },
                 reminders = {
@@ -134,7 +134,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Cyndiboylol",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 320,
                 phaseStarts = { [1] = 0, [1.5] = 139, [2] = 217 },
                 reminders = {
@@ -161,7 +161,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 318,
                 phaseStarts = { [1] = 0, [1.5] = 131, [2] = 210 },
                 reminders = {
@@ -190,7 +190,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [63] = {
             {
                 name = "Top #1 : Padflash",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 278,
                 phaseStarts = { [1] = 0, [1.5] = 108, [2] = 172 },
                 reminders = {
@@ -219,7 +219,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Hrslkks",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 282,
                 phaseStarts = { [1] = 0, [1.5] = 110, [2] = 171 },
                 reminders = {
@@ -250,7 +250,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Ashslash",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 323,
                 phaseStarts = { [1] = 0, [1.5] = 127, [2] = 205 },
                 reminders = {
@@ -280,7 +280,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 按时阿萨",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 360,
                 phaseStarts = { [1] = 0, [1.5] = 134, [2] = 223 },
                 reminders = {
@@ -320,7 +320,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Pnztwo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 272,
                 phaseStarts = { [1] = 0, [1.5] = 108, [2] = 172 },
                 reminders = {
@@ -347,7 +347,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 351,
                 phaseStarts = { [1] = 0, [1.5] = 136, [2] = 223 },
                 reminders = {
@@ -372,7 +372,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [64] = {
             {
                 name = "Top #1 : Choechoi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [1.5] = 117, [2] = 192 },
                 reminders = {
@@ -405,7 +405,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Rìddler",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 312,
                 phaseStarts = { [1] = 0, [1.5] = 125, [2] = 200 },
                 reminders = {
@@ -450,7 +450,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Xelly",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 362,
                 phaseStarts = { [1] = 0, [1.5] = 146, [2] = 236 },
                 reminders = {
@@ -490,7 +490,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 大福崽丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 350,
                 phaseStarts = { [1] = 0, [1.5] = 147, [2] = 234 },
                 reminders = {
@@ -529,7 +529,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 프로즌",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0, [1.5] = 116, [2] = 188 },
                 reminders = {
@@ -563,7 +563,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 321,
                 phaseStarts = { [1] = 0, [1.5] = 126, [2] = 206 },
                 reminders = {
@@ -585,7 +585,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [65] = {
             {
                 name = "Top #1 : 트위스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 268,
                 phaseStarts = { [1] = 0, [1.5] = 96, [2] = 155 },
                 reminders = {
@@ -633,7 +633,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Nilssoñ",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 285,
                 phaseStarts = { [1] = 0, [1.5] = 108, [2] = 172 },
                 reminders = {
@@ -684,7 +684,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Latzzi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0, [1.5] = 111, [2] = 181 },
                 reminders = {
@@ -743,7 +743,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 繁星的轨迹",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 297,
                 phaseStarts = { [1] = 0, [1.5] = 108, [2] = 177 },
                 reminders = {
@@ -803,7 +803,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Heira",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 280,
                 phaseStarts = { [1] = 0, [1.5] = 108, [2] = 184 },
                 reminders = {
@@ -863,7 +863,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 297,
                 phaseStarts = { [1] = 0, [1.5] = 113, [2] = 182 },
                 reminders = {
@@ -903,7 +903,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [66] = {
             {
                 name = "Top #1 : 헬로혜오니",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0, [1.5] = 105, [2] = 168 },
                 reminders = {
@@ -946,7 +946,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : 분홍파프리카",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 270,
                 phaseStarts = { [1] = 0, [1.5] = 107, [2] = 168 },
                 reminders = {
@@ -993,7 +993,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Wooya",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0, [1.5] = 107, [2] = 170 },
                 reminders = {
@@ -1027,7 +1027,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Tanovp",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0, [1.5] = 111, [2] = 177 },
                 reminders = {
@@ -1069,7 +1069,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Nafiy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0, [1.5] = 123, [2] = 202 },
                 reminders = {
@@ -1110,7 +1110,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0, [1.5] = 119, [2] = 190 },
                 reminders = {
@@ -1149,7 +1149,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [70] = {
             {
                 name = "Top #1 : Zetall",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 467,
                 phaseStarts = { [1] = 0, [1.5] = 180, [2] = 330 },
                 reminders = {
@@ -1214,7 +1214,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : 최고",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [1.5] = 117, [2] = 192 },
                 reminders = {
@@ -1268,7 +1268,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 羌笛怨杨柳",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 335,
                 phaseStarts = { [1] = 0, [1.5] = 141, [2] = 230 },
                 reminders = {
@@ -1322,7 +1322,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 紫晨曦",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 366,
                 phaseStarts = { [1] = 0, [1.5] = 155, [2] = 250 },
                 reminders = {
@@ -1376,7 +1376,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 섹성",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 279,
                 phaseStarts = { [1] = 0, [1.5] = 107, [2] = 172 },
                 reminders = {
@@ -1421,7 +1421,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 329,
                 phaseStarts = { [1] = 0, [1.5] = 131, [2] = 222 },
                 reminders = {
@@ -1469,7 +1469,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [71] = {
             {
                 name = "Top #1 : 巃丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 358,
                 phaseStarts = { [1] = 0, [1.5] = 157, [2] = 261 },
                 reminders = {
@@ -1533,7 +1533,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : 골딱",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [1.5] = 111, [2] = 184 },
                 reminders = {
@@ -1603,7 +1603,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Chipilicious",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 280,
                 phaseStarts = { [1] = 0, [1.5] = 116, [2] = 184 },
                 reminders = {
@@ -1666,7 +1666,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Владикчардж",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 313,
                 phaseStarts = { [1] = 0, [1.5] = 128, [2] = 197 },
                 reminders = {
@@ -1720,7 +1720,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Illhitu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [1.5] = 101, [2] = 156 },
                 reminders = {
@@ -1773,7 +1773,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0, [1.5] = 114, [2] = 179 },
                 reminders = {
@@ -1815,7 +1815,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [72] = {
             {
                 name = "Top #1 : Ménelia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 327,
                 phaseStarts = { [1] = 0, [1.5] = 117, [2] = 194 },
                 reminders = {
@@ -1879,7 +1879,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Kratos",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 261,
                 phaseStarts = { [1] = 0, [1.5] = 106, [2] = 165 },
                 reminders = {
@@ -1932,7 +1932,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 꽃으로도치지마요",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 282,
                 phaseStarts = { [1] = 0, [1.5] = 110, [2] = 171 },
                 reminders = {
@@ -2001,7 +2001,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Naxxio",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0, [1.5] = 101, [2] = 175 },
                 reminders = {
@@ -2071,7 +2071,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Critcake",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [1.5] = 115, [2] = 190 },
                 reminders = {
@@ -2134,7 +2134,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 326,
                 phaseStarts = { [1] = 0, [1.5] = 131, [2] = 214 },
                 reminders = {
@@ -2177,7 +2177,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [73] = {
             {
                 name = "Top #1 : Slaintroyard",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [1.5] = 116, [2] = 188 },
                 reminders = {
@@ -2243,7 +2243,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Boost",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 329,
                 phaseStarts = { [1] = 0, [1.5] = 119, [2] = 201 },
                 reminders = {
@@ -2315,7 +2315,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Xyrdam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 387,
                 phaseStarts = { [1] = 0, [1.5] = 162, [2] = 261 },
                 reminders = {
@@ -2405,7 +2405,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 가로박기",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 337,
                 phaseStarts = { [1] = 0, [1.5] = 132, [2] = 214 },
                 reminders = {
@@ -2488,7 +2488,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 규딘",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 287,
                 phaseStarts = { [1] = 0, [1.5] = 110, [2] = 174 },
                 reminders = {
@@ -2584,7 +2584,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 321,
                 phaseStarts = { [1] = 0, [1.5] = 125, [2] = 203 },
                 reminders = {
@@ -2632,7 +2632,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [102] = {
             {
                 name = "Top #1 : 힘으동생",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 278,
                 phaseStarts = { [1] = 0, [1.5] = 106, [2] = 167 },
                 reminders = {
@@ -2675,7 +2675,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : 默斯肯",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 322,
                 phaseStarts = { [1] = 0, [1.5] = 126, [2] = 204 },
                 reminders = {
@@ -2719,7 +2719,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Cotti",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0, [1.5] = 93, [2] = 165 },
                 reminders = {
@@ -2763,7 +2763,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Whitehenning",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 279,
                 phaseStarts = { [1] = 0, [1.5] = 111, [2] = 176 },
                 reminders = {
@@ -2814,7 +2814,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Boltxb",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 261,
                 phaseStarts = { [1] = 0, [1.5] = 100, [2] = 153 },
                 reminders = {
@@ -2854,7 +2854,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0, [1.5] = 112, [2] = 180 },
                 reminders = {
@@ -2880,7 +2880,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [103] = {
             {
                 name = "Top #1 : 참치는웃음을참치",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 278,
                 phaseStarts = { [1] = 0, [1.5] = 106, [2] = 167 },
                 reminders = {
@@ -2928,7 +2928,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : 一般不吃人",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 270,
                 phaseStarts = { [1] = 0, [1.5] = 101, [2] = 167 },
                 reminders = {
@@ -2983,7 +2983,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Нетринбаланс",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 410,
                 phaseStarts = { [1] = 0, [1.5] = 171, [2] = 278 },
                 reminders = {
@@ -3041,7 +3041,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Nitsou",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 315,
                 phaseStarts = { [1] = 0, [1.5] = 126, [2] = 204 },
                 reminders = {
@@ -3096,7 +3096,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Aleasamna",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [1.5] = 124, [2] = 184 },
                 reminders = {
@@ -3140,7 +3140,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 321,
                 phaseStarts = { [1] = 0, [1.5] = 127, [2] = 211 },
                 reminders = {
@@ -3182,7 +3182,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [104] = {
             {
                 name = "Top #1 : Papamoony",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 285,
                 phaseStarts = { [1] = 0, [1.5] = 105, [2] = 179 },
                 reminders = {
@@ -3260,7 +3260,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Gnomerender",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0, [1.5] = 101, [2] = 167 },
                 reminders = {
@@ -3326,7 +3326,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Vismarck",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0, [1.5] = 112, [2] = 180 },
                 reminders = {
@@ -3383,7 +3383,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Denerocxd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 299,
                 phaseStarts = { [1] = 0, [1.5] = 112, [2] = 182 },
                 reminders = {
@@ -3445,7 +3445,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Vividrd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 279,
                 phaseStarts = { [1] = 0, [1.5] = 111, [2] = 176 },
                 reminders = {
@@ -3510,7 +3510,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 299,
                 phaseStarts = { [1] = 0, [1.5] = 119, [2] = 197 },
                 reminders = {
@@ -3560,7 +3560,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [105] = {
             {
                 name = "Top #1 : 메가곰",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 274,
                 phaseStarts = { [1] = 0, [1.5] = 98, [2] = 156 },
                 reminders = {
@@ -3597,7 +3597,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : 光头马润",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [1.5] = 108, [2] = 170 },
                 reminders = {
@@ -3632,7 +3632,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 夏冷灬秋殇",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 366,
                 phaseStarts = { [1] = 0, [1.5] = 150, [2] = 251 },
                 reminders = {
@@ -3671,7 +3671,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Lysk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 279,
                 phaseStarts = { [1] = 0, [1.5] = 109, [2] = 174 },
                 reminders = {
@@ -3700,7 +3700,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Pzaix",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 287,
                 phaseStarts = { [1] = 0, [1.5] = 113, [2] = 177 },
                 reminders = {
@@ -3731,7 +3731,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 288,
                 phaseStarts = { [1] = 0, [1.5] = 110, [2] = 180 },
                 reminders = {
@@ -3761,7 +3761,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [250] = {
             {
                 name = "Top #1 : Topopapa",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 308,
                 phaseStarts = { [1] = 0, [1.5] = 128, [2] = 204 },
                 reminders = {
@@ -3807,7 +3807,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : 천사혜오니",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0, [1.5] = 108, [2] = 186 },
                 reminders = {
@@ -3846,7 +3846,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 艾莲丶乔",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 333,
                 phaseStarts = { [1] = 0, [1.5] = 126, [2] = 211 },
                 reminders = {
@@ -3897,7 +3897,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 不屈之傲",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 302,
                 phaseStarts = { [1] = 0, [1.5] = 117, [2] = 196 },
                 reminders = {
@@ -3950,7 +3950,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Фэксорка",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0, [1.5] = 119, [2] = 187 },
                 reminders = {
@@ -3987,7 +3987,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0, [1.5] = 122, [2] = 196 },
                 reminders = {
@@ -4030,7 +4030,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [251] = {
             {
                 name = "Top #1 : Asxa",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 256,
                 phaseStarts = { [1] = 0, [1.5] = 97, [2] = 155 },
                 reminders = {
@@ -4093,7 +4093,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Submit",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [1.5] = 98, [2] = 168 },
                 reminders = {
@@ -4148,7 +4148,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 최졍우",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 273,
                 phaseStarts = { [1] = 0, [1.5] = 113, [2] = 180 },
                 reminders = {
@@ -4195,7 +4195,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 태연이",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 270,
                 phaseStarts = { [1] = 0, [1.5] = 107, [2] = 168 },
                 reminders = {
@@ -4247,7 +4247,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 风灬焰",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 317,
                 phaseStarts = { [1] = 0, [1.5] = 121, [2] = 205 },
                 reminders = {
@@ -4320,7 +4320,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0, [1.5] = 116, [2] = 185 },
                 reminders = {
@@ -4366,7 +4366,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [252] = {
             {
                 name = "Top #1 : 紅袖添香灬",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 278,
                 phaseStarts = { [1] = 0, [1.5] = 112, [2] = 176 },
                 reminders = {
@@ -4410,7 +4410,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Zzdk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0, [1.5] = 123, [2] = 199 },
                 reminders = {
@@ -4463,7 +4463,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 부정은장식",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 264,
                 phaseStarts = { [1] = 0, [1.5] = 105, [2] = 162 },
                 reminders = {
@@ -4508,7 +4508,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 덤프쿠왕",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0, [1.5] = 105, [2] = 168 },
                 reminders = {
@@ -4562,7 +4562,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Виндми",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0, [1.5] = 119, [2] = 194 },
                 reminders = {
@@ -4615,7 +4615,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0, [1.5] = 116, [2] = 188 },
                 reminders = {
@@ -4658,7 +4658,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [253] = {
             {
                 name = "Top #1 : 微糖伯牙绝弦",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 423,
                 phaseStarts = { [1] = 0, [1.5] = 178, [2] = 310 },
                 reminders = {
@@ -4693,7 +4693,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Tributroll",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 264,
                 phaseStarts = { [1] = 0, [1.5] = 104, [2] = 162 },
                 reminders = {
@@ -4715,7 +4715,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 플럼에이드",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 288,
                 phaseStarts = { [1] = 0, [1.5] = 120, [2] = 191 },
                 reminders = {
@@ -4742,7 +4742,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Блессито",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0, [1.5] = 116, [2] = 194 },
                 reminders = {
@@ -4767,7 +4767,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 萘川雪铃",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 266,
                 phaseStarts = { [1] = 0, [1.5] = 99, [2] = 159 },
                 reminders = {
@@ -4797,7 +4797,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 315,
                 phaseStarts = { [1] = 0, [1.5] = 123, [2] = 202 },
                 reminders = {
@@ -4826,7 +4826,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [254] = {
             {
                 name = "Top #1 : Azortharion",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [1.5] = 100, [2] = 162 },
                 reminders = {
@@ -4875,7 +4875,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : 파개왕태우스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 270,
                 phaseStarts = { [1] = 0, [1.5] = 107, [2] = 168 },
                 reminders = {
@@ -4926,7 +4926,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 깐땅콩안깐땅콩",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 270,
                 phaseStarts = { [1] = 0, [1.5] = 107, [2] = 168 },
                 reminders = {
@@ -4972,7 +4972,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Qenjua",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0, [1.5] = 93, [2] = 165 },
                 reminders = {
@@ -5032,7 +5032,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Hyllee",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 273,
                 phaseStarts = { [1] = 0, [1.5] = 106, [2] = 172 },
                 reminders = {
@@ -5078,7 +5078,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 278,
                 phaseStarts = { [1] = 0, [1.5] = 107, [2] = 173 },
                 reminders = {
@@ -5116,7 +5116,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [255] = {
             {
                 name = "Top #1 : Odyhunt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 259,
                 phaseStarts = { [1] = 0, [1.5] = 104, [2] = 163 },
                 reminders = {
@@ -5159,7 +5159,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Imnotanorc",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [1.5] = 101, [2] = 156 },
                 reminders = {
@@ -5200,7 +5200,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Tozbek",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 328,
                 phaseStarts = { [1] = 0, [1.5] = 130, [2] = 205 },
                 reminders = {
@@ -5265,7 +5265,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Domestic",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 278,
                 phaseStarts = { [1] = 0, [1.5] = 108, [2] = 172 },
                 reminders = {
@@ -5309,7 +5309,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 那尬色",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 361,
                 phaseStarts = { [1] = 0, [1.5] = 131, [2] = 221 },
                 reminders = {
@@ -5362,7 +5362,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 331,
                 phaseStarts = { [1] = 0, [1.5] = 129, [2] = 206 },
                 reminders = {
@@ -5405,7 +5405,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [256] = {
             {
                 name = "Top #1 : Relude",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 323,
                 phaseStarts = { [1] = 0, [1.5] = 127, [2] = 205 },
                 reminders = {
@@ -5455,7 +5455,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Cyndylou",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [1.5] = 118, [2] = 198 },
                 reminders = {
@@ -5514,7 +5514,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Jennerpriest",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 387,
                 phaseStarts = { [1] = 0, [1.5] = 133, [2] = 235 },
                 reminders = {
@@ -5587,7 +5587,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 来生",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 329,
                 phaseStarts = { [1] = 0, [1.5] = 137, [2] = 231 },
                 reminders = {
@@ -5645,7 +5645,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 티에카",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0, [1.5] = 107, [2] = 167 },
                 reminders = {
@@ -5683,7 +5683,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [1.5] = 119, [2] = 194 },
                 reminders = {
@@ -5716,7 +5716,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [257] = {
             {
                 name = "Top #1 : Ragrappy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 252,
                 phaseStarts = { [1] = 0, [1.5] = 95, [2] = 160 },
                 reminders = {
@@ -5745,7 +5745,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Dalladalla",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 341,
                 phaseStarts = { [1] = 0, [1.5] = 134, [2] = 237 },
                 reminders = {
@@ -5773,7 +5773,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 天使晚晚",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0, [1.5] = 106, [2] = 170 },
                 reminders = {
@@ -5806,7 +5806,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Shio",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 278,
                 phaseStarts = { [1] = 0, [1.5] = 104, [2] = 172 },
                 reminders = {
@@ -5840,7 +5840,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Perttiina",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 329,
                 phaseStarts = { [1] = 0, [1.5] = 112, [2] = 176 },
                 reminders = {
@@ -5876,7 +5876,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0, [1.5] = 113, [2] = 180 },
                 reminders = {
@@ -5905,7 +5905,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [258] = {
             {
                 name = "Top #1 : 虚空齐射",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 318,
                 phaseStarts = { [1] = 0, [1.5] = 143, [2] = 221 },
                 reminders = {
@@ -5938,7 +5938,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Inonix",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0, [1.5] = 112, [2] = 180 },
                 reminders = {
@@ -5970,7 +5970,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Cutejustice",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0, [1.5] = 104, [2] = 166 },
                 reminders = {
@@ -6009,7 +6009,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 暗影猫猫教主",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 451,
                 phaseStarts = { [1] = 0, [1.5] = 163, [2] = 279 },
                 reminders = {
@@ -6051,7 +6051,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 丶酥菓医",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 270,
                 phaseStarts = { [1] = 0, [1.5] = 101, [2] = 167 },
                 reminders = {
@@ -6088,7 +6088,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 285,
                 phaseStarts = { [1] = 0, [1.5] = 112, [2] = 181 },
                 reminders = {
@@ -6118,7 +6118,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [259] = {
             {
                 name = "Top #1 : 소매치기",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 270,
                 phaseStarts = { [1] = 0, [1.5] = 106, [2] = 167 },
                 reminders = {
@@ -6159,7 +6159,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Quercustab",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 302,
                 phaseStarts = { [1] = 0, [1.5] = 122, [2] = 194 },
                 reminders = {
@@ -6199,7 +6199,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Akali",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0, [1.5] = 122, [2] = 195 },
                 reminders = {
@@ -6254,7 +6254,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 뽀도적",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 282,
                 phaseStarts = { [1] = 0, [1.5] = 107, [2] = 175 },
                 reminders = {
@@ -6289,7 +6289,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Sap",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 261,
                 phaseStarts = { [1] = 0, [1.5] = 107, [2] = 162 },
                 reminders = {
@@ -6327,7 +6327,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [1.5] = 116, [2] = 194 },
                 reminders = {
@@ -6363,7 +6363,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [260] = {
             {
                 name = "Top #1 : Exrat",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 249,
                 phaseStarts = { [1] = 0, [1.5] = 97, [2] = 154 },
                 reminders = {
@@ -6409,7 +6409,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Dentge",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 256,
                 phaseStarts = { [1] = 0, [1.5] = 100, [2] = 155 },
                 reminders = {
@@ -6455,7 +6455,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 云梦默",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 332,
                 phaseStarts = { [1] = 0, [1.5] = 129, [2] = 208 },
                 reminders = {
@@ -6511,7 +6511,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Decapre",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 385,
                 phaseStarts = { [1] = 0, [1.5] = 165, [2] = 270 },
                 reminders = {
@@ -6571,7 +6571,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 행복포포얌",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 297,
                 phaseStarts = { [1] = 0, [1.5] = 122, [2] = 193 },
                 reminders = {
@@ -6620,7 +6620,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 357,
                 phaseStarts = { [1] = 0, [1.5] = 143, [2] = 241 },
                 reminders = {
@@ -6655,7 +6655,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [261] = {
             {
                 name = "Top #1 : Treezy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 273,
                 phaseStarts = { [1] = 0, [1.5] = 100, [2] = 158 },
                 reminders = {
@@ -6725,7 +6725,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Wicof",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 256,
                 phaseStarts = { [1] = 0, [1.5] = 95, [2] = 154 },
                 reminders = {
@@ -6791,7 +6791,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Bloodbagg",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 278,
                 phaseStarts = { [1] = 0, [1.5] = 110, [2] = 180 },
                 reminders = {
@@ -6856,7 +6856,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 숏묵",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0, [1.5] = 105, [2] = 179 },
                 reminders = {
@@ -6933,7 +6933,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 맘칼",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0, [1.5] = 103, [2] = 162 },
                 reminders = {
@@ -7004,7 +7004,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0, [1.5] = 116, [2] = 188 },
                 reminders = {
@@ -7046,7 +7046,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [262] = {
             {
                 name = "Top #1 : Gfoo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 352,
                 phaseStarts = { [1] = 0, [1.5] = 152, [2] = 243 },
                 reminders = {
@@ -7085,7 +7085,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Rentaki",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 288,
                 phaseStarts = { [1] = 0, [1.5] = 104, [2] = 168 },
                 reminders = {
@@ -7126,7 +7126,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Mandur",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0, [1.5] = 121, [2] = 193 },
                 reminders = {
@@ -7168,7 +7168,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Fellorc",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 260,
                 phaseStarts = { [1] = 0, [1.5] = 96, [2] = 154 },
                 reminders = {
@@ -7203,7 +7203,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Gfqg",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 370,
                 phaseStarts = { [1] = 0, [1.5] = 155, [2] = 254 },
                 reminders = {
@@ -7249,7 +7249,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0, [1.5] = 126, [2] = 202 },
                 reminders = {
@@ -7282,7 +7282,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [263] = {
             {
                 name = "Top #1 : ßk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 416,
                 phaseStarts = { [1] = 0, [1.5] = 140, [2] = 250 },
                 reminders = {
@@ -7325,7 +7325,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Totemtickler",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0, [1.5] = 108, [2] = 181 },
                 reminders = {
@@ -7356,7 +7356,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 방귀신",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0, [1.5] = 116, [2] = 183 },
                 reminders = {
@@ -7392,7 +7392,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Vx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 264,
                 phaseStarts = { [1] = 0, [1.5] = 104, [2] = 162 },
                 reminders = {
@@ -7419,7 +7419,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Guurt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 334,
                 phaseStarts = { [1] = 0, [1.5] = 137, [2] = 210 },
                 reminders = {
@@ -7447,7 +7447,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0, [1.5] = 121, [2] = 193 },
                 reminders = {
@@ -7478,7 +7478,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [264] = {
             {
                 name = "Top #1 : Jdotblust",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0, [1.5] = 110, [2] = 173 },
                 reminders = {
@@ -7520,7 +7520,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Drannini",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 288,
                 phaseStarts = { [1] = 0, [1.5] = 107, [2] = 180 },
                 reminders = {
@@ -7566,7 +7566,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Crili",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 279,
                 phaseStarts = { [1] = 0, [1.5] = 111, [2] = 181 },
                 reminders = {
@@ -7609,7 +7609,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 哲哲小饭团",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0, [1.5] = 105, [2] = 170 },
                 reminders = {
@@ -7658,7 +7658,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Meowtide",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0, [1.5] = 99, [2] = 172 },
                 reminders = {
@@ -7708,7 +7708,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 286,
                 phaseStarts = { [1] = 0, [1.5] = 110, [2] = 179 },
                 reminders = {
@@ -7739,7 +7739,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [265] = {
             {
                 name = "Top #1 : Zhocksy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 282,
                 phaseStarts = { [1] = 0, [1.5] = 109, [2] = 174 },
                 reminders = {
@@ -7799,7 +7799,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Aarblight",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 387,
                 phaseStarts = { [1] = 0, [1.5] = 137, [2] = 241 },
                 reminders = {
@@ -7857,7 +7857,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Araê",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 362,
                 phaseStarts = { [1] = 0, [1.5] = 136, [2] = 240 },
                 reminders = {
@@ -7910,7 +7910,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Walocial",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [1.5] = 105, [2] = 172 },
                 reminders = {
@@ -7961,7 +7961,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 吃炸串小能手",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 372,
                 phaseStarts = { [1] = 0, [1.5] = 163, [2] = 265 },
                 reminders = {
@@ -8020,7 +8020,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 346,
                 phaseStarts = { [1] = 0, [1.5] = 137, [2] = 230 },
                 reminders = {
@@ -8054,7 +8054,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [266] = {
             {
                 name = "Top #1 : 顾灬俊皓",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [1.5] = 116, [2] = 194 },
                 reminders = {
@@ -8131,7 +8131,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : 灰色原本哀殇",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 334,
                 phaseStarts = { [1] = 0, [1.5] = 148, [2] = 238 },
                 reminders = {
@@ -8216,7 +8216,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 灰原八",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 390,
                 phaseStarts = { [1] = 0, [1.5] = 172, [2] = 274 },
                 reminders = {
@@ -8316,7 +8316,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Livevil",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 273,
                 phaseStarts = { [1] = 0, [1.5] = 113, [2] = 175 },
                 reminders = {
@@ -8389,7 +8389,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Babybrain",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 273,
                 phaseStarts = { [1] = 0, [1.5] = 114, [2] = 180 },
                 reminders = {
@@ -8463,7 +8463,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 286,
                 phaseStarts = { [1] = 0, [1.5] = 113, [2] = 182 },
                 reminders = {
@@ -8506,7 +8506,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [267] = {
             {
                 name = "Top #1 : 흑마쏘스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0, [1.5] = 115, [2] = 191 },
                 reminders = {
@@ -8546,7 +8546,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : 肉情腥羊术",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 282,
                 phaseStarts = { [1] = 0, [1.5] = 113, [2] = 185 },
                 reminders = {
@@ -8587,7 +8587,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 임센스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 313,
                 phaseStarts = { [1] = 0, [1.5] = 109, [2] = 170 },
                 reminders = {
@@ -8630,7 +8630,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Sitomey",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 462,
                 phaseStarts = { [1] = 0, [1.5] = 164, [2] = 323 },
                 reminders = {
@@ -8676,7 +8676,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Rosenrot",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 339,
                 phaseStarts = { [1] = 0, [1.5] = 126, [2] = 208 },
                 reminders = {
@@ -8726,7 +8726,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 325,
                 phaseStarts = { [1] = 0, [1.5] = 127, [2] = 207 },
                 reminders = {
@@ -8763,7 +8763,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [268] = {
             {
                 name = "Top #1 : 小太阳尬住了",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 394,
                 phaseStarts = { [1] = 0, [1.5] = 176, [2] = 280 },
                 reminders = {
@@ -8825,7 +8825,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Juggjugg",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 470,
                 phaseStarts = { [1] = 0, [1.5] = 183, [2] = 313 },
                 reminders = {
@@ -8917,7 +8917,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 勒凯特威斯",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 324,
                 phaseStarts = { [1] = 0, [1.5] = 131, [2] = 210 },
                 reminders = {
@@ -8968,7 +8968,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Kãriná",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 327,
                 phaseStarts = { [1] = 0, [1.5] = 139, [2] = 221 },
                 reminders = {
@@ -9021,7 +9021,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 판다리아농부",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0, [1.5] = 115, [2] = 192 },
                 reminders = {
@@ -9084,7 +9084,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 321,
                 phaseStarts = { [1] = 0, [1.5] = 128, [2] = 202 },
                 reminders = {
@@ -9130,7 +9130,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [269] = {
             {
                 name = "Top #1 : 길리두",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [1.5] = 117, [2] = 192 },
                 reminders = {
@@ -9185,7 +9185,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Aidan",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [1.5] = 101, [2] = 156 },
                 reminders = {
@@ -9227,7 +9227,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Chijing",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0, [1.5] = 112, [2] = 192 },
                 reminders = {
@@ -9274,7 +9274,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 푸운",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0, [1.5] = 115, [2] = 180 },
                 reminders = {
@@ -9321,7 +9321,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Neyha",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 261,
                 phaseStarts = { [1] = 0, [1.5] = 99, [2] = 152 },
                 reminders = {
@@ -9359,7 +9359,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0, [1.5] = 117, [2] = 189 },
                 reminders = {
@@ -9395,7 +9395,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [270] = {
             {
                 name = "Top #1 : Zollinda",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0, [1.5] = 103, [2] = 162 },
                 reminders = {
@@ -9438,7 +9438,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Wide",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 299,
                 phaseStarts = { [1] = 0, [1.5] = 111, [2] = 182 },
                 reminders = {
@@ -9486,7 +9486,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 孫靑雲",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0, [1.5] = 117, [2] = 194 },
                 reminders = {
@@ -9530,7 +9530,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Pharafox",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0, [1.5] = 115, [2] = 187 },
                 reminders = {
@@ -9580,7 +9580,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 汼頭人",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 335,
                 phaseStarts = { [1] = 0, [1.5] = 145, [2] = 232 },
                 reminders = {
@@ -9621,7 +9621,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0, [1.5] = 114, [2] = 186 },
                 reminders = {
@@ -9651,7 +9651,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [577] = {
             {
                 name = "Top #1 : Grape",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0, [1.5] = 117, [2] = 192 },
                 reminders = {
@@ -9725,7 +9725,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Mortex",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 257,
                 phaseStarts = { [1] = 0, [1.5] = 99, [2] = 158 },
                 reminders = {
@@ -9792,7 +9792,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Jmý",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0, [1.5] = 101, [2] = 164 },
                 reminders = {
@@ -9868,7 +9868,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Atenay",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 272,
                 phaseStarts = { [1] = 0, [1.5] = 105, [2] = 161 },
                 reminders = {
@@ -9945,7 +9945,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 징정",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 256,
                 phaseStarts = { [1] = 0, [1.5] = 95, [2] = 154 },
                 reminders = {
@@ -10021,7 +10021,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0, [1.5] = 112, [2] = 180 },
                 reminders = {
@@ -10071,7 +10071,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [581] = {
             {
                 name = "Top #1 : Avade",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 256,
                 phaseStarts = { [1] = 0, [1.5] = 97, [2] = 155 },
                 reminders = {
@@ -10125,7 +10125,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Yodadhz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 254,
                 phaseStarts = { [1] = 0, [1.5] = 100, [2] = 153 },
                 reminders = {
@@ -10177,7 +10177,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Xkito",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0, [1.5] = 111, [2] = 180 },
                 reminders = {
@@ -10231,7 +10231,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Lazelele",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [1.5] = 104, [2] = 166 },
                 reminders = {
@@ -10284,7 +10284,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 하양주의보님",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 325,
                 phaseStarts = { [1] = 0, [1.5] = 131, [2] = 208 },
                 reminders = {
@@ -10346,7 +10346,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 325,
                 phaseStarts = { [1] = 0, [1.5] = 130, [2] = 206 },
                 reminders = {
@@ -10381,7 +10381,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [1467] = {
             {
                 name = "Top #1 : Mythvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [1.5] = 100, [2] = 162 },
                 reminders = {
@@ -10448,7 +10448,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Fistlad",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 252,
                 phaseStarts = { [1] = 0, [1.5] = 95, [2] = 160 },
                 reminders = {
@@ -10521,7 +10521,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Stratoe",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 320,
                 phaseStarts = { [1] = 0, [1.5] = 135, [2] = 210 },
                 reminders = {
@@ -10599,7 +10599,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 星火龙",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0, [1.5] = 114, [2] = 183 },
                 reminders = {
@@ -10673,7 +10673,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Gilgvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [1.5] = 101, [2] = 156 },
                 reminders = {
@@ -10740,7 +10740,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 299,
                 phaseStarts = { [1] = 0, [1.5] = 119, [2] = 190 },
                 reminders = {
@@ -10775,7 +10775,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [1468] = {
             {
                 name = "Top #1 : Ellipsism",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0, [1.5] = 105, [2] = 170 },
                 reminders = {
@@ -10842,7 +10842,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Mottlizard",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 278,
                 phaseStarts = { [1] = 0, [1.5] = 104, [2] = 172 },
                 reminders = {
@@ -10901,7 +10901,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Ralfdieter",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0, [1.5] = 111, [2] = 181 },
                 reminders = {
@@ -10966,7 +10966,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 奶不到就放生",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 355,
                 phaseStarts = { [1] = 0, [1.5] = 132, [2] = 229 },
                 reminders = {
@@ -11032,7 +11032,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Decameron",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 266,
                 phaseStarts = { [1] = 0, [1.5] = 104, [2] = 169 },
                 reminders = {
@@ -11095,7 +11095,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 288,
                 phaseStarts = { [1] = 0, [1.5] = 111, [2] = 182 },
                 reminders = {
@@ -11137,7 +11137,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [1473] = {
             {
                 name = "Top #1 : 고향김치만두",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 268,
                 phaseStarts = { [1] = 0, [1.5] = 96, [2] = 155 },
                 reminders = {
@@ -11170,7 +11170,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : 상월감자",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 256,
                 phaseStarts = { [1] = 0, [1.5] = 95, [2] = 154 },
                 reminders = {
@@ -11197,7 +11197,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Djolero",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [1.5] = 100, [2] = 162 },
                 reminders = {
@@ -11234,7 +11234,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 용걔륑",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 273,
                 phaseStarts = { [1] = 0, [1.5] = 105, [2] = 163 },
                 reminders = {
@@ -11270,7 +11270,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Leredra",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0, [1.5] = 112, [2] = 180 },
                 reminders = {
@@ -11299,7 +11299,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 273,
                 phaseStarts = { [1] = 0, [1.5] = 107, [2] = 169 },
                 reminders = {
@@ -11327,7 +11327,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [1480] = {
             {
                 name = "Top #1 : Cinderdh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [1.5] = 100, [2] = 162 },
                 reminders = {
@@ -11391,7 +11391,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : 탄밥의저주",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 268,
                 phaseStarts = { [1] = 0, [1.5] = 96, [2] = 155 },
                 reminders = {
@@ -11453,7 +11453,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 风恋月光",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0, [1.5] = 114, [2] = 183 },
                 reminders = {
@@ -11500,7 +11500,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Mimicdash",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 370,
                 phaseStarts = { [1] = 0, [1.5] = 145, [2] = 243 },
                 reminders = {
@@ -11538,7 +11538,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 샤샥샤샥퍽퍽",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 271,
                 phaseStarts = { [1] = 0, [1.5] = 107, [2] = 167 },
                 reminders = {
@@ -11584,7 +11584,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0, [1.5] = 118, [2] = 188 },
                 reminders = {
@@ -11609,7 +11609,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [62] = {
             {
                 name = "Top #2 : Smartmage",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 242,
                 phaseStarts = { [1] = 0, [1.5] = 99, [2] = 156 },
                 reminders = {
@@ -11633,7 +11633,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 棱彩不断",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 212,
                 phaseStarts = { [1] = 0, [1.5] = 91, [2] = 143 },
                 reminders = {
@@ -11652,7 +11652,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Miaugo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 206,
                 phaseStarts = { [1] = 0, [1.5] = 77, [2] = 137 },
                 reminders = {
@@ -11674,7 +11674,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Pyren",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0, [1.5] = 114, [2] = 188 },
                 reminders = {
@@ -11700,7 +11700,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0, [1.5] = 107, [2] = 178 },
                 reminders = {
@@ -11724,7 +11724,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [63] = {
             {
                 name = "Top #1 : Hrslkks",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 219,
                 phaseStarts = { [1] = 0, [1.5] = 88, [2] = 142 },
                 reminders = {
@@ -11748,7 +11748,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Chillbrô",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 196,
                 phaseStarts = { [1] = 0, [1.5] = 76, [2] = 129 },
                 reminders = {
@@ -11770,7 +11770,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 小鸟游小埋",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 236,
                 phaseStarts = { [1] = 0, [1.5] = 98, [2] = 152 },
                 reminders = {
@@ -11791,7 +11791,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 시대의화법케",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0, [1.5] = 91, [2] = 141 },
                 reminders = {
@@ -11813,7 +11813,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Entropia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 234,
                 phaseStarts = { [1] = 0, [1.5] = 96, [2] = 153 },
                 reminders = {
@@ -11837,7 +11837,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 226,
                 phaseStarts = { [1] = 0, [1.5] = 95, [2] = 147 },
                 reminders = {
@@ -11859,7 +11859,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [64] = {
             {
                 name = "Top #1 : Teisen",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 344,
                 phaseStarts = { [1] = 0, [1.5] = 132, [2] = 220 },
                 reminders = {
@@ -11902,7 +11902,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Ceal",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 360,
                 phaseStarts = { [1] = 0, [1.5] = 112, [2] = 183 },
                 reminders = {
@@ -11947,7 +11947,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Frostdomain",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 315,
                 phaseStarts = { [1] = 0, [1.5] = 122, [2] = 204 },
                 reminders = {
@@ -11979,7 +11979,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Yarikblast",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 266,
                 phaseStarts = { [1] = 0, [1.5] = 105, [2] = 171 },
                 reminders = {
@@ -12008,7 +12008,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Noalà",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0, [1.5] = 86, [2] = 140 },
                 reminders = {
@@ -12035,7 +12035,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0, [1.5] = 101, [2] = 158 },
                 reminders = {
@@ -12053,7 +12053,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [65] = {
             {
                 name = "Top #1 : Pallene",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0, [1.5] = 110, [2] = 183 },
                 reminders = {
@@ -12108,7 +12108,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Ejsenp",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 220,
                 phaseStarts = { [1] = 0, [1.5] = 60, [2] = 120 },
                 reminders = {
@@ -12161,7 +12161,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Alanar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0, [1.5] = 109, [2] = 181 },
                 reminders = {
@@ -12223,7 +12223,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 强锤",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0, [1.5] = 104, [2] = 163 },
                 reminders = {
@@ -12284,7 +12284,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Purrity",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0, [1.5] = 104, [2] = 173 },
                 reminders = {
@@ -12336,7 +12336,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 279,
                 phaseStarts = { [1] = 0, [1.5] = 108, [2] = 181 },
                 reminders = {
@@ -12370,7 +12370,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [66] = {
             {
                 name = "Top #1 : 살사인",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0, [1.5] = 85, [2] = 140 },
                 reminders = {
@@ -12405,7 +12405,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Tubble",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 179,
                 phaseStarts = { [1] = 0, [1.5] = 74, [2] = 121 },
                 reminders = {
@@ -12439,7 +12439,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Aloveon",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 215,
                 phaseStarts = { [1] = 0, [1.5] = 83, [2] = 138 },
                 reminders = {
@@ -12472,7 +12472,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 헬로혜오니",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 241,
                 phaseStarts = { [1] = 0, [1.5] = 97, [2] = 149 },
                 reminders = {
@@ -12509,7 +12509,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Dorn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0, [1.5] = 84, [2] = 136 },
                 reminders = {
@@ -12540,7 +12540,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 217,
                 phaseStarts = { [1] = 0, [1.5] = 87, [2] = 141 },
                 reminders = {
@@ -12572,7 +12572,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [70] = {
             {
                 name = "Top #1 : Gondora",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 241,
                 phaseStarts = { [1] = 0, [1.5] = 97, [2] = 149 },
                 reminders = {
@@ -12615,7 +12615,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Bdei",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 302,
                 phaseStarts = { [1] = 0, [1.5] = 98, [2] = 166 },
                 reminders = {
@@ -12659,7 +12659,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Arhontas",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0, [1.5] = 110, [2] = 179 },
                 reminders = {
@@ -12711,7 +12711,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 뻑벅",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 251,
                 phaseStarts = { [1] = 0, [1.5] = 104, [2] = 159 },
                 reminders = {
@@ -12751,7 +12751,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Shockeda",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 260,
                 phaseStarts = { [1] = 0, [1.5] = 106, [2] = 164 },
                 reminders = {
@@ -12797,7 +12797,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 262,
                 phaseStarts = { [1] = 0, [1.5] = 104, [2] = 165 },
                 reminders = {
@@ -12836,7 +12836,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [71] = {
             {
                 name = "Top #1 : Exozaza",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 245,
                 phaseStarts = { [1] = 0, [1.5] = 94, [2] = 148 },
                 reminders = {
@@ -12885,7 +12885,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Sotaxwar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 203,
                 phaseStarts = { [1] = 0, [1.5] = 87, [2] = 137 },
                 reminders = {
@@ -12932,7 +12932,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 불라방",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 326,
                 phaseStarts = { [1] = 0, [1.5] = 121, [2] = 195 },
                 reminders = {
@@ -13007,7 +13007,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 조선제일검불라방",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 202,
                 phaseStarts = { [1] = 0, [1.5] = 83, [2] = 133 },
                 reminders = {
@@ -13058,7 +13058,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Nosaoo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 169,
                 phaseStarts = { [1] = 0, [1.5] = 66, [2] = 113 },
                 reminders = {
@@ -13101,7 +13101,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 225,
                 phaseStarts = { [1] = 0, [1.5] = 94, [2] = 146 },
                 reminders = {
@@ -13140,7 +13140,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [72] = {
             {
                 name = "Top #1 : Kratos",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 216,
                 phaseStarts = { [1] = 0, [1.5] = 92, [2] = 145 },
                 reminders = {
@@ -13187,7 +13187,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : 防战",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0, [1.5] = 125, [2] = 198 },
                 reminders = {
@@ -13260,7 +13260,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Kittythunder",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 249,
                 phaseStarts = { [1] = 0, [1.5] = 106, [2] = 162 },
                 reminders = {
@@ -13315,7 +13315,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Naxxio",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 199,
                 phaseStarts = { [1] = 0, [1.5] = 76, [2] = 129 },
                 reminders = {
@@ -13367,7 +13367,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Eroka",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 196,
                 phaseStarts = { [1] = 0, [1.5] = 73, [2] = 138 },
                 reminders = {
@@ -13408,7 +13408,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 249,
                 phaseStarts = { [1] = 0, [1.5] = 101, [2] = 160 },
                 reminders = {
@@ -13452,7 +13452,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [73] = {
             {
                 name = "Top #1 : 규딘",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 274,
                 phaseStarts = { [1] = 0, [1.5] = 119, [2] = 180 },
                 reminders = {
@@ -13528,7 +13528,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Bravian",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 272,
                 phaseStarts = { [1] = 0, [1.5] = 116, [2] = 178 },
                 reminders = {
@@ -13575,7 +13575,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Jakeyplops",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0, [1.5] = 88, [2] = 139 },
                 reminders = {
@@ -13623,7 +13623,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Boost",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0, [1.5] = 86, [2] = 138 },
                 reminders = {
@@ -13676,7 +13676,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Graf",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 187,
                 phaseStarts = { [1] = 0, [1.5] = 75, [2] = 123 },
                 reminders = {
@@ -13712,7 +13712,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0, [1.5] = 89, [2] = 141 },
                 reminders = {
@@ -13759,7 +13759,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [102] = {
             {
                 name = "Top #1 : Dawdlers",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 187,
                 phaseStarts = { [1] = 0, [1.5] = 75, [2] = 123 },
                 reminders = {
@@ -13784,7 +13784,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Arzenal",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 196,
                 phaseStarts = { [1] = 0, [1.5] = 73, [2] = 138 },
                 reminders = {
@@ -13813,7 +13813,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Noctuss",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0, [1.5] = 85, [2] = 138 },
                 reminders = {
@@ -13846,7 +13846,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Manwë",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 254,
                 phaseStarts = { [1] = 0, [1.5] = 99, [2] = 164 },
                 reminders = {
@@ -13884,7 +13884,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Tizodruid",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 285,
                 phaseStarts = { [1] = 0, [1.5] = 109, [2] = 176 },
                 reminders = {
@@ -13925,7 +13925,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 212,
                 phaseStarts = { [1] = 0, [1.5] = 87, [2] = 142 },
                 reminders = {
@@ -13948,7 +13948,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [103] = {
             {
                 name = "Top #1 : Bushicat",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 201,
                 phaseStarts = { [1] = 0, [1.5] = 77, [2] = 133 },
                 reminders = {
@@ -13986,7 +13986,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Biear",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 233,
                 phaseStarts = { [1] = 0, [1.5] = 96, [2] = 150 },
                 reminders = {
@@ -14025,7 +14025,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 动容",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 198,
                 phaseStarts = { [1] = 0, [1.5] = 76, [2] = 132 },
                 reminders = {
@@ -14069,7 +14069,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 야두루몽",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 206,
                 phaseStarts = { [1] = 0, [1.5] = 79, [2] = 133 },
                 reminders = {
@@ -14104,7 +14104,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 최원빈",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0, [1.5] = 82, [2] = 132 },
                 reminders = {
@@ -14145,7 +14145,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0, [1.5] = 83, [2] = 135 },
                 reminders = {
@@ -14181,7 +14181,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [104] = {
             {
                 name = "Top #1 : 흑우군",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0, [1.5] = 102, [2] = 159 },
                 reminders = {
@@ -14243,7 +14243,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Buildábear",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 178,
                 phaseStarts = { [1] = 0, [1.5] = 71, [2] = 118 },
                 reminders = {
@@ -14285,7 +14285,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Xora",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 187,
                 phaseStarts = { [1] = 0, [1.5] = 72, [2] = 123 },
                 reminders = {
@@ -14331,7 +14331,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Twt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 286,
                 phaseStarts = { [1] = 0, [1.5] = 113, [2] = 188 },
                 reminders = {
@@ -14393,7 +14393,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Vanela",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0, [1.5] = 87, [2] = 138 },
                 reminders = {
@@ -14444,7 +14444,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 226,
                 phaseStarts = { [1] = 0, [1.5] = 95, [2] = 147 },
                 reminders = {
@@ -14488,7 +14488,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [105] = {
             {
                 name = "Top #1 : Hómiee",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 249,
                 phaseStarts = { [1] = 0, [1.5] = 104, [2] = 158 },
                 reminders = {
@@ -14510,7 +14510,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Wakhanalia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0, [1.5] = 109, [2] = 192 },
                 reminders = {
@@ -14539,7 +14539,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Seized",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0, [1.5] = 111, [2] = 183 },
                 reminders = {
@@ -14562,7 +14562,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Nuikhae",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0, [1.5] = 110, [2] = 184 },
                 reminders = {
@@ -14590,7 +14590,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Louiethegimp",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 245,
                 phaseStarts = { [1] = 0, [1.5] = 88, [2] = 143 },
                 reminders = {
@@ -14618,7 +14618,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 270,
                 phaseStarts = { [1] = 0, [1.5] = 109, [2] = 181 },
                 reminders = {
@@ -14643,7 +14643,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [250] = {
             {
                 name = "Top #1 : Salltyblood",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 203,
                 phaseStarts = { [1] = 0, [1.5] = 82, [2] = 136 },
                 reminders = {
@@ -14675,7 +14675,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Jaydkay",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 193,
                 phaseStarts = { [1] = 0, [1.5] = 80, [2] = 130 },
                 reminders = {
@@ -14712,7 +14712,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 不屈之傲",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 219,
                 phaseStarts = { [1] = 0, [1.5] = 93, [2] = 146 },
                 reminders = {
@@ -14750,7 +14750,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Checkoliandk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 206,
                 phaseStarts = { [1] = 0, [1.5] = 82, [2] = 131 },
                 reminders = {
@@ -14792,7 +14792,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 화장실다녀올게요",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0, [1.5] = 88, [2] = 141 },
                 reminders = {
@@ -14826,7 +14826,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 214,
                 phaseStarts = { [1] = 0, [1.5] = 91, [2] = 142 },
                 reminders = {
@@ -14862,7 +14862,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [251] = {
             {
                 name = "Top #1 : 최졍우",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0, [1.5] = 86, [2] = 140 },
                 reminders = {
@@ -14904,7 +14904,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Frostbiters",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0, [1.5] = 106, [2] = 174 },
                 reminders = {
@@ -14958,7 +14958,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 태연이",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 202,
                 phaseStarts = { [1] = 0, [1.5] = 83, [2] = 133 },
                 reminders = {
@@ -15001,7 +15001,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Todlender",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 241,
                 phaseStarts = { [1] = 0, [1.5] = 98, [2] = 151 },
                 reminders = {
@@ -15045,7 +15045,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Voldkai",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0, [1.5] = 106, [2] = 197 },
                 reminders = {
@@ -15113,7 +15113,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 236,
                 phaseStarts = { [1] = 0, [1.5] = 94, [2] = 149 },
                 reminders = {
@@ -15160,7 +15160,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [252] = {
             {
                 name = "Top #1 : Sangtesmorts",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0, [1.5] = 89, [2] = 144 },
                 reminders = {
@@ -15201,7 +15201,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : 하르라거",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 234,
                 phaseStarts = { [1] = 0, [1.5] = 95, [2] = 153 },
                 reminders = {
@@ -15244,7 +15244,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 드라노슈",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 202,
                 phaseStarts = { [1] = 0, [1.5] = 84, [2] = 135 },
                 reminders = {
@@ -15281,7 +15281,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Greph",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 253,
                 phaseStarts = { [1] = 0, [1.5] = 96, [2] = 155 },
                 reminders = {
@@ -15326,7 +15326,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 라볶이치즈김밥",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 245,
                 phaseStarts = { [1] = 0, [1.5] = 100, [2] = 152 },
                 reminders = {
@@ -15370,7 +15370,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0, [1.5] = 91, [2] = 145 },
                 reminders = {
@@ -15407,7 +15407,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [253] = {
             {
                 name = "Top #1 : Traltixx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 169,
                 phaseStarts = { [1] = 0, [1.5] = 66, [2] = 113 },
                 reminders = {
@@ -15430,7 +15430,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Freeláncer",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0, [1.5] = 60, [2] = 116 },
                 reminders = {
@@ -15458,7 +15458,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 백금사우나",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0, [1.5] = 87, [2] = 139 },
                 reminders = {
@@ -15480,7 +15480,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 승철냥꾼",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0, [1.5] = 83, [2] = 135 },
                 reminders = {
@@ -15500,7 +15500,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 레제",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 228,
                 phaseStarts = { [1] = 0, [1.5] = 96, [2] = 146 },
                 reminders = {
@@ -15525,7 +15525,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0, [1.5] = 86, [2] = 140 },
                 reminders = {
@@ -15547,7 +15547,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [254] = {
             {
                 name = "Top #1 : 파개왕태우스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 326,
                 phaseStarts = { [1] = 0, [1.5] = 121, [2] = 195 },
                 reminders = {
@@ -15610,7 +15610,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Darlendex",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 344,
                 phaseStarts = { [1] = 0, [1.5] = 132, [2] = 220 },
                 reminders = {
@@ -15665,7 +15665,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Kimtaewoo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 274,
                 phaseStarts = { [1] = 0, [1.5] = 111, [2] = 178 },
                 reminders = {
@@ -15714,7 +15714,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Joybõy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0, [1.5] = 106, [2] = 168 },
                 reminders = {
@@ -15757,7 +15757,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 깐땅콩안깐땅콩",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 274,
                 phaseStarts = { [1] = 0, [1.5] = 111, [2] = 178 },
                 reminders = {
@@ -15803,7 +15803,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 27)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0, [1.5] = 99, [2] = 156 },
                 reminders = {
@@ -15838,7 +15838,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [255] = {
             {
                 name = "Top #1 : Valilichhunt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 206,
                 phaseStarts = { [1] = 0, [1.5] = 85, [2] = 137 },
                 reminders = {
@@ -15877,7 +15877,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : 생냥",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 247,
                 phaseStarts = { [1] = 0, [1.5] = 104, [2] = 157 },
                 reminders = {
@@ -15915,7 +15915,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 참외씨",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 216,
                 phaseStarts = { [1] = 0, [1.5] = 86, [2] = 140 },
                 reminders = {
@@ -15946,7 +15946,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Toughy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0, [1.5] = 85, [2] = 142 },
                 reminders = {
@@ -15980,7 +15980,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Сэйджен",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 215,
                 phaseStarts = { [1] = 0, [1.5] = 91, [2] = 144 },
                 reminders = {
@@ -16015,7 +16015,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 216,
                 phaseStarts = { [1] = 0, [1.5] = 90, [2] = 142 },
                 reminders = {
@@ -16052,7 +16052,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [256] = {
             {
                 name = "Top #1 : Plapla",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0, [1.5] = 113, [2] = 179 },
                 reminders = {
@@ -16089,7 +16089,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Johadruke",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 245,
                 phaseStarts = { [1] = 0, [1.5] = 105, [2] = 158 },
                 reminders = {
@@ -16125,7 +16125,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Emircim",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 244,
                 phaseStarts = { [1] = 0, [1.5] = 96, [2] = 152 },
                 reminders = {
@@ -16165,7 +16165,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Wynardtages",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 322,
                 phaseStarts = { [1] = 0, [1.5] = 143, [2] = 229 },
                 reminders = {
@@ -16219,7 +16219,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Luminitz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0, [1.5] = 104, [2] = 169 },
                 reminders = {
@@ -16286,7 +16286,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0, [1.5] = 112, [2] = 178 },
                 reminders = {
@@ -16313,7 +16313,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [257] = {
             {
                 name = "Top #2 : Pewlawx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 340,
                 phaseStarts = { [1] = 0, [1.5] = 109, [2] = 210 },
                 reminders = {
@@ -16350,7 +16350,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Adii",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 193,
                 phaseStarts = { [1] = 0, [1.5] = 72, [2] = 122 },
                 reminders = {
@@ -16371,7 +16371,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Concu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 344,
                 phaseStarts = { [1] = 0, [1.5] = 132, [2] = 220 },
                 reminders = {
@@ -16402,7 +16402,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Primest",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0, [1.5] = 106, [2] = 174 },
                 reminders = {
@@ -16425,7 +16425,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 27)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0, [1.5] = 109, [2] = 184 },
                 reminders = {
@@ -16451,7 +16451,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [258] = {
             {
                 name = "Top #1 : Lerepope",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 274,
                 phaseStarts = { [1] = 0, [1.5] = 111, [2] = 178 },
                 reminders = {
@@ -16485,7 +16485,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Patentp",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 182,
                 phaseStarts = { [1] = 0, [1.5] = 75, [2] = 120 },
                 reminders = {
@@ -16506,7 +16506,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Dlps",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 236,
                 phaseStarts = { [1] = 0, [1.5] = 94, [2] = 147 },
                 reminders = {
@@ -16530,7 +16530,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Blevota",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 319,
                 phaseStarts = { [1] = 0, [1.5] = 113, [2] = 200 },
                 reminders = {
@@ -16563,7 +16563,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 萌萌的十字",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 242,
                 phaseStarts = { [1] = 0, [1.5] = 99, [2] = 156 },
                 reminders = {
@@ -16589,7 +16589,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 238,
                 phaseStarts = { [1] = 0, [1.5] = 93, [2] = 149 },
                 reminders = {
@@ -16613,7 +16613,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [259] = {
             {
                 name = "Top #1 : Maluna",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 209,
                 phaseStarts = { [1] = 0, [1.5] = 88, [2] = 139 },
                 reminders = {
@@ -16643,7 +16643,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Jabka",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 273,
                 phaseStarts = { [1] = 0, [1.5] = 110, [2] = 174 },
                 reminders = {
@@ -16677,7 +16677,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Lúrtz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 183,
                 phaseStarts = { [1] = 0, [1.5] = 72, [2] = 123 },
                 reminders = {
@@ -16698,7 +16698,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Sap",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 279,
                 phaseStarts = { [1] = 0, [1.5] = 109, [2] = 175 },
                 reminders = {
@@ -16730,7 +16730,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 혼절",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 259,
                 phaseStarts = { [1] = 0, [1.5] = 103, [2] = 158 },
                 reminders = {
@@ -16763,7 +16763,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 27)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 209,
                 phaseStarts = { [1] = 0, [1.5] = 85, [2] = 139 },
                 reminders = {
@@ -16792,7 +16792,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [260] = {
             {
                 name = "Top #1 : 행복포포얌",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 224,
                 phaseStarts = { [1] = 0, [1.5] = 93, [2] = 147 },
                 reminders = {
@@ -16831,7 +16831,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : 저는싸이코입니다",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 237,
                 phaseStarts = { [1] = 0, [1.5] = 88, [2] = 150 },
                 reminders = {
@@ -16876,7 +16876,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Awangawangaw",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0, [1.5] = 82, [2] = 137 },
                 reminders = {
@@ -16922,7 +16922,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 로셀리니",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 209,
                 phaseStarts = { [1] = 0, [1.5] = 88, [2] = 139 },
                 reminders = {
@@ -16961,7 +16961,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Micelino",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0, [1.5] = 109, [2] = 170 },
                 reminders = {
@@ -17008,7 +17008,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 227,
                 phaseStarts = { [1] = 0, [1.5] = 93, [2] = 148 },
                 reminders = {
@@ -17040,7 +17040,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [261] = {
             {
                 name = "Top #1 : Scoreboard",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 231,
                 phaseStarts = { [1] = 0, [1.5] = 99, [2] = 154 },
                 reminders = {
@@ -17100,7 +17100,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Cerok",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0, [1.5] = 81, [2] = 134 },
                 reminders = {
@@ -17154,7 +17154,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 静森",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0, [1.5] = 85, [2] = 139 },
                 reminders = {
@@ -17211,7 +17211,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Mablshka",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0, [1.5] = 111, [2] = 193 },
                 reminders = {
@@ -17281,7 +17281,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 垃圾的职业",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0, [1.5] = 107, [2] = 184 },
                 reminders = {
@@ -17350,7 +17350,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0, [1.5] = 93, [2] = 147 },
                 reminders = {
@@ -17385,7 +17385,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [262] = {
             {
                 name = "Top #1 : Magabronkel",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 202,
                 phaseStarts = { [1] = 0, [1.5] = 76, [2] = 128 },
                 reminders = {
@@ -17417,7 +17417,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Shigure",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 280,
                 phaseStarts = { [1] = 0, [1.5] = 104, [2] = 170 },
                 reminders = {
@@ -17455,7 +17455,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Mandur",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 197,
                 phaseStarts = { [1] = 0, [1.5] = 79, [2] = 132 },
                 reminders = {
@@ -17483,7 +17483,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Fauni",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 194,
                 phaseStarts = { [1] = 0, [1.5] = 79, [2] = 132 },
                 reminders = {
@@ -17506,7 +17506,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Beefytauren",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 254,
                 phaseStarts = { [1] = 0, [1.5] = 100, [2] = 155 },
                 reminders = {
@@ -17536,7 +17536,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 202,
                 phaseStarts = { [1] = 0, [1.5] = 79, [2] = 133 },
                 reminders = {
@@ -17564,7 +17564,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [263] = {
             {
                 name = "Top #1 : Idiotboy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 190,
                 phaseStarts = { [1] = 0, [1.5] = 75, [2] = 129 },
                 reminders = {
@@ -17586,7 +17586,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Burstempest",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 255,
                 phaseStarts = { [1] = 0, [1.5] = 89, [2] = 143 },
                 reminders = {
@@ -17613,7 +17613,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Каффитрунька",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 280,
                 phaseStarts = { [1] = 0, [1.5] = 105, [2] = 171 },
                 reminders = {
@@ -17636,7 +17636,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Slyfastorm",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 182,
                 phaseStarts = { [1] = 0, [1.5] = 67, [2] = 119 },
                 reminders = {
@@ -17656,7 +17656,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 우레천둥",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 242,
                 phaseStarts = { [1] = 0, [1.5] = 96, [2] = 155 },
                 reminders = {
@@ -17684,7 +17684,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0, [1.5] = 83, [2] = 135 },
                 reminders = {
@@ -17710,7 +17710,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [264] = {
             {
                 name = "Top #1 : Taurem",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 235,
                 phaseStarts = { [1] = 0, [1.5] = 91, [2] = 149 },
                 reminders = {
@@ -17751,7 +17751,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Papakur",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0, [1.5] = 120, [2] = 196 },
                 reminders = {
@@ -17795,7 +17795,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Slapimas",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 335,
                 phaseStarts = { [1] = 0, [1.5] = 126, [2] = 201 },
                 reminders = {
@@ -17841,7 +17841,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Spânul",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 231,
                 phaseStarts = { [1] = 0, [1.5] = 95, [2] = 148 },
                 reminders = {
@@ -17884,7 +17884,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 27)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 286,
                 phaseStarts = { [1] = 0, [1.5] = 108, [2] = 178 },
                 reminders = {
@@ -17912,7 +17912,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [265] = {
             {
                 name = "Top #1 : Wardou",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 180,
                 phaseStarts = { [1] = 0, [1.5] = 71, [2] = 120 },
                 reminders = {
@@ -17945,7 +17945,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Wiltz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 174,
                 phaseStarts = { [1] = 0, [1.5] = 66, [2] = 114 },
                 reminders = {
@@ -17978,7 +17978,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Nexuslk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 197,
                 phaseStarts = { [1] = 0, [1.5] = 72, [2] = 132 },
                 reminders = {
@@ -18010,7 +18010,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Fathommgamin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 403,
                 phaseStarts = { [1] = 0, [1.5] = 130, [2] = 210 },
                 reminders = {
@@ -18069,7 +18069,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 冻水消痕",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0, [1.5] = 84, [2] = 140 },
                 reminders = {
@@ -18107,7 +18107,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 209,
                 phaseStarts = { [1] = 0, [1.5] = 82, [2] = 138 },
                 reminders = {
@@ -18137,7 +18137,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [266] = {
             {
                 name = "Top #1 : 닭콤",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 326,
                 phaseStarts = { [1] = 0, [1.5] = 121, [2] = 195 },
                 reminders = {
@@ -18220,7 +18220,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Maviwarlock",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 335,
                 phaseStarts = { [1] = 0, [1.5] = 134, [2] = 212 },
                 reminders = {
@@ -18310,7 +18310,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 邪能誓约",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 242,
                 phaseStarts = { [1] = 0, [1.5] = 99, [2] = 156 },
                 reminders = {
@@ -18366,7 +18366,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Azerostar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 283,
                 phaseStarts = { [1] = 0, [1.5] = 109, [2] = 182 },
                 reminders = {
@@ -18440,7 +18440,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0, [1.5] = 106, [2] = 176 },
                 reminders = {
@@ -18479,7 +18479,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [267] = {
             {
                 name = "Top #1 : Jubeto",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 256,
                 phaseStarts = { [1] = 0, [1.5] = 100, [2] = 157 },
                 reminders = {
@@ -18512,7 +18512,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Mannimarco",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 205,
                 phaseStarts = { [1] = 0, [1.5] = 71, [2] = 136 },
                 reminders = {
@@ -18542,7 +18542,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Felnomenal",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 228,
                 phaseStarts = { [1] = 0, [1.5] = 93, [2] = 145 },
                 reminders = {
@@ -18572,7 +18572,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Diivil",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0, [1.5] = 91, [2] = 142 },
                 reminders = {
@@ -18602,7 +18602,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Rosenrot",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 216,
                 phaseStarts = { [1] = 0, [1.5] = 85, [2] = 139 },
                 reminders = {
@@ -18630,7 +18630,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 228,
                 phaseStarts = { [1] = 0, [1.5] = 94, [2] = 146 },
                 reminders = {
@@ -18660,7 +18660,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [268] = {
             {
                 name = "Top #1 : Kãriná",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 287,
                 phaseStarts = { [1] = 0, [1.5] = 113, [2] = 188 },
                 reminders = {
@@ -18701,7 +18701,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : 천신의행운",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 219,
                 phaseStarts = { [1] = 0, [1.5] = 91, [2] = 143 },
                 reminders = {
@@ -18743,7 +18743,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 판다리아농부",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 219,
                 phaseStarts = { [1] = 0, [1.5] = 86, [2] = 139 },
                 reminders = {
@@ -18791,7 +18791,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 张雨琦",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 314,
                 phaseStarts = { [1] = 0, [1.5] = 130, [2] = 208 },
                 reminders = {
@@ -18849,7 +18849,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Direcctuur",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0, [1.5] = 81, [2] = 136 },
                 reminders = {
@@ -18891,7 +18891,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 226,
                 phaseStarts = { [1] = 0, [1.5] = 94, [2] = 146 },
                 reminders = {
@@ -18932,7 +18932,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [269] = {
             {
                 name = "Top #1 : Xiaobaoo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 206,
                 phaseStarts = { [1] = 0, [1.5] = 79, [2] = 127 },
                 reminders = {
@@ -18969,7 +18969,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : 대한",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 214,
                 phaseStarts = { [1] = 0, [1.5] = 89, [2] = 142 },
                 reminders = {
@@ -19014,7 +19014,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Gangam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 221,
                 phaseStarts = { [1] = 0, [1.5] = 87, [2] = 145 },
                 reminders = {
@@ -19055,7 +19055,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Непрутколеса",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 188,
                 phaseStarts = { [1] = 0, [1.5] = 73, [2] = 125 },
                 reminders = {
@@ -19094,7 +19094,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 좀치는와린이",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 200,
                 phaseStarts = { [1] = 0, [1.5] = 85, [2] = 135 },
                 reminders = {
@@ -19132,7 +19132,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0, [1.5] = 88, [2] = 142 },
                 reminders = {
@@ -19168,7 +19168,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [270] = {
             {
                 name = "Top #1 : Øbsessed",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 280,
                 phaseStarts = { [1] = 0, [1.5] = 105, [2] = 171 },
                 reminders = {
@@ -19211,7 +19211,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Rolypolie",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0, [1.5] = 105, [2] = 166 },
                 reminders = {
@@ -19255,7 +19255,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Daddy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0, [1.5] = 105, [2] = 166 },
                 reminders = {
@@ -19294,7 +19294,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 玖兒丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 308,
                 phaseStarts = { [1] = 0, [1.5] = 109, [2] = 184 },
                 reminders = {
@@ -19341,7 +19341,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 26)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0, [1.5] = 109, [2] = 180 },
                 reminders = {
@@ -19370,7 +19370,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [577] = {
             {
                 name = "Top #1 : Pichapaloma",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0, [1.5] = 94, [2] = 144 },
                 reminders = {
@@ -19433,7 +19433,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Slew",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 221,
                 phaseStarts = { [1] = 0, [1.5] = 92, [2] = 142 },
                 reminders = {
@@ -19491,7 +19491,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Maevbeam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 201,
                 phaseStarts = { [1] = 0, [1.5] = 79, [2] = 130 },
                 reminders = {
@@ -19551,7 +19551,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Ptheve",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 243,
                 phaseStarts = { [1] = 0, [1.5] = 94, [2] = 150 },
                 reminders = {
@@ -19612,7 +19612,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 243,
                 phaseStarts = { [1] = 0, [1.5] = 97, [2] = 154 },
                 reminders = {
@@ -19655,7 +19655,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [581] = {
             {
                 name = "Top #1 : Xkito",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 221,
                 phaseStarts = { [1] = 0, [1.5] = 89, [2] = 144 },
                 reminders = {
@@ -19695,7 +19695,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Toyhazard",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0, [1.5] = 93, [2] = 155 },
                 reminders = {
@@ -19738,7 +19738,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Forwardpath",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0, [1.5] = 119, [2] = 200 },
                 reminders = {
@@ -19801,7 +19801,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Onionbeam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 231,
                 phaseStarts = { [1] = 0, [1.5] = 95, [2] = 151 },
                 reminders = {
@@ -19844,7 +19844,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Zoomy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 240,
                 phaseStarts = { [1] = 0, [1.5] = 84, [2] = 141 },
                 reminders = {
@@ -19890,7 +19890,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 231,
                 phaseStarts = { [1] = 0, [1.5] = 95, [2] = 149 },
                 reminders = {
@@ -19922,7 +19922,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [1467] = {
             {
                 name = "Top #1 : Hxssion",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 197,
                 phaseStarts = { [1] = 0, [1.5] = 82, [2] = 133 },
                 reminders = {
@@ -19971,7 +19971,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Mywiddledrac",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0, [1.5] = 116, [2] = 182 },
                 reminders = {
@@ -20037,7 +20037,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Dfyzgblfhfc",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 280,
                 phaseStarts = { [1] = 0, [1.5] = 104, [2] = 170 },
                 reminders = {
@@ -20103,7 +20103,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Sanaryone",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 200,
                 phaseStarts = { [1] = 0, [1.5] = 80, [2] = 133 },
                 reminders = {
@@ -20151,7 +20151,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Dethrakdva",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 201,
                 phaseStarts = { [1] = 0, [1.5] = 77, [2] = 136 },
                 reminders = {
@@ -20200,7 +20200,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 203,
                 phaseStarts = { [1] = 0, [1.5] = 80, [2] = 136 },
                 reminders = {
@@ -20227,7 +20227,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [1468] = {
             {
                 name = "Top #1 : Fradug",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 199,
                 phaseStarts = { [1] = 0, [1.5] = 75, [2] = 127 },
                 reminders = {
@@ -20281,7 +20281,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : 狗莓娜赛",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0, [1.5] = 121, [2] = 206 },
                 reminders = {
@@ -20331,7 +20331,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Linaraedari",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 288,
                 phaseStarts = { [1] = 0, [1.5] = 112, [2] = 185 },
                 reminders = {
@@ -20391,7 +20391,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Macoydra",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0, [1.5] = 115, [2] = 193 },
                 reminders = {
@@ -20466,7 +20466,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : 샤눼엘",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 274,
                 phaseStarts = { [1] = 0, [1.5] = 107, [2] = 177 },
                 reminders = {
@@ -20514,7 +20514,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 280,
                 phaseStarts = { [1] = 0, [1.5] = 108, [2] = 183 },
                 reminders = {
@@ -20554,7 +20554,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [1473] = {
             {
                 name = "Top #1 : 데라히바",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 226,
                 phaseStarts = { [1] = 0, [1.5] = 89, [2] = 143 },
                 reminders = {
@@ -20573,7 +20573,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : Flairevoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0, [1.5] = 86, [2] = 138 },
                 reminders = {
@@ -20596,7 +20596,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : Ritmeta",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 186,
                 phaseStarts = { [1] = 0, [2] = 122 },
                 reminders = {
@@ -20616,7 +20616,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : 블루래",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 186,
                 phaseStarts = { [1] = 0, [1.5] = 72, [2] = 125 },
                 reminders = {
@@ -20640,7 +20640,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Rukkarievo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0, [2] = 137 },
                 reminders = {
@@ -20658,7 +20658,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 203,
                 phaseStarts = { [1] = 0, [1.5] = 79, [2] = 134 },
                 reminders = {
@@ -20679,7 +20679,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
         [1480] = {
             {
                 name = "Top #1 : 超大紫色喵喵",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 209,
                 phaseStarts = { [1] = 0, [1.5] = 90, [2] = 141 },
                 reminders = {
@@ -20712,7 +20712,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #2 : 잠탱이",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 216,
                 phaseStarts = { [1] = 0, [1.5] = 88, [2] = 141 },
                 reminders = {
@@ -20754,7 +20754,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #3 : 리티티",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 219,
                 phaseStarts = { [1] = 0, [1.5] = 93, [2] = 144 },
                 reminders = {
@@ -20779,7 +20779,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #4 : Vikdh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 186,
                 phaseStarts = { [1] = 0, [1.5] = 73, [2] = 123 },
                 reminders = {
@@ -20808,7 +20808,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Top #5 : Kunhuta",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 196,
                 phaseStarts = { [1] = 0, [1.5] = 71, [2] = 129 },
                 reminders = {
@@ -20835,7 +20835,7 @@ EP.WowTimelinePlans[3470] = { -- Nek'zali the Soulcoiler
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 215,
                 phaseStarts = { [1] = 0, [1.5] = 88, [2] = 139 },
                 reminders = {

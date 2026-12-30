@@ -1,7 +1,7 @@
 ## Interface: 120100
 ## Title: NSRT AutoReminders
-## Notes: Cooldown timelines from top Warcraft Logs (WoW Timeline) straight into Northern Sky Raid Tools, per spec. Raid cooldown plans per boss to edit and share to the group.
-## Notes-frFR: Timelines de cooldowns tirées des meilleurs logs Warcraft Logs (WoW Timeline) directement dans Northern Sky Raid Tools, par spécialisation. Plans de CD de raid par boss à modifier et à partager au groupe.
+## Notes: Cooldown timelines from top Warcraft Logs (Timeline) straight into Northern Sky Raid Tools, per spec. Raid cooldown plans per boss to edit and share to the group.
+## Notes-frFR: Timelines de cooldowns tirées des meilleurs logs Warcraft Logs (Timeline) directement dans Northern Sky Raid Tools, par spécialisation. Plans de CD de raid par boss à modifier et à partager au groupe.
 ## Author: Abraa
 ## Version: 15.0.8
 ## Dependencies: NorthernSkyRaidTools
@@ -30,18 +30,18 @@ Locales\zhCN.lua
 Locales\zhTW.lua
 Core\Sources.lua
 # BEGIN TOPLOGS DATA
-Data\WowTimeline\Index.lua
-Data\WowTimeline\entombed-sentinels.lua
-Data\WowTimeline\kithix.lua
-Data\WowTimeline\nekzali-the-soulcoiler.lua
-Data\WowTimeline\nymrissa-wavecaller.lua
-Data\WowTimeline\sszorak.lua
-Data\WowTimeline\the-coiled-altar.lua
-Data\WowTimeline\the-lost-explorers.lua
-Data\WowTimeline\the-twin-fangs.lua
-Data\WowTimeline\ulatek.lua
-Data\WowTimeline\vashnik-the-malignant.lua
-Data\WowTimeline\Register.lua
+Data\Timeline\Index.lua
+Data\Timeline\entombed-sentinels.lua
+Data\Timeline\kithix.lua
+Data\Timeline\nekzali-the-soulcoiler.lua
+Data\Timeline\nymrissa-wavecaller.lua
+Data\Timeline\sszorak.lua
+Data\Timeline\the-coiled-altar.lua
+Data\Timeline\the-lost-explorers.lua
+Data\Timeline\the-twin-fangs.lua
+Data\Timeline\ulatek.lua
+Data\Timeline\vashnik-the-malignant.lua
+Data\Timeline\Register.lua
 # END TOPLOGS DATA
 # BEGIN RAIDCD DATA
 Data\RaidCD\entombed-sentinels.lua

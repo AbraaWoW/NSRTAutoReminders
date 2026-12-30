@@ -112,7 +112,7 @@ do
     L["HEALERS"] = "힐러"
     L["DPS"] = "딜러"
     L["Consensus plan (top %d)"] = "합의 계획 (상위 %d)"
-    -- Tag des notes WoW Timeline (spe ou nom du personnage).
+    -- Tag des notes Timeline (spe ou nom du personnage).
     L["Tag: specialization"] = "태그: 전문화"
     L["Tag: character name"] = "태그: 캐릭터 이름"
     L["Tag of your reminders in the NSRT note. Specialization: the note works on every character of that spec. Character name: NSRT's timeline lists the reminders on your line, so you can edit them there — but the note only works for this character."] = "NSRT 노트에서 알림에 붙는 태그입니다. 전문화: 해당 전문화의 모든 캐릭터에서 노트가 작동합니다. 캐릭터 이름: NSRT 타임라인에서 알림이 내 줄에 표시되어 그곳에서 편집할 수 있지만, 노트는 이 캐릭터에서만 작동합니다."

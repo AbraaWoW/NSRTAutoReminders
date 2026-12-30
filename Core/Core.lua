@@ -5,7 +5,7 @@ local L = setmetatable({}, { __index = function(_, k) return (EP.L or {})[k] or 
   NSRT AutoReminders — Core
 
   Ce que fait l'addon : il expose les plans de cooldowns mesures sur
-  Warcraft Logs (via WoW Timeline) pour le boss et la specialisation
+  Warcraft Logs (via Timeline) pour le boss et la specialisation
   courants, ainsi que les plans Raid CD (Core/RaidCD.lua), et ecrit celui
   que le joueur choisit dans Northern Sky Raid Tools.
 
@@ -56,19 +56,24 @@ end
 -- Migration des identifiants de source enregistres.
 --
 -- La source des top logs s'appelait "lorrgs" ; Lorrgs a ete remplace par
--- WoW Timeline et l'identifiant devient "wowtimeline". Sans cette reprise,
--- un joueur qui avait choisi WoW Timeline se retrouverait avec une source
+-- Timeline et l'identifiant devient "timeline". Sans cette reprise,
+-- un joueur qui avait choisi Timeline se retrouverait avec une source
 -- desactivee et verrait son addon vide au premier lancement.
 --
 -- Seul `db.sources` est concerne : les autres reglages sauvegardes sont
 -- indexes par personnage ou par rencontre, jamais par source. Les
 -- modificateurs ligne par ligne ne sont pas sauvegardes du tout (voir le
 -- bloc Modificateurs plus bas), donc rien a reprendre de ce cote.
-local SOURCE_ID_MIGRATION = { lorrgs = "wowtimeline" }
+--
+-- L'identifiant a ensuite ete renomme une seconde fois en "timeline" : d'ou
+-- le second ancien nom ci-dessous, et un drapeau neuf (`sourceIdsMigrated`
+-- est deja vrai chez les joueurs passes par la premiere migration).
+local SOURCE_ID_MIGRATION = { lorrgs = "timeline", ["wow" .. "timeline"] = "timeline" }
 
 local function MigrateSourceIds(db)
-    if db.sourceIdsMigrated then return end
-    db.sourceIdsMigrated = true
+    if db.sourceIdsMigrated2 then return end
+    db.sourceIdsMigrated2 = true
+    db.sourceIdsMigrated = nil
     if type(db.sources) ~= "table" then return end
     for old, new in pairs(SOURCE_ID_MIGRATION) do
         local kept = db.sources[old]
@@ -104,7 +109,7 @@ end
     "top"      : les meilleurs logs (Personal CD : 3 Mythique et 2 Heroique ;
                  Raid CD : le plan des kills les plus rapides) ;
     "standard" : les logs d'un raid moyen, kills classes a partir du 500e
-                 rang en vitesse sur WoW Timeline (memes nombres de logs ;
+                 rang en vitesse sur Timeline (memes nombres de logs ;
                  Raid CD : le plan median des kills 500 a 509).
   Une variante ou un plan porte `standard = true` quand il vient de ces
   kills ; EP.GetVariantsAll et EP.GetFullNotesForBoss ne montrent que ceux
@@ -315,7 +320,7 @@ end
 -- et non sur la seule source active.
 --
 -- C'est volontaire : le menu doit etre identique sous Raid CD et sous
--- WoW Timeline. Seules les DONNEES dependent de la source (nombre de notes, etat
+-- Timeline. Seules les DONNEES dependent de la source (nombre de notes, etat
 -- d'import, disponibilite pour la spe) ; un boss qu'elle ne couvre pas
 -- reste visible, grise, avec son libelle "aucune timeline". Avant, chaque
 -- bascule de source redessinait l'arbre — un raid pouvait disparaitre, et
@@ -450,7 +455,7 @@ end
 --[[ Base de sorts connus -------------------------------------------------
   Pour le remplacement de sort (voir plus bas) : plutôt qu'une liste codée
   en dur à maintenir, on scanne une fois tous les sorts qui apparaissent
-  réellement dans les données chargées (WoW Timeline + Raid CD, toutes sources,
+  réellement dans les données chargées (Timeline + Raid CD, toutes sources,
   pas seulement celle active) et on résout nom/icône via l'API native.
   Ça donne naturellement une liste pertinente (des cooldowns de raid, pas
   n'importe quel sort du jeu) sans entretien manuel.
@@ -1009,7 +1014,7 @@ end
 
 -- Vrai quand la (les) source(s) actives sont toutes en modèle "note
 -- complète" (notes complètes) — la sélection étant exclusive, ça revient en
--- pratique à savoir si Raid CD ou WoW Timeline est active.
+-- pratique à savoir si Raid CD ou Timeline est active.
 function EP.IsFullRaidActive()
     local defs = EnabledDefs()
     if #defs == 0 then return false end
@@ -1073,7 +1078,7 @@ end
 -- ---------------------------------------------------------------------------
 
 -- Bornes de phase utilisables pour ce boss, en secondes absolues, triees.
--- `variant` (timeline WoW Timeline) a la priorite absolue : ses `phaseStarts` sont
+-- `variant` (timeline Timeline) a la priorite absolue : ses `phaseStarts` sont
 -- les vraies bornes DE CE pull, alors que EP.PhaseTable est une reference
 -- figee dont la borne bouge d'un groupe a l'autre (sur Nek'zali Mythique
 -- l'intermission demarre entre 155 s et 205 s selon le pull).
@@ -1137,7 +1142,7 @@ function EP.SetShowBossTimeline(v)
     NSRTAutoRemindersDB.showBossTimeline = v and true or false
 end
 
--- Tag des notes WoW Timeline : "spec" (defaut, ID de spe) ou "name" (nom du
+-- Tag des notes Timeline : "spec" (defaut, ID de spe) ou "name" (nom du
 -- personnage). Le nom permet de retrouver et de modifier les rappels dans
 -- la timeline de NSRT, qui les range par joueur ; en contrepartie, la note
 -- ne vaut plus que pour CE personnage. Les notes completes ne sont pas
@@ -1171,7 +1176,7 @@ function EP.SplitPhase(absTime, bounds)
 end
 
 -- (phase, temps relatif) -> temps absolu. Utilise a la lecture des donnees
--- WoW Timeline, qui sont stockees decoupees par phase.
+-- Timeline, qui sont stockees decoupees par phase.
 function EP.JoinPhase(phase, relTime, bounds)
     local rel = tonumber(relTime) or 0
     phase = tonumber(phase) or 1
@@ -1232,13 +1237,13 @@ local function BuildNoteString(encID, difficulty, reminders, bounds, specID, mod
         lines[#lines + 1] = table.concat(parts, ";") .. ";"
     end
 
-    -- Rappels ajoutes a la main sur une timeline WoW Timeline.
+    -- Rappels ajoutes a la main sur une timeline Timeline.
     --
     -- Seul BuildFullNoteString (notes complètes) les ecrivait : le bouton etait donc
     -- masque ici, sans quoi on aurait pu ajouter des lignes qui
     -- disparaissaient silencieusement a l'import.
     --
-    -- Pas de cible, contrairement aux notes completes : une note WoW Timeline est
+    -- Pas de cible, contrairement aux notes completes : une note Timeline est
     -- PERSONNELLE et porte deja le tag de la spe. Une ligne qu'on y ajoute
     -- est donc forcement pour soi — il n'y a personne d'autre a designer.
     -- On exige seulement un sort : une ligne sans sort n'est pas ecrite.
@@ -1357,7 +1362,7 @@ function EP.RemoveAllOwnNotes()
     return removedPersonal + removedShared
 end
 
--- Calcule la liste finale des rappels d'une variante WoW Timeline, en appliquant
+-- Calcule la liste finale des rappels d'une variante Timeline, en appliquant
 -- les modifications de session (temps/sort) et en retirant les rappels
 -- supprimés — mêmes règles que l'aperçu (UI.lua, Refresh()) et que
 -- BuildFullNoteString pour les notes complètes. Utilisée à la fois
@@ -1537,7 +1542,7 @@ local function MigrateMappedNoteName(charKey, encID, map, key, noteName)
     return newName
 end
 
--- Statut d'activation pour une variante WoW Timeline déjà importée : contrairement
+-- Statut d'activation pour une variante Timeline déjà importée : contrairement
 -- aux notes partagées, on écrit nous-mêmes le pointeur d'activation
 -- (ActivePersonalReminder), donc c'est fiable dès l'import — pas besoin
 -- d'attendre une confirmation de NSRT ici.
@@ -1825,7 +1830,7 @@ function EP.GetFullNoteModKey(encID, entry)
 end
 
 -- Point d'entrée unique pour l'UI : calcule la bonne clé de modificateurs
--- selon le modèle actif (note complète ou variante perso WoW Timeline),
+-- selon le modèle actif (note complète ou variante perso Timeline),
 -- sans que UI.lua ait à connaître la distinction.
 function EP.GetModKeyForSelection(encID, entry)
     if not entry then return nil end
@@ -2074,7 +2079,7 @@ SlashCmdList["NSRTAUTOREMINDERS"] = function(msg)
             or L["Automatic note switch by difficulty disabled."])
         if on then EP.ApplyDifficulty() end
     elseif cmd == "tag" then
-        -- /ar tag : bascule le tag des notes WoW Timeline (spe <-> nom).
+        -- /ar tag : bascule le tag des notes Timeline (spe <-> nom).
         local mode = EP.GetTagMode() == "name" and "spec" or "name"
         EP.SetTagMode(mode)
         Say(mode == "name" and L["Reminders are now tagged with your character name."]
@@ -2084,7 +2089,7 @@ SlashCmdList["NSRTAUTOREMINDERS"] = function(msg)
         -- Le deroulement du boss double facilement le nombre de lignes :
         -- affiche par defaut, mais debrayable.
         --
-        -- N'a d'effet visible que sur les sources spe-filtrees (WoW Timeline) :
+        -- N'a d'effet visible que sur les sources spe-filtrees (Timeline) :
         -- une note complete n'affiche plus le deroulement du tout, ses
         -- rappels n'ayant aucun lien avec les capacites (voir le bloc
         -- `local timeline = (not fullRaid) ...` dans UI.lua).

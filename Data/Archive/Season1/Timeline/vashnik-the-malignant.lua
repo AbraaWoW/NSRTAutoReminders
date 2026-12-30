@@ -1,12 +1,12 @@
 -- Généré par NSRTAutoReminders-build.py — ne pas éditer.
 local ADDON_NAME, EP = ...
-EP.WowTimelinePlans = EP.WowTimelinePlans or {}
-EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
+EP.TimelinePlans = EP.TimelinePlans or {}
+EP.TimelinePlans[3455] = { -- Vashnik the Malignant
     ["Mythic"] = {
         [62] = {
             {
                 name = "Top #1 : Caipeadvokat",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 392,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -43,7 +43,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 小铃妖",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 381,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -85,7 +85,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 盖亚奥特曼",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 405,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -124,7 +124,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Voidluna",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 404,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -171,7 +171,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Trokom",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 390,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -216,7 +216,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 392,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -256,7 +256,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [63] = {
             {
                 name = "Top #1 : Tinghao",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 395,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -298,7 +298,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 小鸟游小埋",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 323,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -326,7 +326,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Экседо",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 406,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -364,7 +364,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Chillbrô",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 356,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -394,7 +394,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Hrslkks",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 294,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -419,7 +419,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 389,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -446,7 +446,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [64] = {
             {
                 name = "Top #1 : 夏夜椿湫",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 415,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -489,7 +489,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 伊岚翠",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 416,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -535,7 +535,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 泰倫斯滑德",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 448,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -582,7 +582,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Choechoi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 313,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -605,7 +605,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 大福崽丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 338,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -644,7 +644,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 361,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -666,7 +666,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [65] = {
             {
                 name = "Top #1 : Danaey",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 279,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -727,7 +727,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Абвгдеёж",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 392,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -802,7 +802,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Vitropally",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 397,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -882,7 +882,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 三系精通骑",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 419,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -966,7 +966,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Stillw",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 412,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1050,7 +1050,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 363,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1080,7 +1080,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [66] = {
             {
                 name = "Top #1 : Crispycircle",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 407,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1133,7 +1133,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Rmabofisch",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 395,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1193,7 +1193,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 빈밥그릇",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1232,7 +1232,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Nafiy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 378,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1279,7 +1279,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 大忑",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 424,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1337,7 +1337,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 369,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1379,7 +1379,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [70] = {
             {
                 name = "Top #1 : Jeros",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 394,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1433,7 +1433,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Edrahel",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 374,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1490,7 +1490,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 竺可珍",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 421,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1550,7 +1550,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Pipala",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 434,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1611,7 +1611,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 哪路之光",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 431,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1662,7 +1662,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 395,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1712,7 +1712,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [71] = {
             {
                 name = "Top #1 : Sllikul",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 425,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1791,7 +1791,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Sporx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 426,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1867,7 +1867,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 漫画",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 377,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1936,7 +1936,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 蛮三哥",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 403,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2016,7 +2016,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Alleywar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 403,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2099,7 +2099,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 392,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2146,7 +2146,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [72] = {
             {
                 name = "Top #1 : Kratos",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 303,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2199,7 +2199,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Golgatron",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 416,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2291,7 +2291,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 界明成",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 335,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2355,7 +2355,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 防战",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 389,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2425,7 +2425,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Ентил",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 371,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2499,7 +2499,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 382,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2557,7 +2557,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [73] = {
             {
                 name = "Top #1 : Graf",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 383,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2628,7 +2628,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Sgthaatred",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 433,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2706,7 +2706,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Boost",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 334,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2757,7 +2757,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Enàver",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 362,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2809,7 +2809,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 가로박기",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 389,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2877,7 +2877,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 373,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2921,7 +2921,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [102] = {
             {
                 name = "Top #1 : Mnesia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 407,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2983,7 +2983,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Grêbdrood",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 391,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3035,7 +3035,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 丶不夜侯",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 381,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3083,7 +3083,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 单刀不进尼奥",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 391,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3127,7 +3127,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 幻冰激凌",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 396,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3174,7 +3174,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 386,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3212,7 +3212,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [103] = {
             {
                 name = "Top #1 : Catalyà",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 403,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3280,7 +3280,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 丨森林莓果丨",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 416,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3341,7 +3341,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Aleasamna",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 299,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3385,7 +3385,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Эклиар",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 417,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3448,7 +3448,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Munchkinz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 390,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3511,7 +3511,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 389,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3556,7 +3556,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [104] = {
             {
                 name = "Top #1 : Ahanss",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 396,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3625,7 +3625,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Spicybun",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 436,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3719,7 +3719,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Gnomerender",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 381,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3806,7 +3806,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Duckrugs",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 422,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3906,7 +3906,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Tookie",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 400,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3992,7 +3992,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 389,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4041,7 +4041,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [105] = {
             {
                 name = "Top #1 : Pyrró",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 328,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4103,7 +4103,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Ninjaristic",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4134,7 +4134,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Dismiss",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 311,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4182,7 +4182,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 赤血丨双鱼",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 430,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4229,7 +4229,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Voltiges",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 314,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4267,7 +4267,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 337,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4297,7 +4297,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [250] = {
             {
                 name = "Top #1 : Zentocdeadge",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 429,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4366,7 +4366,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Pinrune",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 411,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4412,7 +4412,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Lëno",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 392,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4478,7 +4478,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 화장실다녀올게요",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 383,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4543,7 +4543,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 战士",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 389,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4597,7 +4597,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 391,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4646,7 +4646,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [251] = {
             {
                 name = "Top #1 : 최졍우",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4699,7 +4699,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Cosmickaguya",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 332,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4765,7 +4765,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 不吃鸡肉",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 384,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4836,7 +4836,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 以妇之名",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 376,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4902,7 +4902,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Zackdk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 325,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4966,7 +4966,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 375,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5032,7 +5032,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [252] = {
             {
                 name = "Top #1 : Youlongdk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 414,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5096,7 +5096,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Yldksiyi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 413,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5157,7 +5157,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Yldksi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 394,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5221,7 +5221,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 游泷十二",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 381,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5282,7 +5282,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 游龍丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 400,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5346,7 +5346,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 391,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5402,7 +5402,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [253] = {
             {
                 name = "Top #1 : 无爱哥",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 404,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5432,7 +5432,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 啊暴",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 387,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5467,7 +5467,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 朱鹭原纱雪",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 421,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5506,7 +5506,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 勇者",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 331,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5538,7 +5538,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Aonoo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 430,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5587,7 +5587,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 385,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5613,7 +5613,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [254] = {
             {
                 name = "Top #1 : Azortharion",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 303,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5668,7 +5668,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Pussirotta",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 297,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5712,7 +5712,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Beastsong",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 297,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5764,7 +5764,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 파개왕태우스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 323,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5822,7 +5822,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Honeyroasted",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 422,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5885,7 +5885,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5920,7 +5920,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [255] = {
             {
                 name = "Top #1 : Fearforged",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 390,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5968,7 +5968,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Imnotanorc",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6002,7 +6002,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Calemba",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 394,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6050,7 +6050,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Skarleta",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 414,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6108,7 +6108,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Helenimark",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6150,7 +6150,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 383,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6187,7 +6187,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [256] = {
             {
                 name = "Top #1 : Relude",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 340,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6244,7 +6244,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Looqp",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6302,7 +6302,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Leakybhole",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6362,7 +6362,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Jennerpriest",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 345,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6420,7 +6420,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Dakatà",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 288,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6494,7 +6494,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 324,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6520,7 +6520,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [257] = {
             {
                 name = "Top #1 : 聪明小羊",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 371,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6570,7 +6570,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Yenner",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6607,7 +6607,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Jakbcastin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 359,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6664,7 +6664,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Soyconsumer",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 270,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6699,7 +6699,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 小风时雨",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 347,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6733,7 +6733,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 339,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6763,7 +6763,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [258] = {
             {
                 name = "Top #1 : Konsta",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 405,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6802,7 +6802,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Joko",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 407,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6841,7 +6841,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Kleenonean",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 380,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6880,7 +6880,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 鳯仙紫",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 404,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6923,7 +6923,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 白色巧克力",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 384,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6967,7 +6967,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 380,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6997,7 +6997,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [259] = {
             {
                 name = "Top #1 : Kuestion",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 427,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7042,7 +7042,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 遗伤",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 417,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7102,7 +7102,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Lolaè",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 302,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7152,7 +7152,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Rogueshi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 383,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7208,7 +7208,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Akali",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 319,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7258,7 +7258,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 382,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7297,7 +7297,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [260] = {
             {
                 name = "Top #1 : Scoreboard",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 391,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7353,7 +7353,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Nøwyouseemee",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 388,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7420,7 +7420,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Decapre",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 389,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7478,7 +7478,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 云梦默",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 361,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7542,7 +7542,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Loke",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 464,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7591,7 +7591,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 382,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7618,7 +7618,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [261] = {
             {
                 name = "Top #1 : 羽川小红手",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 393,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7704,7 +7704,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 竹鼠煮熟术",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 422,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7795,7 +7795,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 老年潜行者丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 390,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7877,7 +7877,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 메드도둑",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 426,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7972,7 +7972,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 云行",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 373,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8059,7 +8059,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 391,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8102,7 +8102,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [262] = {
             {
                 name = "Top #1 : Gfoo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 441,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8152,7 +8152,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 狸頭人",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 443,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8212,7 +8212,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Elemeta",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 424,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8263,7 +8263,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Celloblue",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 393,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8311,7 +8311,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Shaziggla",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 394,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8358,7 +8358,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 393,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8393,7 +8393,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [263] = {
             {
                 name = "Top #1 : 盛老师",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 384,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8421,7 +8421,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Kurisu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 431,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8448,7 +8448,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 顺才少爷",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 405,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8479,7 +8479,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Rekaina",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 389,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8548,7 +8548,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Asih",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 383,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8571,7 +8571,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 388,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8595,7 +8595,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [264] = {
             {
                 name = "Top #1 : Anatoliy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 312,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8662,7 +8662,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Myws",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 308,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8718,7 +8718,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Raindrops",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 301,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8779,7 +8779,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Meowtide",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 303,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8840,7 +8840,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Alsea",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 413,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8923,7 +8923,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 349,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8954,7 +8954,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [265] = {
             {
                 name = "Top #1 : Simplosion",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 351,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9000,7 +9000,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Zhocksy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9065,7 +9065,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 몰락영애",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 345,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9117,7 +9117,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 大哥别读条了",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 404,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9173,7 +9173,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Manni",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9222,7 +9222,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 365,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9249,7 +9249,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [266] = {
             {
                 name = "Top #1 : Dexterminate",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 403,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9338,7 +9338,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Kellso",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 336,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9414,7 +9414,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Ava",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 383,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9502,7 +9502,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 뚜두미",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 383,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9593,7 +9593,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 岁月长衣衫薄",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 388,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9688,7 +9688,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 388,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9729,7 +9729,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [267] = {
             {
                 name = "Top #1 : Doomwraith",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 388,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9817,7 +9817,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Sitomey",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 400,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9871,7 +9871,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 밍싱이",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 407,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9923,7 +9923,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Eightbawl",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 426,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9986,7 +9986,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Jubeto",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10034,7 +10034,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 350,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10079,7 +10079,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [268] = {
             {
                 name = "Top #1 : 小太阳尬住了",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 388,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10141,7 +10141,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 梅格",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 391,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10193,7 +10193,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Fluffytail",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 428,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10283,7 +10283,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Melstout",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 399,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10363,7 +10363,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Bus",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10431,7 +10431,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 373,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10482,7 +10482,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [269] = {
             {
                 name = "Top #1 : 可露凯丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 420,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10543,7 +10543,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Akarya",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 392,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10601,7 +10601,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Syncrø",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 404,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10641,7 +10641,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 三木丶随风",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10691,7 +10691,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 楚行仁",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 411,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10753,7 +10753,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 377,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10795,7 +10795,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [270] = {
             {
                 name = "Top #1 : Dog",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 406,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10854,7 +10854,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 汼頭人",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 317,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10901,7 +10901,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Alemonk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10956,7 +10956,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Feraimm",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 363,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11001,7 +11001,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 二熊和吴改花",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 343,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11060,7 +11060,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 347,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11088,7 +11088,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [577] = {
             {
                 name = "Top #1 : 无糖薄荷糖",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 405,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11194,7 +11194,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Verrottung",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 392,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11283,7 +11283,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 泪铸生花",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 391,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11377,7 +11377,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Zardh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 372,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11475,7 +11475,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 太陽丨当空照",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 307,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11559,7 +11559,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 382,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11608,7 +11608,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [581] = {
             {
                 name = "Top #1 : 공략절단기",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 388,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11671,7 +11671,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Tids",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 412,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11745,7 +11745,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Avade",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11810,7 +11810,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Supadh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 386,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11870,7 +11870,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 388,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11910,7 +11910,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [1467] = {
             {
                 name = "Top #1 : Mythvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 303,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11941,7 +11941,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Tëemo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 386,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11981,7 +11981,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 铁甲湾小宝",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 348,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12057,7 +12057,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Butthamut",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 335,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12148,7 +12148,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 星火龙",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 320,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12194,7 +12194,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 370,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12225,7 +12225,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [1468] = {
             {
                 name = "Top #1 : Reaoharu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12303,7 +12303,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 星位合图",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 320,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12381,7 +12381,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 糯米团子魚",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 350,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12447,7 +12447,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 丿顾楠丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 368,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12506,7 +12506,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Nallelufs",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 338,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12606,7 +12606,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 338,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12648,7 +12648,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [1473] = {
             {
                 name = "Top #1 : Løukìzz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 338,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12677,7 +12677,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 영능턴종영능",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 313,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12714,7 +12714,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Cocofotm",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 289,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12745,7 +12745,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 湮灭龙",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 360,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12773,7 +12773,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 恩护小龙一",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 385,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12805,7 +12805,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12835,7 +12835,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [1480] = {
             {
                 name = "Top #1 : Limofans",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 381,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12880,7 +12880,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Caukyy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 392,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12913,7 +12913,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Femboihunter",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 408,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12952,7 +12952,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 法尔斯碎星",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 411,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13014,7 +13014,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Хорнхаб",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 395,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13049,7 +13049,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 387,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13073,7 +13073,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [62] = {
             {
                 name = "Top #1 : 小菡宝宝",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 206,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13103,7 +13103,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 赫拉克勒斯",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 230,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13125,7 +13125,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 普罗迪摩尓",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 230,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13148,7 +13148,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 节目节",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 216,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13171,7 +13171,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Noppls",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13194,7 +13194,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 225,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13218,7 +13218,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [63] = {
             {
                 name = "Top #1 : Hrslkks",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 219,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13239,7 +13239,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Chillbrô",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 178,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13261,7 +13261,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 周大漂亮",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13289,7 +13289,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Stïtsh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13308,7 +13308,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Mallgar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 225,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13331,7 +13331,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 257,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13350,7 +13350,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [64] = {
             {
                 name = "Top #1 : Teisen",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13387,7 +13387,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Depomaga",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13419,7 +13419,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Yarikblast",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 229,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13450,7 +13450,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Frostdomain",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 316,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13485,7 +13485,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Volcanobite",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 293,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13523,7 +13523,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13538,7 +13538,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [65] = {
             {
                 name = "Top #1 : Minusdvesti",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 272,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13591,7 +13591,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Alanar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 266,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13650,7 +13650,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Daldradina",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 281,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13701,7 +13701,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Seet",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 205,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13741,7 +13741,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Ohfuk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 199,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13789,7 +13789,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 233,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13815,7 +13815,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [66] = {
             {
                 name = "Top #1 : 妙啊妙啊",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 239,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13849,7 +13849,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 浑天象",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 224,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13878,7 +13878,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Durzzark",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 205,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13907,7 +13907,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Goatnothree",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13943,7 +13943,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 大忑",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 305,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13987,7 +13987,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14017,7 +14017,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [70] = {
             {
                 name = "Top #1 : 锋芒丨圣王",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 384,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14067,7 +14067,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 下等职业",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 298,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14110,7 +14110,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 牧野小红手",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14150,7 +14150,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Кисаммэ",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 330,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14192,7 +14192,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 木有人",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 212,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14231,7 +14231,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14268,7 +14268,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [71] = {
             {
                 name = "Top #1 : 超哥三烧飞科",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14313,7 +14313,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Farover",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 238,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14352,7 +14352,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 히르첼",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 201,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14394,7 +14394,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Wzzyy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 394,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14459,7 +14459,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 丶喝错乌龙",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 328,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14520,7 +14520,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 276,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14550,7 +14550,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [72] = {
             {
                 name = "Top #1 : Justlovers",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 206,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14589,7 +14589,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Thechaos",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 215,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14627,7 +14627,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Kratos",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14671,7 +14671,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 致死哒叽",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14712,7 +14712,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 225,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14742,7 +14742,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [73] = {
             {
                 name = "Top #1 : Boost",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 299,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14792,7 +14792,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 相思两鬓如霜",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 250,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14841,7 +14841,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 裏表情人",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 246,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14866,7 +14866,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Zendeyadq",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 319,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14918,7 +14918,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Wutkirtap",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 332,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14964,7 +14964,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 237,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14991,7 +14991,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [102] = {
             {
                 name = "Top #1 : Texthere",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 295,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15032,7 +15032,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Scalyskin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 258,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15078,7 +15078,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 乂星落",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 320,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15121,7 +15121,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Finalsai",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 217,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15155,7 +15155,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Cotti",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 184,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15187,7 +15187,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 235,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15209,7 +15209,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [103] = {
             {
                 name = "Top #1 : 호덕맨",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 206,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15246,7 +15246,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 야두루몽",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 199,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15278,7 +15278,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Dmaksoftpaws",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 239,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15314,7 +15314,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Ibitekids",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15356,7 +15356,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 206,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15384,7 +15384,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [104] = {
             {
                 name = "Top #1 : Rudnardudu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 317,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15457,7 +15457,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 小慕丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 315,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15528,7 +15528,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Rezeak",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 200,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15573,7 +15573,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Башня",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 220,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15615,7 +15615,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Winthebattle",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 214,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15665,7 +15665,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15700,7 +15700,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [105] = {
             {
                 name = "Top #1 : Seized",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 231,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15725,7 +15725,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Jeckdrood",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 194,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15752,7 +15752,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Wakhanalia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 257,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15777,7 +15777,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Evilcait",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15818,7 +15818,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Zapopu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 243,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15850,7 +15850,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 243,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15871,7 +15871,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [250] = {
             {
                 name = "Top #1 : Bíssyo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 242,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15899,7 +15899,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Sadareoni",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15940,7 +15940,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 화장실다녀올게요",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15970,7 +15970,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 等下拉",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15996,7 +15996,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Bæn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 332,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16061,7 +16061,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 27)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 231,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16096,7 +16096,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [251] = {
             {
                 name = "Top #1 : Voldkai",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 388,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16174,7 +16174,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Kintarouu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 292,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16218,7 +16218,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 최졍우",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16256,7 +16256,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Todlender",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 246,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16295,7 +16295,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Гкд",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 261,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16348,7 +16348,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 237,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16389,7 +16389,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [252] = {
             {
                 name = "Top #1 : 最坚强的泡沫",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 405,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16444,7 +16444,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 大声点我鹅隆",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 309,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16481,7 +16481,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Mograinez",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16529,7 +16529,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 达达礼赞",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 393,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16582,7 +16582,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 失眠喵",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16614,7 +16614,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 249,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16649,7 +16649,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [253] = {
             {
                 name = "Top #1 : 烈羽灼风",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16668,7 +16668,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 深渊歌姬",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 255,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16687,7 +16687,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 꼴승",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 251,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16712,7 +16712,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 不要依赖",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16735,7 +16735,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Itharius",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 303,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16765,7 +16765,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 241,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16784,7 +16784,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [254] = {
             {
                 name = "Top #1 : Darlendex",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16828,7 +16828,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Heppishunt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 203,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16860,7 +16860,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Hoomyek",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16910,7 +16910,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Abdurozik",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 288,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16952,7 +16952,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 275,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16981,7 +16981,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [255] = {
             {
                 name = "Top #1 : 那尬色",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 206,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17005,7 +17005,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Gempachy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 218,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17033,7 +17033,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 생냥",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 249,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17057,7 +17057,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Zebrakissen",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 239,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17088,7 +17088,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Wildfire",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17116,7 +17116,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 220,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17144,7 +17144,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [256] = {
             {
                 name = "Top #1 : Pookypi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 210,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17182,7 +17182,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Citylights",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 187,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17222,7 +17222,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Emircim",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17257,7 +17257,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Dakatà",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 194,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17303,7 +17303,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Emberxs",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 229,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17339,7 +17339,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 230,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17360,7 +17360,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [257] = {
             {
                 name = "Top #2 : Keyalovar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 249,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17378,7 +17378,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Slopster",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 279,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17408,7 +17408,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Lightwithu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 220,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17444,7 +17444,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 丶荼靡",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 243,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17482,7 +17482,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 25)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 255,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17504,7 +17504,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [258] = {
             {
                 name = "Top #1 : Salmer",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 235,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17527,7 +17527,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 澈欢",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 233,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17553,7 +17553,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 神秀生",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 228,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17576,7 +17576,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Deceiviate",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 244,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17600,7 +17600,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Ouroborosa",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 417,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17653,7 +17653,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 230,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17675,7 +17675,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [259] = {
             {
                 name = "Top #1 : Sap",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 273,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17707,7 +17707,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Pepeshnenefa",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 412,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17746,7 +17746,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 게임",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 203,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17773,7 +17773,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 27)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17799,7 +17799,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [260] = {
             {
                 name = "Top #1 : Mkflurry",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 249,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17839,7 +17839,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Occys",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 181,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17873,7 +17873,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Tiibi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 231,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17908,7 +17908,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 吾即雷文德呱",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 278,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17957,7 +17957,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Bohen",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 345,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18026,7 +18026,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 244,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18046,7 +18046,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [261] = {
             {
                 name = "Top #1 : Jbeazy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 203,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18087,7 +18087,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 琥珀色黄昏",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 208,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18129,7 +18129,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 斗篷小王子",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18177,7 +18177,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 小兔子無限破",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 233,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18228,7 +18228,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 無上流沙丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 241,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18275,7 +18275,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18302,7 +18302,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [262] = {
             {
                 name = "Top #1 : Furryhugger",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 330,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18351,7 +18351,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Ragesmile",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 220,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18375,7 +18375,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Altuhimoskva",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 213,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18401,7 +18401,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 믄잉",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 337,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18439,7 +18439,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Støries",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 444,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18490,7 +18490,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 277,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18511,7 +18511,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [263] = {
             {
                 name = "Top #1 : 人民艺术冢",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 227,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18527,7 +18527,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Burstempest",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18546,7 +18546,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Cumcubine",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 323,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18564,7 +18564,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Каффитрунька",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 330,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18583,7 +18583,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Kilopak",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 285,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18602,7 +18602,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 268,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18617,7 +18617,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [264] = {
             {
                 name = "Top #1 : Procurador",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 324,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18656,7 +18656,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Nargramarn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 249,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18700,7 +18700,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Mangachugodx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 256,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18746,7 +18746,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Balkaneros",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 196,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18787,7 +18787,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Prophetbabe",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 253,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18825,7 +18825,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 239,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18846,7 +18846,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [265] = {
             {
                 name = "Top #1 : Uulthok",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 313,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18897,7 +18897,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Saelzington",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 189,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18931,7 +18931,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Nexuslk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 176,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18960,7 +18960,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Zhocksy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 230,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18999,7 +18999,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Flämmen",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 183,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19034,7 +19034,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 217,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19057,7 +19057,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [266] = {
             {
                 name = "Top #1 : Lilshprot",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19124,7 +19124,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 云隐月",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 405,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19220,7 +19220,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Maviwarlock",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 398,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19318,7 +19318,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Sealmaster",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 296,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19386,7 +19386,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 三三又",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 291,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19453,7 +19453,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 284,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19484,7 +19484,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [267] = {
             {
                 name = "Top #1 : Нюдси",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 182,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19510,7 +19510,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Jubeto",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19546,7 +19546,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Maviwarlock",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 265,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19572,7 +19572,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 흑마쏘스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 207,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19605,7 +19605,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Иксауф",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 246,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19633,7 +19633,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 228,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19662,7 +19662,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [268] = {
             {
                 name = "Top #1 : Kãriná",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 306,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19712,7 +19712,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 천신의행운",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 223,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19758,7 +19758,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 疾祈快怪",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 232,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19796,7 +19796,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Ghomykoochak",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 220,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19831,7 +19831,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Líz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 217,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19872,7 +19872,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 233,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19905,7 +19905,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [269] = {
             {
                 name = "Top #1 : Kaïzên",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 310,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19947,7 +19947,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Gangam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19982,7 +19982,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 心脏打击",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 396,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20030,7 +20030,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 杜踏岚",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 343,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20071,7 +20071,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 拳王破天武",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 221,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20109,7 +20109,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 222,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20139,7 +20139,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [270] = {
             {
                 name = "Top #1 : Daddy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 201,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20174,7 +20174,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Øbsessed",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 225,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20220,7 +20220,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Viktorai",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 254,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20263,7 +20263,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Toyuis",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 185,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20295,7 +20295,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 27)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 229,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20320,7 +20320,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [577] = {
             {
                 name = "Top #1 : Nyaruouo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 211,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20383,7 +20383,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 어둡나",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 318,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20457,7 +20457,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Zygdh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 224,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20521,7 +20521,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Котёночёк",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 322,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20604,7 +20604,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Dyonithdora",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 300,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20675,7 +20675,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 27)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 267,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20708,7 +20708,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [581] = {
             {
                 name = "Top #1 : Avade",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 196,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20750,7 +20750,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Elejuldh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 229,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20794,7 +20794,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Soapdh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 242,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20836,7 +20836,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Toyhazard",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 263,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20883,7 +20883,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Hamtoos",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 278,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20933,7 +20933,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 241,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20960,7 +20960,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [1467] = {
             {
                 name = "Top #1 : Blueprínt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 202,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21009,7 +21009,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Bombardmad",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 290,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21088,7 +21088,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : 내뿜어용",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 299,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21162,7 +21162,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Belgradon",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 304,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21231,7 +21231,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 보소밍",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 200,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21277,7 +21277,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 260,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21297,7 +21297,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [1468] = {
             {
                 name = "Top #1 : Fradug",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 204,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21351,7 +21351,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : Cynefin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 179,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21388,7 +21388,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Dracnul",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 224,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21429,7 +21429,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : 지나간다",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 224,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21472,7 +21472,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 波可娜",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 226,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21510,7 +21510,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 241,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21539,7 +21539,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [1473] = {
             {
                 name = "Top #1 : Notnewmen",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 175,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21557,7 +21557,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 증강님모셔요",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 235,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21577,7 +21577,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Riques",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 167,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21598,7 +21598,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Whismur",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 167,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21626,7 +21626,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : 혁이얗",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 219,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21646,7 +21646,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 195,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21667,7 +21667,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
         [1480] = {
             {
                 name = "Top #1 : Ültimate",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 221,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21715,7 +21715,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #2 : 魂魄妖夢",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 245,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21766,7 +21766,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #3 : Luckiestmån",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 225,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21818,7 +21818,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #4 : Touchlanus",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 205,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21844,7 +21844,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Top #5 : Morbidchaos",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 202,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21886,7 +21886,7 @@ EP.WowTimelinePlans[3455] = { -- Vashnik the Malignant
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 209,
                 phaseStarts = { [1] = 0 },
                 reminders = {

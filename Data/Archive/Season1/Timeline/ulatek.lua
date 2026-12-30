@@ -1,12 +1,12 @@
 -- Généré par NSRTAutoReminders-build.py — ne pas éditer.
 local ADDON_NAME, EP = ...
-EP.WowTimelinePlans = EP.WowTimelinePlans or {}
-EP.WowTimelinePlans[3492] = { -- Ula'tek
+EP.TimelinePlans = EP.TimelinePlans or {}
+EP.TimelinePlans[3492] = { -- Ula'tek
     ["Mythic"] = {
         [62] = {
             {
                 name = "Top #1 : 橡筋酷弹鸠仔",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -66,7 +66,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Lonelý",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 597,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -140,7 +140,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 拳头弟弟",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 601,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -207,7 +207,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 战术专家",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 601,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -268,7 +268,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 鱼鱼居贰",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -326,7 +326,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -384,7 +384,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [63] = {
             {
                 name = "Top #1 : Padflash",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -456,7 +456,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Ashslash",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 590,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -519,7 +519,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [64] = {
             {
                 name = "Top #1 : Choechoi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 596,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -603,7 +603,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Xashayar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 596,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -673,7 +673,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Khirran",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 597,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -744,7 +744,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 3)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 596,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -786,7 +786,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [65] = {
             {
                 name = "Top #1 : 悲伤大果",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 601,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -892,7 +892,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : 璇音乊",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 603,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -993,7 +993,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Slqss",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 606,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1097,7 +1097,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Nilssoñ",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 596,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1186,7 +1186,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 神圣七煌宝树",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 593,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1288,7 +1288,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1349,7 +1349,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [66] = {
             {
                 name = "Top #1 : Pedretti",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 597,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1431,7 +1431,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : 분홍파프리카",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 597,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1532,7 +1532,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 又唱江南",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1615,7 +1615,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 邪马台",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 595,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1702,7 +1702,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Domideus",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1789,7 +1789,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1874,7 +1874,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [70] = {
             {
                 name = "Top #1 : Yenvenger",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 601,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -1964,7 +1964,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : 永恒自我素",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2047,7 +2047,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Zygores",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 595,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2144,7 +2144,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 최고",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 596,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2247,7 +2247,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 九七之冬",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 601,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2338,7 +2338,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2418,7 +2418,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [71] = {
             {
                 name = "Top #1 : 断手流老李",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2550,7 +2550,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Eroka",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 595,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2673,7 +2673,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 师兄的盖伦",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 603,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2798,7 +2798,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 红尘可笑",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -2925,7 +2925,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Critcake",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 595,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3050,7 +3050,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3144,7 +3144,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [72] = {
             {
                 name = "Top #1 : Eroka",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 590,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3244,7 +3244,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Rampagebonk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 591,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3372,7 +3372,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Naxxio",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3508,7 +3508,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 就爱吃肉肉",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 603,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3602,7 +3602,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Dranian",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 597,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3618,7 +3618,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 9)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3652,7 +3652,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [73] = {
             {
                 name = "Top #1 : Brownpaprika",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 587,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3794,7 +3794,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Sense",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 608,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -3957,7 +3957,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Slaintroyard",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 601,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4090,7 +4090,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Gradde",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4282,7 +4282,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Anathdra",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 601,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4416,7 +4416,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 20)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4510,7 +4510,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [102] = {
             {
                 name = "Top #1 : Lerepam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 597,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4607,7 +4607,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : 神丶玥",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 605,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4705,7 +4705,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Lonelylunar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 603,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4794,7 +4794,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 呆西二十一号",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 602,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4886,7 +4886,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Shekels",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 605,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -4974,7 +4974,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5043,7 +5043,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [103] = {
             {
                 name = "Top #2 : Rior",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5149,7 +5149,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 行运豹子",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 603,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5236,7 +5236,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 久月大魔王",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5287,7 +5287,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 巭勥嘦夯烎",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5310,7 +5310,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 6)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5346,7 +5346,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [104] = {
             {
                 name = "Top #1 : Sol",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 603,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5465,7 +5465,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Gnomerender",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5622,7 +5622,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Papamoony",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 594,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5759,7 +5759,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Vismarck",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 585,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -5875,7 +5875,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 大玥玥",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6013,7 +6013,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 25)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 597,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6102,7 +6102,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [105] = {
             {
                 name = "Top #1 : Qwadsfwfgads",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 596,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6176,7 +6176,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : 银河眼时空龙",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 602,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6238,7 +6238,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Greenashen",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 591,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6324,7 +6324,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Ninjaristic",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 595,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6398,7 +6398,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 荣耀留在国服",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 603,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6460,7 +6460,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6517,7 +6517,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [250] = {
             {
                 name = "Top #1 : Yodadkt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 597,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6606,7 +6606,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : 托子哥",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6716,7 +6716,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Фэксорка",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6798,7 +6798,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Froezy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 595,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6873,7 +6873,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 天地本宽",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 603,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -6978,7 +6978,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7062,7 +7062,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [251] = {
             {
                 name = "Top #1 : 苍龙出栤",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 603,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7160,7 +7160,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Cosmickaguya",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7266,7 +7266,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 黄瓜呀丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7371,7 +7371,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 최졍우",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7464,7 +7464,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Búddy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 596,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7591,7 +7591,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7683,7 +7683,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [252] = {
             {
                 name = "Top #1 : 紅袖添香灬",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 595,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7769,7 +7769,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Blahbang",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 596,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7861,7 +7861,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Goldendk",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -7969,7 +7969,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 태연잉",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 601,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8062,7 +8062,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Zarmakai",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 605,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8147,7 +8147,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8229,7 +8229,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [253] = {
             {
                 name = "Top #1 : 卖萌的小点心",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8297,7 +8297,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : 卖萌的大海神",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 601,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8366,7 +8366,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 瓶中妖姬",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 597,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8442,7 +8442,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 四风的大宝宝",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8518,7 +8518,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 卖萌的小元芳",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 602,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8582,7 +8582,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8645,7 +8645,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [254] = {
             {
                 name = "Top #1 : Sorensonhall",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 571,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8741,7 +8741,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : 파개왕태우스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 597,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8848,7 +8848,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Azortharion",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 591,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -8951,7 +8951,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Dangerousfoe",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 602,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9050,7 +9050,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Skullton",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 603,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9156,7 +9156,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 597,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9238,7 +9238,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [255] = {
             {
                 name = "Top #1 : Domestic",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9327,7 +9327,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Imnotanorc",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 602,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9421,7 +9421,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Helenimark",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 595,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9508,7 +9508,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Goonchief",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 591,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9594,7 +9594,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 4)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 596,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9650,7 +9650,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [256] = {
             {
                 name = "Top #1 : 暗影滴心",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 593,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9751,7 +9751,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [257] = {
             {
                 name = "Top #1 : Wspriestb",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 595,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9801,7 +9801,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Aihua",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9839,7 +9839,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Wspriestf",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 603,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9885,7 +9885,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 凌乱丶华丽",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 597,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9938,7 +9938,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 五只羊丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -9989,7 +9989,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10034,7 +10034,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [258] = {
             {
                 name = "Top #1 : Ravxd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10109,7 +10109,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Valtruela",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 596,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10192,7 +10192,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 霜木",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 597,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10263,7 +10263,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Klluv",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 597,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10320,7 +10320,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Dâng",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 601,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10393,7 +10393,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10452,7 +10452,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [259] = {
             {
                 name = "Top #1 : 晚桐",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 597,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10545,7 +10545,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : 偷心飞甜",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 608,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10617,7 +10617,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 操作怪",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 601,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10676,7 +10676,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 肉肉丸丸子",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 607,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10744,7 +10744,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 谁能赐下恩惠",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 601,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10813,7 +10813,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -10879,7 +10879,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [261] = {
             {
                 name = "Top #1 : Esra",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 590,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11031,7 +11031,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Trav",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 597,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11149,7 +11149,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Messerknecht",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 596,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11311,7 +11311,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 氵流萤",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11434,7 +11434,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 無上流沙丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 590,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11548,7 +11548,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11620,7 +11620,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [262] = {
             {
                 name = "Top #1 : Gfoo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11701,7 +11701,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Bondd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 606,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11785,7 +11785,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 闪电咕",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11871,7 +11871,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 可爱小心",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -11961,7 +11961,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 可爱心",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 604,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12052,7 +12052,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12122,7 +12122,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [263] = {
             {
                 name = "Top #1 : 羊宫妃那丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 606,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12182,7 +12182,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Totemtickler",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12243,7 +12243,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Weberkraut",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 593,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12308,7 +12308,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Cyclrin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 596,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12376,7 +12376,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 고양은장식",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12433,7 +12433,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12478,7 +12478,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [264] = {
             {
                 name = "Top #1 : Cierrablue",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 597,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12563,7 +12563,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : 血腥火龙果",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12659,7 +12659,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Meowtide",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 594,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12751,7 +12751,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Jctfour",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 601,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12834,7 +12834,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 贝丶吉特",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12917,7 +12917,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -12972,7 +12972,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [265] = {
             {
                 name = "Top #1 : Zachx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 605,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13059,7 +13059,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Minx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 603,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13151,7 +13151,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Rngrlock",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 603,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13258,7 +13258,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Jordenlock",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13367,7 +13367,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Bifflock",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 604,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13454,7 +13454,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 11)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13520,7 +13520,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [266] = {
             {
                 name = "Top #1 : 일산구흑마법사",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 597,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13675,7 +13675,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : 小锅初号机",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 602,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13823,7 +13823,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 一之猫",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -13974,7 +13974,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Kellso",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 586,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14119,7 +14119,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 十一只猫",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 603,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14262,7 +14262,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14339,7 +14339,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [267] = {
             {
                 name = "Top #1 : 肉情腥羊术",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 585,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14420,7 +14420,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Falkeron",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 578,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14508,7 +14508,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 乐芙兰传送阵",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 608,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14599,7 +14599,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 乐芙兰造梦师",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 610,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14684,7 +14684,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 乐芙兰召小鬼",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 604,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14767,7 +14767,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 10)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 606,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14855,7 +14855,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [268] = {
             {
                 name = "Top #1 : 小太阳尬住了",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 602,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -14959,7 +14959,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : 火焰摸鼠师",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15118,7 +15118,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 我会还魂术丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15233,7 +15233,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Cleanraton",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 580,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15323,7 +15323,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 我会青龙雕像",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 603,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15449,7 +15449,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 601,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15536,7 +15536,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [269] = {
             {
                 name = "Top #1 : Tlwso",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15611,7 +15611,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Neyha",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 596,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15693,7 +15693,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Tlwsa",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 595,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15767,7 +15767,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 可露凯丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15841,7 +15841,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Tlws",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15913,7 +15913,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 597,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -15975,7 +15975,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [270] = {
             {
                 name = "Top #1 : Disasterqt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 603,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16061,7 +16061,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : 武僧嗄",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 603,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16155,7 +16155,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Wide",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16269,7 +16269,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 肉嘟嘟丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 603,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16345,7 +16345,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Qiandou",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 601,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16430,7 +16430,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 601,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16480,7 +16480,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [577] = {
             {
                 name = "Top #1 : Neymartwo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 606,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16641,7 +16641,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : 瓜贰玖",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16793,7 +16793,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 开心魔兽世界",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 602,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -16947,7 +16947,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 紫色幻化弟",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17096,7 +17096,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 瓜叁拾",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 605,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17270,7 +17270,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17355,7 +17355,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [581] = {
             {
                 name = "Top #1 : Avade",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 592,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17490,7 +17490,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Davidgetter",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17588,7 +17588,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Yodadhz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 591,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17694,7 +17694,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Xkito",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 592,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17800,7 +17800,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Yacubs",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 593,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17923,7 +17923,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -17987,7 +17987,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [1467] = {
             {
                 name = "Top #1 : Blueprínt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 595,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18130,7 +18130,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Gilgvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 602,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18272,7 +18272,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 星火龙",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18422,7 +18422,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Mythvoker",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 591,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18584,7 +18584,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Rarelywright",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18743,7 +18743,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18806,7 +18806,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [1468] = {
             {
                 name = "Top #1 : Ellipsism",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 587,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -18918,7 +18918,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Mingevoff",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19026,7 +19026,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 九一朱宇涵",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 602,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19127,7 +19127,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 九一王耀宇",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 599,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19232,7 +19232,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 野战治疗阵",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19334,7 +19334,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19408,7 +19408,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [1473] = {
             {
                 name = "Top #1 : 聪明龙",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 596,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19474,7 +19474,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : 好色龙",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19535,7 +19535,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 飞天两头乌",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 594,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19601,7 +19601,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 思考龙",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 595,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19665,7 +19665,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 科比龙",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 595,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19731,7 +19731,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 597,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19789,7 +19789,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [1480] = {
             {
                 name = "Top #1 : Cinderdh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 597,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19865,7 +19865,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : 旧巷十五",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 601,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19932,7 +19932,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Bunngirl",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 597,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -19993,7 +19993,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Yodai",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 598,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20047,7 +20047,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 旧巷小红手",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 601,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20116,7 +20116,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 600,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20165,7 +20165,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [62] = {
             {
                 name = "Top #1 : 鸿运齐天明",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 570,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20239,7 +20239,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Asassìn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 586,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20309,7 +20309,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 奶思兔咪啾",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 513,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20350,7 +20350,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Unholyarc",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 596,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20406,7 +20406,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Roxpin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 592,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20459,7 +20459,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 25)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 587,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20510,7 +20510,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [63] = {
             {
                 name = "Top #1 : Hrslkks",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 447,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20559,7 +20559,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Stïtsh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 469,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20596,7 +20596,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 周大漂亮",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 595,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20649,7 +20649,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Chillbrô",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 568,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20717,7 +20717,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Baddylul",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 586,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20799,7 +20799,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 514,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20839,7 +20839,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [64] = {
             {
                 name = "Top #1 : Yarikblast",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 585,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20913,7 +20913,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : 看看侃栞栞刊",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 575,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -20999,7 +20999,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 居仔",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 588,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21061,7 +21061,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 미소녀",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 471,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21118,7 +21118,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Teisen",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 575,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21191,7 +21191,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 575,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21226,7 +21226,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [65] = {
             {
                 name = "Top #1 : Sixsaywhen",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 586,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21323,7 +21323,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Arespal",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 484,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21391,7 +21391,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 小小奶其",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 521,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21479,7 +21479,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Yokiä",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 477,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21557,7 +21557,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Minusdvesti",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 520,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21640,7 +21640,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 525,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21686,7 +21686,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [66] = {
             {
                 name = "Top #1 : Cassia",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 590,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21774,7 +21774,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Alarrin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 584,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21851,7 +21851,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 大主教月莓",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 516,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21919,7 +21919,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Nodefence",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 595,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -21995,7 +21995,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Lipp",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 463,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22056,7 +22056,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 516,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22113,7 +22113,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [70] = {
             {
                 name = "Top #1 : 末丶洛",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 590,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22198,7 +22198,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Alarrin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 591,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22288,7 +22288,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 坐窗观风",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 582,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22371,7 +22371,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 猫猫狗狗二",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 588,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22457,7 +22457,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 26)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 589,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22531,7 +22531,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [71] = {
             {
                 name = "Top #1 : Melvaclap",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 590,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22641,7 +22641,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Shexdow",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 589,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22756,7 +22756,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 耄耋",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 597,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22874,7 +22874,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Ondaido",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 589,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -22982,7 +22982,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 18)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 586,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23062,7 +23062,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [72] = {
             {
                 name = "Top #1 : Zuchtkalb",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 471,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23134,7 +23134,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Justlovers",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 451,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23215,7 +23215,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 地狱丶战歌",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 585,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23305,7 +23305,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Apexwarlord",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 576,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23386,7 +23386,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Chestaur",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 565,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23508,7 +23508,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 569,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23580,7 +23580,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [73] = {
             {
                 name = "Top #1 : Scabbardslam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 590,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23726,7 +23726,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Zadirabob",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 593,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23861,7 +23861,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Khawarr",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 525,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -23973,7 +23973,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 21)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 576,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -24059,7 +24059,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [102] = {
             {
                 name = "Top #1 : Nothrone",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 560,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -24138,7 +24138,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Summerbeam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 591,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -24210,7 +24210,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 又被顶号了",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 583,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -24285,7 +24285,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 糖葱薄饼",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 579,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -24355,7 +24355,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 封星虎",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 593,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -24456,7 +24456,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 25)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 579,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -24502,7 +24502,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [103] = {
             {
                 name = "Top #1 : Bleeding",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 584,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -24595,7 +24595,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Summerbeam",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 586,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -24674,7 +24674,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Tendriculos",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 451,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -24738,7 +24738,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Jingorn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 585,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -24846,7 +24846,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 야생의노루",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 585,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -24938,7 +24938,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 27)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 574,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -25000,7 +25000,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [104] = {
             {
                 name = "Top #2 : Winthebattle",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 580,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -25125,7 +25125,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Tankierzdru",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 542,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -25251,7 +25251,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Twt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 586,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -25380,7 +25380,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Gwfd",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 447,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -25477,7 +25477,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 579,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -25565,7 +25565,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [105] = {
             {
                 name = "Top #1 : Unstðp",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 560,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -25612,7 +25612,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : 梦觐",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 566,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -25653,7 +25653,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Parsataji",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 589,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -25718,7 +25718,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 星河月下",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 541,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -25807,7 +25807,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 22)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 560,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -25851,7 +25851,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [250] = {
             {
                 name = "Top #3 : 岂能临阵逃脱",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 591,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -25931,7 +25931,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 状态拉满",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 584,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -26013,7 +26013,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Nunogi",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 590,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -26097,7 +26097,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 20)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 588,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -26165,7 +26165,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [251] = {
             {
                 name = "Top #1 : 星海光来",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 588,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -26262,7 +26262,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : 鱼面筋",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 590,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -26361,7 +26361,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 不可聆",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 586,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -26459,7 +26459,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 琳奈丶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 590,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -26553,7 +26553,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Demonssouls",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 610,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -26636,7 +26636,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 26)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 586,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -26718,7 +26718,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [252] = {
             {
                 name = "Top #1 : 剑荡八荒",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 581,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -26800,7 +26800,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 정상화를거역해",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 592,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -26870,7 +26870,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 听见二",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 595,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -26946,7 +26946,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Fopu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 586,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -27028,7 +27028,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 26)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 590,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -27092,7 +27092,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [253] = {
             {
                 name = "Top #1 : 艾默瑞斯",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 590,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -27151,7 +27151,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Emranger",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 596,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -27221,7 +27221,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 闲庭絮丿壹",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 574,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -27274,7 +27274,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Tur",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 564,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -27322,7 +27322,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 最后的轻雨",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 586,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -27368,7 +27368,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 565,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -27405,7 +27405,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [254] = {
             {
                 name = "Top #1 : 파개왕태우스",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 590,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -27509,7 +27509,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Innerhunt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 586,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -27616,7 +27616,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Linshanlr",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 592,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -27711,7 +27711,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Joybõy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 591,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -27796,7 +27796,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 21)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 591,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -27862,7 +27862,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [255] = {
             {
                 name = "Top #1 : 생냥",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 590,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -27940,7 +27940,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Foxisha",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 471,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -28008,7 +28008,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Zebrakissen",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 579,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -28091,7 +28091,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Thyminde",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 521,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -28170,7 +28170,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 510,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -28236,7 +28236,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [256] = {
             {
                 name = "Top #1 : Nightglow",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 505,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -28330,7 +28330,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : 彩虹漫天",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 581,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -28412,7 +28412,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Citylights",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 504,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -28513,7 +28513,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Emircim",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 564,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -28594,7 +28594,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 29)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 555,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -28629,7 +28629,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [257] = {
             {
                 name = "Top #1 : Discodo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 556,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -28675,7 +28675,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Acecina",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 564,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -28723,7 +28723,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Feanoria",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 552,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -28765,7 +28765,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Concu",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 586,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -28808,7 +28808,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 22)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 547,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -28840,7 +28840,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [258] = {
             {
                 name = "Top #1 : Salmer",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 505,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -28908,7 +28908,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Blevota",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 593,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -28976,7 +28976,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Kotoddizzle",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 592,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -29044,7 +29044,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Nahooy",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 586,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -29098,7 +29098,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Dlps",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 585,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -29166,7 +29166,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 21)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 585,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -29221,7 +29221,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [259] = {
             {
                 name = "Top #2 : Gazonyx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 590,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -29288,7 +29288,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 14)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 589,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -29348,7 +29348,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [260] = {
             {
                 name = "Top #1 : Kéraz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 592,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -29439,7 +29439,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : 다람쥐야",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 576,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -29527,7 +29527,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Sepsis",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 575,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -29603,7 +29603,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 鲨鱼饵",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 584,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -29690,7 +29690,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 로셀리니",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 438,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -29750,7 +29750,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 572,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -29800,7 +29800,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [261] = {
             {
                 name = "Top #1 : 神奇没打佯攻",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 588,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -29913,7 +29913,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : 天外飞贼",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 585,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -30039,7 +30039,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Treez",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 589,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -30152,7 +30152,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 千雨时节",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 584,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -30266,7 +30266,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 会前的雨夜",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 585,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -30374,7 +30374,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 23)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 587,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -30431,7 +30431,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [262] = {
             {
                 name = "Top #2 : Shigure",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 590,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -30501,7 +30501,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 闪光缅因猫",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 591,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -30596,7 +30596,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Zapche",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 584,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -30669,7 +30669,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Shikishima",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 592,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -30744,7 +30744,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 25)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 587,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -30805,7 +30805,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [263] = {
             {
                 name = "Top #1 : Käminari",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 589,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -30859,7 +30859,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Каффитрунька",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 589,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -30909,7 +30909,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Tophski",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 542,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -30962,7 +30962,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Râîjin",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 586,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -31027,7 +31027,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 25)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 582,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -31068,7 +31068,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [264] = {
             {
                 name = "Top #2 : Bipinaro",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 504,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -31130,7 +31130,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Nargramarn",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 586,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -31206,7 +31206,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Babyfur",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 572,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -31277,7 +31277,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 24)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 546,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -31316,7 +31316,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [265] = {
             {
                 name = "Top #1 : Dornar",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 541,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -31403,7 +31403,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Manni",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 593,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -31490,7 +31490,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Sylvo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 570,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -31578,7 +31578,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Chitgame",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 591,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -31691,7 +31691,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Qwizx",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 587,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -31774,7 +31774,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 535,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -31819,7 +31819,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [266] = {
             {
                 name = "Top #2 : Dreadbrisket",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 588,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -31959,7 +31959,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Ayazz",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 592,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -32102,7 +32102,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 术学天才",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 591,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -32248,7 +32248,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 22)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 588,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -32315,7 +32315,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [267] = {
             {
                 name = "Top #1 : Xddbsns",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 590,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -32395,7 +32395,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Hosseinack",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 588,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -32472,7 +32472,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Walente",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 544,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -32535,7 +32535,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Pinkgarbage",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 471,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -32577,7 +32577,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 22)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 579,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -32639,7 +32639,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [268] = {
             {
                 name = "Top #1 : 拳打脚踢叶叶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 592,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -32758,7 +32758,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Kãriná",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 586,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -32843,7 +32843,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 沧流",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 587,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -32942,7 +32942,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 装唐阴他一手",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 588,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -33033,7 +33033,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 张雨琦",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 563,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -33114,7 +33114,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 588,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -33190,7 +33190,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [269] = {
             {
                 name = "Top #1 : Markwst",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 586,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -33272,7 +33272,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 苦来兮库",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 588,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -33351,7 +33351,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Shifò",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 591,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -33426,7 +33426,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 24)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 586,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -33482,7 +33482,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [270] = {
             {
                 name = "Top #1 : Disasterqt",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 543,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -33554,7 +33554,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : 要回家吃饭了",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 571,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -33632,7 +33632,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 小鸡丢粑粑",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 574,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -33708,7 +33708,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Gunnerr",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 570,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -33781,7 +33781,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 26)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 546,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -33821,7 +33821,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [577] = {
             {
                 name = "Top #1 : 冲七发",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 591,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -33971,7 +33971,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Laststraw",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 553,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -34105,7 +34105,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Murcielagos",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 590,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -34241,7 +34241,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 20)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 590,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -34325,7 +34325,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [581] = {
             {
                 name = "Top #1 : Diedh",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 583,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -34428,7 +34428,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Mahdijojo",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 593,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -34522,7 +34522,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Violatîon",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 586,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -34630,7 +34630,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 27)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 572,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -34694,7 +34694,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [1467] = {
             {
                 name = "Top #1 : Milfostraszä",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 560,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -34838,7 +34838,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : Podpivasick",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 587,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -34982,7 +34982,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Amisyek",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 571,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -35123,7 +35123,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : Dfyzgblfhfc",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 569,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -35257,7 +35257,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Moess",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 539,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -35383,7 +35383,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 30)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 561,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -35434,7 +35434,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [1468] = {
             {
                 name = "Top #1 : 虚拟转世猫",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 536,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -35549,7 +35549,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #2 : 小龍听風",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 581,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -35617,7 +35617,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : 一纳米",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 558,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -35708,7 +35708,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : 鸽龙六子",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 562,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -35813,7 +35813,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 28)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 566,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -35867,7 +35867,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [1473] = {
             {
                 name = "Top #3 : 丿筱書童",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 471,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -35928,7 +35928,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 槲叶",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 588,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -35997,7 +35997,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Dfyzgblfhfc",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 587,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -36048,7 +36048,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 25)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 587,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -36095,7 +36095,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
         [1480] = {
             {
                 name = "Top #1 : Sanceptü",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 592,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -36178,7 +36178,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #3 : Mamaiev",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 559,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -36278,7 +36278,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #4 : 诗雨",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 589,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -36347,7 +36347,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Top #5 : Mìrrør",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 557,
                 phaseStarts = { [1] = 0 },
                 reminders = {
@@ -36436,7 +36436,7 @@ EP.WowTimelinePlans[3492] = { -- Ula'tek
             },
             {
                 name = "Plan consensus (top 26)",
-                author = "Warcraft Logs via WoW Timeline",
+                author = "Warcraft Logs via Timeline",
                 duration = 576,
                 phaseStarts = { [1] = 0 },
                 reminders = {
