@@ -1,5 +1,20 @@
 # Changelog
 
+## v15.0.11 (2026-12-31)
+
+### Fixed
+- **Channeled spells no longer count each tick as a cast** (all specs): when the logs record
+  a spell's ticks or secondary effects under another spell ID with the same name (e.g.
+  Divine Hymn's heal ticks), those echoes are skipped. No more extra reminders in game,
+  and no more second "Divine Hymn x10" lane.
+- **My cooldowns**: one lane per spell name, and lanes now follow a spell replaced by
+  the player, so lane counts match the spell chips below.
+- **Cast times no longer overlap** on busy lanes: a time is shown only when it fits before
+  the next icon (hover the icon for the time). In Raid CD, a hidden missing name or
+  cooldown clash turns the icon orange.
+- **Lane names and counts** are no longer cut ("x..."): the count takes its real width and
+  the name uses the rest of the column.
+
 ## v15.0.10 (2026-12-30)
 
 - Data update (Timeline) - 2026-12-30 13:14 UTC

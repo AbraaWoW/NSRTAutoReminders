@@ -1382,9 +1382,11 @@ end
 local function ResolveVariantReminders(entry, bounds)
     local modKey = EP.GetVariantModKey(entry)
     local out = {}
+    -- Ticks et autres echos d'un meme sort : voir EP.VariantEchoes.
+    local echoes = EP.VariantEchoes(entry.variant)
     for idx, r in ipairs(entry.variant.reminders or {}) do
         local lineKey = EP.LineKey("toplogs", idx)
-        if not EP.IsLineDeleted(modKey, lineKey) then
+        if not echoes[idx] and not EP.IsLineDeleted(modKey, lineKey) then
             -- L'eventuelle correction de l'utilisateur est elle aussi
             -- absolue : c'est ce qu'il a saisi dans la piste.
             local absolute = EP.JoinPhase(r.ph, r.time, bounds)

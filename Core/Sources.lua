@@ -98,6 +98,110 @@ function EP.ForEachVariantSpell(variant, fn)
     end
 end
 
+-- Echos d'un sort dans une variante Timeline. Les logs comptent parfois
+-- comme des lancers distincts les composantes d'un MEME sort, qui portent
+-- un autre identifiant mais le meme nom : les soins de chaque tick d'Hymne
+-- divin (64844) a cote du lancer (64843), etc. Resultat : une deuxieme
+-- piste « Hymne divin x10 » et dix rappels en jeu pour deux lancers.
+--
+-- Regle generique (toutes les spes) : parmi les identifiants d'un meme
+-- nom, le principal est celui que connait le catalogue (Data/Spells.lua),
+-- sinon le moins frequent (un tick revient plus souvent que son lancer).
+-- Une occurrence d'un autre identifiant tombant dans la duree d'effet d'un
+-- lancer principal (10 s sans duree connue) est un echo. Sans lancer
+-- principal autour, seule la premiere d'une salve est gardee.
+--
+-- On MARQUE les echos (ensemble d'index) au lieu de les retirer de la
+-- liste : les modifications du joueur sont rangees par index de ligne
+-- (EP.LineKey("toplogs", idx)) et ne doivent pas glisser.
+function EP.VariantEchoes(variant)
+    local cached = rawget(variant, "_echoes")
+    if cached then return cached end
+    local echoes = {}
+    local GetName = C_Spell and C_Spell.GetSpellName
+    if not GetName then return echoes end
+    local list = variant.reminders or {}
+
+    local byName, nameOf = {}, {}
+    for idx, r in ipairs(list) do
+        local id = r.spellid
+        local name = id and GetName(id)
+        if name then
+            local g = byName[name]
+            if not g then
+                g = { ids = {}, distinct = 0 }
+                byName[name] = g
+            end
+            if not g.ids[id] then
+                g.ids[id] = 0
+                g.distinct = g.distinct + 1
+            end
+            g.ids[id] = g.ids[id] + 1
+            nameOf[idx] = name
+        end
+    end
+
+    local spells = EP.SpellTable or {}
+    for name, g in pairs(byName) do
+        if g.distinct > 1 then
+            local primary
+            for id, count in pairs(g.ids) do
+                if not primary then
+                    primary = id
+                else
+                    local ka, kb = spells[id] and 1 or 0, spells[primary] and 1 or 0
+                    local pc = g.ids[primary]
+                    if ka > kb or (ka == kb and (count < pc
+                        or (count == pc and id < primary))) then
+                        primary = id
+                    end
+                end
+            end
+            local dur = tonumber(spells[primary] and spells[primary].dur) or 0
+            local window = dur > 0 and (dur + 2) or 10
+
+            -- Temps relatifs a la phase : on ne compare qu'a phase egale.
+            local anchors, others = {}, {}
+            for idx, r in ipairs(list) do
+                if nameOf[idx] == name then
+                    local ph = r.ph or 1
+                    if r.spellid == primary then
+                        anchors[ph] = anchors[ph] or {}
+                        table.insert(anchors[ph], r.time or 0)
+                    else
+                        table.insert(others, idx)
+                    end
+                end
+            end
+            table.sort(others, function(a, b)
+                local ra, rb = list[a], list[b]
+                if (ra.ph or 1) ~= (rb.ph or 1) then return (ra.ph or 1) < (rb.ph or 1) end
+                if (ra.time or 0) ~= (rb.time or 0) then return (ra.time or 0) < (rb.time or 0) end
+                return a < b
+            end)
+            for _, idx in ipairs(others) do
+                local r = list[idx]
+                local ph, t = r.ph or 1, r.time or 0
+                local near = false
+                for _, at in ipairs(anchors[ph] or {}) do
+                    if t >= at - 1 and t <= at + window then
+                        near = true
+                        break
+                    end
+                end
+                if near then
+                    echoes[idx] = true
+                else
+                    anchors[ph] = anchors[ph] or {}
+                    table.insert(anchors[ph], t)
+                end
+            end
+        end
+    end
+    rawset(variant, "_echoes", echoes)
+    return echoes
+end
+
 -- Nom affiche d'une source, dans la langue choisie. Les fichiers de donnees
 -- portent le nom anglais, qui sert de cle de traduction.
 function EP.GetSourceLabel(id)

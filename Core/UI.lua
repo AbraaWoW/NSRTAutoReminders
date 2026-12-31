@@ -3920,9 +3920,14 @@ local function CreateMainWindow()
             -- mono-spé — donc pas de remap vers un joueur précis, qui n'a
             -- de sens que sur une note partagée au raid.
             reminders = {}
+            -- Meme filtre que ResolveVariantReminders (Core.lua) : l'apercu
+            -- et la note envoyee doivent compter les memes lignes.
+            -- (Pas de local en plus : limite des 200 locales, voir plus bas ;
+            -- le resultat est mis en cache sur la variante.)
             for idx, r in ipairs(entry.variant.reminders or {}) do
                 local lineKey = EP.LineKey("toplogs", idx)
-                if not EP.IsLineDeleted(modKey, lineKey) then
+                if not EP.VariantEchoes(entry.variant)[idx]
+                    and not EP.IsLineDeleted(modKey, lineKey) then
                     table.insert(reminders, {
                         time = EP.GetLineTime(modKey, lineKey,
                             EP.JoinPhase(r.ph, r.time, bounds)),
@@ -4024,16 +4029,30 @@ local function CreateMainWindow()
         -- sur le meme axe, avec le joueur assigne sur chaque marque. La liste
         -- garde sa mise en page de note complete (menu de joueur).
         if laneView and (not fullRaid or raidCD) then
+            -- Une piste par NOM affiche, comme celles du boss : deux
+            -- identifiants du meme sort (lancer et ticks, rang de talent...)
+            -- donnaient deux pistes « Hymne divin ». Le sort retenu est celui
+            -- que le joueur a mis a la place (EP.GetLineSpell), comme dans la
+            -- liste plus bas : sinon piste et puce ne comptaient pas pareil.
             local byID, mine = {}, {}
             for _, r in ipairs(reminders) do
                 local sid = r.spellid
+                if sid and r.lineKey and not r.isCustom then
+                    sid = EP.GetLineSpell(modKey, r.lineKey, sid)
+                end
                 if sid then
-                    local group = byID[sid]
+                    local label = C_Spell.GetSpellName(sid) or tostring(sid)
+                    local group = byID[label]
                     if not group then
-                        group = { label = C_Spell.GetSpellName(sid) or tostring(sid),
+                        group = { label = label,
                                   spellid = sid, times = {}, who = {}, clash = {}, mine = true }
-                        byID[sid] = group
+                        byID[label] = group
                         table.insert(mine, group)
+                    elseif EP.SpellTable and EP.SpellTable[sid]
+                        and not EP.SpellTable[group.spellid] then
+                        -- Garde l'identifiant que le catalogue connait : c'est
+                        -- lui qui donne recharge et duree a la barre.
+                        group.spellid = sid
                     end
                     table.insert(group.times, r.time or 0)
                     group.who[#group.times] = (type(r.target) == "string"
@@ -4440,7 +4459,6 @@ local function CreateMainWindow()
                     lane.text = Typeset(lane:CreateFontString(
                         nil, "OVERLAY", "GameFontHighlightSmall"), "text")
                     lane.text:SetPoint("LEFT", lane.icon, "RIGHT", 6, 0)
-                    lane.text:SetWidth(LANE.LABEL - 64)
                     lane.text:SetJustifyH("LEFT")
                     -- Une seule ligne, quoi qu'il arrive : "Grace du marcheur
                     -- des esprits" passait sinon sur deux lignes et cassait
@@ -4448,9 +4466,14 @@ local function CreateMainWindow()
                     if lane.text.SetWordWrap then lane.text:SetWordWrap(false) end
                     lane.count = Typeset(lane:CreateFontString(
                         nil, "OVERLAY", "GameFontHighlightSmall"), "time")
-                    lane.count:SetPoint("LEFT", LANE.LABEL - 30, 0)
-                    lane.count:SetWidth(24)
+                    -- Compteur cale a droite de la colonne, a sa largeur
+                    -- reelle : 24 px fixes coupaient « x50 » en « x... ». Le
+                    -- nom s'arrete juste avant lui et prend toute la place
+                    -- restante (le nom complet reste dans l'infobulle).
+                    lane.count:SetPoint("RIGHT", lane, "LEFT", LANE.LABEL - 6, 0)
                     lane.count:SetJustifyH("RIGHT")
+                    if lane.count.SetWordWrap then lane.count:SetWordWrap(false) end
+                    lane.text:SetPoint("RIGHT", lane.count, "LEFT", -4, 0)
                     lane.marks = {}
                     -- Infobulle du sort au survol du NOM de la piste.
                     -- EnableMouseMotion : survol sans capter clics ni molette.
@@ -4557,6 +4580,7 @@ local function CreateMainWindow()
                         -- L'instant du lancer, a droite de l'icone. Seulement
                         -- sur mes pistes : sur une capacite lancee onze fois,
                         -- onze horodatages feraient une ligne illisible.
+                        if mark.icon.SetVertexColor then mark.icon:SetVertexColor(1, 1, 1) end
                         if group.mine and OnScreen(x) then
                             mark.at:Show(); mark.at:ClearAllPoints()
                             mark.at:SetPoint("LEFT", mark.icon, "RIGHT", 3, 0)
@@ -4573,6 +4597,25 @@ local function CreateMainWindow()
                             else
                                 mark.at:SetText(FormatTime(t))
                                 Tint(mark.at, P.textDim)
+                            end
+                            -- Place libre jusqu'a l'icone suivante de la piste
+                            -- (ou le bord droit) : sur Soins rapides x39, les
+                            -- horaires se chevauchaient en un pave illisible.
+                            -- Pas la place : on se tait, l'infobulle de la
+                            -- marque donne l'heure et le joueur.
+                            local nextT = group.times[ti + 1]
+                            local limit = LANE.LABEL + trackW
+                            if nextT and X(nextT) < limit then
+                                limit = X(nextT) - LANE.ICON / 2 - 3
+                            end
+                            if x + LANE.ICON / 2 + 3 + (mark.at:GetStringWidth() or 0) > limit then
+                                mark.at:Hide()
+                                -- Raid CD : un nom manquant ou un sort encore
+                                -- en recharge reste signale, sur l'icone.
+                                if raidCD and (not who or (group.clash and group.clash[ti]))
+                                    and mark.icon.SetVertexColor then
+                                    mark.icon:SetVertexColor(P.warning[1], P.warning[2], P.warning[3])
+                                end
                             end
                         else
                             mark.at:Hide()

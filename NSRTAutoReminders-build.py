@@ -378,6 +378,14 @@ def nsrt_phase_models(offline=False):
                 discovered.append((enc, name, model))
             elif known.get("type") != model.get("type"):
                 diverging.append((enc, name, known.get("type"), model.get("type")))
+            elif model.get("allowed") is None and model.get("uncertain"):
+                # `self.Phase = newphase` / `newPhase` : la detection ne connait
+                # pas la liste des phases, elle ne peut donc pas la contredire.
+                # Comparer ce None a la table levait une fausse divergence sur
+                # The Coiled Altar et Nek'zali, dont la table est pourtant
+                # exacte. Un passage a `self.Phase + 1` (non borne, certain)
+                # reste, lui, signale ci-dessous.
+                pass
             elif list(known.get("allowed") or []) != list(model.get("allowed") or []):
                 # Ecart sur les phases atteignables, pas sur le type. Il passait
                 # inapercu : c'est exactement ce qui a laisse The Coiled Altar
