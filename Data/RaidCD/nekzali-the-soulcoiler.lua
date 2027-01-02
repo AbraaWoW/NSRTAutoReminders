@@ -68,7 +68,7 @@ EP.RaidCDPlans[3470] = { -- Nek'zali the Soulcoiler
         method = "median",
         selection = "standard",
         damageStep = 5,
-        damage = "444444555555556666777887787786988778888887888876",
+        damage = "455555566666666777778888888886988777777776776765",
         kills = { "mYNdJDczPFQG3b9L#1", "R7P4NVZpB1xYwAa3#3", "jqXfVnCYHZcNTa29#1", "zFZnavR37qjBtdG2#2", "1naMXmZJN3gHfTyK#4", "vKH9FGDzYZyTpm8P#4", "zXthjvyQW1m4fN87#1", "VNbCgm4cfFKPwqrL#4", "HxAJMwaW3vQKNFGT#1", "Xkv6Nq7LcWQJDhdM#1", "rATgakPwbhKpcJXW#2" },
         lines = {
             { t = 5, spell = 10060, w = 1, n = 9 },
