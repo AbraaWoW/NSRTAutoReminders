@@ -2062,9 +2062,8 @@ function LANE.ToggleMomentsWindow(owner)
     if not w then
         w = LANE.CreateMomentsWindow()
         LANE.momentsWindow = w
-        -- A droite de la fenetre principale la premiere fois.
-        w:ClearAllPoints()
-        w:SetPoint("TOPLEFT", owner, "TOPRIGHT", 8, 0)
+        -- Au centre de l'ecran la premiere fois (CreateMomentsWindow) ;
+        -- ensuite elle garde la place ou le joueur l'a deplacee.
     end
     w.owner = owner
     w.sel = owner.raidCDSel
