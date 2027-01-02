@@ -1927,8 +1927,8 @@ function LANE.CreateMomentsWindow()
     -- Option : rappel « defensif perso » pour tout le raid.
     w.defCheck = CheckBox(w, 16)
     w.defCheck:SetPoint("BOTTOMLEFT", 14, 16)
-    -- Les recharges par joueur ne sont plus ici : bouton de la barre
-    -- d'outils principale et colonne de la liste des CD.
+    -- Les recharges par joueur ne sont plus ici : elles se reglent sur
+    -- chaque ligne de CD.
     w.defLabel = Typeset(w:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall"), "hint")
     w.defLabel:SetPoint("LEFT", w.defCheck, "RIGHT", 8, 0)
     w.defLabel:SetPoint("RIGHT", -14, 0)
@@ -2047,172 +2047,12 @@ function LANE.UpdateMomentsWindow(w)
     ReText(w.defLabel, L["Remind the whole raid to use a personal defensive on very heavy moments"])
 end
 
---[[ Fenetre « Temps de recharge » (Raid CD) ---------------------------------
-  Une ligne par couple (joueur, sort) : la recharge utilisee par la
-  verification et le remplissage, sa provenance, et un champ pour la saisir
-  a la main (EP.SetRaidCDCooldownOverride). Vide + Entree = retour a la
-  valeur automatique. Voir EP.GetRaidCDCooldown pour l'ordre de priorite.
-------------------------------------------------------------------------]]
-
-LANE.CD_ROW = 26
-
 -- Libelle et couleur de la provenance d'une recharge (EP.GetRaidCDCooldown).
 function LANE.CDSourceLabel(source)
     if source == "manual" then return L["typed by hand"], P.accent end
     if source == "openraid" then return "Details!", P.success end
     if source == "default" then return L["default"], P.textFaint end
     return L["unknown"], P.warning
-end
-
-function LANE.CreateCooldownsWindow()
-    local w = CreateFrame("Frame", "NSRTAutoRemindersCooldowns", UIParent, "BackdropTemplate")
-    w:SetSize(560, 420)
-    w:SetPoint("CENTER", 0, 0)
-    w:SetFrameStrata("DIALOG")
-    w:SetToplevel(true)
-    w:SetClampedToScreen(true)
-    w:SetMovable(true)
-    w:EnableMouse(true)
-    w:RegisterForDrag("LeftButton")
-    w:SetScript("OnDragStart", w.StartMoving)
-    w:SetScript("OnDragStop", w.StopMovingOrSizing)
-    RoundedBox(w, "BACKGROUND", P.panel, P.border, CARD_R)
-    tinsert(UISpecialFrames, "NSRTAutoRemindersCooldowns")
-
-    w.title = Typeset(w:CreateFontString(nil, "OVERLAY", "GameFontNormalLarge"), "section")
-    w.title:SetPoint("TOPLEFT", 14, -12)
-    Tint(w.title, P.text)
-    w.sub = Typeset(w:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall"), "hint")
-    w.sub:SetPoint("TOPLEFT", w.title, "BOTTOMLEFT", 0, -4)
-    w.sub:SetPoint("RIGHT", -40, 0)
-    w.sub:SetJustifyH("LEFT")
-    Tint(w.sub, P.textFaint)
-    w.close = CreateFrame("Button", nil, w, "UIPanelCloseButton")
-    w.close:SetPoint("TOPRIGHT", -4, -4)
-
-    w.scroll = CreateFrame("ScrollFrame", nil, w, "UIPanelScrollFrameTemplate")
-    w.scroll:SetPoint("TOPLEFT", 10, -70)
-    w.scroll:SetPoint("BOTTOMRIGHT", -30, 12)
-    w.content = CreateFrame("Frame", nil, w.scroll)
-    w.content:SetSize(1, 1)
-    w.scroll:SetScrollChild(w.content)
-    w.rows = {}
-    w.empty = Typeset(w:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall"), "hint")
-    w.empty:SetPoint("CENTER", w.scroll, "CENTER", 0, 0)
-    Tint(w.empty, P.textFaint)
-    return w
-end
-
-local function CooldownRow(w, i)
-    local row = w.rows[i]
-    if row then return row end
-    row = CreateFrame("Frame", nil, w.content)
-    row:SetHeight(LANE.CD_ROW)
-    row.name = Typeset(row:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall"), "text")
-    row.name:SetPoint("LEFT", 6, 0)
-    row.name:SetWidth(120)
-    row.name:SetJustifyH("LEFT")
-    row.icon = row:CreateTexture(nil, "ARTWORK")
-    row.icon:SetSize(16, 16)
-    row.icon:SetPoint("LEFT", 130, 0)
-    row.icon:SetTexCoord(0.08, 0.92, 0.08, 0.92)
-    row.spell = Typeset(row:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall"), "text")
-    row.spell:SetPoint("LEFT", row.icon, "RIGHT", 6, 0)
-    row.spell:SetWidth(170)
-    row.spell:SetJustifyH("LEFT")
-    if row.spell.SetWordWrap then row.spell:SetWordWrap(false) end
-    row.source = Typeset(row:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall"), "hint")
-    row.source:SetPoint("LEFT", 330, 0)
-    row.source:SetWidth(90)
-    row.source:SetJustifyH("LEFT")
-    row.box = CreateFrame("EditBox", nil, row, "InputBoxTemplate")
-    row.box:SetSize(52, 20)
-    row.box:SetPoint("LEFT", 426, 0)
-    row.box:SetAutoFocus(false)
-    row.box:SetNumeric(true)
-    row.box:SetMaxLetters(3)
-    row.box:SetFontObject("GameFontHighlightSmall")
-    StyleSearchBox(row.box)
-    row.unit = Typeset(row:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall"), "hint")
-    row.unit:SetPoint("LEFT", row.box, "RIGHT", 4, 0)
-    row.unit:SetText("s")
-    Tint(row.unit, P.textFaint)
-    local function Apply(box)
-        local entry = row.entry
-        if not entry then return end
-        local text = box:GetText()
-        -- Champ vide, ou la valeur automatique retapee : pas de valeur a la
-        -- main, l'automatique reprend la main.
-        local v = tonumber(text)
-        local auto = (entry.source ~= "manual") and entry.cd or nil
-        if not v or (auto and v == auto) then v = nil end
-        EP.SetRaidCDCooldownOverride(entry.name, entry.spellID, v)
-        box:ClearFocus()
-        if w.owner then w.owner:Refresh() end
-        LANE.UpdateCooldownsWindow(w)
-    end
-    row.box:SetScript("OnEnterPressed", Apply)
-    row.box:SetScript("OnEscapePressed", function(box)
-        box:ClearFocus()
-        LANE.UpdateCooldownsWindow(w)
-    end)
-    w.rows[i] = row
-    return row
-end
-
-function LANE.UpdateCooldownsWindow(w)
-    ReText(w.title, L["Cooldowns"])
-    ReText(w.sub, L["Cooldown used for each player's raid cooldowns. Talents change it: Details! sends the real value when the player has it installed, otherwise type it by hand (empty + Enter = automatic value). Saved for the whole season."])
-    local sel = w.owner and w.owner.raidCDSel
-    local entries = EP.GetRaidCDCooldownEntries(sel and sel.modKey)
-    w.content:SetWidth(math.max(w.scroll:GetWidth() or 0, 200))
-    for i, e in ipairs(entries) do
-        local row = CooldownRow(w, i)
-        row.entry = e
-        row:Show(); row:ClearAllPoints()
-        row:SetPoint("TOPLEFT", 0, -(i - 1) * (LANE.CD_ROW + 2))
-        row:SetPoint("RIGHT", w.content, "RIGHT", 0, 0)
-        -- Le nom n'est repete que sur la premiere ligne d'un joueur.
-        local prev = entries[i - 1]
-        local same = prev and prev.name:lower() == e.name:lower()
-        ReText(row.name, same and "" or e.name)
-        Tint(row.name, P.text)
-        row.icon:SetTexture(C_Spell.GetSpellTexture(e.spellID) or 134400)
-        ReText(row.spell, C_Spell.GetSpellName(e.spellID) or tostring(e.spellID))
-        Tint(row.spell, P.textDim)
-        local label, color = LANE.CDSourceLabel(e.source)
-        ReText(row.source, label)
-        Tint(row.source, color)
-        if not row.box:HasFocus() then
-            row.box:SetText(e.cd and tostring(e.cd) or "")
-        end
-    end
-    for j = #entries + 1, #w.rows do w.rows[j]:Hide(); w.rows[j].entry = nil end
-    w.content:SetHeight(math.max(#entries * (LANE.CD_ROW + 2), 1))
-    w.empty:SetShown(#entries == 0)
-    ReText(w.empty, L["No raid cooldown in your group or in this plan yet."])
-end
-
-function LANE.ToggleCooldownsWindow(owner)
-    local w = LANE.cooldownsWindow
-    if w and w:IsShown() then w:Hide() return end
-    if not w then
-        w = LANE.CreateCooldownsWindow()
-        LANE.cooldownsWindow = w
-        -- A droite de la fenetre principale, sous celle des moments si
-        -- elle est ouverte.
-        local moments = LANE.momentsWindow
-        w:ClearAllPoints()
-        if moments and moments:IsShown() then
-            w:SetPoint("TOPLEFT", moments, "BOTTOMLEFT", 0, -8)
-        else
-            w:SetPoint("TOPLEFT", owner, "TOPRIGHT", 8, 0)
-        end
-    end
-    w.owner = owner
-    w:SetFrameLevel(owner:GetFrameLevel() + 45)
-    w:Show()
-    LANE.UpdateCooldownsWindow(w)
 end
 
 -- Ouvre (ou ferme) la fenetre pour la selection Raid CD de `owner`.
@@ -2235,12 +2075,6 @@ end
 
 -- Appele a chaque Refresh : suit la selection, se ferme hors Raid CD.
 function LANE.SyncMomentsWindow(owner)
-    -- La fenetre des recharges suit aussi : un joueur qui rejoint le groupe
-    -- ou une ligne nommee ajoutent des couples (joueur, sort).
-    local cdw = LANE.cooldownsWindow
-    if cdw and cdw:IsShown() then
-        if owner.raidCDSel then LANE.UpdateCooldownsWindow(cdw) else cdw:Hide() end
-    end
     local w = LANE.momentsWindow
     if not (w and w:IsShown()) then return end
     if not owner.raidCDSel then w:Hide() return end
@@ -3064,10 +2898,18 @@ local function CreateMainWindow()
     f.timelineSelect.autoMax = 380
 
     -- Barre d'outils : les actions qui portent sur la liste, pas sur la note.
+    -- Elle se place juste AU-DESSUS de la liste des sorts : sous le bandeau
+    -- quand il n'y a que la liste, sous la timeline (et sa poignee) sinon.
+    -- La liste est ancree sous la barre, et la barre sous la timeline : tirer
+    -- la poignee deplace les deux ensemble.
     f.details.toolbar = CreateFrame("Frame", nil, f.details)
-    f.details.toolbar:SetPoint("TOPLEFT", f.details.head, "BOTTOMLEFT", 0, -GAP.cardBody)
-    f.details.toolbar:SetPoint("TOPRIGHT", f.details.head, "BOTTOMRIGHT", 0, -GAP.cardBody)
     f.details.toolbar:SetHeight(CTRL_SIZE)
+    function f.details.toolbar:PlaceUnder(frame)
+        self:ClearAllPoints()
+        self:SetPoint("TOPLEFT", frame, "BOTTOMLEFT", 0, -GAP.cardBody)
+        self:SetPoint("TOPRIGHT", frame, "BOTTOMRIGHT", 0, -GAP.cardBody)
+    end
+    f.details.toolbar:PlaceUnder(f.details.head)
     -- La rangee se replie quand elle n'a rien a montrer : sur une note
     -- Timeline le bouton « Ajouter un rappel » est cache, et 30 px de vide
     -- restaient sous le bandeau.
@@ -3116,17 +2958,6 @@ local function CreateMainWindow()
         if f.raidCDSel then LANE.ToggleMomentsWindow(f) end
     end)
 
-    -- Recharges de tous les joueurs du groupe et du plan (talents) : la
-    -- liste complete, y compris les joueurs pas encore places. Chaque ligne
-    -- de CD porte aussi sa recharge, modifiable sur place.
-    f.cooldownsButton = Button(f.details.toolbar, L["Cooldowns"], 150, CTRL_SIZE, false, MEDIA .. "UI\\clock")
-    f.cooldownsButton:SetPoint("LEFT", f.momentsButton, "RIGHT", 8, 0)
-    f.cooldownsButton:Hide()
-    Tooltip(f.cooldownsButton, "Cooldown of each player's raid cooldowns, talents included: from Details! when the player has it, or typed by hand.")
-    f.cooldownsButton:SetScript("OnClick", function()
-        if f.raidCDSel then LANE.ToggleCooldownsWindow(f) end
-    end)
-
     f.details.track = CreateFrame("Frame", nil, f.details, "BackdropTemplate")
     f.details.track:SetPoint("TOPLEFT", f.details.toolbar, "BOTTOMLEFT", 0, 0)
     f.details.track:SetPoint("RIGHT", f.details.toolbar, "RIGHT", 0, 0)
@@ -3153,7 +2984,7 @@ local function CreateMainWindow()
     -- defilement vertical : elle ne partage plus la zone de la liste. Sur une
     -- note complete elle est masquee, et la liste reprend toute la hauteur.
     f.details.timeCard = CreateFrame("Frame", nil, f.details, "BackdropTemplate")
-    f.details.timeCard:SetPoint("TOPLEFT", f.details.toolbar, "BOTTOMLEFT", 0, -GAP.cardBody)
+    f.details.timeCard:SetPoint("TOPLEFT", f.details.head, "BOTTOMLEFT", 0, -GAP.cardBody)
     f.details.timeCard:SetPoint("RIGHT", f.details, "RIGHT", 0, 0)
     f.details.timeCard:SetHeight(1)
     RoundedBox(f.details.timeCard, "BACKGROUND", P.panel, P.borderSoft, CARD_R)
@@ -3824,7 +3655,6 @@ local function CreateMainWindow()
             self.addLineButton:Hide()
             self.fillRoster:Hide()
             self.momentsButton:Hide()
-            self.cooldownsButton:Hide()
             self.raidCDSel = nil
             LANE.SyncMomentsWindow(self)
             self.details.toolbar:Reflow()
@@ -4105,8 +3935,6 @@ local function CreateMainWindow()
         self.momentsButton:SetText(L["Danger moments"])
         self.fillRoster:SetShown(raidCD and true or false)
         self.momentsButton:SetShown(raidCD and true or false)
-        self.cooldownsButton:SetText(L["Cooldowns"])
-        self.cooldownsButton:SetShown(raidCD and true or false)
         LANE.SyncMomentsWindow(self)
 
         local lo, hi = TimeBounds(reminders)
@@ -4935,8 +4763,10 @@ local function CreateMainWindow()
             self.details.timeCard:Show()
             self.details.splitter.minH, self.details.splitter.maxH = minH, maxH
             self.details.splitter:Show()
+            -- Barre d'outils sous la poignee, liste sous la barre.
+            self.details.toolbar:PlaceUnder(self.details.timeCard)
             self.details.listCard:ClearAllPoints()
-            self.details.listCard:SetPoint("TOPLEFT", self.details.timeCard,
+            self.details.listCard:SetPoint("TOPLEFT", self.details.toolbar,
                 "BOTTOMLEFT", 0, -GAP.cardBody)
             self.details.listCard:SetPoint("BOTTOMRIGHT", self.details,
                 "BOTTOMRIGHT", 0, 0)
@@ -4955,14 +4785,16 @@ local function CreateMainWindow()
             local roomy = math.max((self.details:GetHeight() or 400) * 0.40, 100)
             self.details.timeCard:SetHeight(math.min(cy + 12, roomy))
             self.details.timeCard:Show()
+            self.details.toolbar:PlaceUnder(self.details.timeCard)
             self.details.listCard:ClearAllPoints()
-            self.details.listCard:SetPoint("TOPLEFT", self.details.timeCard,
+            self.details.listCard:SetPoint("TOPLEFT", self.details.toolbar,
                 "BOTTOMLEFT", 0, -GAP.cardBody)
             self.details.listCard:SetPoint("BOTTOMRIGHT", self.details,
                 "BOTTOMRIGHT", 0, 0)
         else
             self.details.splitter:Hide()
             self.details.timeCard:Hide()
+            self.details.toolbar:PlaceUnder(self.details.head)
             self.details.listCard:ClearAllPoints()
             self.details.listCard:SetPoint("TOPLEFT", self.details.toolbar,
                 "BOTTOMLEFT", 0, -GAP.cardBody)

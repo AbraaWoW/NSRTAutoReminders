@@ -33,10 +33,10 @@ local PLAN_AUTHOR = "AutoReminders"
 -- vitesse). `key` : bloc du fichier Data/RaidCD/<boss>.lua ; `name` entre
 -- dans la cle des modifications sauvegardees, il ne doit pas changer.
 local PLANS = {
-    { difficulty = "Mythic", key = "Mythic",         name = PLAN_NAME,               labelKey = "Raid CD plan" },
-    { difficulty = "Mythic", key = "MythicStandard", name = PLAN_NAME .. " Standard", labelKey = "Raid CD plan (standard raid)" },
-    { difficulty = "Heroic", key = "Heroic",         name = PLAN_NAME,               labelKey = "Raid CD plan" },
-    { difficulty = "Heroic", key = "HeroicStandard", name = PLAN_NAME .. " Standard", labelKey = "Raid CD plan (standard raid)" },
+    { difficulty = "Mythic", key = "Mythic",         name = PLAN_NAME,               labelKey = "Raid CD top logs" },
+    { difficulty = "Mythic", key = "MythicStandard", name = PLAN_NAME .. " Standard", labelKey = "Raid CD standard logs" },
+    { difficulty = "Heroic", key = "Heroic",         name = PLAN_NAME,               labelKey = "Raid CD top logs" },
+    { difficulty = "Heroic", key = "HeroicStandard", name = PLAN_NAME .. " Standard", labelKey = "Raid CD standard logs" },
 }
 
 -- Plan d'origine d'un boss pour un bloc (Data/RaidCD/<boss>.lua) : "Mythic",
@@ -847,38 +847,3 @@ function EP.GetMomentLines(modKey, moment)
     return out
 end
 
--- Lignes de la fenetre des recharges : chaque couple (joueur, sort) a
--- regler. Ceux de la compo actuelle (sorts heal, raid et externes de sa
--- classe et de sa spe), plus ceux du plan (un joueur tape a la main, absent
--- du groupe, reste reglable). Tri par joueur puis par nom de sort.
--- Chaque entree : { name, spellID, cd, source, default }.
-function EP.GetRaidCDCooldownEntries(modKey)
-    local seen, out = {}, {}
-    local function Add(name, spellID)
-        local who = ShortName(name)
-        if not (who and spellID) or seen[who .. "|" .. spellID] then return end
-        seen[who .. "|" .. spellID] = true
-        local cd, source = EP.GetRaidCDCooldown(name, spellID)
-        out[#out + 1] = { name = name, spellID = spellID, cd = cd, source = source,
-                          default = SpellCD(spellID) }
-    end
-    for _, m in ipairs((RosterMembers())) do
-        for _, s in ipairs(EP.RaidCDSpells) do
-            if s.group ~= "other" and s.class == m.class
-                and (not s.spec or s.spec == m.spec) then
-                Add(m.name, s.id)
-            end
-        end
-    end
-    for _, line in ipairs(modKey and LiveLines(modKey) or {}) do
-        if type(line.target) == "string" and line.target ~= "" then
-            Add(line.target, line.spellid)
-        end
-    end
-    table.sort(out, function(a, b)
-        local na, nb = ShortName(a.name), ShortName(b.name)
-        if na ~= nb then return na < nb end
-        return (C_Spell.GetSpellName(a.spellID) or "") < (C_Spell.GetSpellName(b.spellID) or "")
-    end)
-    return out
-end
