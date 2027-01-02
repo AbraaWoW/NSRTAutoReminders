@@ -77,4 +77,15 @@ EP.PersonalCurves[3445] = { -- Entombed Sentinels
         [1473] = { kind = "done", step = 5, curve = "9999999997666544441462", logs = 2 },
         [1480] = { kind = "done", step = 5, curve = "98887777765555555510000000000472", logs = 2 },
     },
+    ["MythicStandard"] = {
+        [66] = { kind = "taken", step = 5, curve = "999999999877777776100000000000177740", logs = 1 },
+        [70] = { kind = "done", step = 5, curve = "898965656666778888200000000001887", logs = 1 },
+        [1467] = { kind = "done", step = 5, curve = "999944444455555557100000000000893", logs = 1 },
+    },
+    ["HeroicStandard"] = {
+        [63] = { kind = "done", step = 5, curve = "8777777776555577771000000000004983", logs = 1 },
+        [267] = { kind = "done", step = 5, curve = "8875311134443345782000000000000993", logs = 1 },
+        [269] = { kind = "done", step = 5, curve = "3223456788999885551331", logs = 1 },
+        [1467] = { kind = "done", step = 5, curve = "999999999877777544100000000000574", logs = 1 },
+    },
 }

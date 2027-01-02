@@ -2,6 +2,7 @@
 
 ## v15.0.11 (2026-12-31)
 
+- Data update (Timeline) - 2026-12-31 12:35 UTC
 ### Fixed
 - **Channeled spells no longer count each tick as a cast** (all specs): when the logs record
   a spell's ticks or secondary effects under another spell ID with the same name (e.g.
