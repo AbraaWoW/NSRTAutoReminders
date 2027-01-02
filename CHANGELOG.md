@@ -1,5 +1,9 @@
 # Changelog
 
+## v15.0.13 (2027-01-02)
+
+- Data update (Timeline) - 2027-01-02 11:48 UTC
+
 ## v15.0.12 (2027-01-02)
 
 - Data update (Timeline) - 2027-01-02 10:52 UTC

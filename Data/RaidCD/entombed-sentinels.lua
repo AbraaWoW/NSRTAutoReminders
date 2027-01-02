@@ -34,6 +34,8 @@ EP.RaidCDPlans[3445] = { -- Entombed Sentinels
         duration = 197,
         method = "compare",
         selection = "fastest",
+        damageStep = 5,
+        damage = "99999999743333333314631",
         kills = { "M7L6bKhryxBc42Yw#38", "maX38LnWgwcDBRFh#6", "kf1pNVgmvQ3atXFT#11" },
         lines = {
             { t = 3, spell = 10060, w = 1, n = 3 },
@@ -72,6 +74,8 @@ EP.RaidCDPlans[3445] = { -- Entombed Sentinels
         duration = 267,
         method = "median",
         selection = "standard",
+        damageStep = 5,
+        damage = "988888888766666655100000000000773231",
         kills = { "9YTv1rFCBwV8z7Qm#34", "684R2f9P3NYbWKxy#39", "vJ6V83fnb29t7Nzg#53", "6vkNQgJhG38mMjty#9", "8xPL3cymCqFrR1n6#37", "PMvtr7BnZp9FN86y#29", "cLFhXCxrN6Tw9nbP#20", "rRXm4kwxzM26qGNn#29", "AkcNrzqCyfbm4pQW#10", "DmBhyY8QLbX1NJVn#10", "h7a83wxzjHrZfQNF#34" },
         lines = {
             { t = 7, spell = 10060, w = 1, n = 9 },

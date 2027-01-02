@@ -31,6 +31,8 @@ EP.RaidCDPlans[3455] = { -- Vashnik the Malignant
         duration = 185,
         method = "top1",
         selection = "fastest",
+        damageStep = 5,
+        damage = "8888889999998999998999999999999899999789994",
         kills = { "xLkbJCHgKWmQdZpX#46" },
         lines = {
             { t = 3, spell = 10060, w = 1, n = 1 },
@@ -78,6 +80,8 @@ EP.RaidCDPlans[3455] = { -- Vashnik the Malignant
         duration = 263,
         method = "median",
         selection = "standard",
+        damageStep = 5,
+        damage = "66677777778888888899999999999999999999989988888888874",
         kills = { "QLyKCjzPWrBaJbf1#10", "rRXm4kwxzM26qGNn#35", "JqvCaFPnbZgpNHBt#16", "A1gfJZ7NPXqrTL6n#21", "ztHv6VBLw2KnAkd7#5", "D74Cmg3YqQZhXFvA#29", "yjBFYmzRWdDZh72x#23", "VYAyqbxNZkWPTKJm#16", "gX3vxQykZjGM1htr#41", "bC4VagdwtZ6A2B8L#33", "RrfDKLxPnQNB7wTV#31" },
         lines = {
             { t = 5, spell = 10060, w = 1, n = 11 },
