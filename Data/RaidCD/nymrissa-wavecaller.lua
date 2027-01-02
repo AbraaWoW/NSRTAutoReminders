@@ -31,6 +31,8 @@ EP.RaidCDPlans[3379] = { -- Nymrissa Wavecaller
         duration = 205,
         method = "compare",
         selection = "fastest",
+        damageStep = 5,
+        damage = "899899999999899998998999999998999999889992",
         kills = { "zQn3ApKcMGVYT72X#7", "cLb4ak8fKw36yXmj#4", "rgPxcDwdqXZ9HMGT#50" },
         lines = {
             { t = 9, spell = 10060, w = 1, n = 3 },
@@ -74,6 +76,8 @@ EP.RaidCDPlans[3379] = { -- Nymrissa Wavecaller
         duration = 275,
         method = "median",
         selection = "standard",
+        damageStep = 5,
+        damage = "66667777888888889899899899999899999989999998889888888771",
         kills = { "pJrPRQkyXYwva97D#26", "6QFhbrJ8XRAZGHWx#7", "tyPxQ7aNTmR4FVqr#1", "gnkVf4YtBa3DNmAG#3", "h9kLpVyqTCfrb7Fc#2", "3mNwyVRtZqKCzH6G#56", "3CFtxp4hg6Zd8HKn#32", "dRp82vPyrmj3KHwV#10", "GaYCAWPL9jMxgXpK#42", "4dDb1wJGy7QHYAt9#2", "bnjyrzQgcPd4Bfh8#44" },
         lines = {
             { t = 6, spell = 10060, w = 1, n = 10 },

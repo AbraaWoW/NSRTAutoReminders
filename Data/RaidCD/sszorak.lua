@@ -77,6 +77,8 @@ EP.RaidCDPlans[3420] = { -- Sszorak
         duration = 276,
         method = "median",
         selection = "standard",
+        damageStep = 5,
+        damage = "99998666667767777777200000000000277775",
         kills = { "V8xFfrXZhLHtWyDM#38", "a1LW43Qhvwdpb8XV#24", "yCbpj17LcJVhmZxF#34", "xN2kT1dRMPzXHJfL#36", "fAYF42TGjVbdn1vy#12", "8mYhARj7GzDM6CLf#27", "FgYbtX2fxRKkpTPq#29", "JRgVXnkMLwc1qthY#27", "tCRAzrqdc2MygG6B#34", "Qf6W1c7BDzGgmZn8#32", "Mb7Kt3QN4gvVmCaW#18" },
         lines = {
             { t = 4, spell = 10060, w = 1, n = 10 },
