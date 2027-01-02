@@ -223,7 +223,9 @@ EP.RaidCDSpells = {
     { id = 1022,   class = "PALADIN",     group = "external" }, -- Blessing of Protection
     { id = 204018, class = "PALADIN",     group = "external" }, -- Blessing of Spellwarding
     { id = 357170, class = "EVOKER",      group = "external" }, -- Time Dilation
-    { id = 406789, class = "EVOKER",      group = "external" }, -- Spatial Paradox
+    -- Spatial Paradox : 406732 est le sort LANCE par l'evocateur ; 406789
+    -- est l'effet recu par la cible, jamais vu comme cast dans les kills.
+    { id = 406732, class = "EVOKER",      group = "external" }, -- Spatial Paradox
     { id = 29166,  class = "DRUID",       group = "external" }, -- Innervate
     { id = 10060,  class = "PRIEST",      group = "external" }, -- Power Infusion
     -- other : ajout manuel seulement
